@@ -1292,12 +1292,12 @@
     "references": [
       "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
-      "https://github.com/the-omega-institute/trureturing-books/blob/34ac86af30448aa0258162d2fe08d2ccaf96cdd1/books/quantum-geometry/en/appendix-j-s05-klein64-two-sheet-beat.md)",
-      "https://github.com/the-omega-institute/trureturing-books/blob/34ac86af30448aa0258162d2fe08d2ccaf96cdd1/books/quantum-geometry/en/appendix-j-s05-s03-klein64-closed-families.md)"
+      "https://github.com/the-omega-institute/trureturing-books/blob/9b1978919e5d/books/quantum-geometry/en/appendix-j-s05-klein64-two-sheet-beat.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/9b1978919e5d/books/quantum-geometry/en/appendix-j-s05-s03-klein64-closed-families.md"
     ],
     "request": 1654,
     "request_kind": "formalization",
-    "source_digest": "c5c0449e5edb51d1fd9c22eeca27aa063fdc043e1309ca51b7380a840916b35c",
+    "source_digest": "52076906000c51e813ce4a179534825d6c3c99017cf4ad9a6c6027f878ed4e0c",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -1958,6 +1958,600 @@
     "statement": "",
     "target": null,
     "title": "Formalize hyperelliptic trace, self-duality, and projective non-uniqueness for the Leech anomaly action",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the all-genus marked chiral and finite gauge equivalence for the Leech anomaly” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1909.10799v4",
+      "https://arxiv.org/abs/2010.10229v4",
+      "https://arxiv.org/abs/2503.23995v4",
+      "https://arxiv.org/abs/2507.05845v2"
+    ],
+    "request": 1667,
+    "request_kind": "formalization",
+    "source_digest": "684f1caf1f36beb23735421cf21fe4e86dfff44139387d0b692682ce77ba6b9c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the all-genus marked chiral and finite gauge equivalence for the Leech anomaly",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2312.11661\n- arXiv: https://arxiv.org/abs/2312.11661v4\n- Public source: https://arxiv.org/pdf/2312.11661v4#page=15\n- Source location: §4, Eqs. (12) and (14), p. 14; Question 34, p. 15\n- Note location: Theorem 1 and the final displayed inequality of its proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and the final displayed inequality of its proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every odd positive integer n and every set S of positive divisors of n with 1 ∈ S and Σ(d∈S)d = 2n, the weights defined by Eqs. (12) and (14) satisfy C… | DOI:10.48550/arxiv.2312.11661 | §4, Eqs. (12) and (14), p. 14; Question 34, p. 15” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would certify the uniform quantitative separation; the existing declarations certify only its sign and the negative answer.",
+    "references": [
+      "https://arxiv.org/abs/2312.11661v4",
+      "https://arxiv.org/pdf/2312.11661v4#page=15",
+      "https://doi.org/10.48550/arxiv.2312.11661"
+    ],
+    "request": 1668,
+    "request_kind": "formalization",
+    "source_digest": "c49e89b7cd58e8efa37a8e245a44a37f10fec57e8882fe8741064c6e061aaf44",
+    "state": "preparing",
+    "statement": "For every odd positive integer n and every set S of positive divisors of n with 1 ∈ S and Σ(d∈S)d = 2n, the weights defined by Eqs. (12) and (14) satisfy C(S,n) − A(S,n) > (73/2205) log(2), and hence C(S,n) − A(S,n) > log(2)/32.",
+    "target": null,
+    "title": "[Formalization] For every odd positive integer n and every set S of positive divisors of n with 1 ∈ S and Σ(d∈S)d = 2n, the weights defined by Eqs. (12) and (14) satisfy C… | DOI:10.48550/arxiv.2312.11661 | §4, Eqs. (12) and (14), p. 14; Question 34, p. 15",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize Leech–Monster interfaces, Fourier junctions, and worldsheet defect fusion” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1603.04650"
+    ],
+    "request": 1669,
+    "request_kind": "formalization",
+    "source_digest": "54f43e73cb22e766ab2d97af65897650b7cc70663ef7d1271a83a7a608e5ceb5",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize Leech–Monster interfaces, Fourier junctions, and worldsheet defect fusion",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2312.11661\n- arXiv: https://arxiv.org/abs/2312.11661v4\n- Public source: https://arxiv.org/abs/2312.11661v4\n- Source location: §4, Proposition 37 and Questions 44–45\n- Note location: Lemma 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For prime q, integers s,r ≥ 1, and q not dividing r, if q^s r has a complementary-divisor-closed witness of sum 2q^s r or satisfies D1, then q ≤ σ(r). | DOI:10.48550/arxiv.2312.11661 | §4, Proposition 37 and Questions 44–45” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the shared obstruction at all prime exponents, not merely its exponent-one form.",
+    "references": [
+      "https://arxiv.org/abs/2312.11661v4",
+      "https://doi.org/10.48550/arxiv.2312.11661"
+    ],
+    "request": 1670,
+    "request_kind": "formalization",
+    "source_digest": "90790797609da0658108bf7baa2ea1d69004214213ff87c816ad013f776dcd4f",
+    "state": "preparing",
+    "statement": "For prime q, integers s,r ≥ 1, and q not dividing r, if q^s r has a complementary-divisor-closed witness of sum 2q^s r or satisfies D1, then q ≤ σ(r).",
+    "target": null,
+    "title": "[Formalization] For prime q, integers s,r ≥ 1, and q not dividing r, if q^s r has a complementary-divisor-closed witness of sum 2q^s r or satisfies D1, then q ≤ σ(r). | DOI:10.48550/arxiv.2312.11661 | §4, Proposition 37 and Questions 44–45",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2312.11661\n- arXiv: https://arxiv.org/abs/2312.11661v4\n- Public source: https://arxiv.org/abs/2312.11661v4\n- Source location: §4, Questions 44–45, p. 19\n- Note location: Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For F equal to the complementary-divisor class or D1, (E∩F)(X) ≤ 5 X^(3/4) for every real X ≥ 1, and (E∩F)(X) = O(X^(3/4)/log X) as X tends to infinity; the corresponding proport… | DOI:10.48550/arxiv.2312.11661 | §4, Questions 44–45, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the common explicit bound and the sharper decay rate beyond the pinned qualitative limits.",
+    "references": [
+      "https://arxiv.org/abs/2312.11661v4",
+      "https://doi.org/10.48550/arxiv.2312.11661"
+    ],
+    "request": 1671,
+    "request_kind": "formalization",
+    "source_digest": "a6afa2cd46295d95ebdd0b08e1fc7b8ece174a20cf2b3e227ba3d4bbdfc617d2",
+    "state": "preparing",
+    "statement": "For F equal to the complementary-divisor class or D1, (E∩F)(X) ≤ 5 X^(3/4) for every real X ≥ 1, and (E∩F)(X) = O(X^(3/4)/log X) as X tends to infinity; the corresponding proportions in the full and odd Euler-form sets are O(X^(-1/4)).",
+    "target": null,
+    "title": "[Formalization] For F equal to the complementary-divisor class or D1, (E∩F)(X) ≤ 5 X^(3/4) for every real X ≥ 1, and (E∩F)(X) = O(X^(3/4)/log X) as X tends to infinity; the corresponding proport… | DOI:10.48550/arxiv.2312.11661 | §4, Questions 44–45, p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2312.11661\n- arXiv: https://arxiv.org/abs/2312.11661v4\n- Public source: https://arxiv.org/abs/2312.11661v4\n- Source location: §4, pp. 18–19, definition of E\n- Note location: Theorem 1 and Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] As X tends to infinity, E(X) ∼ (π²/12) X/log X and E_odd(X) ∼ (π²/16) X/log X; in particular, the limiting odd proportion is 3/4. | DOI:10.48550/arxiv.2312.11661 | §4, pp. 18–19, definition of E” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Determines the denominators and their parity ratio, rather than only bounding the counts below.",
+    "references": [
+      "https://arxiv.org/abs/2312.11661v4",
+      "https://doi.org/10.48550/arxiv.2312.11661"
+    ],
+    "request": 1672,
+    "request_kind": "formalization",
+    "source_digest": "42c374683c0236fa8e9f0e696001b508a4bbb4f459fadd9f847a86ac6fc32921",
+    "state": "preparing",
+    "statement": "As X tends to infinity, E(X) ∼ (π²/12) X/log X and E_odd(X) ∼ (π²/16) X/log X; in particular, the limiting odd proportion is 3/4.",
+    "target": null,
+    "title": "[Formalization] As X tends to infinity, E(X) ∼ (π²/12) X/log X and E_odd(X) ∼ (π²/16) X/log X; in particular, the limiting odd proportion is 3/4. | DOI:10.48550/arxiv.2312.11661 | §4, pp. 18–19, definition of E",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2312.11661\n- arXiv: https://arxiv.org/abs/2312.11661v4\n- Public source: https://arxiv.org/abs/2312.11661v4\n- Source location: §4, Proposition 37 and Questions 44–45\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The count of Euler-form integers q^s m² ≤ X satisfying q ≤ σ(m²) is Θ(X^(3/4)/log X), both with and without the restriction to odd integers. | DOI:10.48550/arxiv.2312.11661 | §4, Proposition 37 and Questions 44–45” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Shows that the obstruction alone cannot yield a smaller asymptotic order for the candidate count.",
+    "references": [
+      "https://arxiv.org/abs/2312.11661v4",
+      "https://doi.org/10.48550/arxiv.2312.11661"
+    ],
+    "request": 1673,
+    "request_kind": "formalization",
+    "source_digest": "0fea42803c18e1ae77ae274ecf911764348a4398783286f83ddff165a4f2934b",
+    "state": "preparing",
+    "statement": "The count of Euler-form integers q^s m² ≤ X satisfying q ≤ σ(m²) is Θ(X^(3/4)/log X), both with and without the restriction to odd integers.",
+    "target": null,
+    "title": "[Formalization] The count of Euler-form integers q^s m² ≤ X satisfying q ≤ σ(m²) is Θ(X^(3/4)/log X), both with and without the restriction to odd integers. | DOI:10.48550/arxiv.2312.11661 | §4, Proposition 37 and Questions 44–45",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2312.11661\n- arXiv: https://arxiv.org/abs/2312.11661v4\n- Public source: https://arxiv.org/abs/2312.11661v4\n- Source location: §4, displayed D0 assertion immediately before Question 44, p. 19\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The relative density of nondeficient integers in E equals (6/π²) times the sum of 1/m² over positive integers m with σ(m²) > 2m²; it is stri… | DOI:10.48550/arxiv.2312.11661 | §4, displayed D0 assertion immediately before Question 44, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Replaces a qualitative interval assertion with an exact convergent-series formula.",
+    "references": [
+      "https://arxiv.org/abs/2312.11661v4",
+      "https://doi.org/10.48550/arxiv.2312.11661"
+    ],
+    "request": 1674,
+    "request_kind": "formalization",
+    "source_digest": "df64285deeff0f6f079d712e159a874e8cff2d5b6aa03cc6d403ffedeeb532c0",
+    "state": "preparing",
+    "statement": "The relative density of nondeficient integers in E equals (6/π²) times the sum of 1/m² over positive integers m with σ(m²) > 2m²; it is strictly between zero and one.",
+    "target": null,
+    "title": "[Formalization] The relative density of nondeficient integers in E equals (6/π²) times the sum of 1/m² over positive integers m with σ(m²) > 2m²; it is stri… | DOI:10.48550/arxiv.2312.11661 | §4, displayed D0 assertion immediately before Question 44, p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229691/internal\n- Source location: Initial values and first %F\n- Note location: Theorem 1, equation (1), and the final paragraph of its proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, equation (1), and the final paragraph of its proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the A229691 count, the canonical prefix at heights 1–7 is (12, 1171, 35825, 848937, 17724789, 342532665, 6279934941), and the stated recurrence has left-minus-right residual −11664 at height 7. | No DOI | Initial values and first %F” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the exact initial conditions and sharp start rather than just the eventual identity.",
+    "references": [
+      "https://oeis.org/A229691/internal"
+    ],
+    "request": 1675,
+    "request_kind": "formalization",
+    "source_digest": "9b1f93afc6a8d6dbcee05e963e0bdb7008b6b857a565b56a07915605b8a8910c",
+    "state": "preparing",
+    "statement": "For the A229691 count, the canonical prefix at heights 1–7 is (12, 1171, 35825, 848937, 17724789, 342532665, 6279934941), and the stated recurrence has left-minus-right residual −11664 at height 7.",
+    "target": null,
+    "title": "[Formalization] For the A229691 count, the canonical prefix at heights 1–7 is (12, 1171, 35825, 848937, 17724789, 342532665, 6279934941), and the stated recurrence has left-minus-right residual −11664 at height 7. | No DOI | Initial values and first %F",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229691/internal\n- Source location: Second %F (Mathar), with minimality a consequence not asserted there\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The width-five canonical count has generating function 12x − x²(−1171 + 16870x − 90471x² + 210096x³ − 212220x⁴ + 81648x⁵)/(1−15x+18x²)³. The denominator is red… | No DOI | Second %F (Mathar), with minimality a consequence not asserted there” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the literal count and the recurrence to the exact rational function and proves minimality.",
+    "references": [
+      "https://oeis.org/A229691/internal"
+    ],
+    "request": 1676,
+    "request_kind": "formalization",
+    "source_digest": "6bf750f4493a40f3a86acd891c3ca3c38635ed1b4f6f17f386ad67bd0c4d0747",
+    "state": "preparing",
+    "statement": "The width-five canonical count has generating function 12x − x²(−1171 + 16870x − 90471x² + 210096x³ − 212220x⁴ + 81648x⁵)/(1−15x+18x²)³. The denominator is reduced, and no homogeneous constant-coefficient recurrence over Q of order below six holds eventually.",
+    "target": null,
+    "title": "[Formalization] The width-five canonical count has generating function 12x − x²(−1171 + 16870x − 90471x² + 210096x³ − 212220x⁴ + 81648x⁵)/(1−15x+18x²)³. The denominator is red… | No DOI | Second %F (Mathar), with minimality a consequence not asserted there",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229694/internal\n- Source location: %F for columns 1 and 2 and row 1, and both %Y cross-references\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For Hardin’s two-defect count T(n,k), T(n,1)=0, T(1,2)=0, and T(n,2)=(n−1)(2n−1)4^(n−2)=A002700(n−1) for n≥2. The first row is zero at k=1,2, one at k=3, and binom(k… | No DOI | %F for columns 1 and 2 and row 1, and both %Y cross-references” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Checks the corrected index and the constant-colouring exception at the boundary.",
+    "references": [
+      "https://oeis.org/A229694/internal"
+    ],
+    "request": 1677,
+    "request_kind": "formalization",
+    "source_digest": "7450fde85cd475b8d65a3c68b82d4ffc3c860fad304742954887bcc6a8a721da",
+    "state": "preparing",
+    "statement": "For Hardin’s two-defect count T(n,k), T(n,1)=0, T(1,2)=0, and T(n,2)=(n−1)(2n−1)4^(n−2)=A002700(n−1) for n≥2. The first row is zero at k=1,2, one at k=3, and binom(k−1,2)2^(k−4)=A052482(k−2) for k≥4. The column-two and row-one recurrences have polynomials (1−4x)³ from n=4 and (1−2x)³ from k=7, respectively.",
+    "target": null,
+    "title": "[Formalization] For Hardin’s two-defect count T(n,k), T(n,1)=0, T(1,2)=0, and T(n,2)=(n−1)(2n−1)4^(n−2)=A002700(n−1) for n≥2. The first row is zero at k=1,2, one at k=3, and binom(k… | No DOI | %F for columns 1 and 2 and row 1, and both %Y cross-references",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229694/internal\n- Source location: Empirical column formulas for k=3,4,6,7, expanded in the corresponding individual sequence entries\n- Note location: Corollary 4, recurrence table and denominator argument",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, recurrence table and denominator argument, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For s_m=T(m,k), the recurrences with polynomials (1−6x)³ at k=3, (1−9x)³ at k=4, and (1−42x+351x²−972x³+810x⁴)³ at k=7 hold from … | No DOI | Empirical column formulas for k=3,4,6,7, expanded in the corresponding individual sequence entries” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends formal coverage to the neighbouring recurrences and certifies noncancellation and the sharp starts.",
+    "references": [
+      "https://oeis.org/A229694/internal"
+    ],
+    "request": 1678,
+    "request_kind": "formalization",
+    "source_digest": "869401b9f439386c822443aa696d878e17a93e52a93565bf0fd2f6e5ffc8d056",
+    "state": "preparing",
+    "statement": "For s_m=T(m,k), the recurrences with polynomials (1−6x)³ at k=3, (1−9x)³ at k=4, and (1−42x+351x²−972x³+810x⁴)³ at k=7 hold from heights 5, 5 and 15 respectively. Their preceding residuals are −108, 1026 and 1275458400. At k=6, the recurrence with polynomial (1−25x+90x²−81x³)³ has residual 4251528 at height 11. The minimal eventual orders over Q at k=3,4,6,7 are 3,3,9,12, respectively.",
+    "target": null,
+    "title": "[Formalization] For s_m=T(m,k), the recurrences with polynomials (1−6x)³ at k=3, (1−9x)³ at k=4, and (1−42x+351x²−972x³+810x⁴)³ at k=7 hold from … | No DOI | Empirical column formulas for k=3,4,6,7, expanded in the corresponding individual sequence entries",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229689/internal\n- Source location: Mathar’s second %F in A229689 and the corresponding second %F in A229690\n- Note location: Corollary 4, displayed generating functions",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, displayed generating functions, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The width-three and width-four canonical counts have generating functions x − x²(43−148x+108x²)/(6x−1)³ and 3x − x²(245−1538x+3213x²)/(9x−1)³, respectively. | No DOI | Mathar’s second %F in A229689 and the corresponding second %F in A229690” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formally settles the two companion empirical generating functions using the exact initial counts.",
+    "references": [
+      "https://oeis.org/A229689/internal"
+    ],
+    "request": 1679,
+    "request_kind": "formalization",
+    "source_digest": "e2e7d8347692d53c1878b097903eeef4b3d82ea68de3df0ebb5f1a60e635a294",
+    "state": "preparing",
+    "statement": "The width-three and width-four canonical counts have generating functions x − x²(43−148x+108x²)/(6x−1)³ and 3x − x²(245−1538x+3213x²)/(9x−1)³, respectively.",
+    "target": null,
+    "title": "[Formalization] The width-three and width-four canonical counts have generating functions x − x²(43−148x+108x²)/(6x−1)³ and 3x − x²(245−1538x+3213x²)/(9x−1)³, respectively. | No DOI | Mathar’s second %F in A229689 and the corresponding second %F in A229690",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229694/internal\n- Source location: %F, empirical row formulas for heights 2 and 3\n- Note location: Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For s_m=T(2,m), the recurrence with polynomial 1−9x+27x²−27x³ holds for m≥7 and has residual −8 at m=6. For s_m=T(3,m), the recurrence with polynomial 1−15x+81x²−185x³+162x⁴−60x⁵+8x… | No DOI | %F, empirical row formulas for heights 2 and 3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the complementary scan direction and its distinct antidiagonal boundary rule.",
+    "references": [
+      "https://oeis.org/A229694/internal"
+    ],
+    "request": 1680,
+    "request_kind": "formalization",
+    "source_digest": "ec25cd07cb6acbef73e69a95eca20fe3cd40be39846bbff2f99517f16ab9e529",
+    "state": "preparing",
+    "statement": "For s_m=T(2,m), the recurrence with polynomial 1−9x+27x²−27x³ holds for m≥7 and has residual −8 at m=6. For s_m=T(3,m), the recurrence with polynomial 1−15x+81x²−185x³+162x⁴−60x⁵+8x⁶ holds for m≥11 and has residual −64 at m=10.",
+    "target": null,
+    "title": "[Formalization] For s_m=T(2,m), the recurrence with polynomial 1−9x+27x²−27x³ holds for m≥7 and has residual −8 at m=6. For s_m=T(3,m), the recurrence with polynomial 1−15x+81x²−185x³+162x⁴−60x⁵+8x… | No DOI | %F, empirical row formulas for heights 2 and 3",
     "translations": {}
   }
 ]
