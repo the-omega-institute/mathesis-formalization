@@ -5019,11 +5019,12 @@
       "https://github.com/the-omega-institute/trureturing/pull/38228",
       "https://github.com/the-omega-institute/trureturing/pull/38245",
       "https://github.com/the-omega-institute/trureturing/pull/38296",
-      "https://github.com/the-omega-institute/trureturing/pull/38344"
+      "https://github.com/the-omega-institute/trureturing/pull/38344",
+      "https://github.com/the-omega-institute/trureturing/pull/38416"
     ],
     "request": 1205,
     "request_kind": "formalization",
-    "source_digest": "41a0d6ceb7149ec4a1cf905710030fba3d113f6028f8841296401fd78d25c731",
+    "source_digest": "e875801a781374840252f2af132ce3f9ec90239ac57dba7dd0c358548154c5d5",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -6950,12 +6951,16 @@
     "references": [
       "https://arxiv.org/html/2612.01263v1#S4",
       "https://arxiv.org/html/2612.01263v1#S5",
+      "https://arxiv.org/html/2612.01263v1#S5.p4.1",
       "https://github.com/the-omega-institute/trureturing/pull/38296",
-      "https://github.com/the-omega-institute/trureturing/pull/38335"
+      "https://github.com/the-omega-institute/trureturing/pull/38335",
+      "https://github.com/the-omega-institute/trureturing/pull/38394",
+      "https://github.com/the-omega-institute/trureturing/pull/38401",
+      "https://github.com/the-omega-institute/trureturing/pull/38481"
     ],
     "request": 1239,
     "request_kind": "formalization",
-    "source_digest": "376fee9589c6d665c5c6c7a553f6ae60e5748015641f9d5b66f50ce3ceb7873d",
+    "source_digest": "a87ff886fc8b4d8599d477090c106a1828bd1af5cc3c3b95c22dd280eca4d0f2",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -7432,11 +7437,12 @@
       "https://arxiv.org/html/1101.1689v2#S0.E4",
       "https://arxiv.org/html/2612.01251v1#S1.SS2.p6.1",
       "https://arxiv.org/html/2612.01251v1#Thmproposition6",
-      "https://github.com/lukasliehr/Informational-Completeness"
+      "https://github.com/lukasliehr/Informational-Completeness",
+      "https://github.com/the-omega-institute/trureturing/pull/38356"
     ],
     "request": 1247,
     "request_kind": "formalization",
-    "source_digest": "220243435212eded0731013221a84696b7946ac3c96330f984810be5a1f1ead0",
+    "source_digest": "5844edaca80f181d62b45655ac33efb9d8646f05ee08bd1d2d7f6999daa07f87",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -7628,6 +7634,1230 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Wu's uniform cubic CAR high-purity bound",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp harmonic cutoff for sparse linearized horizon memory” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1412.3284",
+      "https://arxiv.org/abs/2612.02377",
+      "https://arxiv.org/abs/math/0408076",
+      "https://arxiv.org/html/2612.02377v1#S4.E27",
+      "https://doi.org/10.5802/smai-jcm.53",
+      "https://github.com/the-omega-institute/trureturing/pull/38368"
+    ],
+    "request": 1251,
+    "request_kind": "formalization",
+    "source_digest": "161a86f3241fea759df45b294e39d6a40b44db343a3f566e4ac3a4fd2adefa99",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp harmonic cutoff for sparse linearized horizon memory",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Ordinary Petz recovery at a finite critical angle” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ed446436ec93f5e0ae932bd843d9a2a42ce918ef/Meta/Digestion/atoms/sha256/26727bf365d76b475b33afa5093d5a68180c9326cd544c47636fe9a58c9aea6b",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ed446436ec93f5e0ae932bd843d9a2a42ce918ef/Meta/Digestion/atoms/sha256/6361c783a097f0dc81db17b02402138c02ca10ffa786a345d5a64bd625d08598",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ed446436ec93f5e0ae932bd843d9a2a42ce918ef/Meta/Digestion/atoms/sha256/f9e3c0e05fad3cc87a7257f49eb246530cb364f6dd14a29e662a41e62d207956",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ed446436ec93f5e0ae932bd843d9a2a42ce918ef/Meta/Digestion/backfill/ordinary-petz-marginal-noise-and-boundary-testing-continuation-i/context/26727bf365d76b475b33afa5093d5a68180c9326cd544c47636fe9a58c9aea6b.json",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ed446436ec93f5e0ae932bd843d9a2a42ce918ef/Meta/Digestion/backfill/ordinary-petz-marginal-noise-and-boundary-testing-continuation-i/context/6361c783a097f0dc81db17b02402138c02ca10ffa786a345d5a64bd625d08598.json",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ed446436ec93f5e0ae932bd843d9a2a42ce918ef/Meta/Digestion/backfill/ordinary-petz-marginal-noise-and-boundary-testing-continuation-i/context/f9e3c0e05fad3cc87a7257f49eb246530cb364f6dd14a29e662a41e62d207956.json",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ed446436ec93f5e0ae932bd843d9a2a42ce918ef/docs/develop/petz-critical-angle-order-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ed446436ec93f5e0ae932bd843d9a2a42ce918ef/docs/develop/petz-critical-angle-order-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ed446436ec93f5e0ae932bd843d9a2a42ce918ef/docs/develop/petz-critical-angle-order-20261202/verify_exact.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ed446436ec93f5e0ae932bd843d9a2a42ce918ef/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3600",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ed446436ec93f5e0ae932bd843d9a2a42ce918ef/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3649",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ed446436ec93f5e0ae932bd843d9a2a42ce918ef/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3671"
+    ],
+    "request": 1252,
+    "request_kind": "formalization",
+    "source_digest": "044599eb6f5ab531b5923112addd539a39ded6cfb3bedcff9ca1a1e33d43a831",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Ordinary Petz recovery at a finite critical angle",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Wu's cubic CAR cold and warm occupation cuts” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/7ac7e1e0568c53fb87f3df097996a2257e5d272e/Meta/Digestion/atoms/sha256/03273430ce2a7e0e2f2900ca071cfc1a4c456cc65932ffb028ca06afde5a18f5",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/7ac7e1e0568c53fb87f3df097996a2257e5d272e/Meta/Digestion/atoms/sha256/78e3a6890dd7087af63331e74e38eed18257147f0af13a112f24ce6f851069af",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/7ac7e1e0568c53fb87f3df097996a2257e5d272e/Meta/Digestion/atoms/sha256/9723201fe4fd7ab196873bf698e364b0022d69536c082949f00c1251b08deb79",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/7ac7e1e0568c53fb87f3df097996a2257e5d272e/Meta/Digestion/atoms/sha256/c6312edb3151bad53171cf98a3f4045d6e7f374ac5e0d24a4cb1d10f60b2f32b",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/7ac7e1e0568c53fb87f3df097996a2257e5d272e/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#44-cold-and-warm-occupation-cuts-for-wus-cubic-car-deficit",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/7ac7e1e0568c53fb87f3df097996a2257e5d272e/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#L1089",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/7ac7e1e0568c53fb87f3df097996a2257e5d272e/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#L1139",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/7ac7e1e0568c53fb87f3df097996a2257e5d272e/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#L1154",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/7ac7e1e0568c53fb87f3df097996a2257e5d272e/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#L1170",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/7ac7e1e0568c53fb87f3df097996a2257e5d272e/docs/develop/wu-cold-small-occupation-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/7ac7e1e0568c53fb87f3df097996a2257e5d272e/docs/develop/wu-cold-small-occupation-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/7ac7e1e0568c53fb87f3df097996a2257e5d272e/docs/develop/wu-cold-small-occupation-20261202/replay.py"
+    ],
+    "request": 1253,
+    "request_kind": "formalization",
+    "source_digest": "adf974de6430d2b3d4b03d19727a730e7b98089642277f0dda3cfd9ee5671d94",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Wu's cubic CAR cold and warm occupation cuts",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp subcritical rotor last-boundary separation” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0baa76c5bd2abb54cd20c840ec4c9d469b94b435/Meta/Digestion/atoms/sha256/1d472af68b1ff2dd3a18bcf12a5f952cb44810b50dcc4f03c79013119aabbafd",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0baa76c5bd2abb54cd20c840ec4c9d469b94b435/Meta/Digestion/atoms/sha256/ddd5fe92195c098d20187b34887d5353d0ce17e42f8375927863d29e10ddea28",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0baa76c5bd2abb54cd20c840ec4c9d469b94b435/Meta/Digestion/backfill/rotor-joint-rare-signed-work-feedback/context/1d472af68b1ff2dd3a18bcf12a5f952cb44810b50dcc4f03c79013119aabbafd.json",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0baa76c5bd2abb54cd20c840ec4c9d469b94b435/Meta/Digestion/backfill/rotor-joint-rare-signed-work-feedback/context/ddd5fe92195c098d20187b34887d5353d0ce17e42f8375927863d29e10ddea28.json",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0baa76c5bd2abb54cd20c840ec4c9d469b94b435/docs/develop/rotor-subcritical-leading-audit-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0baa76c5bd2abb54cd20c840ec4c9d469b94b435/docs/develop/rotor-subcritical-leading-term-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0baa76c5bd2abb54cd20c840ec4c9d469b94b435/docs/develop/rotor-subcritical-leading-term-20261202/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0baa76c5bd2abb54cd20c840ec4c9d469b94b435/docs/develop/theory/ROTOR_JOINT_RARE_SIGNED_WORK_FEEDBACK.md#9-sharp-last-boundary-separation-at-a-fixed-subcritical-horizon",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0baa76c5bd2abb54cd20c840ec4c9d469b94b435/docs/develop/theory/ROTOR_JOINT_RARE_SIGNED_WORK_FEEDBACK.md#L1672",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0baa76c5bd2abb54cd20c840ec4c9d469b94b435/docs/develop/theory/ROTOR_JOINT_RARE_SIGNED_WORK_FEEDBACK.md#L1734",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/200"
+    ],
+    "request": 1254,
+    "request_kind": "formalization",
+    "source_digest": "8e843a4dea26c3549b70ebca51858af2f6745566a40bbf11e4d6486848b73b98",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp subcritical rotor last-boundary separation",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Q6.1 reachable closed threshold and complete simple normal form” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0077dccc307b9958f6857da5b584f915b93929ef/Meta/Digestion/atoms/sha256/14396db60e01573fc252e5b8f46946c9e07b5d3272bc0df2539dbadc35101cda",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0077dccc307b9958f6857da5b584f915b93929ef/Meta/Digestion/atoms/sha256/299a2f656b0c30e4c36c8db0b5857437f56831383576a71cfc27d383277c6d30",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0077dccc307b9958f6857da5b584f915b93929ef/Meta/Digestion/backfill/meyerovitch-young-assignment-threshold-and-coupled-rotation/context/14396db60e01573fc252e5b8f46946c9e07b5d3272bc0df2539dbadc35101cda.json",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0077dccc307b9958f6857da5b584f915b93929ef/Meta/Digestion/backfill/meyerovitch-young-assignment-threshold-and-coupled-rotation/context/299a2f656b0c30e4c36c8db0b5857437f56831383576a71cfc27d383277c6d30.json",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0077dccc307b9958f6857da5b584f915b93929ef/docs/develop/q61-complete-simple-finite-reduction-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0077dccc307b9958f6857da5b584f915b93929ef/docs/develop/q61-complete-simple-finite-reduction-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0077dccc307b9958f6857da5b584f915b93929ef/docs/develop/q61-primitive-weighted-reduction-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0077dccc307b9958f6857da5b584f915b93929ef/docs/develop/q61-primitive-weighted-reduction-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0077dccc307b9958f6857da5b584f915b93929ef/docs/develop/q61-primitive-weighted-reduction-20261202/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0077dccc307b9958f6857da5b584f915b93929ef/docs/develop/theory/MEYEROVITCH_YOUNG_ASSIGNMENT_THRESHOLD_AND_COUPLED_ROTATION.md#L4897",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0077dccc307b9958f6857da5b584f915b93929ef/docs/develop/theory/MEYEROVITCH_YOUNG_ASSIGNMENT_THRESHOLD_AND_COUPLED_ROTATION.md#L4941"
+    ],
+    "request": 1255,
+    "request_kind": "formalization",
+    "source_digest": "1c0b51c11aa1a451bae8b8d1bb248275245332ba8ef6a85091f6058abd08f8fc",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Q6.1 reachable closed threshold and complete simple normal form",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Wu cubic CAR cold marginal spectral sectors” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/f5d514efa97051eb39093c677004cec67060f54b/Meta/Digestion/atoms/sha256/3c9b427220dbec98243fbe29cfef924772f7ace17a5c29151510c5b8b2f5edeb",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/f5d514efa97051eb39093c677004cec67060f54b/Meta/Digestion/atoms/sha256/3f88c4bf040f21bc797992af5be3f9abbda11d70c4acab16127f048170f77b10",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/f5d514efa97051eb39093c677004cec67060f54b/Meta/Digestion/atoms/sha256/861b1168a29fcb0b40b489c98f7d550f37390cec6c93cc6026440445b949bb45",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/f5d514efa97051eb39093c677004cec67060f54b/Meta/Digestion/atoms/sha256/9a7b6acf50b3f509cf3855a58b22249d073a5fccb94104326d9d8a1f35c5a8d0",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/f5d514efa97051eb39093c677004cec67060f54b/Meta/Digestion/atoms/sha256/f7bcfc29834d16f0afcdbe9126061aac7ce96c27985570be2f19f433085250e6",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/f5d514efa97051eb39093c677004cec67060f54b/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#45-cold-marginal-spectral-sectors-for-wus-cubic-car-deficit",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/f5d514efa97051eb39093c677004cec67060f54b/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#L1223",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/f5d514efa97051eb39093c677004cec67060f54b/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#L1258",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/f5d514efa97051eb39093c677004cec67060f54b/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#L1296",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/f5d514efa97051eb39093c677004cec67060f54b/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#L1325",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/f5d514efa97051eb39093c677004cec67060f54b/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#L1338",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/f5d514efa97051eb39093c677004cec67060f54b/docs/develop/wu-interior-remaining-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/f5d514efa97051eb39093c677004cec67060f54b/docs/develop/wu-interior-remaining-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/f5d514efa97051eb39093c677004cec67060f54b/docs/develop/wu-interior-remaining-20261202/replay.py"
+    ],
+    "request": 1256,
+    "request_kind": "formalization",
+    "source_digest": "4a0bfbb7bfa828362ef2ff52158b9f4c73e71944c09bea304091ad315714eb39",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Wu cubic CAR cold marginal spectral sectors",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2603.29988\n- arXiv: https://arxiv.org/abs/2603.29988v1\n- Public source: https://arxiv.org/html/2603.29988v1#S8.Thmtheorem2\n- Source location: §8.3, Problem 8.2\n- Note location: Paragraph after Proposition 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Paragraph after Proposition 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The first-occurrence set for dimension zero is {(1)} at n=1; the first-occurrence set for dimension one is {(2),(1,1)} at n=2. | DOI:10.48550/arxiv.2603.29988 | §8.3, Problem 8.2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The pinned first-occurrence declaration covers r≥2 and does not state these two base cases.",
+    "references": [
+      "https://arxiv.org/abs/2603.29988v1",
+      "https://arxiv.org/html/2603.29988v1#S8.Thmtheorem2",
+      "https://doi.org/10.48550/arxiv.2603.29988"
+    ],
+    "request": 1257,
+    "request_kind": "formalization",
+    "source_digest": "5be1d9d7af0e1246b59711425a1a1e5846039e170f0148f0fdd14816307d37bb",
+    "state": "preparing",
+    "statement": "The first-occurrence set for dimension zero is {(1)} at n=1; the first-occurrence set for dimension one is {(2),(1,1)} at n=2.",
+    "target": null,
+    "title": "[Formalization] The first-occurrence set for dimension zero is {(1)} at n=1; the first-occurrence set for dimension one is {(2),(1,1)} at n=2. | DOI:10.48550/arxiv.2603.29988 | §8.3, Problem 8.2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Recover exchange and charge-violation rates from finite monitored records” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0912.0858v2",
+      "https://arxiv.org/abs/1606.01577v4",
+      "https://arxiv.org/html/2612.00186v1#S3.E16",
+      "https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1",
+      "https://doi.org/10.1007/BF01011311",
+      "https://github.com/the-omega-institute/trureturing/pull/38423"
+    ],
+    "request": 1258,
+    "request_kind": "formalization",
+    "source_digest": "3bb57a27ac7be7eb1dae8b14de926cd2c6f0beddb356ad83571f14cb6fa3e7bd",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Recover exchange and charge-violation rates from finite monitored records",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Determine thermodynamic work on fixed quantum observation fibers” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1707.01750v3",
+      "https://arxiv.org/abs/2209.11076v3",
+      "https://arxiv.org/abs/2612.00287v1"
+    ],
+    "request": 1259,
+    "request_kind": "formalization",
+    "source_digest": "63f93430fc211f74fd615043f60ab938036b57cffae0de47cbcca326e9b77f44",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Determine thermodynamic work on fixed quantum observation fibers",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Prove a uniform normalized margin for bounded record-preserving circuits” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2610.09794v1#S3.Thmtheorem1",
+      "https://arxiv.org/html/2612.01317v1#S2.EGx3",
+      "https://arxiv.org/html/2612.01317v1#S5.p4.1",
+      "https://arxiv.org/html/2612.01317v1#S6.SS1.p3.1",
+      "https://arxiv.org/html/2612.01317v1#S7.SS0.SSS0.Px2.p1.2",
+      "https://github.com/the-omega-institute/trureturing/pull/38458"
+    ],
+    "request": 1260,
+    "request_kind": "formalization",
+    "source_digest": "160b446338b1b8117f68696f6682c309c7636051e8e62e479323bb2c59390c2a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Prove a uniform normalized margin for bounded record-preserving circuits",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s13398-024-01594-z\n- arXiv: https://arxiv.org/abs/2305.18648v1\n- Public source: https://arxiv.org/abs/2305.18648v1\n- Source location: Remark 2.1 and §9.1, opening paragraph\n- Note location: Theorem 1 and Formal scope",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and Formal scope, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the closure of the signed four-braid (1,2,1,1,−3,2,2,−3,2,1,2), identify the computed signed cube with the classical unreduced integral framed Khovanov complex a… | DOI:10.1007/s13398-024-01594-z | Remark 2.1 and §9.1, opening paragraph” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This connects the certified cube calculation to the link invariant in the conjecture.",
+    "references": [
+      "https://arxiv.org/abs/2305.18648v1",
+      "https://doi.org/10.1007/s13398-024-01594-z"
+    ],
+    "request": 1261,
+    "request_kind": "formalization",
+    "source_digest": "ccff44cacad25c4d55ee6c1f949095bfdf2cd9fe4ec807420f7ae0e420f37459",
+    "state": "preparing",
+    "statement": "For the closure of the signed four-braid (1,2,1,1,−3,2,2,−3,2,1,2), identify the computed signed cube with the classical unreduced integral framed Khovanov complex and deduce vanishing below framed quantum degree −13 and the graded row ℤ²[−3] ⊕ ℤ[−5] at −13.",
+    "target": null,
+    "title": "[Formalization] For the closure of the signed four-braid (1,2,1,1,−3,2,2,−3,2,1,2), identify the computed signed cube with the classical unreduced integral framed Khovanov complex a… | DOI:10.1007/s13398-024-01594-z | Remark 2.1 and §9.1, opening paragraph",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1017/s0305004100063982\n- Public source: https://doi.org/10.1017/S0305004100063982\n- Source location: Morton, Theorems 1 and 2, pp. 107–108; note Proposition 2 for the witness calculation\n- Note location: Proposition 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The oriented closure of (1,2,1,1,−3,2,2,−3,2,1,2) has HOMFLY v-degree interval [4,10] and maximum z-degree 8 in Morton'… | DOI:10.1017/s0305004100063982 | Morton, Theorems 1 and 2, pp. 107–108; note Proposition 2 for the witness calculation” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would certify the separate HOMFLY computation and its sharp diagram bounds.",
+    "references": [
+      "https://doi.org/10.1017/S0305004100063982",
+      "https://doi.org/10.1017/s0305004100063982"
+    ],
+    "request": 1262,
+    "request_kind": "formalization",
+    "source_digest": "19af1214426e9c8cf0f076a4623cbe121c36c4d78c9fa64c6187001db50d380a",
+    "state": "preparing",
+    "statement": "The oriented closure of (1,2,1,1,−3,2,2,−3,2,1,2) has HOMFLY v-degree interval [4,10] and maximum z-degree 8 in Morton's convention. Its braid index is four and its crossing number eleven, and every eleven-crossing diagram of this oriented link has four Seifert circles and writhe seven.",
+    "target": null,
+    "title": "[Formalization] The oriented closure of (1,2,1,1,−3,2,2,−3,2,1,2) has HOMFLY v-degree interval [4,10] and maximum z-degree 8 in Morton'… | DOI:10.1017/s0305004100063982 | Morton, Theorems 1 and 2, pp. 107–108; note Proposition 2 for the witness calculation",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s13398-024-01594-z\n- arXiv: https://arxiv.org/abs/2305.18648v1\n- Public source: https://arxiv.org/abs/2305.18648v1\n- Source location: Definition 9.1 and Corollary 9.2, pp. 36–37\n- Note location: Paragraph immediately after Proposition 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Paragraph immediately after Proposition 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] No four-strand braid diagram representing the link in Theorem 1 is Khovanov B-adequate; four is the link's minimal braid index. | DOI:10.1007/s13398-024-01594-z | Definition 9.1 and Corollary 9.2, pp. 36–37” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would certify the consequence for all minimal-strand braid diagrams, not just the displayed word.",
+    "references": [
+      "https://arxiv.org/abs/2305.18648v1",
+      "https://doi.org/10.1007/s13398-024-01594-z"
+    ],
+    "request": 1263,
+    "request_kind": "formalization",
+    "source_digest": "c964adc2a97dcd07c2fc90f32d0366f2a0e14a8d0b1f97dd816c7eba461fd14a",
+    "state": "preparing",
+    "statement": "No four-strand braid diagram representing the link in Theorem 1 is Khovanov B-adequate; four is the link's minimal braid index.",
+    "target": null,
+    "title": "[Formalization] No four-strand braid diagram representing the link in Theorem 1 is Khovanov B-adequate; four is the link's minimal braid index. | DOI:10.1007/s13398-024-01594-z | Definition 9.1 and Corollary 9.2, pp. 36–37",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.20577v1\n- Public source: https://arxiv.org/abs/2610.20577v1\n- Source location: §1, p. 3, immediately after Proposition 1.5; quantitative extension\n- Note location: Theorem 1, with its lower and upper bounds in §§2–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, with its lower and upper bounds in §§2–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For fixed k ≥ 3, among positive nonincreasing sequences a with sum greater than 1 that do not force K_k, the maximum of liminf_i (−log a_i)/(i log i) equals lim… | No DOI | §1, p. 3, immediately after Proposition 1.5; quantitative extension” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would verify attainment by a single variable-palette profile and the matching upper bound for arbitrary fixed clique size; the pinned declaration supplies only a positive triangle exponent.",
+    "references": [
+      "https://arxiv.org/abs/2610.20577v1"
+    ],
+    "request": 1264,
+    "request_kind": "formalization",
+    "source_digest": "488cdb2733e3aa15302331546aa31267535801ba8a7f2552461e823e0ebdc6d5",
+    "state": "preparing",
+    "statement": "For fixed k ≥ 3, among positive nonincreasing sequences a with sum greater than 1 that do not force K_k, the maximum of liminf_i (−log a_i)/(i log i) equals liminf_r log R_r(k)/(r log r), and a summable sequence attains it.",
+    "target": null,
+    "title": "[Formalization] For fixed k ≥ 3, among positive nonincreasing sequences a with sum greater than 1 that do not force K_k, the maximum of liminf_i (−log a_i)/(i log i) equals lim… | No DOI | §1, p. 3, immediately after Proposition 1.5; quantitative extension",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://isitsolved.com/journal/2611.00505/a-tail-sum-characterization-of-decay-ramsey-sequences\n- Source location: “The forcing direction”\n- Note location: Proposition 2, §3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 2, §3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let a be positive and nonincreasing with sum greater than 1. If some r ≥ 1 has sum_{i>r} a_i < 1/(R_r(k)−1) for a fixed k ≥ 3, then a forces K_k at all sufficiently large graph orders. | No DOI | “The forcing direction”” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would verify the exact finite-palette Ramsey threshold used in the upper bound, rather than a sufficient criterion for the broader all-clique property.",
+    "references": [
+      "https://isitsolved.com/journal/2611.00505/a-tail-sum-characterization-of-decay-ramsey-sequences"
+    ],
+    "request": 1265,
+    "request_kind": "formalization",
+    "source_digest": "0b45ded913adb4888f760b54e8e5d1de1f21fac1b0b534f50a7d537ce3d5085a",
+    "state": "preparing",
+    "statement": "Let a be positive and nonincreasing with sum greater than 1. If some r ≥ 1 has sum_{i>r} a_i < 1/(R_r(k)−1) for a fixed k ≥ 3, then a forces K_k at all sufficiently large graph orders.",
+    "target": null,
+    "title": "[Formalization] Let a be positive and nonincreasing with sum greater than 1. If some r ≥ 1 has sum_{i>r} a_i < 1/(R_r(k)−1) for a fixed k ≥ 3, then a forces K_k at all sufficiently large graph orders. | No DOI | “The forcing direction”",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.20577v1\n- Public source: https://arxiv.org/abs/2610.20577v1\n- Source location: §1, p. 3, immediately after Proposition 1.5; complementary bound\n- Note location: Corollary 3, §3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, §3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The triangle exponent satisfies 1/3 ≤ ρ_3 ≤ 1. Every positive nonincreasing sequence with sum greater than 1 and a_i ≤ i^(−i) eventually forces K_3. | No DOI | §1, p. 3, immediately after Proposition 1.5; complementary bound” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would verify the triangle forcing endpoint via the factorial Ramsey recurrence and exact tail bound.",
+    "references": [
+      "https://arxiv.org/abs/2610.20577v1"
+    ],
+    "request": 1266,
+    "request_kind": "formalization",
+    "source_digest": "5a89343bbbda4f3d1658477f3f8fda9e3804dad3d5f58deea8c4002bb7322fb2",
+    "state": "preparing",
+    "statement": "The triangle exponent satisfies 1/3 ≤ ρ_3 ≤ 1. Every positive nonincreasing sequence with sum greater than 1 and a_i ≤ i^(−i) eventually forces K_3.",
+    "target": null,
+    "title": "[Formalization] The triangle exponent satisfies 1/3 ≤ ρ_3 ≤ 1. Every positive nonincreasing sequence with sum greater than 1 and a_i ≤ i^(−i) eventually forces K_3. | No DOI | §1, p. 3, immediately after Proposition 1.5; complementary bound",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/e24091321\n- Public source: https://doi.org/10.3390/e24091321\n- Source location: §3.1, Conjecture 3; §3.2, Proposition 5\n- Note location: Theorem 1, equation (1)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, equation (1), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For interior budgets C_u,C_v, let a=1−2h₂⁻¹(1−C_u), b=1−2h₂⁻¹(1−C_v), δ=1−2p, and M=max{φ′(a²),φ′(b²)} with φ(q)=ln 2−(ln 2)h₂((1+√q)/2). For every 0≤δ≤δ*=2/[1+4M+√((1+4M)²+… | DOI:10.3390/e24091321 | §3.1, Conjecture 3; §3.2, Proposition 5” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Records the normalized value and the larger closed interval, including its endpoint and the all-crossover boundary-budget cases.",
+    "references": [
+      "https://doi.org/10.3390/e24091321"
+    ],
+    "request": 1267,
+    "request_kind": "formalization",
+    "source_digest": "dedb30961b1ee24016a5e58a9d82d74946b0257ca158f21c926fa254df0ba7dd",
+    "state": "preparing",
+    "statement": "For interior budgets C_u,C_v, let a=1−2h₂⁻¹(1−C_u), b=1−2h₂⁻¹(1−C_v), δ=1−2p, and M=max{φ′(a²),φ′(b²)} with φ(q)=ln 2−(ln 2)h₂((1+√q)/2). For every 0≤δ≤δ*=2/[1+4M+√((1+4M)²+8M)], the supremum in bits over all finite-output product kernels is 1−h₂((1−δab)/2), attained by entropy-inverse BSCs. If either budget is 0 or 1, this formula holds for every 0≤p≤1/2.",
+    "target": null,
+    "title": "[Formalization] For interior budgets C_u,C_v, let a=1−2h₂⁻¹(1−C_u), b=1−2h₂⁻¹(1−C_v), δ=1−2p, and M=max{φ′(a²),φ′(b²)} with φ(q)=ln 2−(ln 2)h₂((1+√q)/2). For every 0≤δ≤δ*=2/[1+4M+√((1+4M)²+… | DOI:10.3390/e24091321 | §3.1, Conjecture 3; §3.2, Proposition 5",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/e24091321\n- Public source: https://doi.org/10.3390/e24091321\n- Source location: §3.1, Conjecture 3; quantitative bound and equality statement are extensions\n- Note location: Theorem 1 and equation (7)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and equation (7), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For feasible independent, centered, bounded posterior biases S,T at interior budgets, define W=b²(a²−E[S²])+a²(b²−E[T²]). For 0≤δ<1, the… | DOI:10.3390/e24091321 | §3.1, Conjecture 3; quantitative bound and equality statement are extensions” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies stability and equality at the new endpoint without asserting uniqueness of channel labels.",
+    "references": [
+      "https://doi.org/10.3390/e24091321"
+    ],
+    "request": 1268,
+    "request_kind": "formalization",
+    "source_digest": "35b069093fc283bcf89c236593de333762f59cc401ff63236271fca03118d7ef",
+    "state": "preparing",
+    "statement": "For feasible independent, centered, bounded posterior biases S,T at interior budgets, define W=b²(a²−E[S²])+a²(b²−E[T²]). For 0≤δ<1, the difference in nats from the symmetric-channel value is at most −δ²W(1−6Mδ/(1−δ)+2Mδ)/4−MWδ⁴/2. At 0<δ≤δ*, every maximizing pair therefore has equiprobable posterior laws on {−a,a} and {−b,b}.",
+    "target": null,
+    "title": "[Formalization] For feasible independent, centered, bounded posterior biases S,T at interior budgets, define W=b²(a²−E[S²])+a²(b²−E[T²]). For 0≤δ<1, the… | DOI:10.3390/e24091321 | §3.1, Conjecture 3; quantitative bound and equality statement are extensions",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/e24091321\n- Public source: https://doi.org/10.3390/e24091321\n- Source location: §3.1, p. 11, Remark 6\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For all budgets C_u,C_v∈[0,1] and p∈[0,1/2], every feasible finite-output product pair with either posterior bias law invariant under sign change has I(U;V)≤1−h₂((1−(1−2p)ab)/2), with equalit… | DOI:10.3390/e24091321 | §3.1, p. 11, Remark 6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the finite posterior model to the previously stated comparison for one symmetric test channel without any small-correlation hypothesis.",
+    "references": [
+      "https://doi.org/10.3390/e24091321"
+    ],
+    "request": 1269,
+    "request_kind": "formalization",
+    "source_digest": "c8995ff299c1514ec3c90cce96185bb132f713d94669fe489b4abfd812dcedfb",
+    "state": "preparing",
+    "statement": "For all budgets C_u,C_v∈[0,1] and p∈[0,1/2], every feasible finite-output product pair with either posterior bias law invariant under sign change has I(U;V)≤1−h₂((1−(1−2p)ab)/2), with equality attainable in that class by entropy-inverse BSCs.",
+    "target": null,
+    "title": "[Formalization] For all budgets C_u,C_v∈[0,1] and p∈[0,1/2], every feasible finite-output product pair with either posterior bias law invariant under sign change has I(U;V)≤1−h₂((1−(1−2p)ab)/2), with equalit… | DOI:10.3390/e24091321 | §3.1, p. 11, Remark 6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/e24091321\n- Public source: https://doi.org/10.3390/e24091321\n- Source location: §3.1, Theorem 1, equation (16), leading asymptotic\n- Note location: Paragraph following Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Paragraph following Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For fixed interior budgets, the exact near-independence value has the convergent expansion (ln 2)⁻¹ Σ_{k≥1}(δab)^{2k}/[(2k)(2k−1)] on the interval in Theorem 1; i… | DOI:10.3390/e24091321 | §3.1, Theorem 1, equation (16), leading asymptotic” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Makes precise how exact optimality extends the published second-order formula.",
+    "references": [
+      "https://doi.org/10.3390/e24091321"
+    ],
+    "request": 1270,
+    "request_kind": "formalization",
+    "source_digest": "9899341da229d768a5ebbd435345657dece5dfd36740c4f784f7ff7e294e66be",
+    "state": "preparing",
+    "statement": "For fixed interior budgets, the exact near-independence value has the convergent expansion (ln 2)⁻¹ Σ_{k≥1}(δab)^{2k}/[(2k)(2k−1)] on the interval in Theorem 1; its fourth-order term is (δab)⁴/(12 ln 2).",
+    "target": null,
+    "title": "[Formalization] For fixed interior budgets, the exact near-independence value has the convergent expansion (ln 2)⁻¹ Σ_{k≥1}(δab)^{2k}/[(2k)(2k−1)] on the interval in Theorem 1; i… | DOI:10.3390/e24091321 | §3.1, Theorem 1, equation (16), leading asymptotic",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1093/imaiai/iaab007\n- arXiv: https://arxiv.org/abs/1602.04605v7\n- Public source: https://doi.org/10.1093/imaiai/iaab007\n- Source location: Proposition 5.3 and Figure 3, zero-crossover witness\n- Note location: Pointwise and averaged optimality",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Pointwise and averaged optimality, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the complementary binary kernels with rows ((1/5,4/5),(1,0)) and ((1,0),(1/5,4/5)), at both budgets equal to their common rate under uniform input, the… | DOI:10.1093/imaiai/iaab007 | Proposition 5.3 and Figure 3, zero-crossover witness” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates the near-independence theorem from the stronger pointwise claim even for positive crossover.",
+    "references": [
+      "https://arxiv.org/abs/1602.04605v7",
+      "https://doi.org/10.1093/imaiai/iaab007"
+    ],
+    "request": 1271,
+    "request_kind": "formalization",
+    "source_digest": "9795063438078361e18c08574583b8a7611dc934d893fb6012f3a4d815dc4e61",
+    "state": "preparing",
+    "statement": "For the complementary binary kernels with rows ((1/5,4/5),(1,0)) and ((1,0),(1/5,4/5)), at both budgets equal to their common rate under uniform input, the pair strictly exceeds the rate-matched BSC pair for every p in some interval [0,ε) with ε>0.",
+    "target": null,
+    "title": "[Formalization] For the complementary binary kernels with rows ((1/5,4/5),(1,0)) and ((1,0),(1/5,4/5)), at both budgets equal to their common rate under uniform input, the… | DOI:10.1093/imaiai/iaab007 | Proposition 5.3 and Figure 3, zero-crossover witness",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5802/alco.88\n- Public source: https://doi.org/10.5802/alco.88\n- Source location: Proposition 2.4 gives the rank counts; the bordering recurrence is derived in the note.\n- Note location: Theorem 1 proof, equation (1)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 proof, equation (1), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite field of order q and every symmetric j-by-j matrix of rank r, the counts of one-coordinate symmetric extension… | DOI:10.5802/alco.88 | Proposition 2.4 gives the rank counts; the bordering recurrence is derived in the note.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides the uniform counting step, including in characteristic two.",
+    "references": [
+      "https://doi.org/10.5802/alco.88"
+    ],
+    "request": 1272,
+    "request_kind": "formalization",
+    "source_digest": "c8fb2797bc0a4a876b54e1712b5288d1fd00c0518d8b1f33998d9015b3dcacc3",
+    "state": "preparing",
+    "statement": "For every finite field of order q and every symmetric j-by-j matrix of rank r, the counts of one-coordinate symmetric extensions with rank r, r+1, and r+2 are q^r, (q−1)q^r, and q(q^j−q^r), respectively.",
+    "target": null,
+    "title": "[Formalization] For every finite field of order q and every symmetric j-by-j matrix of rank r, the counts of one-coordinate symmetric extension… | DOI:10.5802/alco.88 | Proposition 2.4 gives the rank counts; the bordering recurrence is derived in the note.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Denominator-cleared two-pencil negative Weil Gram” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://www.numdam.org/item/SL_1958-1959__2__A10_0/"
+    ],
+    "request": 1273,
+    "request_kind": "formalization",
+    "source_digest": "5c4a89870f2fa291445c0b1e8f3d85e6b8d728d7ff2bc507c3f117002e6925db",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Denominator-cleared two-pencil negative Weil Gram",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Classify square-root measurement optimality for a finite rank-one cosmology cap” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/quant-ph/0205178",
+      "https://arxiv.org/html/2612.00161v1#S2.E14",
+      "https://arxiv.org/html/2612.00161v1#S6",
+      "https://doi.org/10.1103/PhysRevA.91.042334"
+    ],
+    "request": 1274,
+    "request_kind": "formalization",
+    "source_digest": "ebe70d304dbe69cddfbad2ea55b36fa621949d0766705a4bd8d6843a4780608a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Classify square-root measurement optimality for a finite rank-one cosmology cap",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Refute the unrestricted normalized-Choi imaginarity rate bound” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1906.03517",
+      "https://arxiv.org/html/2611.36807v1#S5",
+      "https://arxiv.org/html/2611.36807v1#S7",
+      "https://doi.org/10.1103/np2q-68s8"
+    ],
+    "request": 1275,
+    "request_kind": "formalization",
+    "source_digest": "85d2de249f8d460793d541efca371ff004bb8eea1dffa4a7d91b2dfea680fddd",
+    "state": "preparing",
+    "statement": "For every input dimension d≥2 and 0<s<1, set ψ_s=√((1+s)/2)|0⟩+i√((1−s)/2)|1⟩, ρ_s=|ψ_s⟩⟨ψ_s|, and τ=|0⟩⟨0|. Let N_s,d(X)=X₀₀ρ_s+(Tr X−X₀₀)τ and P_s,d(X)=(Tr X)ρ_s. Prove exact one-use equivalence by free superchannels and compute the squared fidelities with their normalized-Choi transposes as ((d−1+s)/d)² and s². The source's Proposition 12 then gives r(N_s,d→P_s,d)=1, strictly above the ratio used in Theorem 3 for its restricted class. The ratio vanishes as d grows for fixed s.",
+    "target": null,
+    "title": "Refute the unrestricted normalized-Choi imaginarity rate bound",
     "translations": {}
   }
 ]
