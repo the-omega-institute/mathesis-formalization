@@ -4111,7 +4111,7 @@
     ],
     "request": 1716,
     "request_kind": "formalization",
-    "source_digest": "92620df03fff176ac747f99273223e5d7f5c6a59e930fa3d360e744c95618f29",
+    "source_digest": "8fc59bca96f433002b62216b61983a1bfe4a339955be4079dfe210af23747652",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -4270,6 +4270,497 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp affine lattice Gram supplier with uniform jitter transfer",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Collision-uniform complex two-node lattice Gram transfer” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1720,
+    "request_kind": "formalization",
+    "source_digest": "4dcf81e7a60804ad6efff96571003b0344e1009de57eb309e0bcab854e1edd97",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Collision-uniform complex two-node lattice Gram transfer",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/sym13091651\n- Public source: https://doi.org/10.3390/sym13091651\n- Source location: Corollary 3 (product-formula background); the uniform estimate is proved in the note\n- Note location: Theorem 5(3), equation (5), final paragraphs of Section 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 5(3), equation (5), final paragraphs of Section 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In the preceding group or ring setting, put R_t(S)=E_CN(Γc(S×T_t))/B_{S×T_t}. For every t>=2 its denominator is positive and L… | DOI:10.3390/sym13091651 | Corollary 3 (product-formula background); the uniform estimate is proved in the note” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies a bound independent of the base and handles the t=2 endpoint explicitly.",
+    "references": [
+      "https://doi.org/10.3390/sym13091651"
+    ],
+    "request": 1721,
+    "request_kind": "formalization",
+    "source_digest": "a89564b120eea2070f7ce6e0215cd3b386ea816e9e8c8435dd362002212ec62e",
+    "state": "preparing",
+    "statement": "In the preceding group or ring setting, put R_t(S)=E_CN(Γc(S×T_t))/B_{S×T_t}. For every t>=2 its denominator is positive and L(S)(1-1/t)(1-2/t)<=R_t(S)<=L(S), with 0<=L(S)-R_t(S)<=3/t, uniformly in S.",
+    "target": null,
+    "title": "[Formalization] In the preceding group or ring setting, put R_t(S)=E_CN(Γc(S×T_t))/B_{S×T_t}. For every t>=2 its denominator is positive and L… | DOI:10.3390/sym13091651 | Corollary 3 (product-formula background); the uniform estimate is proved in the note",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/sym13091651\n- Public source: https://doi.org/10.3390/sym13091651\n- Source location: Theorem 3(2), Corollary 3; ring analogues: Fasfous-Nath (2024), Theorem 2.3 and Corollary 2.2\n- Note location: Corollary 6 and the paragraph immediately following its proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6 and the paragraph immediately following its proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] If G/Z(G) is C2×C2, or the additive quotient R/Z(R) is C2×C2, then Γc(S)=3K_z, E_CN=6(z-1)(z-2), and B_S=6z(z-1). For… | DOI:10.3390/sym13091651 | Theorem 3(2), Corollary 3; ring analogues: Fasfous-Nath (2024), Theorem 2.3 and Corollary 2.2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the sharp families and distinguishes asymptotic sharpness from zero equality.",
+    "references": [
+      "https://doi.org/10.3390/sym13091651"
+    ],
+    "request": 1722,
+    "request_kind": "formalization",
+    "source_digest": "d0de57317388aafd48dc354761ec958a4263bbfaf144f8ffabc4292b0e91580e",
+    "state": "preparing",
+    "statement": "If G/Z(G) is C2×C2, or the additive quotient R/Z(R) is C2×C2, then Γc(S)=3K_z, E_CN=6(z-1)(z-2), and B_S=6z(z-1). For z>1 the ratio is 1-2/z. Thus D8×C_t, Q8×C_t and UT2(F2)×Z/tZ have ratio 1-1/t for every t>=1, so no positive uniform multiplicative gap below one exists for groups or unital rings, even with commutative noncentral centralizers. For R4×Z/tZ the ratio is 1-2/t for t>=2, while both energy and bound vanish at t=1.",
+    "target": null,
+    "title": "[Formalization] If G/Z(G) is C2×C2, or the additive quotient R/Z(R) is C2×C2, then Γc(S)=3K_z, E_CN=6(z-1)(z-2), and B_S=6z(z-1). For… | DOI:10.3390/sym13091651 | Theorem 3(2), Corollary 3; ring analogues: Fasfous-Nath (2024), Theorem 2.3 and Corollary 2.2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/sym13091651\n- Public source: https://doi.org/10.3390/sym13091651\n- Source location: Corollary 2(3)-(4) (family energy formulas); the normalized ratios are derived in the note\n- Note location: Proposition 7 and its proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 7 and its proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For D_{2m} of order 2m, m>=3, the commuting graph is K_{m-1} disjoint union mK1 for odd m, and K_{m-2} disjoint union (m… | DOI:10.3390/sym13091651 | Corollary 2(3)-(4) (family energy formulas); the normalized ratios are derived in the note” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the contrast between increasing family size and fixed-base enlargement.",
+    "references": [
+      "https://doi.org/10.3390/sym13091651"
+    ],
+    "request": 1723,
+    "request_kind": "formalization",
+    "source_digest": "2d9da134ce98179469b02038ca0a905cf3cf071f558db2ec3a546c775d21f5ef",
+    "state": "preparing",
+    "statement": "For D_{2m} of order 2m, m>=3, the commuting graph is K_{m-1} disjoint union mK1 for odd m, and K_{m-2} disjoint union (m/2)K2 for even m. Its E_CN/B ratio is (m-3)/(2m-1) for odd m and (m-4)/(2(m-1)) for even m. For Q_{4m}, m>=2, the graph is K_{2m-2} disjoint union mK2 and the ratio is (m-2)/(2m-1). All these ratios are strictly below 1/2 and tend to 1/2.",
+    "target": null,
+    "title": "[Formalization] For D_{2m} of order 2m, m>=3, the commuting graph is K_{m-1} disjoint union mK1 for odd m, and K_{m-2} disjoint union (m… | DOI:10.3390/sym13091651 | Corollary 2(3)-(4) (family energy formulas); the normalized ratios are derived in the note",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1807.01821v1\n- Public source: https://arxiv.org/abs/1807.01821v1\n- Source location: Proposition 3.3, p. 7 (transversal structure); complete element-graph spectrum and normalized limits are derived in the note\n- Note location: Proposition 8, equation (9), and its proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 8, equation (9), and its proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For either extraspecial 2-group G of order 2^{1+2r}, r>=1, set q=2^r, d=q^2-3, N=q^2-1, f=(q^2+q-2)/2 and g=(q^2-q-2)/2. The ad… | No DOI | Proposition 3.3, p. 7 (transversal structure); complete element-graph spectrum and normalized limits” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Includes both extraspecial types, full spectral multiplicities and the rank-one endpoint.",
+    "references": [
+      "https://arxiv.org/abs/1807.01821v1"
+    ],
+    "request": 1724,
+    "request_kind": "formalization",
+    "source_digest": "58386e989e361b7a8b356eeb12536201adb5a456931c5493b17427161b02fe8b",
+    "state": "preparing",
+    "statement": "For either extraspecial 2-group G of order 2^{1+2r}, r>=1, set q=2^r, d=q^2-3, N=q^2-1, f=(q^2+q-2)/2 and g=(q^2-q-2)/2. The adjacency spectrum is d(1), (q-1)(f), (-q-1)(g), -1(N), and the CN spectrum is d(d-1)(1), (4-2q)(f), (4+2q)(g), (4-q^2)(N). Hence E_CN=2[d(d-1)+g(2q+4)] and B_G=4(q^2-1)(q^2-3), with ratio tending to 1/2 as r tends to infinity. For fixed r, the ratio for G×C_t tends to one as t tends to infinity; the r=1 energy is zero.",
+    "target": null,
+    "title": "[Formalization] For either extraspecial 2-group G of order 2^{1+2r}, r>=1, set q=2^r, d=q^2-3, N=q^2-1, f=(q^2+q-2)/2 and g=(q^2-q-2)/2. The ad… | No DOI | Proposition 3.3, p. 7 (transversal structure); complete element-graph spectrum and normalized limits",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization queue] RH07 sharp minimum-height first-Li defect extremum” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1725,
+    "request_kind": "formalization",
+    "source_digest": "7bfb6440abce8f6b5bfce1526836be372262a20d314cc5c2d1e0c83bcdbcb8ca",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization queue] RH07 sharp minimum-height first-Li defect extremum",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://www.maths.tcd.ie/EMIS/journals/BSANU/36/r4.pdf\n- Source location: Final open-problem section, Open problem 1 (existence of CN-hyperenergetic graphs); the order-seven bound is proved in the note\n- Note location: Lemma 9, including the complete dense-case quotient analysis",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 9, including the complete dense-case quotient analysis, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every finite simple graph H of positive order n<=7 satisfies E_CN(H)<=2(n-1)(n-2). | No DOI | Final open-problem section, Open problem 1 (existence of CN-hyperenergetic graphs); the order-seven ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides the finite-order theorem needed for the surface result without extrapolating from enumeration.",
+    "references": [
+      "https://www.maths.tcd.ie/EMIS/journals/BSANU/36/r4.pdf"
+    ],
+    "request": 1726,
+    "request_kind": "formalization",
+    "source_digest": "89d607f4d399c265473e261ad8cda16861fd20c851b72c2517c233b54bbd136e",
+    "state": "preparing",
+    "statement": "Every finite simple graph H of positive order n<=7 satisfies E_CN(H)<=2(n-1)(n-2).",
+    "target": null,
+    "title": "[Formalization] Every finite simple graph H of positive order n<=7 satisfies E_CN(H)<=2(n-1)(n-2). | No DOI | Final open-problem section, Open problem 1 (existence of CN-hyperenergetic graphs); the order-seven ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "searched dev at eab48622b0ac2b78660568646f5a9b0ff0c8fdb2 for superchannels, Pauli transfer, Choi fidelity, pre/post isometries and process reconstruction. Stinespring gives dilation, FiniteKrausRepresentation gives finite Kraus representations, and PauliMatrix gives gate operations. The required three calibrated choices, overlap identity and bounded Choi response were not found together. The earlier Hopf descent request #1717 concerns the geometry and phase-averaged single use.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0804.0180",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-experiments",
+      "https://github.com/the-omega-institute/trureturing-experiments/blob/52a49b122befd3938604182adea8668c566c51d6/experiments/ch39-omega-research/replay/ch39-hopf-midpoint-witness.md"
+    ],
+    "request": 1727,
+    "request_kind": "formalization",
+    "source_digest": "9891e795f185b5d7d424e0a260ddae02a830ebc5fbdd9bceb42de96cd0ff5917",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Calibrated qubit midpoint Choi bound | No DOI | Three-gate midpoint witness",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization queue] RH07 exact-mass collision splitting and nonuniform diagonal extraction” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1728,
+    "request_kind": "formalization",
+    "source_digest": "39d78db6b1c6a8e9998d6d47570f79b778368b5480e277091fd710574c72710d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization queue] RH07 exact-mass collision splitting and nonuniform diagonal extraction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/sym13091651\n- Public source: https://doi.org/10.3390/sym13091651\n- Source location: Section 4, p. 11, Conjecture 1\n- Note location: Theorem 10",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 10, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every finite simple planar or toroidal graph H of positive order n satisfies E_CN(H)<=2(n-1)(n-2). | DOI:10.3390/sym13091651 | Section 4, p. 11, Conjecture 1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Resolves the surface conjecture, including disconnected graphs and isolated vertices.",
+    "references": [
+      "https://doi.org/10.3390/sym13091651"
+    ],
+    "request": 1729,
+    "request_kind": "formalization",
+    "source_digest": "8360d8566f841e4c15f291de0e52c73acbe3d810359f891d9bdf26553eddd6a1",
+    "state": "preparing",
+    "statement": "Every finite simple planar or toroidal graph H of positive order n satisfies E_CN(H)<=2(n-1)(n-2).",
+    "target": null,
+    "title": "[Formalization] Every finite simple planar or toroidal graph H of positive order n satisfies E_CN(H)<=2(n-1)(n-2). | DOI:10.3390/sym13091651 | Section 4, p. 11, Conjecture 1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp native heat-mesh consistency versus complete central-packet error” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1730,
+    "request_kind": "formalization",
+    "source_digest": "6be7afa38aa358fa2bf7b94ff6051357c3810a1275f22b52d254952d992c52f0",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp native heat-mesh consistency versus complete central-packet error",
     "translations": {}
   }
 ]
