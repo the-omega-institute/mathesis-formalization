@@ -1297,7 +1297,7 @@
     ],
     "request": 1654,
     "request_kind": "formalization",
-    "source_digest": "52076906000c51e813ce4a179534825d6c3c99017cf4ad9a6c6027f878ed4e0c",
+    "source_digest": "a713d644c1831b850473a510f0f72159cedb25dbba5452dc5fe73190197172a8",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -2552,6 +2552,249 @@
     "statement": "For s_m=T(2,m), the recurrence with polynomial 1−9x+27x²−27x³ holds for m≥7 and has residual −8 at m=6. For s_m=T(3,m), the recurrence with polynomial 1−15x+81x²−185x³+162x⁴−60x⁵+8x⁶ holds for m≥11 and has residual −64 at m=10.",
     "target": null,
     "title": "[Formalization] For s_m=T(2,m), the recurrence with polynomial 1−9x+27x²−27x³ holds for m≥7 and has residual −8 at m=6. For s_m=T(3,m), the recurrence with polynomial 1−15x+81x²−185x³+162x⁴−60x⁵+8x… | No DOI | %F, empirical row formulas for heights 2 and 3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.physa.2005.08.076\n- arXiv: https://arxiv.org/abs/cond-mat/0506274v1\n- Public source: https://arxiv.org/abs/cond-mat/0506274v1\n- Source location: p. 32, § V.C, (5.19) and the second square formula of (5.21), stated there for the observed widths 3 and 4\n- Note location: Corollary 3, deliverables/note.tex:71",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, deliverables/note.tex:71, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer L≥3, in the labelled degree-(L−1) square join–detach space over ℤ[q,v], the sum of t… | DOI:10.1016/j.physa.2005.08.076 | p. 32, § V.C, (5.19) and the second square formula of (5.21), stated there for the observed widths 3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the all-width pair-vector extension and the distinct cancellation of its detach terms.",
+    "references": [
+      "https://arxiv.org/abs/cond-mat/0506274v1",
+      "https://doi.org/10.1016/j.physa.2005.08.076"
+    ],
+    "request": 1681,
+    "request_kind": "formalization",
+    "source_digest": "188d944ab7ff016b8edb6d88d8c1eb1007e76956ec1ed7d3c0c5299c31cedffd",
+    "state": "preparing",
+    "statement": "For every integer L≥3, in the labelled degree-(L−1) square join–detach space over ℤ[q,v], the sum of the signed adjacent marked-pair vectors z_i is nonzero and satisfies T(∑_i z_i)=v^L(1+v)∑_i z_i, where z_i is the join of the signed singleton vector restricted to vacancy i.",
+    "target": null,
+    "title": "[Formalization] For every integer L≥3, in the labelled degree-(L−1) square join–detach space over ℤ[q,v], the sum of t… | DOI:10.1016/j.physa.2005.08.076 | p. 32, § V.C, (5.19) and the second square formula of (5.21), stated there for the observed widths 3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.physa.2005.08.076\n- arXiv: https://arxiv.org/abs/cond-mat/0506274v1\n- Public source: https://arxiv.org/abs/cond-mat/0506274v1\n- Source location: § VI.A, (6.2)\n- Note location: Width-two obstruction following Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Width-two obstruction following Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] At L=2 and (q,v)=(2,1), the labelled degree-one square transfer matrix (6.2) has det(T−2I)=−10, so 2=v²(1+v) is not an eigenvalue at this specialization. | DOI:10.1016/j.physa.2005.08.076 | § VI.A, (6.2)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies that the width restriction on the second square eigenvalue is sharp.",
+    "references": [
+      "https://arxiv.org/abs/cond-mat/0506274v1",
+      "https://doi.org/10.1016/j.physa.2005.08.076"
+    ],
+    "request": 1682,
+    "request_kind": "formalization",
+    "source_digest": "4dc92bb31e03bda1dc15984508a7ead727803a759ff829ab473ce1bf222e7457",
+    "state": "preparing",
+    "statement": "At L=2 and (q,v)=(2,1), the labelled degree-one square transfer matrix (6.2) has det(T−2I)=−10, so 2=v²(1+v) is not an eigenvalue at this specialization.",
+    "target": null,
+    "title": "[Formalization] At L=2 and (q,v)=(2,1), the labelled degree-one square transfer matrix (6.2) has det(T−2I)=−10, so 2=v²(1+v) is not an eigenvalue at this specialization. | DOI:10.1016/j.physa.2005.08.076 | § VI.A, (6.2)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.physa.2005.08.076\n- arXiv: https://arxiv.org/abs/cond-mat/0506274v1\n- Public source: https://arxiv.org/abs/cond-mat/0506274v1\n- Source location: § II, Figs. 2–3 and (2.26), (2.34)–(2.35); § VI.A, (6.2)\n- Note location: § 1, The transfer block, including equation (1), and Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For § 1, The transfer block, including equation (1), and Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The labelled partition basis of the source’s degree-(L−1) block, consisting of singleton states with one vacancy and states with one adjacent mark… | DOI:10.1016/j.physa.2005.08.076 | § II, Figs. 2–3 and (2.26), (2.34)–(2.35); § VI.A, (6.2)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the formalized operators to the exact published matrices.",
+    "references": [
+      "https://arxiv.org/abs/cond-mat/0506274v1",
+      "https://doi.org/10.1016/j.physa.2005.08.076"
+    ],
+    "request": 1683,
+    "request_kind": "formalization",
+    "source_digest": "3091733704dbf2418f06bfa65aebdfe239f074c27aba5f7d76b57d4a4d2115b8",
+    "state": "preparing",
+    "statement": "The labelled partition basis of the source’s degree-(L−1) block, consisting of singleton states with one vacancy and states with one adjacent marked pair, identifies its square transfer matrix at L≥2 and honeycomb matrix at even L≥4 with the respective join–detach operators in the note, retaining both coincident square bonds at L=2.",
+    "target": null,
+    "title": "[Formalization] The labelled partition basis of the source’s degree-(L−1) block, consisting of singleton states with one vacancy and states with one adjacent mark… | DOI:10.1016/j.physa.2005.08.076 | § II, Figs. 2–3 and (2.26), (2.34)–(2.35); § VI.A, (6.2)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229589\n- Source location: Revision 8, Formula field, pinned .seq line 8\n- Note location: Theorem 1 and §3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and §3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For four-row canonical three-colourings with exactly one equal-colour horizontal or antidiagonal bond, the A229589 recurrence has residual −2592 at width 12. The generating series in… | No DOI | Revision 8, Formula field, pinned .seq line 8” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The pinned theorem proves the recurrence from width 13, not its sharp onset or minimality.",
+    "references": [
+      "https://oeis.org/A229589"
+    ],
+    "request": 1684,
+    "request_kind": "formalization",
+    "source_digest": "ecf2e85b2f85a5f0592adb6b2cd9b5a4ee0d7a338b54d3fb2694685f58c179a1",
+    "state": "preparing",
+    "statement": "For four-row canonical three-colourings with exactly one equal-colour horizontal or antidiagonal bond, the A229589 recurrence has residual −2592 at width 12. The generating series in x^(n−1) has the numerator displayed in §3 and reduced denominator (1−9x+15x²−6x³)², so its least eventual homogeneous recurrence order over Q is six.",
+    "target": null,
+    "title": "[Formalization] For four-row canonical three-colourings with exactly one equal-colour horizontal or antidiagonal bond, the A229589 recurrence has residual −2592 at width 12. The generating series in… | No DOI | Revision 8, Formula field, pinned .seq line 8",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229586\n- Source location: Revision 7, pinned .seq lines 25–26 and 36\n- Note location: §4, fixed heights one and two",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, fixed heights one and two, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For one row the canonical counts are 0 at width 1, 1 at width 2, and (n−1)2^(n−3) for n≥3, agreeing with A057711 shifted by one and satisfying the printed recurrence from width 5. For t… | No DOI | Revision 7, pinned .seq lines 25–26 and 36” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "These are reusable small-height cases, including the one-bond exception.",
+    "references": [
+      "https://oeis.org/A229586"
+    ],
+    "request": 1685,
+    "request_kind": "formalization",
+    "source_digest": "7f0b1b55aa9124279e28b750f8b15839d855c2c6cd370c8cd9f56f0dada9f738",
+    "state": "preparing",
+    "statement": "For one row the canonical counts are 0 at width 1, 1 at width 2, and (n−1)2^(n−3) for n≥3, agreeing with A057711 shifted by one and satisfying the printed recurrence from width 5. For two rows, a₂(n)=6a₂(n−1)−9a₂(n−2) for n≥5.",
+    "target": null,
+    "title": "[Formalization] For one row the canonical counts are 0 at width 1, 1 at width 2, and (n−1)2^(n−3) for n≥3, agreeing with A057711 shifted by one and satisfying the printed recurrence from width 5. For t… | No DOI | Revision 7, pinned .seq lines 25–26 and 36",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A252505\n- Source location: Formula section, final entry in Karttunen’s May 14, 2025 block; the source poses only m=4\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer m ≥ 2, write a_m(n) for the number of positive divisors of n free of mth powers of primes. Let g_m(n) be 1 exactly when … | No DOI | Formula section, final entry in Karttunen’s May 14, 2025 block; the source poses only m=4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This is the general theorem behind the special case; the signed filter depends on the residue class and works for odd as well as even cutoffs.",
+    "references": [
+      "https://oeis.org/A252505"
+    ],
+    "request": 1686,
+    "request_kind": "formalization",
+    "source_digest": "c395f6dd8975125f1ff62c72b0b9e4416e366ae66178e66602e8dd9960f7ebb1",
+    "state": "preparing",
+    "statement": "For every integer m ≥ 2, write a_m(n) for the number of positive divisors of n free of mth powers of primes. Let g_m(n) be 1 exactly when all prime exponents of n are 0 or 1 modulo m and an even number are 1 modulo m, and 0 otherwise. Then for every n ≥ 1, (a_m*g_m)(n)=A018892(n) and a_m(n)=(A018892*g_m⁻¹)(n), where the inverse is for Dirichlet convolution; g_4=A369255.",
+    "target": null,
+    "title": "[Formalization] For every integer m ≥ 2, write a_m(n) for the number of positive divisors of n free of mth powers of primes. Let g_m(n) be 1 exactly when … | No DOI | Formula section, final entry in Karttunen’s May 14, 2025 block; the source poses only m=4",
     "translations": {}
   }
 ]
