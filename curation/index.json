@@ -67,14 +67,14 @@
       "sha256": "aa02cd345687ea008563ba5febe386541c8fd6231e32455ae252e36225d47ff1"
     },
     {
-      "bytes": 282436,
+      "bytes": 308378,
       "path": "curation/page-012.json",
-      "records": 103,
-      "sha256": "1ee76819fcab3ec897a8c2a44ba209eff1c0ea9b5a9e60adb2eae71aeb9e5502"
+      "records": 112,
+      "sha256": "3a3399c8a5c711c848ffe3b8d35a8d4e507b48b5f1ce003a43f9cb381a827608"
     }
   ],
   "queue": "the-omega-institute/trureturing-requests",
-  "records": 1733,
+  "records": 1742,
   "schema": "mathesis.request-curation.v1",
-  "source_digest": "2465bd30471c110d0600b6452c342ec653873327a55dde2dd982f16393bd7245"
+  "source_digest": "03403f8e1ac0d97256fa06b44563efce7174677cceb84ebf27066aa5fe30d789"
 }

@@ -4899,5 +4899,380 @@
     "target": null,
     "title": "[Formalization] For every integer t>=1, Γc(S3×C_t)=K_{2t} disjoint union 3K_t, E_CN=14t^2-30t+16 and B_{S3×C_t}=20t^2-10t. The rati… | DOI:10.3390/sym13091651 | Corollary 3 (AC-group products); the S3 specialization and limiting ratio are given in the note",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A400645\n- Source location: COMMENTS and NAME motivate the square-root signed special case; the general theorem is stated and proved in this note.\n- Note location: Theorem 1, note.tex:103",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, note.tex:103, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For k>=1 and family A with m>=2 or B with m>=4, nonzero nondecreasing nonnegative real seeds for the unrounded rule and diverge… | No DOI | COMMENTS and NAME motivate the square-root signed special case; the general theorem is stated and pr” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Covers arbitrary integer powers, memories and unrounded real seeds beyond either pinned declaration.",
+    "references": [
+      "https://oeis.org/A400645"
+    ],
+    "request": 1734,
+    "request_kind": "formalization",
+    "source_digest": "a8c9846ded08def5dba0ed5373d899347a351693e8b682953fd41f5dba2cf7cc",
+    "state": "preparing",
+    "statement": "For k>=1 and family A with m>=2 or B with m>=4, nonzero nondecreasing nonnegative real seeds for the unrounded rule and divergent nondecreasing nonnegative integer seeds for each of floor, nearest and ceiling yield x_n=C R^(n/k)+O(1), C>0, and x_(n+1)/x_n=R^(1/k)+O(R^(-n/k)); both rules are defined and nondecreasing on their stated domains.",
+    "target": null,
+    "title": "[Formalization] For k>=1 and family A with m>=2 or B with m>=4, nonzero nondecreasing nonnegative real seeds for the unrounded rule and diverge… | No DOI | COMMENTS and NAME motivate the square-root signed special case; the general theorem is stated and pr",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://doi.org/10.1051/ita/2026034\n- Source location: Article 34 abstract, negative-coefficient block family with split parameter 1; root-count proof in the note.\n- Note location: Lemma 2, note.tex:134",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, note.tex:134, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] p_A=t^m-sum_(i=0)^(m-1)t^i for m>=2 has simple roots, one R in (1,2) and all others of modulus <1. p_B=t^m-sum_(i=1)^(m-1)t^i+1… | No DOI | Article 34 abstract, negative-coefficient block family with split parameter 1; root-count proof in t” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the full root bounds and simplicity needed by the forcing proof.",
+    "references": [
+      "https://doi.org/10.1051/ita/2026034"
+    ],
+    "request": 1735,
+    "request_kind": "formalization",
+    "source_digest": "7f72fc4f2c2d404ef06b36160733181d4ede4f8897f7d33a4319b5bb465d41d3",
+    "state": "preparing",
+    "statement": "p_A=t^m-sum_(i=0)^(m-1)t^i for m>=2 has simple roots, one R in (1,2) and all others of modulus <1. p_B=t^m-sum_(i=1)^(m-1)t^i+1 for m>=4 has simple roots R in (1,2), R^(-1), and m-2 distinct unit-circle roots.",
+    "target": null,
+    "title": "[Formalization] p_A=t^m-sum_(i=0)^(m-1)t^i for m>=2 has simple roots, one R in (1,2) and all others of modulus <1. p_B=t^m-sum_(i=1)^(m-1)t^i+1… | No DOI | Article 34 abstract, negative-coefficient block family with split parameter 1; root-count proof in t",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://arxiv.org/abs/1608.00024v1\n- Source location: Definition (2) and Theorem 1.1(i) for the first-order bounded-residual comparison after taking roots; direct product argument in this note.\n- Note location: Projection construction, note.tex:180, and Lemma 3, note.tex:205",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Projection construction, note.tex:180, and Lemma 3, note.tex:205, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] If R>1, k>=2, P_n>0 tends to infinity and P_(n+1)=R P_n+e_n with |e_n|<=D P_n^(1-1/k) eventually, then P_n/R^n tends to U>0 and… | No DOI | Definition (2) and Theorem 1.1(i) for the first-order bounded-residual comparison after taking roots” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the nonvanishing leading coefficient despite power-dependent signed errors.",
+    "references": [
+      "https://arxiv.org/abs/1608.00024v1"
+    ],
+    "request": 1736,
+    "request_kind": "formalization",
+    "source_digest": "8d278dc5c8756cd0e06b2d6d7c1179023df3b0edfcd4240ea4af7dddad5d495e",
+    "state": "preparing",
+    "statement": "If R>1, k>=2, P_n>0 tends to infinity and P_(n+1)=R P_n+e_n with |e_n|<=D P_n^(1-1/k) eventually, then P_n/R^n tends to U>0 and e_n=O(R^((1-1/k)n)). For the two companion power recurrences the weights w_0=a_0/R, w_i=(w_(i-1)+a_i)/R satisfy w_(m-1)=1 and produce this scalar recurrence, with P_n comparable to the largest window power.",
+    "target": null,
+    "title": "[Formalization] If R>1, k>=2, P_n>0 tends to infinity and P_(n+1)=R P_n+e_n with |e_n|<=D P_n^(1-1/k) eventually, then P_n/R^n tends to U>0 and… | No DOI | Definition (2) and Theorem 1.1(i) for the first-order bounded-residual comparison after taking roots",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://arxiv.org/abs/1608.00024v1\n- Source location: Definition (2) and Theorem 1.1 concern a bounded-residual comparison; the q-growth and zero-forcing proof here is by diagonalization.\n- Note location: Lemma 4, note.tex:245",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 4, note.tex:245, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] A monic companion recurrence with distinct roots, one R>1 and all others of modulus <=1, forced by e_n=O(q^n) with 1<q<R, satis… | No DOI | Definition (2) and Theorem 1.1 concern a bounded-residual comparison; the q-growth and zero-forcing ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Covers the forcing estimate independently of the original OEIS seeds.",
+    "references": [
+      "https://arxiv.org/abs/1608.00024v1"
+    ],
+    "request": 1737,
+    "request_kind": "formalization",
+    "source_digest": "aacaab6a798f8c4f2cfbb9cd6f7e4442e71922d73b220007d2f54c15e9894a3c",
+    "state": "preparing",
+    "statement": "A monic companion recurrence with distinct roots, one R>1 and all others of modulus <=1, forced by e_n=O(q^n) with 1<q<R, satisfies y_n=L R^n+O(q^n); with identically zero forcing the remainder is O(1).",
+    "target": null,
+    "title": "[Formalization] A monic companion recurrence with distinct roots, one R>1 and all others of modulus <=1, forced by e_n=O(q^n) with 1<q<R, satis… | No DOI | Definition (2) and Theorem 1.1 concern a bounded-residual comparison; the q-growth and zero-forcing ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A400645\n- Source location: NAME gives the signed square-root rule motivating the extension; Proposition 5 proves the general criterion.\n- Note location: Proposition 5, note.tex:344",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 5, note.tex:344, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the stated monotone integer seeds and k>=1, T_Q(d,k) is the largest constant height, with floor and nearest cutoffs dK^k<(K… | No DOI | NAME gives the signed square-root rule motivating the extension; Proposition 5 proves the general cr” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Makes the divergence hypothesis decidable on all covered integer seeds.",
+    "references": [
+      "https://oeis.org/A400645"
+    ],
+    "request": 1738,
+    "request_kind": "formalization",
+    "source_digest": "ed7b4ded9af0d3c21d4ebcf54f48831c59ed895bbe7642f12e3369fa548ed9c8",
+    "state": "preparing",
+    "statement": "For the stated monotone integer seeds and k>=1, T_Q(d,k) is the largest constant height, with floor and nearest cutoffs dK^k<(K+1)^k and 2^k dK^k<(2K+1)^k, respectively, and ceiling cutoff zero. In A boundedness is equivalent to K<=T_Q(m,k), with eventual value K. In B exceeding T=T_Q(m-2,k) implies divergence; if starting K<=T, at most m(T-K+1) new steps either exceed T or give a permanent constant tuple. In either family dK^k>=(K+1)^k suffices for escape under all three rules.",
+    "target": null,
+    "title": "[Formalization] For the stated monotone integer seeds and k>=1, T_Q(d,k) is the largest constant height, with floor and nearest cutoffs dK^k<(K… | No DOI | NAME gives the signed square-root rule motivating the extension; Proposition 5 proves the general cr",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A400645\n- Source location: NAME provides the signed memory-four prototype; memory three and its examples are written proofs in the note.\n- Note location: Proposition 6, note.tex:399",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 6, note.tex:399, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For family B of memory 3 and k>=1 from nondecreasing nonnegative integer seeds, increments stabilize on each parity class. Dive… | No DOI | NAME provides the signed memory-four prototype; memory three and its examples are written proofs in ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Accounts for the critical signed memory below the exponential regime.",
+    "references": [
+      "https://oeis.org/A400645"
+    ],
+    "request": 1739,
+    "request_kind": "formalization",
+    "source_digest": "9de21d989aefeafb54ad861d777855b2a0e40fffd212c29a79af4d793e39e0ed",
+    "state": "preparing",
+    "statement": "For family B of memory 3 and k>=1 from nondecreasing nonnegative integer seeds, increments stabilize on each parity class. Divergent orbits satisfy x_(n+2)-x_n=D>0 eventually, x_n=(D/2)n+O(1), and x_(n+1)/x_n=1+O(1/n). Floor with k>=2 always stabilizes; ceiling diverges exactly for nonconstant seeds; k=1 increments alternate immediately, and nearest with k=2 can freeze at (0,0,1) or diverge from (1,1,2) with x_n=1+floor(n/2).",
+    "target": null,
+    "title": "[Formalization] For family B of memory 3 and k>=1 from nondecreasing nonnegative integer seeds, increments stabilize on each parity class. Dive… | No DOI | NAME provides the signed memory-four prototype; memory three and its examples are written proofs in ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A114833\n- Source location: A114833 FORMULA, Steinerberger, February 21, 2006, and A114834 NAME/FORMULA define the recurrences and locate the constant; Proposition 7 contains the written contraction proof.\n- Note location: Proposition 7, note.tex:492",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 7, note.tex:492, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For A114833 ceiling and A114834 floor of the two-term RMS followed by addition of a_n, with effective positive seed (1,2), a_(n… | No DOI | A114833 FORMULA, Steinerberger, February 21, 2006, and A114834 NAME/FORMULA define the recurrences a” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Proves the exact common limit for recurrences that add outside the root.",
+    "references": [
+      "https://oeis.org/A114833"
+    ],
+    "request": 1740,
+    "request_kind": "formalization",
+    "source_digest": "87721c39ba3f2ec605d3d1fde3ff5fac712c740ffc6a6c4a9e8a3781185804cd",
+    "state": "preparing",
+    "statement": "For A114833 ceiling and A114834 floor of the two-term RMS followed by addition of a_n, with effective positive seed (1,2), a_(n+1)/a_n tends to the unique s in (1,2) satisfying s=1+sqrt((1+s^(-2))/2), equivalently the indicated fixed-point root of 2s^4-4s^3+s^2-1=0.",
+    "target": null,
+    "title": "[Formalization] For A114833 ceiling and A114834 floor of the two-term RMS followed by addition of a_n, with effective positive seed (1,2), a_(n… | No DOI | A114833 FORMULA, Steinerberger, February 21, 2006, and A114834 NAME/FORMULA define the recurrences a",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.23919071\n- Public source: https://doi.org/10.5281/zenodo.23919071\n- Source location: Ma–Zhang revision 2, Section 2, opening paragraph and equation (3).\n- Note location: Section 2, the opening count argument and equation (3).",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, the opening count argument and equation (3)., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the plane-K4 inner-face Apollonian graph G_m, the inner-face count is 3^(m+1), exactly 3^j vertices are born at each stage j>=1, and N_… | DOI:10.5281/zenodo.23919071 | Ma–Zhang revision 2, Section 2, opening paragraph and equation (3).” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds exact closed cardinality formulas to the pinned recursive graph construction; the pinned file supplies recursive types and degree laws, not an identified declaration of these closed cardinalities.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.23919071"
+    ],
+    "request": 1741,
+    "request_kind": "formalization",
+    "source_digest": "ca83ddd3f206dfc52fbc2136d6bed6762a33f64032eda9e900284a5165da405e",
+    "state": "preparing",
+    "statement": "For the plane-K4 inner-face Apollonian graph G_m, the inner-face count is 3^(m+1), exactly 3^j vertices are born at each stage j>=1, and N_m=(3^(m+1)+5)/2 for every m>=0.",
+    "target": null,
+    "title": "[Formalization] For the plane-K4 inner-face Apollonian graph G_m, the inner-face count is 3^(m+1), exactly 3^j vertices are born at each stage j>=1, and N_… | DOI:10.5281/zenodo.23919071 | Ma–Zhang revision 2, Section 2, opening paragraph and equation (3).",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Optimal rational weights for four-state chord projections | No DOI | Chapter 39 §41 research” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/4409#issuecomment-7465767435",
+      "https://github.com/the-omega-institute/trureturing-books/issues/4409#issuecomment-7465783717",
+      "https://github.com/the-omega-institute/trureturing-books/issues/4409#issuecomment-7465835117"
+    ],
+    "request": 1742,
+    "request_kind": "formalization",
+    "source_digest": "bfb2229eba4a2cab46dd6d1523e67ab9dfd3ce1afda81ef6210e664258679d4d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Optimal rational weights for four-state chord projections | No DOI | Chapter 39 §41 research",
+    "translations": {}
   }
 ]
