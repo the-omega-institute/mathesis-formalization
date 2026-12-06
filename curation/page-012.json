@@ -2796,5 +2796,446 @@
     "target": null,
     "title": "[Formalization] For every integer m ≥ 2, write a_m(n) for the number of positive divisors of n free of mth powers of primes. Let g_m(n) be 1 exactly when … | No DOI | Formula section, final entry in Karttunen’s May 14, 2025 block; the source poses only m=4",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A252505\n- Source location: Formula section, six multiplicative convolution identities preceding the final conjecture in Karttunen’s May 14, 2025 block\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] On the positive integers A252505 is each of the following Dirichlet convolutions: A034444*A227291, A007427*A286779, A008966*A32… | No DOI | Formula section, six multiplicative convolution identities preceding the final conjecture in Karttun” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "A shared prime-power calculation proves all six asserted identities from their specified factors.",
+    "references": [
+      "https://oeis.org/A252505"
+    ],
+    "request": 1687,
+    "request_kind": "formalization",
+    "source_digest": "b220c621817b26067cee3ab60386a068683cc810504d9554b86c0677639f619f",
+    "state": "preparing",
+    "statement": "On the positive integers A252505 is each of the following Dirichlet convolutions: A034444*A227291, A007427*A286779, A008966*A323308, A048691*A363552, A271102*A322327, and A307445*A370296.",
+    "target": null,
+    "title": "[Formalization] On the positive integers A252505 is each of the following Dirichlet convolutions: A034444*A227291, A007427*A286779, A008966*A32… | No DOI | Formula section, six multiplicative convolution identities preceding the final conjecture in Karttun",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A252505\n- Source location: Comments and Formula sections; Gutkovskiy’s February 21, 2020 formula and the first two formulas in Karttunen’s May 14, 2025 block\n- Note location: Section 3, first paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, first paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every n ≥ 1, A252505(n)=τ(A058035(n))=Σ_{d|n}A307430(d)=Σ_{d|n}μ(gcd(d,n/d))². | No DOI | Comments and Formula sections; Gutkovskiy’s February 21, 2020 formula and the first two formulas in ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "These are exact bridges between the capped divisors, the fourth-power-free indicator, and the squarefree-gcd count; the note's pinned declarations do not state the three bridges together.",
+    "references": [
+      "https://oeis.org/A252505"
+    ],
+    "request": 1688,
+    "request_kind": "formalization",
+    "source_digest": "481995d2d5f1f70c087d917ff1f04b02c63e57e48d797091248ceb939206dc5a",
+    "state": "preparing",
+    "statement": "For every n ≥ 1, A252505(n)=τ(A058035(n))=Σ_{d|n}A307430(d)=Σ_{d|n}μ(gcd(d,n/d))².",
+    "target": null,
+    "title": "[Formalization] For every n ≥ 1, A252505(n)=τ(A058035(n))=Σ_{d|n}A307430(d)=Σ_{d|n}μ(gcd(d,n/d))². | No DOI | Comments and Formula sections; Gutkovskiy’s February 21, 2020 formula and the first two formulas in ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A252505\n- Source location: Formula section, Dirichlet generating function and Kotesovec’s February 2, 2019 summatory formula\n- Note location: Section 3, final displayed equation and preceding paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, final displayed equation and preceding paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For Re(s)>1, Σ_{n≥1} A252505(n)n⁻ˢ=ζ(s)²/ζ(4s). As x tends to infinity, Σ_{n≤x}A252505(n)=x/ζ(4)·(log x−1+2γ−4ζ′(4)/ζ(4))+O(√x). | No DOI | Formula section, Dirichlet generating function and Kotesovec’s February 2, 2019 summatory formula” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would verify the analytic statement and the explicit error term separately from the finite divisor and convolution identities.",
+    "references": [
+      "https://oeis.org/A252505"
+    ],
+    "request": 1689,
+    "request_kind": "formalization",
+    "source_digest": "8f2dafd83a152f60109f025486ca30c8a9b5401d43ff78cf87e719d6bd646608",
+    "state": "preparing",
+    "statement": "For Re(s)>1, Σ_{n≥1} A252505(n)n⁻ˢ=ζ(s)²/ζ(4s). As x tends to infinity, Σ_{n≤x}A252505(n)=x/ζ(4)·(log x−1+2γ−4ζ′(4)/ζ(4))+O(√x).",
+    "target": null,
+    "title": "[Formalization] For Re(s)>1, Σ_{n≥1} A252505(n)n⁻ˢ=ζ(s)²/ζ(4s). As x tends to infinity, Σ_{n≤x}A252505(n)=x/ζ(4)·(log x−1+2γ−4ζ′(4)/ζ(4))+O(√x). | No DOI | Formula section, Dirichlet generating function and Kotesovec’s February 2, 2019 summatory formula",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A140773\n- Source location: Formula section, the two Oudra formulas, Wilson’s generating function, and Israel’s squarefree formula\n- Note location: Section 2, first two paragraphs",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, first two paragraphs, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let h=A140773, D₃ count ordered triples of positive integers with product n, and q count square divisors. For every n ≥ 1, 2h(n… | No DOI | Formula section, the two Oudra formulas, Wilson’s generating function, and Israel’s squarefree formu” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "These exact sequence identities connect the ceiling sum, the unordered-pair interpretation, and the generating function.",
+    "references": [
+      "https://oeis.org/A140773"
+    ],
+    "request": 1690,
+    "request_kind": "formalization",
+    "source_digest": "790189c3796cfb18279ab83deb840db6f5f967870fff2eab564bd23473d1b1bf",
+    "state": "preparing",
+    "statement": "Let h=A140773, D₃ count ordered triples of positive integers with product n, and q count square divisors. For every n ≥ 1, 2h(n)=D₃(n)+q(n) and h(n)=Σ_{d|n}A135539(d,n/d); for squarefree n, h(n)=(3^ω(n)+1)/2. As formal series, Σ_{n≥1}h(n)xⁿ=Σ_{k≥1}Σ_{d|k}x^(k²/d)/(1−x^k).",
+    "target": null,
+    "title": "[Formalization] Let h=A140773, D₃ count ordered triples of positive integers with product n, and q count square divisors. For every n ≥ 1, 2h(n… | No DOI | Formula section, the two Oudra formulas, Wilson’s generating function, and Israel’s squarefree formu",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A378215\n- Source location: A378215 Formula section and the cross-referenced A369255 Comment section\n- Note location: Section 2, third paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, third paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For g=A369255=h mod 2, with h=A140773, g(n)=Σ_{d|n}A369253(d) mod 2 for n ≥ 1. Also h⁻¹(n)≡g⁻¹(n) (mod 2) for every n ≥ 1, with both inverses for Dirichlet… | No DOI | A378215 Formula section and the cross-referenced A369255 Comment section” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would state the coefficientwise reduction law for these inverses explicitly, rather than merely identifying g in the main theorem.",
+    "references": [
+      "https://oeis.org/A378215"
+    ],
+    "request": 1691,
+    "request_kind": "formalization",
+    "source_digest": "7c7794d1f42b78b4e248ac4413491064705f103dc72a588ce8956cdff10498b1",
+    "state": "preparing",
+    "statement": "For g=A369255=h mod 2, with h=A140773, g(n)=Σ_{d|n}A369253(d) mod 2 for n ≥ 1. Also h⁻¹(n)≡g⁻¹(n) (mod 2) for every n ≥ 1, with both inverses for Dirichlet convolution.",
+    "target": null,
+    "title": "[Formalization] For g=A369255=h mod 2, with h=A140773, g(n)=Σ_{d|n}A369253(d) mod 2 for n ≥ 1. Also h⁻¹(n)≡g⁻¹(n) (mod 2) for every n ≥ 1, with both inverses for Dirichlet… | No DOI | A378215 Formula section and the cross-referenced A369255 Comment section",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229588\n- Source location: Revision 7, Formula field, pinned .seq line 8\n- Note location: §4, height-three generating function",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, height-three generating function, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For three rows, the generating series in x^(n−1) is (40x−136x²+140x³−188x⁴+148x⁵)/(1−5x+2x²)². | No DOI | Revision 7, Formula field, pinned .seq line 8” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This verifies Barker’s empirical generating function beyond the recurrence already covered by Lean.",
+    "references": [
+      "https://oeis.org/A229588"
+    ],
+    "request": 1692,
+    "request_kind": "formalization",
+    "source_digest": "cf8f981976c3f1ebb462acc2fe5e62ff612e3971a8b2dfb16aed5f68b48ce75f",
+    "state": "preparing",
+    "statement": "For three rows, the generating series in x^(n−1) is (40x−136x²+140x³−188x⁴+148x⁵)/(1−5x+2x²)².",
+    "target": null,
+    "title": "[Formalization] For three rows, the generating series in x^(n−1) is (40x−136x²+140x³−188x⁴+148x⁵)/(1−5x+2x²)². | No DOI | Revision 7, Formula field, pinned .seq line 8",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229591\n- Source location: Revision 8, Formula field\n- Note location: §4, height-six row and projected identity",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, height-six row and projected identity, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For six rows, the 18 coefficients printed in A229591 give the canonical one-defect recurrence at every width n≥27. | No DOI | Revision 8, Formula field” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would certify the projected identity and its extension to all later widths.",
+    "references": [
+      "https://oeis.org/A229591"
+    ],
+    "request": 1693,
+    "request_kind": "formalization",
+    "source_digest": "39f9d264cebff29f8d9865d8ce8852458fb198a50d0563564857525f394df2d4",
+    "state": "preparing",
+    "statement": "For six rows, the 18 coefficients printed in A229591 give the canonical one-defect recurrence at every width n≥27.",
+    "target": null,
+    "title": "[Formalization] For six rows, the 18 coefficients printed in A229591 give the canonical one-defect recurrence at every width n≥27. | No DOI | Revision 8, Formula field",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229592/a229592.txt\n- Source location: 54-lag formula linked from A229592 revision 9\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For seven rows, the 54 coefficients linked from A229592 give the recurrence at every width n≥61, with residual 200901622235136 at width 60 and least eventual homogeneous order 54 ove… | No DOI | 54-lag formula linked from A229592 revision 9” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would certify the recurrence, sharp onset, and denominator coprimality.",
+    "references": [
+      "https://oeis.org/A229592/a229592.txt"
+    ],
+    "request": 1694,
+    "request_kind": "formalization",
+    "source_digest": "79aa1e590b83d567f8693066cbd9aea44ff100efb100b9a6b773cf53e3ab40c0",
+    "state": "preparing",
+    "statement": "For seven rows, the 54 coefficients linked from A229592 give the recurrence at every width n≥61, with residual 200901622235136 at width 60 and least eventual homogeneous order 54 over Q.",
+    "target": null,
+    "title": "[Formalization] For seven rows, the 54 coefficients linked from A229592 give the recurrence at every width n≥61, with residual 200901622235136 at width 60 and least eventual homogeneous order 54 ove… | No DOI | 54-lag formula linked from A229592 revision 9",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229586\n- Source location: Revision 7, pinned .seq lines 17–22\n- Note location: §5, fixed widths one through six",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §5, fixed widths one through six, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The canonical one-defect count is zero at fixed width 1. At fixed widths 2, 3, 4, 5, and 6 it satisfies the corresponding A229586 formulas from heights 4, 3, 4, 5, and 7, respectively, with b₂… | No DOI | Revision 7, pinned .seq lines 17–22” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would verify the row sweep, including within-row bonds and the one-bond exception.",
+    "references": [
+      "https://oeis.org/A229586"
+    ],
+    "request": 1695,
+    "request_kind": "formalization",
+    "source_digest": "2fe248609c183ae0470d510167e6d968b6d379627864103546c269cd3abc3df3",
+    "state": "preparing",
+    "statement": "The canonical one-defect count is zero at fixed width 1. At fixed widths 2, 3, 4, 5, and 6 it satisfies the corresponding A229586 formulas from heights 4, 3, 4, 5, and 7, respectively, with b₂(1)=1.",
+    "target": null,
+    "title": "[Formalization] The canonical one-defect count is zero at fixed width 1. At fixed widths 2, 3, 4, 5, and 6 it satisfies the corresponding A229586 formulas from heights 4, 3, 4, 5, and 7, respectively, with b₂… | No DOI | Revision 7, pinned .seq lines 17–22",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229586\n- Source location: Revision 7, column k=7 order-only claim, pinned .seq line 23\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For seven columns and height m≥9, the canonical one-defect count satisfies the recurrence with lag coefficients (84, −2466, 31428, −206469, 750384, −1513404, 1574640, … | No DOI | Revision 7, column k=7 order-only claim, pinned .seq line 23” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would certify both the order claim and the explicit coefficients absent from the source.",
+    "references": [
+      "https://oeis.org/A229586"
+    ],
+    "request": 1696,
+    "request_kind": "formalization",
+    "source_digest": "1604c345355a1f6cf8a7749bde61dffeeeedd3162b89b7ebf9f6f11df5695d54",
+    "state": "preparing",
+    "statement": "For seven columns and height m≥9, the canonical one-defect count satisfies the recurrence with lag coefficients (84, −2466, 31428, −206469, 750384, −1513404, 1574640, −656100), of least eventual homogeneous order eight over Q.",
+    "target": null,
+    "title": "[Formalization] For seven columns and height m≥9, the canonical one-defect count satisfies the recurrence with lag coefficients (84, −2466, 31428, −206469, 750384, −1513404, 1574640, … | No DOI | Revision 7, column k=7 order-only claim, pinned .seq line 23",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.physa.2005.08.076\n- arXiv: https://arxiv.org/abs/cond-mat/0506274v1\n- Public source: https://arxiv.org/abs/cond-mat/0506274v1\n- Source location: § I, (1.12)–(1.18); § V.C, (5.18)–(5.21)\n- Note location: Potts–Tutte normalization following Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Potts–Tutte normalization following Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Under q=(x−1)(y−1) and v=y−1, dividing the square Potts eigenvalues by v^L yields x at L≥2 and y at L≥3; dividing the honeycomb Potts eigenvalue by v^(2L) gives x… | DOI:10.1016/j.physa.2005.08.076 | § I, (1.12)–(1.18); § V.C, (5.18)–(5.21)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the polynomial operator eigenvalues to the conjectures as posed in Tutte variables.",
+    "references": [
+      "https://arxiv.org/abs/cond-mat/0506274v1",
+      "https://doi.org/10.1016/j.physa.2005.08.076"
+    ],
+    "request": 1697,
+    "request_kind": "formalization",
+    "source_digest": "4a24aca2e7653bc6a0770cc1423ccbd626b6d1e2677c1804e4d8685dc3114e4f",
+    "state": "preparing",
+    "statement": "Under q=(x−1)(y−1) and v=y−1, dividing the square Potts eigenvalues by v^L yields x at L≥2 and y at L≥3; dividing the honeycomb Potts eigenvalue by v^(2L) gives x² at even L≥4, over the rational function field.",
+    "target": null,
+    "title": "[Formalization] Under q=(x−1)(y−1) and v=y−1, dividing the square Potts eigenvalues by v^L yields x at L≥2 and y at L≥3; dividing the honeycomb Potts eigenvalue by v^(2L) gives x… | DOI:10.1016/j.physa.2005.08.076 | § I, (1.12)–(1.18); § V.C, (5.18)–(5.21)",
+    "translations": {}
   }
 ]
