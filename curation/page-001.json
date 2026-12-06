@@ -516,7 +516,7 @@
     "request": 12,
     "request_kind": "formalization",
     "source_digest": "7e4f5cf80b2b338eeecd115c312035db64568789f7e9a1a110841c240e321f22",
-    "state": "preparing",
+    "state": "historical",
     "statement": "the universally quantified correspondence and insertion equivalence above, on the original carrier and arbitrary F, including all lifts and cyclic insertions.",
     "target": null,
     "title": "[Formalization] Undirected cycle orientation fibers | No DOI | RotationFaces, orientation-fiber application",

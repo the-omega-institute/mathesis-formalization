@@ -4666,7 +4666,7 @@
     "references": [],
     "request": 1728,
     "request_kind": "formalization",
-    "source_digest": "39d78db6b1c6a8e9998d6d47570f79b778368b5480e277091fd710574c72710d",
+    "source_digest": "2b52162e904038ed1aa351ecfba9d432f5e03018d1db7fa9debd5f2cbaf8e438",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -4761,6 +4761,143 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp native heat-mesh consistency versus complete central-packet error",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Marked binary flow elimination and cut rank | No DOI | Research issue 4409” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/4409#issuecomment-7462892815",
+      "https://github.com/the-omega-institute/trureturing/blob/d690221e28c34236909594bf84809a524ac5b6bf/D5/S3/Combinatorics/MarkedBinaryFlows/CodeCut.lean",
+      "https://github.com/the-omega-institute/trureturing/pull/40973"
+    ],
+    "request": 1731,
+    "request_kind": "formalization",
+    "source_digest": "61de9df94d8756b3d8540fc1e231af6d72b6512ff64846ea56f3d62b955e61f9",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Marked binary flow elimination and cut rank | No DOI | Research issue 4409",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/sym13091651\n- arXiv: https://arxiv.org/abs/2605.22160v1\n- Public source: https://arxiv.org/abs/2605.22160v1\n- Source location: Nath-Fasfous-Das-Shang, Section 4, Conjecture 3; Tak-Dutta-Nath, Theorem 5.4, pp. 14-15 (prior strict form)\n- Note location: Proposition 11 and its following equality-exception paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 11 and its following equality-exception paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For H the disjoint union of k cliques K_{s_i}, k>=1 and all s_i>=1, with n=sum_i s_i, E_CN(H)=2 sum_i(s_i-1)(s… | DOI:10.3390/sym13091651 | Nath-Fasfous-Das-Shang, Section 4, Conjecture 3; Tak-Dutta-Nath, Theorem 5.4, pp. 14-15 (prior stric” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Retains the prior non-strict conclusion and certifies every correction to its displayed strict form.",
+    "references": [
+      "https://arxiv.org/abs/2605.22160v1",
+      "https://doi.org/10.3390/sym13091651"
+    ],
+    "request": 1732,
+    "request_kind": "formalization",
+    "source_digest": "28b37b9d70886dcab72a2e0d7b31d13173c6a8ab71bb53c4e582ca832ace19fc",
+    "state": "preparing",
+    "statement": "For H the disjoint union of k cliques K_{s_i}, k>=1 and all s_i>=1, with n=sum_i s_i, E_CN(H)=2 sum_i(s_i-1)(s_i-2)<=2(n-1)(n-2). Equality holds exactly for k=1, or k=2 and s_1=s_2=1. Thus the unrestricted strict form fails for one clique and for two isolated vertices.",
+    "target": null,
+    "title": "[Formalization] For H the disjoint union of k cliques K_{s_i}, k>=1 and all s_i>=1, with n=sum_i s_i, E_CN(H)=2 sum_i(s_i-1)(s… | DOI:10.3390/sym13091651 | Nath-Fasfous-Das-Shang, Section 4, Conjecture 3; Tak-Dutta-Nath, Theorem 5.4, pp. 14-15 (prior stric",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/sym13091651\n- Public source: https://doi.org/10.3390/sym13091651\n- Source location: Corollary 3 (AC-group products); the S3 specialization and limiting ratio are given in the note\n- Note location: Section 10, paragraph preceding the selected-output table",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 10, paragraph preceding the selected-output table, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer t>=1, Γc(S3×C_t)=K_{2t} disjoint union 3K_t, E_CN=14t^2-30t+16 and B_{S3×C_t}=20t^2-10t. The rati… | DOI:10.3390/sym13091651 | Corollary 3 (AC-group products); the S3 specialization and limiting ratio are given in the note” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the nonextremal example illustrating the arbitrary-base limit.",
+    "references": [
+      "https://doi.org/10.3390/sym13091651"
+    ],
+    "request": 1733,
+    "request_kind": "formalization",
+    "source_digest": "d6b7fb57f43741f703735a0a984cbd33e87c4985783cf040b6c797e701b2446b",
+    "state": "preparing",
+    "statement": "For every integer t>=1, Γc(S3×C_t)=K_{2t} disjoint union 3K_t, E_CN=14t^2-30t+16 and B_{S3×C_t}=20t^2-10t. The ratio tends to 7/10.",
+    "target": null,
+    "title": "[Formalization] For every integer t>=1, Γc(S3×C_t)=K_{2t} disjoint union 3K_t, E_CN=14t^2-30t+16 and B_{S3×C_t}=20t^2-10t. The rati… | DOI:10.3390/sym13091651 | Corollary 3 (AC-group products); the S3 specialization and limiting ratio are given in the note",
     "translations": {}
   }
 ]
