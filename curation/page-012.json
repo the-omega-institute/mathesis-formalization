@@ -3803,16 +3803,473 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
-      "https://github.com/the-omega-institute/trureturing-harness-lean/issues/246",
-      "https://github.com/the-omega-institute/trureturing/issues/40717"
+      "https://github.com/the-omega-institute/trureturing/pull/40847"
     ],
     "request": 1709,
     "request_kind": "formalization",
-    "source_digest": "35eabd3402fa4d744d03a94915206f314116602bccd796ea6173f6b0dc6bbc05",
-    "state": "preparing",
+    "source_digest": "ce5aa0968fc96b1f825ec9a08486d3bc750d97311bdb3e067c8535cdceafb5fc",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] RH07 target-avoiding infinite spectral completion",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/sym13091651\n- Public source: https://doi.org/10.3390/sym13091651\n- Source location: Section 4, Conjecture 2 (motivating question); the quantitative slack identity is proved in the note\n- Note location: Equation (6), following Theorem 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Equation (6), following Theorem 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For S a finite nonabelian group or finite noncommutative associative ring, let n=|S\\Z(S)|, z=|Z(S)|, B_S=n(n-z… | DOI:10.3390/sym13091651 | Section 4, Conjecture 2 (motivating question); the quantitative slack identity is proved in the note” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates spectral slack from the loss caused by centralizer indices.",
+    "references": [
+      "https://doi.org/10.3390/sym13091651"
+    ],
+    "request": 1710,
+    "request_kind": "formalization",
+    "source_digest": "380882a11a46809899cecf00409b952f64eff51405a92f6673999760bfed4b8b",
+    "state": "preparing",
+    "statement": "For S a finite nonabelian group or finite noncommutative associative ring, let n=|S\\Z(S)|, z=|Z(S)|, B_S=n(n-z-2), and r count positive-degree vertices of Γc(S). Then B_S-E_CN(Γc(S))>=sum_{x outside Z(S)}(|S|-2|C_S(x)|)+2r.",
+    "target": null,
+    "title": "[Formalization] For S a finite nonabelian group or finite noncommutative associative ring, let n=|S\\Z(S)|, z=|Z(S)|, B_S=n(n-z… | DOI:10.3390/sym13091651 | Section 4, Conjecture 2 (motivating question); the quantitative slack identity is proved in the note",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/sym13091651\n- Public source: https://doi.org/10.3390/sym13091651\n- Source location: Section 4, Conjecture 2; strictness against the stronger centralizer bound is proved in the note\n- Note location: Theorem 5(1)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 5(1), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite nonabelian group G, n=|G\\Z(G)|, z=|Z(G)| and B_G=n(n-z-2), one has B_G>0 and E_CN(Γc(G))<B_G. | DOI:10.3390/sym13091651 | Section 4, Conjecture 2; strictness against the stronger centralizer bound is proved in the note” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Distinguishes strictness against B_G from the weaker complete-graph comparison.",
+    "references": [
+      "https://doi.org/10.3390/sym13091651"
+    ],
+    "request": 1711,
+    "request_kind": "formalization",
+    "source_digest": "d9ab4df44dac6111c260db63831922224389b61805fb6c6aa5b99879390e062c",
+    "state": "preparing",
+    "statement": "For every finite nonabelian group G, n=|G\\Z(G)|, z=|Z(G)| and B_G=n(n-z-2), one has B_G>0 and E_CN(Γc(G))<B_G.",
+    "target": null,
+    "title": "[Formalization] For every finite nonabelian group G, n=|G\\Z(G)|, z=|Z(G)| and B_G=n(n-z-2), one has B_G>0 and E_CN(Γc(G))<B_G. | DOI:10.3390/sym13091651 | Section 4, Conjecture 2; strictness against the stronger centralizer bound is proved in the note",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1080/0025570x.1993.11996133\n- Public source: https://doi.org/10.1080/0025570X.1993.11996133\n- Source location: Theorem 2, p. 250, cases E/F (order-p^2 classification); the energy equality characterization is proved in the note\n- Note location: Theorem 5(2) and its classification proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 5(2) and its classification proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite noncommutative associative ring R, E_CN(Γc(R))=n(n-z-2) if and only if |R|=4. Up t… | DOI:10.1080/0025570x.1993.11996133 | Theorem 2, p. 250, cases E/F (order-p^2 classification); the energy equality characterization is pro” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives all equality cases, including the nonunital and zero-bound endpoints.",
+    "references": [
+      "https://doi.org/10.1080/0025570X.1993.11996133",
+      "https://doi.org/10.1080/0025570x.1993.11996133"
+    ],
+    "request": 1712,
+    "request_kind": "formalization",
+    "source_digest": "38425b669a9c2bdbc21863808b78aed06c76cf16d20115889b000e11b3976376",
+    "state": "preparing",
+    "statement": "For every finite noncommutative associative ring R, E_CN(Γc(R))=n(n-z-2) if and only if |R|=4. Up to isomorphism these are R4={[[a,b],[0,0]]:a,b in F2} and its opposite. Both have graph 3K1 and energy and bound zero. Thus every noncommutative ring with identity has strict inequality.",
+    "target": null,
+    "title": "[Formalization] For every finite noncommutative associative ring R, E_CN(Γc(R))=n(n-z-2) if and only if |R|=4. Up t… | DOI:10.1080/0025570x.1993.11996133 | Theorem 2, p. 250, cases E/F (order-p^2 classification); the energy equality characterization is pro",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/sym13091651\n- Public source: https://doi.org/10.3390/sym13091651\n- Source location: Corollary 3 (AC-group product formula); the arbitrary-base spectral decomposition is proved in the note\n- Note location: Section 4, equations (7)-(8)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 4, equations (7)-(8), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fix a finite nonabelian group or finite noncommutative associative ring S. Put n=|S\\Z(S)|, z=|Z(S)|, A=adjacen… | DOI:10.3390/sym13091651 | Corollary 3 (AC-group product formula); the arbitrary-base spectral decomposition is proved in the n” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the invariant fiber decomposition underlying the general limit.",
+    "references": [
+      "https://doi.org/10.3390/sym13091651"
+    ],
+    "request": 1713,
+    "request_kind": "formalization",
+    "source_digest": "9613803289c2fcd77e3b70a6d61267d54ff3033e4cff61818fc34d0aa02793bc",
+    "state": "preparing",
+    "statement": "Fix a finite nonabelian group or finite noncommutative associative ring S. Put n=|S\\Z(S)|, z=|Z(S)|, A=adjacency(Γc(S)), H=A+I_n, k_x=|C_S(x)|-z and K=diag(k_x). For any commutative factor T of order t>=1, the CN spectrum of S×T consists of the spectrum of F_t=t^2 H^2-2tH-tK+2I_n and 2-tk_x with multiplicity t-1 for each x. Hence E_CN=||F_t||_1+(t-1)sum_x|2-tk_x|. For groups the factor is abelian; for rings it is commutative.",
+    "target": null,
+    "title": "[Formalization] Fix a finite nonabelian group or finite noncommutative associative ring S. Put n=|S\\Z(S)|, z=|Z(S)|, A=adjacen… | DOI:10.3390/sym13091651 | Corollary 3 (AC-group product formula); the arbitrary-base spectral decomposition is proved in the n",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Recover generic analytic AdS3 Hill stress from all-gap spatial winding means” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1714,
+    "request_kind": "formalization",
+    "source_digest": "612735efb471f68a84a047f929f3179e9927e514f35fab786462b9b446a2b01e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Recover generic analytic AdS3 Hill stress from all-gap spatial winding means",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/sym13091651\n- Public source: https://doi.org/10.3390/sym13091651\n- Source location: Corollary 3 (AC-group special case); the unrestricted limit and criterion are proved in the note\n- Note location: Theorem 5(3), equation (4), with proof in Section 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 5(3), equation (4), with proof in Section 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For fixed S as in Theorem 5(3), let T_t range over abelian group factors or commutative ring factors of order t, r… | DOI:10.3390/sym13091651 | Corollary 3 (AC-group special case); the unrestricted limit and criterion are proved in the note” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes the limiting ratio without assuming commutative noncentral centralizers.",
+    "references": [
+      "https://doi.org/10.3390/sym13091651"
+    ],
+    "request": 1715,
+    "request_kind": "formalization",
+    "source_digest": "e5f63cfcd8833414b3a6924d643abd4a14cf6bbcc63fb92a016ca79bc8297bc7",
+    "state": "preparing",
+    "statement": "For fixed S as in Theorem 5(3), let T_t range over abelian group factors or commutative ring factors of order t, respectively. With n=|S\\Z(S)| and z=|Z(S)|, E_CN(Γc(S×T_t))/B_{S×T_t} tends to L(S)=2 sum_{x outside Z(S)}(|C_S(x)|-z)/(n(n-z))<=1. Equality L(S)=1 holds exactly when every noncentral centralizer has index two.",
+    "target": null,
+    "title": "[Formalization] For fixed S as in Theorem 5(3), let T_t range over abelian group factors or commutative ring factors of order t, r… | DOI:10.3390/sym13091651 | Corollary 3 (AC-group special case); the unrestricted limit and criterion are proved in the note",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Dense compact direction gap and global common-annihilator obstruction” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/src/New",
+      "https://github.com/the-omega-institute/trureturing/tree/64f393af285d07742f5f327942a6a5dda0248f4a/D5/S3/Zeros/GRH/New"
+    ],
+    "request": 1716,
+    "request_kind": "formalization",
+    "source_digest": "92620df03fff176ac747f99273223e5d7f5c6a59e930fa3d360e744c95618f29",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Dense compact direction gap and global common-annihilator obstruction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Hopf-fibre descent and phase-averaged quaternion holonomy | No DOI | §39.13 transport/composition interface” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8453",
+      "https://github.com/the-omega-institute/trureturing-experiments"
+    ],
+    "request": 1717,
+    "request_kind": "formalization",
+    "source_digest": "d9d0ec3e47ac1935a58f341c0e7384e7b002a5e8d16663ab6503d6b30aa8774f",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Hopf-fibre descent and phase-averaged quaternion holonomy | No DOI | §39.13 transport/composition interface",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization queue] RH07 sharp countable-avoidance spectral completion” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1718,
+    "request_kind": "formalization",
+    "source_digest": "6bf1b3349af49845b9a54247fca5513e64365eaaf36baec0015556888d7fc6c4",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization queue] RH07 sharp countable-avoidance spectral completion",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp affine lattice Gram supplier with uniform jitter transfer” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1719,
+    "request_kind": "formalization",
+    "source_digest": "4f4ed4143e29fa59df3ab1b227b2c5d6cd221039e8faf8377bf3a9a68ebee325",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp affine lattice Gram supplier with uniform jitter transfer",
     "translations": {}
   }
 ]
