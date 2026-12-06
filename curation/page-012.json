@@ -3237,5 +3237,59 @@
     "target": null,
     "title": "[Formalization] Under q=(x−1)(y−1) and v=y−1, dividing the square Potts eigenvalues by v^L yields x at L≥2 and y at L≥3; dividing the honeycomb Potts eigenvalue by v^(2L) gives x… | DOI:10.1016/j.physa.2005.08.076 | § I, (1.12)–(1.18); § V.C, (5.18)–(5.21)",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp equal-depth gate and idle identification with correlated SPAM” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.06305v1",
+      "https://doi.org/10.22331/q-2021-10-05-557",
+      "https://github.com/quantumlib/Cirq/blob/361672fe5be0f88d84728ac84afc4f0c77be166e/cirq-google/cirq_google/devices/calibrations/willow_pink_d7v1-2024_08_16_calibration.json"
+    ],
+    "request": 1698,
+    "request_kind": "formalization",
+    "source_digest": "4d03bddd55b4e2230bf14be56151f632aa384b777840e478ddb9d4dbffeb8a2c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp equal-depth gate and idle identification with correlated SPAM",
+    "translations": {}
   }
 ]
