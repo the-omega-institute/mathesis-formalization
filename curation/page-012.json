@@ -1297,8 +1297,8 @@
     ],
     "request": 1654,
     "request_kind": "formalization",
-    "source_digest": "a713d644c1831b850473a510f0f72159cedb25dbba5452dc5fe73190197172a8",
-    "state": "preparing",
+    "source_digest": "aea9165e0030a5a3c1c4c60cc62ef7f9768e95ddba8b74bf10f5a8b622af95f8",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Nine-matrix square, one-beat map and closed linear families of the Klein64 single-sheet payload | No DOI | Appendix J.5 and J.5.3",
@@ -3290,6 +3290,423 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp equal-depth gate and idle identification with correlated SPAM",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp qubit thermal coherence at finite bath width through infinite temperature” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1405.5029",
+      "https://arxiv.org/html/2207.11189v4#S5.p5.1",
+      "https://doi.org/10.22331/q-2018-02-22-54",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1698"
+    ],
+    "request": 1699,
+    "request_kind": "formalization",
+    "source_digest": "137df2cbafbe17322b0a4341db5110cbacefcf903db4003b281ac4da49aeeb83",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp qubit thermal coherence at finite bath width through infinite temperature",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Charge-resolved Page data and radiation negativity in a weighted Gaussian reduction” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1804.00632",
+      "https://arxiv.org/abs/2110.11947",
+      "https://arxiv.org/abs/2112.00032",
+      "https://arxiv.org/html/2612.04483v1#S4.SS3.p4.3",
+      "https://arxiv.org/html/2612.04483v1#S6.p12.1"
+    ],
+    "request": 1700,
+    "request_kind": "formalization",
+    "source_digest": "953d368bdbd98508fbe9962e87200ec6dac41b9bffe4cc5fae71bf7c52db4589",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Charge-resolved Page data and radiation negativity in a weighted Gaussian reduction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Third-order capacity of the Song–Fang quartic entanglement-breaking channel” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.05246v1#A1",
+      "https://arxiv.org/html/2612.05246v1#S6",
+      "https://doi.org/10.1109/TIT.2010.2043769"
+    ],
+    "request": 1701,
+    "request_kind": "formalization",
+    "source_digest": "7b1df0192fb3835672bc08f630fea186572f8bfa93af48fc3d5193e19d0a5456",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Third-order capacity of the Song–Fang quartic entanglement-breaking channel",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/sym13091651\n- Public source: https://doi.org/10.3390/sym13091651\n- Source location: Lemma 1 (complete-graph CN energy)\n- Note location: Section 1, complete-graph benchmark preceding Lemma 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1, complete-graph benchmark preceding Lemma 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n>=2, CN(K_n)=(n-2)(J_n-I_n), with eigenvalues (n-1)(n-2) once and -(n-2) with multiplicity n-1; hence E_CN(K_n)=2(n-1)(n-2). For n=1 the energy is zero. | DOI:10.3390/sym13091651 | Lemma 1 (complete-graph CN energy)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the numeric benchmark to the actual complete-graph matrix and its full spectrum.",
+    "references": [
+      "https://doi.org/10.3390/sym13091651"
+    ],
+    "request": 1702,
+    "request_kind": "formalization",
+    "source_digest": "d28fcffd39639cc4fcef97bc18d257fababb8b4deeee01eb539d3861e1fad132",
+    "state": "preparing",
+    "statement": "For n>=2, CN(K_n)=(n-2)(J_n-I_n), with eigenvalues (n-1)(n-2) once and -(n-2) with multiplicity n-1; hence E_CN(K_n)=2(n-1)(n-2). For n=1 the energy is zero.",
+    "target": null,
+    "title": "[Formalization] For n>=2, CN(K_n)=(n-2)(J_n-I_n), with eigenvalues (n-1)(n-2) once and -(n-2) with multiplicity n-1; hence E_CN(K_n)=2(n-1)(n-2). For n=1 the energy is zero. | DOI:10.3390/sym13091651 | Lemma 1 (complete-graph CN energy)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2402.15416v1\n- Public source: https://arxiv.org/abs/2402.15416v1\n- Source location: Remark 4.7, equation (6), p. 15 (the weaker 4m bound), and Lemma 4.2; the r refinement and equality characterization are proved in the note\n- Note location: Lemma 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite simple graph H with m edges and r vertices of positive degree, E_CN(H)<=2 sum_v max(d_H(v)-1,0)=4m-2r; moreove… | No DOI | Remark 4.7, equation (6), p. 15 (the weaker 4m bound), and Lemma 4.2; the r refinement and equality ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the neighborhood-clique refinement used for strictness and surface bounds.",
+    "references": [
+      "https://arxiv.org/abs/2402.15416v1"
+    ],
+    "request": 1703,
+    "request_kind": "formalization",
+    "source_digest": "da437546c39acfbe99a89a7ab551efdbd557f3469aa587c0a7912a58f73547ab",
+    "state": "preparing",
+    "statement": "For every finite simple graph H with m edges and r vertices of positive degree, E_CN(H)<=2 sum_v max(d_H(v)-1,0)=4m-2r; moreover E_CN(H)=4m if and only if m=0.",
+    "target": null,
+    "title": "[Formalization] For every finite simple graph H with m edges and r vertices of positive degree, E_CN(H)<=2 sum_v max(d_H(v)-1,0)=4m-2r; moreove… | No DOI | Remark 4.7, equation (6), p. 15 (the weaker 4m bound), and Lemma 4.2; the r refinement and equality ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/sym13091651\n- Public source: https://doi.org/10.3390/sym13091651\n- Source location: Section 4, p. 11, Conjecture 2; the center-dependent strengthening is proved in the note\n- Note location: Theorem 2 and equation (2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2 and equation (2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite nonabelian group G, with n=|G\\Z(G)| and z=|Z(G)|, z>=1, n>=z+2>=3, d(x)=|C_G(x)|-z-1 for x outside the ce… | DOI:10.3390/sym13091651 | Section 4, p. 11, Conjecture 2; the center-dependent strengthening is proved in the note” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Exports the center-dependent estimate and strict benchmark comparison, beyond the stated non-strict Lean result.",
+    "references": [
+      "https://doi.org/10.3390/sym13091651"
+    ],
+    "request": 1704,
+    "request_kind": "formalization",
+    "source_digest": "7cb22ddbe30e39204c56cc20eb02dca15bec8379d25cd288066e0040fbd8b8bd",
+    "state": "preparing",
+    "statement": "For every finite nonabelian group G, with n=|G\\Z(G)| and z=|Z(G)|, z>=1, n>=z+2>=3, d(x)=|C_G(x)|-z-1 for x outside the center, and E_CN(Γc(G))<=n(n-z-2)<2(n-1)(n-2).",
+    "target": null,
+    "title": "[Formalization] For every finite nonabelian group G, with n=|G\\Z(G)| and z=|Z(G)|, z>=1, n>=z+2>=3, d(x)=|C_G(x)|-z-1 for x outside the ce… | DOI:10.3390/sym13091651 | Section 4, p. 11, Conjecture 2; the center-dependent strengthening is proved in the note",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://pjm.ppu.edu/sites/default/files/papers/PJM_13%281%29_2024_66_to_76.pdf\n- Source location: Conjecture 3.12, p. 75 (CC-ring case); the unrestricted extension is proved in the note\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite noncommutative associative ring R, without assuming an identity, let n=|R\\Z(R)| and z=|Z(R)|. Then n>=z+2>=3, d(x)=|C_R(x)|… | No DOI | Conjecture 3.12, p. 75 (CC-ring case); the unrestricted extension is proved in the note” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends formal coverage from groups to arbitrary finite noncommutative rings.",
+    "references": [
+      "https://pjm.ppu.edu/sites/default/files/papers/PJM_13%281%29_2024_66_to_76.pdf"
+    ],
+    "request": 1705,
+    "request_kind": "formalization",
+    "source_digest": "d5b416c941523e5f64062e24b1ce60f5d0a99e28e8a915eafddcc448816297d7",
+    "state": "preparing",
+    "statement": "For every finite noncommutative associative ring R, without assuming an identity, let n=|R\\Z(R)| and z=|Z(R)|. Then n>=z+2>=3, d(x)=|C_R(x)|-z-1, and E_CN(Γc(R))<=n(n-z-2)<2(n-1)(n-2).",
+    "target": null,
+    "title": "[Formalization] For every finite noncommutative associative ring R, without assuming an identity, let n=|R\\Z(R)| and z=|Z(R)|. Then n>=z+2>=3, d(x)=|C_R(x)|… | No DOI | Conjecture 3.12, p. 75 (CC-ring case); the unrestricted extension is proved in the note",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/sym13091651\n- Public source: https://doi.org/10.3390/sym13091651\n- Source location: Section 4, Conjecture 2 (motivating group question); both refinements are proved in the note\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite nonabelian group or finite noncommutative associative ring S, n=|S\\Z(S)|, z=|Z(S)|, E_CN(Γc(S))<=2 su… | DOI:10.3390/sym13091651 | Section 4, Conjecture 2 (motivating group question); both refinements are proved in the note” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the centralizer-profile and least-prime improvements with exact hypotheses.",
+    "references": [
+      "https://doi.org/10.3390/sym13091651"
+    ],
+    "request": 1706,
+    "request_kind": "formalization",
+    "source_digest": "8378553994de3d4cb832d2ea46649ba37220d29f0ea062e83ec18ca0a11c903f",
+    "state": "preparing",
+    "statement": "For every finite nonabelian group or finite noncommutative associative ring S, n=|S\\Z(S)|, z=|Z(S)|, E_CN(Γc(S))<=2 sum_{x outside Z(S)} max(|C_S(x)|-z-2,0). If p is the least prime divisor of |S|, then E_CN(Γc(S))<=2n((n+z)/p-z-1).",
+    "target": null,
+    "title": "[Formalization] For every finite nonabelian group or finite noncommutative associative ring S, n=|S\\Z(S)|, z=|Z(S)|, E_CN(Γc(S))<=2 su… | DOI:10.3390/sym13091651 | Section 4, Conjecture 2 (motivating group question); both refinements are proved in the note",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exclude a full three-coordinate orbit in a Q9 contact graph” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1108#issuecomment-7452653228"
+    ],
+    "request": 1707,
+    "request_kind": "formalization",
+    "source_digest": "4a85659691f7c2fe034c014638185f2ad816e36acec624f6c09f4c25d98e257d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exclude a full three-coordinate orbit in a Q9 contact graph",
     "translations": {}
   }
 ]
