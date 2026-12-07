@@ -6485,8 +6485,8 @@
     ],
     "request": 1768,
     "request_kind": "formalization",
-    "source_digest": "be8b9452d20ac2bf957a31f395a36ca18201455116c8b536a2c6457b9730c59e",
-    "state": "preparing",
+    "source_digest": "4625a7b3d9c7166fa1af7b8f2e78168dfd214084f09fd219726bb3e2071d62cd",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Klein-four coupling cuts for unequal marginals | DOI:10.1137/15M1051890 | Theorem 4.5 (three leaves)",
@@ -6539,11 +6539,121 @@
     ],
     "request": 1769,
     "request_kind": "formalization",
-    "source_digest": "46eccd1460b6deffb0259ea6346c88425419d9a80f817b5991d94d0063537cf3",
-    "state": "preparing",
+    "source_digest": "b4c18a2283bad400d8e926e5659cf8754f3f66f1b3e08aef0537d621a19db9c0",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp minimum optimized spin CHSH with fixed Pauli marginals | No DOI | §39.13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Ordinary Petz compression with varying conditional references” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/e88a8d66573ad2180ac270ae8bcd5a9da27e9384/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_X.md#801-upper-likelihood-joint-root-compression-with-varying-conditional-references",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/690"
+    ],
+    "request": 1770,
+    "request_kind": "formalization",
+    "source_digest": "7e08140b7c3b804f0625b079e55d6ad5ad9d6578bf1534e914990ae94e1fea3b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Ordinary Petz compression with varying conditional references",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp upper spin CHSH with fixed Pauli marginals | No DOI | §39.13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8449#issuecomment-7479383869",
+      "https://github.com/the-omega-institute/trureturing-experiments/pull/1708",
+      "https://github.com/the-omega-institute/trureturing/pull/41230",
+      "https://github.com/the-omega-institute/trureturing/pull/41254",
+      "https://www.sciencedirect.com/science/article/pii/037596019500214N"
+    ],
+    "request": 1771,
+    "request_kind": "formalization",
+    "source_digest": "dcc1ae7d14b6f60dba08d5116e741f0a2ab90db45c9f765a6f8309984f980b91",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp upper spin CHSH with fixed Pauli marginals | No DOI | §39.13",
     "translations": {}
   }
 ]
