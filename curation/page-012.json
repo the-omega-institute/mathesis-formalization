@@ -6114,7 +6114,7 @@
     "references": [],
     "request": 1761,
     "request_kind": "formalization",
-    "source_digest": "fe363e327166156b9025de7ae4b43d6eefba4f3d87703a3f38ee217e45864afb",
+    "source_digest": "68734b3d13398bab2eb782cd8387017b96042b82fc46388cc3bb487ec88a2e68",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -6649,11 +6649,389 @@
     ],
     "request": 1771,
     "request_kind": "formalization",
-    "source_digest": "dcc1ae7d14b6f60dba08d5116e741f0a2ab90db45c9f765a6f8309984f980b91",
-    "state": "preparing",
+    "source_digest": "4374ac199ce7d20217afa89cfff897bcdd37dd09570f1f3322e1b67e5d4d7bc9",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp upper spin CHSH with fixed Pauli marginals | No DOI | §39.13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Unique Pauli XOR lifts and joint-table drift | No DOI | §39.13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8450",
+      "https://github.com/the-omega-institute/trureturing-experiments",
+      "https://github.com/the-omega-institute/trureturing-experiments/blob/049e686894ab65b61d6b6454e85fd3fdcc7d6835/experiments/ch39-omega-research/replay/ch39-hopf-holonomy-channel.md#异或输出低估联合表的总变差"
+    ],
+    "request": 1772,
+    "request_kind": "formalization",
+    "source_digest": "427c8657ae9b966e83170a128875783855fcde12d0c5eadef577e653b37dc97a",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Unique Pauli XOR lifts and joint-table drift | No DOI | §39.13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Native inert rank-two adjoint comparison and same-source moment obstruction” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/1201.0518",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/skills/codex-formalize/SKILL.md",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/skills/formal-thinking-and-answer/SKILL.md",
+      "https://github.com/the-omega-institute/trureturing/tree/636132c3fea5c6148a16256b744192a16a0143cc",
+      "https://www.numdam.org/article/ASENS_1978_4_11_4_471_0.pdf"
+    ],
+    "request": 1773,
+    "request_kind": "formalization",
+    "source_digest": "dabcd2709efb6bc1b235fe5b301630420f8e67d5dbb38623ec9a89307ad77161",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Native inert rank-two adjoint comparison and same-source moment obstruction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Eight-cell actual-source Balazard25/6 and coefficient125/(2pi²)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1774,
+    "request_kind": "formalization",
+    "source_digest": "56a10b65f489a98ac63065be1c54db07bbf3ad01021bb45ccbfdddfb5ee367a3",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Eight-cell actual-source Balazard25/6 and coefficient125/(2pi²)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact linear-record obstruction for channel entropy gain” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0811.0947",
+      "https://arxiv.org/abs/1109.5478",
+      "https://arxiv.org/abs/1311.0275v3",
+      "https://arxiv.org/abs/2612.06411",
+      "https://arxiv.org/html/1708.05597"
+    ],
+    "request": 1775,
+    "request_kind": "formalization",
+    "source_digest": "19e93b9a4aee0c8f0b47ab7b1044c921e2956b885d775ed0c7449231d3609bc9",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact linear-record obstruction for channel entropy gain",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Zero-tail Nyman joint jump, log-moment and first-jump certificate” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1776,
+    "request_kind": "formalization",
+    "source_digest": "f5052f956c7feef099e80d3732ea864bb8b3008a85c86906d43f0994a16f9c07",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Zero-tail Nyman joint jump, log-moment and first-jump certificate",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Three-label Pauli circulation intervals and diameter | No DOI | §39.13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://books.trureturing.org/quantum-geometry/en/ch39-s43-world-operator-complementarity-and-quantum-gravity-closure.html",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8449",
+      "https://github.com/the-omega-institute/trureturing-experiments",
+      "https://github.com/the-omega-institute/trureturing-experiments/pull/1817"
+    ],
+    "request": 1777,
+    "request_kind": "formalization",
+    "source_digest": "35d7b6e226388b973c2a4883596fb4d0fb20dc7fd9bd0e23f273ffaf37a4d5e5",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Three-label Pauli circulation intervals and diameter | No DOI | §39.13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp projective metrotropy and the stationary half-ergotropy counterexample” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1009.1630",
+      "https://arxiv.org/abs/2612.05431",
+      "https://arxiv.org/abs/2612.07367",
+      "https://arxiv.org/html/1905.10262v2"
+    ],
+    "request": 1778,
+    "request_kind": "formalization",
+    "source_digest": "c8874ede8fa0e470be21cd935ec30b34c0295e3c636b372445e6ddf691b51da9",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp projective metrotropy and the stationary half-ergotropy counterexample",
     "translations": {}
   }
 ]
