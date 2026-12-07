@@ -4807,13 +4807,17 @@
       "https://github.com/the-omega-institute/trureturing",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/4409#issuecomment-7462892815",
+      "https://github.com/the-omega-institute/trureturing/actions/runs/47717079620/job/146300239442",
       "https://github.com/the-omega-institute/trureturing/blob/d690221e28c34236909594bf84809a524ac5b6bf/D5/S3/Combinatorics/MarkedBinaryFlows/CodeCut.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/ed80ccb18638c343ff684861ebe2fcce4ec2f9b2/Golden/Frozen/state/D5/S3/Combinatorics/MarkedBinaryFlows/CodeCut.lean.json",
+      "https://github.com/the-omega-institute/trureturing/blob/ed80ccb18638c343ff684861ebe2fcce4ec2f9b2/Golden/Frozen/state/D5/S3/Combinatorics/MarkedBinaryFlows/CutRank.lean.json",
+      "https://github.com/the-omega-institute/trureturing/blob/ed80ccb18638c343ff684861ebe2fcce4ec2f9b2/Golden/Frozen/state/D5/S3/Combinatorics/MarkedBinaryFlows/Elimination.lean.json",
       "https://github.com/the-omega-institute/trureturing/pull/40973"
     ],
     "request": 1731,
     "request_kind": "formalization",
-    "source_digest": "61de9df94d8756b3d8540fc1e231af6d72b6512ff64846ea56f3d62b955e61f9",
-    "state": "preparing",
+    "source_digest": "e0cd28dc33f30be426fdea7c670a335c307e36f89f8b60619a943ad1d4bfe84f",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Marked binary flow elimination and cut rank | No DOI | Research issue 4409",
@@ -5273,6 +5277,698 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Optimal rational weights for four-state chord projections | No DOI | Chapter 39 §41 research",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.23919071\n- Public source: https://doi.org/10.5281/zenodo.23919071\n- Source location: Ma–Zhang revision 2, Lemma 2, equation (6).\n- Note location: Lemma 2, orientation argument and first inequality of equation (6).",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, orientation argument and first inequality of equation (6)., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] If a finite undirected graph has an orientation with outdegree at most p and indegree at most q, its adjacency operator satisfies ||A||<=2 sqrt(pq). For every k>=0… | DOI:10.5281/zenodo.23919071 | Ma–Zhang revision 2, Lemma 2, equation (6).” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Records the orientation-to-adjacency lemma and explicit old-block constant used in the quantitative estimate; the pinned late-block declaration covers the other normalized inequality.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.23919071"
+    ],
+    "request": 1743,
+    "request_kind": "formalization",
+    "source_digest": "5e6a1f1f3b45cd2cfeb29f8b1f39949b054e256412d4e5cc43d8c757259a05ba",
+    "state": "preparing",
+    "statement": "If a finite undirected graph has an orientation with outdegree at most p and indegree at most q, its adjacency operator satisfies ||A||<=2 sqrt(pq). For every k>=0, the Apollonian old block satisfies ||A_k||<=6*2^(k/2).",
+    "target": null,
+    "title": "[Formalization] If a finite undirected graph has an orientation with outdegree at most p and indegree at most q, its adjacency operator satisfies ||A||<=2 sqrt(pq). For every k>=0… | DOI:10.5281/zenodo.23919071 | Ma–Zhang revision 2, Lemma 2, equation (6).",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.23919071\n- Public source: https://doi.org/10.5281/zenodo.23919071\n- Source location: Ma–Zhang revision 2, Lemma 3, equation (7).\n- Note location: Lemma 3, equation (7).",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 3, equation (7)., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers 0<=k<m, H=V(G_k), t=m-k, B the H-to-late adjacency block, D_k=diag(2^(-k) f_k(v)), and F_k with zero diagonal and common-inner-face off-diagonal count… | DOI:10.5281/zenodo.23919071 | Ma–Zhang revision 2, Lemma 3, equation (7).” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Combines the exact entrywise laws into the quantitative matrix identity and its explicit operator-norm bound; fixed-cutoff convergence alone is weaker.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.23919071"
+    ],
+    "request": 1744,
+    "request_kind": "formalization",
+    "source_digest": "f91703aa4856503320695fca5a4bd4bc9691a1fdd6ef7e79170654cb5dd8f2cd",
+    "state": "preparing",
+    "statement": "For integers 0<=k<m, H=V(G_k), t=m-k, B the H-to-late adjacency block, D_k=diag(2^(-k) f_k(v)), and F_k with zero diagonal and common-inner-face off-diagonal counts, Q=2^(-m)BB^T=(1-2^(-t))D_k+t*2^(-m)F_k and ||Q-D_k||<=3(1+2t)2^(-t).",
+    "target": null,
+    "title": "[Formalization] For integers 0<=k<m, H=V(G_k), t=m-k, B the H-to-late adjacency block, D_k=diag(2^(-k) f_k(v)), and F_k with zero diagonal and common-inner-face off-diagonal count… | DOI:10.5281/zenodo.23919071 | Ma–Zhang revision 2, Lemma 3, equation (7).",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.23919071\n- Public source: https://doi.org/10.5281/zenodo.23919071\n- Source location: Ma–Zhang revision 2, Section 3, rectangular-dilation and zero-multiplicity argument.\n- Note location: Section 3, second spectral fact following equation (8).",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, second spectral fact following equation (8)., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every real q-by-ell matrix B of rank p, the symmetric dilation [[0,B],[B^T,0]] has signed singular values with multipl… | DOI:10.5281/zenodo.23919071 | Ma–Zhang revision 2, Section 3, rectangular-dilation and zero-multiplicity argument.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the pinned unequal_real_dilation_second declaration, which requires a positive second Gram eigenvalue, to every rank, both ends and zero multiplicities.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.23919071"
+    ],
+    "request": 1745,
+    "request_kind": "formalization",
+    "source_digest": "5005aaefe8769dd21474ed1609d2764131e748e0af238e59c5e50e0fb28c6460",
+    "state": "preparing",
+    "statement": "For every real q-by-ell matrix B of rank p, the symmetric dilation [[0,B],[B^T,0]] has signed singular values with multiplicity and q+ell-2p zero eigenvalues. Its first q decreasing eigenvalues are the square roots of the decreasing eigenvalues of BB^T, including zeros; its last q read upward are their negatives.",
+    "target": null,
+    "title": "[Formalization] For every real q-by-ell matrix B of rank p, the symmetric dilation [[0,B],[B^T,0]] has signed singular values with multipl… | DOI:10.5281/zenodo.23919071 | Ma–Zhang revision 2, Section 3, rectangular-dilation and zero-multiplicity argument.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.23919071\n- Public source: https://doi.org/10.5281/zenodo.23919071\n- Source location: Ma–Zhang revision 2, Theorem 4, equation (9).\n- Note location: Theorem 4, equation (9) and the two following inequalities.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 4, equation (9) and the two following inequalities., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For 0<=k<m, 1<=r<=N_k and t=m-k, put E=max(6*2^(-t/2),3*sqrt(2)*2^(-k/2))+3(1+2t)2^(-t)/sqrt(d_r). Then |theta_r(G_m)/2^(m/2)-sqrt(d_r)|<=E and |theta_(N_m+1-r)(… | DOI:10.5281/zenodo.23919071 | Ma–Zhang revision 2, Theorem 4, equation (9).” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the explicit all-admissible-rank finite-stage error estimate, including the zero-Gram cases.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.23919071"
+    ],
+    "request": 1746,
+    "request_kind": "formalization",
+    "source_digest": "1891ae104af9d55e278228c70b47e70c163064a1b1f0cd7852ac650d6b6bbd85",
+    "state": "preparing",
+    "statement": "For 0<=k<m, 1<=r<=N_k and t=m-k, put E=max(6*2^(-t/2),3*sqrt(2)*2^(-k/2))+3(1+2t)2^(-t)/sqrt(d_r). Then |theta_r(G_m)/2^(m/2)-sqrt(d_r)|<=E and |theta_(N_m+1-r)(G_m)/2^(m/2)+sqrt(d_r)|<=E.",
+    "target": null,
+    "title": "[Formalization] For 0<=k<m, 1<=r<=N_k and t=m-k, put E=max(6*2^(-t/2),3*sqrt(2)*2^(-k/2))+3(1+2t)2^(-t)/sqrt(d_r). Then |theta_r(G_m)/2^(m/2)-sqrt(d_r)|<=E and |theta_(N_m+1-r)(… | DOI:10.5281/zenodo.23919071 | Ma–Zhang revision 2, Theorem 4, equation (9).",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.23919071\n- Public source: https://doi.org/10.5281/zenodo.23919071\n- Source location: Ma–Zhang revision 2, Theorem 1 and its proof following Theorem 4.\n- Note location: Theorem 1, equations (1)–(2), and its proof in Section 4.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, equations (1)–(2), and its proof in Section 4., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every fixed integer r>=1, theta_r(G_m)/2^(m/2) tends to sqrt(d_r) and theta_(N_m+1-r)(G_m)/2^(m/2) tends to -sqrt(d_r), both with error O… | DOI:10.5281/zenodo.23919071 | Ma–Zhang revision 2, Theorem 1 and its proof following Theorem 4.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the existing exact r=2 upper-limit declaration to the complete fixed-rank upper/lower pattern and quantitative rate; it does not request re-proving the already formalized original limit.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.23919071"
+    ],
+    "request": 1747,
+    "request_kind": "formalization",
+    "source_digest": "7f29790829187baa513a8a190fa89db03a2d093f242295e872546bcb920f52be",
+    "state": "preparing",
+    "statement": "For every fixed integer r>=1, theta_r(G_m)/2^(m/2) tends to sqrt(d_r) and theta_(N_m+1-r)(G_m)/2^(m/2) tends to -sqrt(d_r), both with error O_r(2^(-m/4)); d is the decreasing multiset containing 3, three copies of 2, and 3^j copies of 3*2^(-j) for every j>=1.",
+    "target": null,
+    "title": "[Formalization] For every fixed integer r>=1, theta_r(G_m)/2^(m/2) tends to sqrt(d_r) and theta_(N_m+1-r)(G_m)/2^(m/2) tends to -sqrt(d_r), both with error O… | DOI:10.5281/zenodo.23919071 | Ma–Zhang revision 2, Theorem 1 and its proof following Theorem 4.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.23919071\n- Public source: https://doi.org/10.5281/zenodo.23919071\n- Source location: Ma–Zhang revision 2, Corollary 5.\n- Note location: Corollary 5.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each fixed r>=1, if Delta_r(G_m) is the rth largest degree with multiplicity, theta_r(G_m)/sqrt(Delta_r(G_m)) tends to 1 and theta_(N_m+1-r)(G_m)/sqrt(Delta_r(G_m)) tend… | DOI:10.5281/zenodo.23919071 | Ma–Zhang revision 2, Corollary 5.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the ordered-degree hierarchy to both ordered spectral extremes.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.23919071"
+    ],
+    "request": 1748,
+    "request_kind": "formalization",
+    "source_digest": "2714298b21d62e15a93861419529490a2addfe58902f9978fec7c0cdfde2cf88",
+    "state": "preparing",
+    "statement": "For each fixed r>=1, if Delta_r(G_m) is the rth largest degree with multiplicity, theta_r(G_m)/sqrt(Delta_r(G_m)) tends to 1 and theta_(N_m+1-r)(G_m)/sqrt(Delta_r(G_m)) tends to -1.",
+    "target": null,
+    "title": "[Formalization] For each fixed r>=1, if Delta_r(G_m) is the rth largest degree with multiplicity, theta_r(G_m)/sqrt(Delta_r(G_m)) tends to 1 and theta_(N_m+1-r)(G_m)/sqrt(Delta_r(G_m)) tend… | DOI:10.5281/zenodo.23919071 | Ma–Zhang revision 2, Corollary 5.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://mathoverflow.net/questions/516405\n- Source location: MathOverflow 516405 revision 1 specifies the underlying graph; the exact recursion and matrix statement are given separately in this note, Section 5, with the triangular-region attribution.\n- Note location: Section 5, equations (10)–(12) and their induction proof.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 5, equations (10)–(12) and their induction proof., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a triangular interior R_s, let K_s and B_s be interior and interior-to-boundary adjacency. Set alpha_0=beta_0=0, p_s=T-3 al… | No DOI | MathOverflow 516405 revision 1 specifies the underlying graph; the exact recursion and matrix statem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the exact graph-specific elimination and definiteness bridge underlying the conditional inertia proof.",
+    "references": [
+      "https://mathoverflow.net/questions/516405"
+    ],
+    "request": 1749,
+    "request_kind": "formalization",
+    "source_digest": "05c12ca9501dcf1d8de2cd839ecd6cb3396bea83a1de34767325603df43dc658",
+    "state": "preparing",
+    "statement": "For a triangular interior R_s, let K_s and B_s be interior and interior-to-boundary adjacency. Set alpha_0=beta_0=0, p_s=T-3 alpha_(s-1), g_s=(1+2 beta_(s-1))^2/p_s, alpha_s=2 alpha_(s-1)+g_s and beta_s=beta_(s-1)+g_s. If all required pivots are nonzero, B_s^T(TI-K_s)^(-1)B_s=(alpha_s-beta_s)I_3+beta_s J_3 and TI-K_s is congruent to three copies of TI-K_(s-1) plus [p_s]. Positive pivots imply positive definiteness, and elimination of the three seed regions gives the four-by-four matrix in equation (12).",
+    "target": null,
+    "title": "[Formalization] For a triangular interior R_s, let K_s and B_s be interior and interior-to-boundary adjacency. Set alpha_0=beta_0=0, p_s=T-3 al… | No DOI | MathOverflow 516405 revision 1 specifies the underlying graph; the exact recursion and matrix statem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://mathoverflow.net/questions/516405\n- Source location: MathOverflow 516405 revision 1 specifies the underlying graph; the conditional spectral-window assertion is stated and proved in this note, Theorem 6, not in the original question.\n- Note location: Theorem 6, equations (13)–(14) and the endpoint sign calculation.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 6, equations (13)–(14) and the endpoint sign calculation., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let S_m=2^m and W_m=[(13/10)sqrt(S_m),(8/5)sqrt(S_m)]. If for every sufficiently large m and all T in W_m the triangular elimin… | No DOI | MathOverflow 516405 revision 1 specifies the underlying graph; the conditional spectral-window asser” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Checks the graph-specific inertia count from explicit uniform premises without importing the fixed-rank theorem.",
+    "references": [
+      "https://mathoverflow.net/questions/516405"
+    ],
+    "request": 1750,
+    "request_kind": "formalization",
+    "source_digest": "72e62504be176b4a19f208c7b44c253e251d07ad1580a7ebc4dbf49490d86586",
+    "state": "preparing",
+    "statement": "Let S_m=2^m and W_m=[(13/10)sqrt(S_m),(8/5)sqrt(S_m)]. If for every sufficiently large m and all T in W_m the triangular elimination pivots are positive, T alpha_m(T)=S_m+4S_m/T+O(m), and beta_m(T)=O(m/T), uniformly in m and T, then exactly four ordinary adjacency eigenvalues exceed the lower endpoint and exactly one exceeds the upper endpoint. Neither endpoint is an eigenvalue, and W_m contains exactly theta_2,theta_3,theta_4 with multiplicity.",
+    "target": null,
+    "title": "[Formalization] Let S_m=2^m and W_m=[(13/10)sqrt(S_m),(8/5)sqrt(S_m)]. If for every sufficiently large m and all T in W_m the triangular elimin… | No DOI | MathOverflow 516405 revision 1 specifies the underlying graph; the conditional spectral-window asser",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Improved uniform ordinary Petz coefficient for retained rank two” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/622"
+    ],
+    "request": 1751,
+    "request_kind": "formalization",
+    "source_digest": "33059a97e6df2daa5ca2c26d8fca4b715b2f375ec0c462977f3b85866e8df7c7",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Improved uniform ordinary Petz coefficient for retained rank two",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://mathoverflow.net/questions/516405\n- Source location: MathOverflow 516405 revision 1 specifies the underlying graph; the additional scalar-root hypotheses and their conditional identification are stated in this note, Corollary 7.\n- Note location: Corollary 7 and its invariant-subspace/multiplicity proof.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 7 and its invariant-subspace/multiplicity proof., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Under Theorem 6 hypotheses, set sigma=sqrt(2S_m), where S_m=2^m. If f_m(T)=(T-2-2 beta_m-2 alpha_m)(T-3 alpha_m)-3(1+2 beta_m)^… | No DOI | MathOverflow 516405 revision 1 specifies the underlying graph; the additional scalar-root hypotheses” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the scalar equations to the exact ordered eigenvalues and double multiplicity while retaining, rather than assuming away, the root-location premises.",
+    "references": [
+      "https://mathoverflow.net/questions/516405"
+    ],
+    "request": 1752,
+    "request_kind": "formalization",
+    "source_digest": "d8ca2b1d9f26bced6b1ed7a302bd33a55159e4f0306c667265b0b7675344b645",
+    "state": "preparing",
+    "statement": "Under Theorem 6 hypotheses, set sigma=sqrt(2S_m), where S_m=2^m. If f_m(T)=(T-2-2 beta_m-2 alpha_m)(T-3 alpha_m)-3(1+2 beta_m)^2 has a root T_sym=sigma+3+O(m/sigma), and phi_m(T)=T-2 alpha_m+1+beta_m has a root T_std=sigma+3/2+O(m/sigma), then for every sufficiently large m theta_2=T_sym and theta_3=theta_4=T_std, with multiplicities one and two respectively.",
+    "target": null,
+    "title": "[Formalization] Under Theorem 6 hypotheses, set sigma=sqrt(2S_m), where S_m=2^m. If f_m(T)=(T-2-2 beta_m-2 alpha_m)(T-3 alpha_m)-3(1+2 beta_m)^… | No DOI | MathOverflow 516405 revision 1 specifies the underlying graph; the additional scalar-root hypotheses",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.23919071\n- Public source: https://doi.org/10.5281/zenodo.23919071\n- Source location: Ma–Zhang revision 2, Theorem 1, specialized to ranks 1 through 5; the endpoint-count deduction is displayed in the present note, Section 6.\n- Note location: Unnumbered remark immediately after Theorem 6 and its proof, Section 6.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Unnumbered remark immediately after Theorem 6 and its proof, Section 6., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the deterministic inner-face Apollonian graph and all sufficiently large m, the ordinary adjacency spe… | DOI:10.5281/zenodo.23919071 | Ma–Zhang revision 2, Theorem 1, specialized to ranks 1 through 5; the endpoint-count deduction is di” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Makes the unconditional endpoint separation and count explicit while distinguishing it from the independent conditional Schur-complement argument.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.23919071"
+    ],
+    "request": 1753,
+    "request_kind": "formalization",
+    "source_digest": "bccc0ad842ed43ce57bdb85f3c17c6ebfb033e75ca0c706abfc25ba2b4cf0198",
+    "state": "preparing",
+    "statement": "For the deterministic inner-face Apollonian graph and all sufficiently large m, the ordinary adjacency spectrum has exactly four eigenvalues above (13/10)2^(m/2), exactly one above (8/5)2^(m/2), neither endpoint is an eigenvalue, and the closed interval between them contains exactly theta_2, theta_3 and theta_4 with multiplicity; this is an unconditional consequence of the fixed-rank limits at ranks 1 through 5.",
+    "target": null,
+    "title": "[Formalization] For the deterministic inner-face Apollonian graph and all sufficiently large m, the ordinary adjacency spe… | DOI:10.5281/zenodo.23919071 | Ma–Zhang revision 2, Theorem 1, specialized to ranks 1 through 5; the endpoint-count deduction is di",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Flat tetrahedral edge assignments and quaternion Boolean ports | No DOI | Chapter 39 §41 and Appendix J” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/4409#issuecomment-7466684678",
+      "https://github.com/the-omega-institute/trureturing-books/issues/4409#issuecomment-7466751818"
+    ],
+    "request": 1754,
+    "request_kind": "formalization",
+    "source_digest": "a1b225329f10631380bb79d0b3fab379d4bed07c2f5c0f9de13136867934fbf4",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Flat tetrahedral edge assignments and quaternion Boolean ports | No DOI | Chapter 39 §41 and Appendix J",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- Firdous Ee Jannat, Rajat Kanti Nath, Kinkar Chandra Das · 2024-02-23 · arXiv:2402.15416v1, Remark 4.7, equation (6), p. 15. For every finite simple graph H, E_CN(H)<=4|E(H)|. For Γc(G), the elementary degree count d(x)=|C_G(x)|-|Z(G)|-1 and proper-centralizer index at least two yield 4|E(Γc(G))|<=n(n-z-2)<2(n-1)(n-2). Thus this published graph inequality directly entails the exact group conjecture by the stated centralizer inference; the source is not attributed an explicitly stated unrestricted-group theorem.\n  https://arxiv.org/abs/2402.15416v1\n- Payal Tak, Jutirekha Dutta, Rajat Kanti Nath · 2026-05-21 · arXiv:2605.22160v1, Theorem 5.4, pp. 14-15; Corollary 5.5, p. 15. Prior non-hyperenergeticity for disjoint unions of cliques, settling sibling Conjecture 3, and for commuting graphs of finite CC-rings, settling Fasfous-Nath's Conjecture 3.12. The clique result also covers AC-group cases of the primary conjecture. The unrestricted strict inequalities displayed in these results require the equality exceptions supplied in the note; the non-strict conclusions are retained.\n  https://arxiv.org/abs/2605.22160v1",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "Audit the cited earlier result and credit; this attribution request is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2402.15416v1",
+      "https://arxiv.org/abs/2605.22160v1",
+      "https://doi.org/10.3390/sym13091651",
+      "https://github.com/the-omega-institute/trureturing/blob/b3bd002bc644799939f299fe6c6c26195e3bb998/D5/S3/Combinatorics/Graph/CommonNeighborhood/NoncentralBound.lean"
+    ],
+    "request": 1755,
+    "request_kind": "attribution_review",
+    "source_digest": "05099bd1c9faa4ef020bf40b485f0e847d7bb59a533c4b115a6f185d5eea5e26",
+    "state": "preparing",
+    "statement": "Γc(G) is not CN-hyperenergetic.",
+    "target": null,
+    "title": "[Prior work] Γc(G) is not CN-hyperenergetic. | Nath-Fasfous-Das-Shang, Common Neighborhood Energy of Commuting Graphs of Finite Groups, Symmetry 13 (2021), 1651, Sect…",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp Werner interval for fixed Pauli marginals | No DOI | §39.13 two-cell Bell readout” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books/issues/8449",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8449#issuecomment-7467642900",
+      "https://github.com/the-omega-institute/trureturing-experiments/pull/1516",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1717"
+    ],
+    "request": 1756,
+    "request_kind": "formalization",
+    "source_digest": "0f7e21034fc4cba932ae8b98388d85c6089093b1a317bb735e6a683194d69914",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp Werner interval for fixed Pauli marginals | No DOI | §39.13 two-cell Bell readout",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact transfer from four colours to 64 raw Hurwitz gate labels | No DOI | Chapter 39 §41, research issue 4409” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/4409#issuecomment-7468035278",
+      "https://github.com/the-omega-institute/trureturing-books/issues/4409#issuecomment-7468093776"
+    ],
+    "request": 1757,
+    "request_kind": "formalization",
+    "source_digest": "3114877e066a84da031fd8096384e0f71bcf6cbc529960a5fc645d9bf2f4c532",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact transfer from four colours to 64 raw Hurwitz gate labels | No DOI | Chapter 39 §41, research issue 4409",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “RH07: general grid-count off-line defect tail on arbitrary strip spectra” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1758,
+    "request_kind": "formalization",
+    "source_digest": "25dc222d14a9cb7f8ffe74b8734bb9937ea3886c08a5993383b26886e719dc22",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "RH07: general grid-count off-line defect tail on arbitrary strip spectra",
     "translations": {}
   }
 ]
