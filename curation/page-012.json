@@ -5860,8 +5860,8 @@
     ],
     "request": 1756,
     "request_kind": "formalization",
-    "source_digest": "0f7e21034fc4cba932ae8b98388d85c6089093b1a317bb735e6a683194d69914",
-    "state": "preparing",
+    "source_digest": "7db11f660be0debd6ed47e94b2a6baf4728b11dc26792b15f1e0fc469cada9a2",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp Werner interval for fixed Pauli marginals | No DOI | §39.13 two-cell Bell readout",
@@ -5969,6 +5969,263 @@
     "statement": "",
     "target": null,
     "title": "RH07: general grid-count off-line defect tail on arbitrary strip spectra",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp Klein-four XOR coupling cuts | No DOI | §39.13 fixed Pauli marginals” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books/issues/8449#issuecomment-7468232450",
+      "https://github.com/the-omega-institute/trureturing-experiments/pull/1523",
+      "https://github.com/the-omega-institute/trureturing/pull/41084"
+    ],
+    "request": 1759,
+    "request_kind": "formalization",
+    "source_digest": "37e2c0903969ad4eacf21512f6bdfc5b730b7decdafbe94e8d18bd13615ffc9e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp Klein-four XOR coupling cuts | No DOI | §39.13 fixed Pauli marginals",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "the book lock at ed8db186920094d80f326bff59b0096234650e7d and the inspected upstream source distinguish the Octarcon clock quadrature, bilateral Hurwitz gates and the angular address readout. The existing request #1757 is about raw Hurwitz labels. Searches for the two-square angular transfer did not locate an existing matching request.",
+    "motivation": "replace an infinitesimal projection by a finite exact subgraph in each logical edge. The global VNP theorem has a separate written proof.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/d7d10757526dfcae3d53cfd5fe9b4fc80be92efe/books/quantum-geometry/zh/ch39-s41-octarcon-klein64-master-blueprint-and-holographic-dissector.md",
+      "https://github.com/the-omega-institute/trureturing-books/issues/4409#issuecomment-7469777229"
+    ],
+    "request": 1760,
+    "request_kind": "formalization",
+    "source_digest": "94da3450a23dbe37551c9b68343988998949d1877107de00c02ed195944dad55",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact rank-two angular transfer on two unit squares | No DOI | Chapter 39, two-square terminal identity",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Balazard dual constant 64/15 and actual Nyman coefficient 64/pi²” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1761,
+    "request_kind": "formalization",
+    "source_digest": "02e18f7162d2f12e3ff441b691654421077cf777eb8c433fd36c3509da5d28a9",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Balazard dual constant 64/15 and actual Nyman coefficient 64/pi²",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact phases at the double occupation interface for three CAR modes” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2610.33686v1#S3.E54",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/650"
+    ],
+    "request": 1762,
+    "request_kind": "formalization",
+    "source_digest": "6643242e9a92f9a5311b51275b1e8b6e5b5f5a6011e2a3fe77a5b98e978828cd",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact phases at the double occupation interface for three CAR modes",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Minimum Bell negativity at fixed equal Pauli marginals | No DOI | §39.13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books/issues/8449#issuecomment-7470815430",
+      "https://github.com/the-omega-institute/trureturing-experiments/pull/1572",
+      "https://github.com/the-omega-institute/trureturing/pull/41113"
+    ],
+    "request": 1763,
+    "request_kind": "formalization",
+    "source_digest": "aa2475c2d5912d682e5bff116b159b99ea140ff425ffb9565f7f934fa2592379",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Minimum Bell negativity at fixed equal Pauli marginals | No DOI | §39.13",
     "translations": {}
   }
 ]
