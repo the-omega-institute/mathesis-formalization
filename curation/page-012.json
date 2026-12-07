@@ -7138,8 +7138,8 @@
     ],
     "request": 1780,
     "request_kind": "formalization",
-    "source_digest": "64596cfc2f648f96306b4dc1253c3471e70961ad5f66dfeb9aa04dddf6f94ed0",
-    "state": "preparing",
+    "source_digest": "0e3a5750e8af813c6f1c203eb9305a5722c3f984521241b20bdb4247c96fc808",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp total variation for Pauli readout calibration | No DOI | §39.13",
@@ -7194,11 +7194,114 @@
     ],
     "request": 1781,
     "request_kind": "formalization",
-    "source_digest": "f854202a4c4146afcfb7797b9944e62d9ba0947f56dff3708907302565474d1a",
-    "state": "preparing",
+    "source_digest": "e19ac3f706ab6bc8fb98136fa877d7aa1b863651079fff8df8375a183f14a192",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp single Pauli readout under fourth-label leakage | No DOI | §39.13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Tensorization beyond quadratic growth for singular Rényi minima | 10.48550/arXiv.2612.06433 | §VI, p. 21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.06433#page=21"
+    ],
+    "request": 1782,
+    "request_kind": "formalization",
+    "source_digest": "47f93f7d21b9e8e12d423e6fa6a3f7ca33d5fc6d93775711a922eb32d96c1d0e",
+    "state": "preparing",
+    "statement": "Fix 1<p=2alpha<2 and finitely many normalized rectangular matrices X_i. Write X_i=diag(D_i,0) in singular-vector coordinates, with D_i positive diagonal and ||D_i||_HS=1. Let K_i=C X_i ⊕ W_i be a complex-linear matrix space, where every H in W_i has only off-diagonal blocks B_i(H) and C_i(H) in the support/null splitting. Put q_i=Tr D_i^p and let the one-factor Hermitian quadratic form be\n\n    Q_i(H) = (p/2) sum_j (d_ij^(p-2) - q_i)\n                      (||B_i(H)_(j,:)||² + ||C_i(H)_(:,j)||²).\n\nAssume Q_i≥0 and C_i(H) D_i^(-1) B_i(H) ≠ 0 for every nonzero H in ker Q_i. Then X=⊗ X_i is a strict local minimum up to phase of f_p(Y)=∑ sigma_j(Y)^p on the Hilbert–Schmidt sphere of K=⊗ K_i. If ker Q_i contains a nonzero vector, the factor minimum has growth exactly of order |t|^(2p) along every such direction and fails quadratic growth.\n\nThere is a quantitative local estimate. On the projective chart Y=(X+Z)/sqrt(1+||Z||²), decompose Z=x+w using the factor subsets that carry a W_i. The singleton terms form x, with factor directions H_i. The terms w_S for |S|≥2 form w. Let Delta(w) be the null–null compression of w for the product support. Define\n\n    q(x) = sum_i (prod_{j≠i} q_j) Q_i(H_i),\n    P(w) = (p/2) sum_{|S|≥2} (prod_{j∉S} q_j)\n      <w_S, [(⊗_{i∈S} R_i) - (prod_{i∈S} q_i) I] w_S>,\n\nwhere R_i is the Hermitian operator on W_i with form\nq_i ||H||² + (2/p)Q_i(H). In the expression for P, identify w_S with its coefficient in ⊗_{i∈S}W_i. The increment f_p(Y)-f_p(X) is bounded above and below by positive constants times\n\n    G = q(x) + P(w) + ||x||^(2p) + ||Delta(w)||^p.\n\nAll unmarked norms used below can be Hilbert–Schmidt. Matrix norms are equivalent in fixed finite dimensions.",
+    "target": null,
+    "title": "[Formalization] Tensorization beyond quadratic growth for singular Rényi minima | 10.48550/arXiv.2612.06433 | §VI, p. 21",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Minimal cyclic Pauli readout under fourth-label leakage | No DOI | §39.13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8450",
+      "https://github.com/the-omega-institute/trureturing-experiments",
+      "https://github.com/the-omega-institute/trureturing-experiments/pull/1934"
+    ],
+    "request": 1783,
+    "request_kind": "formalization",
+    "source_digest": "a900f97386b5a9f2d4eb813470937f6cb043845c344ebef20a994c312fd80695",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Minimal cyclic Pauli readout under fourth-label leakage | No DOI | §39.13",
     "translations": {}
   }
 ]
