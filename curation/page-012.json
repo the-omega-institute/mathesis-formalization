@@ -6972,8 +6972,8 @@
     ],
     "request": 1777,
     "request_kind": "formalization",
-    "source_digest": "35d7b6e226388b973c2a4883596fb4d0fb20dc7fd9bd0e23f273ffaf37a4d5e5",
-    "state": "preparing",
+    "source_digest": "de768abdd5e22ce9fcc1bc6299d90fb44a0f70e7456050c547057205b7d98861",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Three-label Pauli circulation intervals and diameter | No DOI | §39.13",
@@ -7032,6 +7032,173 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp projective metrotropy and the stationary half-ergotropy counterexample",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Collective phase factorization and sharp records for graph Schur channels” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1009.1630",
+      "https://arxiv.org/abs/2003.14405",
+      "https://arxiv.org/abs/2006.00516",
+      "https://arxiv.org/abs/quant-ph/0209025",
+      "https://arxiv.org/abs/quant-ph/0504195"
+    ],
+    "request": 1779,
+    "request_kind": "formalization",
+    "source_digest": "5afc55af9e8b1f7048587b179cc378c7ea4b4674f792da8cb52ddb62f9c4c6df",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Collective phase factorization and sharp records for graph Schur channels",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp total variation for Pauli readout calibration | No DOI | §39.13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8450",
+      "https://github.com/the-omega-institute/trureturing-experiments",
+      "https://github.com/the-omega-institute/trureturing-experiments/pull/1873"
+    ],
+    "request": 1780,
+    "request_kind": "formalization",
+    "source_digest": "64596cfc2f648f96306b4dc1253c3471e70961ad5f66dfeb9aa04dddf6f94ed0",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp total variation for Pauli readout calibration | No DOI | §39.13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp single Pauli readout under fourth-label leakage | No DOI | §39.13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8450",
+      "https://github.com/the-omega-institute/trureturing-experiments",
+      "https://github.com/the-omega-institute/trureturing-experiments/actions/runs/47910780727",
+      "https://github.com/the-omega-institute/trureturing-experiments/pull/1882"
+    ],
+    "request": 1781,
+    "request_kind": "formalization",
+    "source_digest": "f854202a4c4146afcfb7797b9944e62d9ba0947f56dff3708907302565474d1a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp single Pauli readout under fourth-label leakage | No DOI | §39.13",
     "translations": {}
   }
 ]
