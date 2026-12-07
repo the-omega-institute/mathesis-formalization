@@ -5964,7 +5964,7 @@
     "references": [],
     "request": 1758,
     "request_kind": "formalization",
-    "source_digest": "25dc222d14a9cb7f8ffe74b8734bb9937ea3886c08a5993383b26886e719dc22",
+    "source_digest": "50490ed71c20340aa215e6247fc6016e4cfc48cd1f5c4cc939e5a7a2379e812c",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -6018,8 +6018,8 @@
     ],
     "request": 1759,
     "request_kind": "formalization",
-    "source_digest": "37e2c0903969ad4eacf21512f6bdfc5b730b7decdafbe94e8d18bd13615ffc9e",
-    "state": "preparing",
+    "source_digest": "b65d275fd6042d77f086368d898bbac924fad8e6edb988269b003068f415bba7",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp Klein-four XOR coupling cuts | No DOI | §39.13 fixed Pauli marginals",
@@ -6114,7 +6114,7 @@
     "references": [],
     "request": 1761,
     "request_kind": "formalization",
-    "source_digest": "02e18f7162d2f12e3ff441b691654421077cf777eb8c433fd36c3509da5d28a9",
+    "source_digest": "c79e3758c4ae269f10f35625bf40745fb58b9e7b036d217a1af261a56025ba52",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -6221,11 +6221,167 @@
     ],
     "request": 1763,
     "request_kind": "formalization",
-    "source_digest": "aa2475c2d5912d682e5bff116b159b99ea140ff425ffb9565f7f934fa2592379",
-    "state": "preparing",
+    "source_digest": "99328160d59f661a9f2c97c04c5db20d60ae39dcf8430daafddbb8487cc053b1",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Minimum Bell negativity at fixed equal Pauli marginals | No DOI | §39.13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Leech orbifold magnetic grading from a neutral weight-three zero mode” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/math/0402315"
+    ],
+    "request": 1764,
+    "request_kind": "formalization",
+    "source_digest": "04f936b9b54343eae8b464207b8028b12553c40ff566b2490ebb46ae5e66443c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Leech orbifold magnetic grading from a neutral weight-three zero mode",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact adaptive Hodge-count minimax for hidden matchings” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/660"
+    ],
+    "request": 1765,
+    "request_kind": "formalization",
+    "source_digest": "35b739ba3dab38a7a46d5a7682a4651ea453047237226baf67b5c27fa5cbfc37",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact adaptive Hodge-count minimax for hidden matchings",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact all-degree lattice-jet coercivity and completeness thresholds” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://matwbn.icm.edu.pl/ksiazki/amc/amc11/amc1143.pdf"
+    ],
+    "request": 1766,
+    "request_kind": "formalization",
+    "source_digest": "2b82b7803a092dc78bc439338fd2a382f3f4f31dcdaf0a95e41e8c66a8e2bd67",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact all-degree lattice-jet coercivity and completeness thresholds",
     "translations": {}
   }
 ]
