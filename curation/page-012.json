@@ -7297,11 +7297,123 @@
     ],
     "request": 1783,
     "request_kind": "formalization",
-    "source_digest": "a900f97386b5a9f2d4eb813470937f6cb043845c344ebef20a994c312fd80695",
+    "source_digest": "4992932d92b1d155788edcb1143067b02f96887934abef2bcbc9d345f374d339",
     "state": "preparing",
     "statement": "",
     "target": null,
     "title": "[Formalization] Minimal cyclic Pauli readout under fourth-label leakage | No DOI | §39.13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact cyclic Pauli diameter with three prescribed laws | No DOI | §39.13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8450",
+      "https://github.com/the-omega-institute/trureturing-experiments",
+      "https://github.com/the-omega-institute/trureturing-experiments/pull/1994",
+      "https://github.com/the-omega-institute/trureturing/pull/41562"
+    ],
+    "request": 1784,
+    "request_kind": "formalization",
+    "source_digest": "5407e53a2bd83b8d266bdac417d0fde1271017184f3ad6c485ea8430ba08c8d3",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact cyclic Pauli diameter with three prescribed laws | No DOI | §39.13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Observable-algebra orbit leakage | 10.48550/arXiv.2612.07803 | Proposition 2 and p. 18” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2504.18741v1",
+      "https://arxiv.org/abs/2612.07803v1",
+      "https://arxiv.org/abs/quant-ph/0610189",
+      "https://arxiv.org/pdf/2112.13638#page=8",
+      "https://arxiv.org/pdf/2612.07803v1#page=18"
+    ],
+    "request": 1785,
+    "request_kind": "formalization",
+    "source_digest": "dda80f838cb8a77523bf85cbccef60bab467c3540c2d98be4fff6c5a44625a36",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Observable-algebra orbit leakage | 10.48550/arXiv.2612.07803 | Proposition 2 and p. 18",
     "translations": {}
   }
 ]
