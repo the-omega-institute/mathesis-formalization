@@ -8260,8 +8260,8 @@
     ],
     "request": 1801,
     "request_kind": "formalization",
-    "source_digest": "1b297dd821f25dfc9cb2bcc6a0f6ce224b77071c65a14590dfd306f648518a00",
-    "state": "preparing",
+    "source_digest": "5cffcb618564598cef4b14f55b6afc154173a51ad553015e2dae7cc69670811a",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp Pauli compatibility under raw and averaged Bell calibration | No DOI | §39.13",
@@ -8582,8 +8582,8 @@
     ],
     "request": 1807,
     "request_kind": "formalization",
-    "source_digest": "adfd83fda6e5a81685bcdc6ab691648d16befe5e8bd6cc2c8bd2de98c4e7bba6",
-    "state": "preparing",
+    "source_digest": "cc09f820523a199abd4243073eb66bb5f84adfd1e3e7673a780e0565082c6669",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp calibration-only obstruction for nonuniform Bell inputs | No DOI | §39.13",
@@ -9148,11 +9148,238 @@
     ],
     "request": 1820,
     "request_kind": "formalization",
-    "source_digest": "ee20fbc54444975136121dca6b40759ff28246b45e140bbf2693f60d1a2e4d34",
+    "source_digest": "cbcf3651915ce3ce2e0d966ef328bd94dca2e387cbbf569c22bf5ce80d922b7a",
     "state": "preparing",
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp Pauli calibration gap from uniform to singlet Bell inputs | No DOI | §39.13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp calibration gap for arbitrary Bell input laws | No DOI | §39.13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8450",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1815",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1820"
+    ],
+    "request": 1821,
+    "request_kind": "formalization",
+    "source_digest": "125abc0c3360163e001dd2de19c57e54ca145a14f97f8e48befe0aaca506a8b6",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp calibration gap for arbitrary Bell input laws | No DOI | §39.13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Local tomography obstruction for the normalized-square Klein64 throat | No DOI | Chapter 39, §§39.11 and 39.13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1005.4870",
+      "https://github.com/the-omega-institute/trureturing-books/issues/7381",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8449",
+      "https://github.com/the-omega-institute/trureturing/blob/0f32282effa807a75103fd2a4049cebab2bf2f71/D5/S3/Quantum/AURICOmega/Klein64OctantFixedFrames/Invariant.lean#L220",
+      "https://github.com/the-omega-institute/trureturing/blob/0f32282effa807a75103fd2a4049cebab2bf2f71/D5/S3/Quantum/Foundation/ComplexLocalTomography.lean#L110"
+    ],
+    "request": 1822,
+    "request_kind": "formalization",
+    "source_digest": "f12457a94933767d72825b5cff0410f02e7e02fcd371146a3b0d826912e410a6",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Local tomography obstruction for the normalized-square Klein64 throat | No DOI | Chapter 39, §§39.11 and 39.13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Early Robin heat inverse and grounded flux aliases on fixed metric graphs” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/d72c0016e62b3f5ed49375e415fdbf3956c642fe/Meta/Digestion/atoms/sha256/ac01648360ac94ab7ee9f4542645748df4cf95ba3e869d87ba2ea06c3633fb0c",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/d72c0016e62b3f5ed49375e415fdbf3956c642fe/Meta/Digestion/atoms/sha256/bb22fc8b9075b86f159b8ee500270eadd1119fab7e7c47bad032a50b20fe557a",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/d72c0016e62b3f5ed49375e415fdbf3956c642fe/Meta/Digestion/atoms/sha256/c23a20d3c6672eff1c4661efe10774e89c573cafc41da8379e126e4eedd68498",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/d72c0016e62b3f5ed49375e415fdbf3956c642fe/Meta/Digestion/atoms/sha256/c76e650b281ae614f35ae3aaa79e2f4eb817eeb2dee6a939d1bd57b9f2282874",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/887",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/888"
+    ],
+    "request": 1823,
+    "request_kind": "formalization",
+    "source_digest": "cbbb24369640d12793e5aa70579647f8500434b1a7fdd7798900a5194575baeb",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Early Robin heat inverse and grounded flux aliases on fixed metric graphs",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Positive radial modular loss measure and physical flag coarsening” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/60589ed30fba364d8e0dde448fdca09ec1768337/Meta/Digestion/atoms/sha256/060e833551105a93df2726de9832717b334d340267d89fc0fc098b227dd9e22b",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/60589ed30fba364d8e0dde448fdca09ec1768337/Meta/Digestion/atoms/sha256/4551f434760b167d39d8dd5719ce8087450d0b986b3c5c6164401ed4d9dd5e8c",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/60589ed30fba364d8e0dde448fdca09ec1768337/Meta/Digestion/atoms/sha256/62f45e61862591e1ef808edfc093492156e26037abb9aea3edace41da650c5f7",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/60589ed30fba364d8e0dde448fdca09ec1768337/Meta/Digestion/atoms/sha256/997237c5aab181ed022db4aa982383afc227a6a4b15fdac8ae5f2e9942c2be47",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/60589ed30fba364d8e0dde448fdca09ec1768337/Meta/Digestion/atoms/sha256/c822587accc8d4549b6ce1d80ea622917b2aafa56061c89dd0e1ddeb6a2fa286",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/60589ed30fba364d8e0dde448fdca09ec1768337/Meta/Digestion/atoms/sha256/fd44691c94bc469aafa3c9f464d3deb9a4d3e91eca8c1d60373f291ce4d6f78d",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/889"
+    ],
+    "request": 1824,
+    "request_kind": "formalization",
+    "source_digest": "4d5c008d14be8c660e03ad165ac6ccb7861af618ff00e10e28ee9637c2b6c26b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Positive radial modular loss measure and physical flag coarsening",
     "translations": {}
   }
 ]
