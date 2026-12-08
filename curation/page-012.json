@@ -7889,8 +7889,8 @@
     ],
     "request": 1794,
     "request_kind": "formalization",
-    "source_digest": "7285c110000c220204eecf37d59898020f8c0ff3f20d7e906b3d91197c16cabd",
-    "state": "preparing",
+    "source_digest": "96c2ec97dd50ad74492270ff2454142fb6a1e08b6222ce11eb4236847659827d",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp Pauli cyclic sign-pattern mass under fixed laws | No DOI | §39.13",
@@ -8151,7 +8151,7 @@
     ],
     "request": 1799,
     "request_kind": "formalization",
-    "source_digest": "28f092e782efa4021ae9519fb43c7a110a03ca6482f1607c8b43b80b285cee25",
+    "source_digest": "8666b2ee65137e12a15f986f097092e183a4b8a2297faef7c91830da3c043301",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -8205,11 +8205,588 @@
     ],
     "request": 1800,
     "request_kind": "formalization",
-    "source_digest": "45f38c595d08607059c5e89e455148f18bea40e83f07c275777b086c37b8f838",
+    "source_digest": "e087e1a217776efce893901298863c48e74a783de1845bd60d183ea97c462b62",
     "state": "preparing",
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp rational CHSH deficit at any hypotenuse cutoff | No DOI | §39.12",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp Pauli compatibility under raw and averaged Bell calibration | No DOI | §39.13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8450",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1797"
+    ],
+    "request": 1801,
+    "request_kind": "formalization",
+    "source_digest": "4313448208ee5dd5518b2ce4f8fe3e745cafbd30d93f0f729bd0b7df27167369",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp Pauli compatibility under raw and averaged Bell calibration | No DOI | §39.13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Uniform Bell input characterizes universal Pauli-table compatibility | No DOI | §39.13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8450",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1801"
+    ],
+    "request": 1802,
+    "request_kind": "formalization",
+    "source_digest": "ba347e58ce08fa5c074b36faae93cafb83dea6e832d12be8f25ba337868026e4",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Uniform Bell input characterizes universal Pauli-table compatibility | No DOI | §39.13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Ancillary memory for unitary tomography with a bounded number of readouts” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2609.38145v1",
+      "https://arxiv.org/html/2612.11096v1#A5",
+      "https://arxiv.org/html/quant-ph/9904093v1"
+    ],
+    "request": 1803,
+    "request_kind": "formalization",
+    "source_digest": "ed69472725af381e7cc060f514534477bbb4e2920d1bdf1fcfcb66061cf5b0f3",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Ancillary memory for unitary tomography with a bounded number of readouts",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Signed Wu curvature and the collapsing suffix obstruction” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1804,
+    "request_kind": "formalization",
+    "source_digest": "9ccf51b1e9327a5e14907ea32f4888fe28929d9afcbb53183b87f23370642dd9",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Signed Wu curvature and the collapsing suffix obstruction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp diamond leakage for reversible qubit masking with a mixed safe state” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1908.07426",
+      "https://arxiv.org/abs/quant-ph/0605041",
+      "https://arxiv.org/html/2612.03461v1"
+    ],
+    "request": 1805,
+    "request_kind": "formalization",
+    "source_digest": "4f3664dafa8c396da4352ac5e1b643eedd6383d19a2cc3ca69a04d2c83d048da",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp diamond leakage for reversible qubit masking with a mixed safe state",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact isometric masking for qubit amplitude damping” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2510.09456",
+      "https://arxiv.org/abs/quant-ph/9810008v2",
+      "https://arxiv.org/html/2612.03461v1#S6.SS5"
+    ],
+    "request": 1806,
+    "request_kind": "formalization",
+    "source_digest": "6eb84d76d954ec3104707b994f7f7aaec183867e6e5c988d4419e91f3f3d6fd3",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact isometric masking for qubit amplitude damping",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp calibration-only obstruction for nonuniform Bell inputs | No DOI | §39.13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8450",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1802"
+    ],
+    "request": 1807,
+    "request_kind": "formalization",
+    "source_digest": "ae187a7c38437dc200c58a530ac8b02f5404db7e2f8154abaadae4200cb2d922",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp calibration-only obstruction for nonuniform Bell inputs | No DOI | §39.13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2506.04002v1\n- Public source: https://arxiv.org/abs/2506.04002v1\n- Source location: Definition 5.1 and Conjecture 5.4(a), pp.33–34\n- Note location: Corollary 2, first assertion",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, first assertion, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer k≥6, with b an indeterminate over C(b), v_k=J_6 J_6 J_5 J_4 J_3 e_k lies in X(k) and J_2 J_4 v_k≠J_4 J_2 v_k; the coefficient at T with all identity pairs above la… | No DOI | Definition 5.1 and Conjecture 5.4(a), pp.33–34” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the exact k=6 formal witness to all larger degrees by the identity-pair embedding.",
+    "references": [
+      "https://arxiv.org/abs/2506.04002v1"
+    ],
+    "request": 1808,
+    "request_kind": "formalization",
+    "source_digest": "7fca0815fee609f5cffa2aa1818cc9a1e969b4a3050b33f3346a18905a9e4163",
+    "state": "preparing",
+    "statement": "For every integer k≥6, with b an indeterminate over C(b), v_k=J_6 J_6 J_5 J_4 J_3 e_k lies in X(k) and J_2 J_4 v_k≠J_4 J_2 v_k; the coefficient at T with all identity pairs above label 12 adjoined evaluates to 78 versus 81 at b=2.",
+    "target": null,
+    "title": "[Formalization] For every integer k≥6, with b an indeterminate over C(b), v_k=J_6 J_6 J_5 J_4 J_3 e_k lies in X(k) and J_2 J_4 v_k≠J_4 J_2 v_k; the coefficient at T with all identity pairs above la… | No DOI | Definition 5.1 and Conjecture 5.4(a), pp.33–34",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2506.04002v1\n- Public source: https://arxiv.org/abs/2506.04002v1\n- Source location: Conjecture 5.4(b), p.34\n- Note location: Corollary 2, second assertion",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, second assertion, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every k≥6 over C(b), there is no basis of X(k) in which all of J_1,...,J_k act diagonally. | No DOI | Conjecture 5.4(b), p.34” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Records the simultaneous-diagonalization obstruction as an exact consequence of noncommutation.",
+    "references": [
+      "https://arxiv.org/abs/2506.04002v1"
+    ],
+    "request": 1809,
+    "request_kind": "formalization",
+    "source_digest": "09c1ddd353a35d4ca496f6e89227f9885505b05ece092a13399d5dca636bea91",
+    "state": "preparing",
+    "statement": "For every k≥6 over C(b), there is no basis of X(k) in which all of J_1,...,J_k act diagonally.",
+    "target": null,
+    "title": "[Formalization] For every k≥6 over C(b), there is no basis of X(k) in which all of J_1,...,J_k act diagonally. | No DOI | Conjecture 5.4(b), p.34",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2506.04002v1\n- Public source: https://arxiv.org/abs/2506.04002v1\n- Source location: Conjecture 5.8, p.37\n- Note location: Corollary 5, first assertion",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, first assertion, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every k≥1 and every polynomial F_0 in C(b)[x], F_0(S_k) preserves ZV_k and ch^(b)∘F_0(S_k)=F_0(D(b))∘ch^(b) on ZV_k, where S_k=J_1+...+J_k. | No DOI | Conjecture 5.8, p.37” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the polynomial functional calculus of the operator sum without requiring commutation of its summands.",
+    "references": [
+      "https://arxiv.org/abs/2506.04002v1"
+    ],
+    "request": 1810,
+    "request_kind": "formalization",
+    "source_digest": "3826ced1653f2150925b8d6efe4455890550b3be6f404df5def2c3ff5ceef497",
+    "state": "preparing",
+    "statement": "For every k≥1 and every polynomial F_0 in C(b)[x], F_0(S_k) preserves ZV_k and ch^(b)∘F_0(S_k)=F_0(D(b))∘ch^(b) on ZV_k, where S_k=J_1+...+J_k.",
+    "target": null,
+    "title": "[Formalization] For every k≥1 and every polynomial F_0 in C(b)[x], F_0(S_k) preserves ZV_k and ch^(b)∘F_0(S_k)=F_0(D(b))∘ch^(b) on ZV_k, where S_k=J_1+...+J_k. | No DOI | Conjecture 5.8, p.37",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2506.04002v1\n- Public source: https://arxiv.org/abs/2506.04002v1\n- Source location: Definition 2.14, pp.11–12; equations (18)–(19), pp.36–37; restricted case of Conjecture 5.7(b)\n- Note location: Corollary 5, Jack-vector assertion",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, Jack-vector assertion, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every k≥1, partition λ of k and F_0 in C(b)[x], the vector w_λ defined by ch^(b)(w_λ)=J_λ^(b)/(hook_b(λ) hook′_b(λ)) satisfies F_… | No DOI | Definition 2.14, pp.11–12; equations (18)–(19), pp.36–37; restricted case of Conjecture 5.7(b)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the sum-operator Jack spectrum and the precise polynomial subclass of the symmetric-function conjecture.",
+    "references": [
+      "https://arxiv.org/abs/2506.04002v1"
+    ],
+    "request": 1811,
+    "request_kind": "formalization",
+    "source_digest": "f4d8d8bfa1fb8b1acb3014b07fe21cc0cdce6828ce08d50c04c1c9f9bd80616d",
+    "state": "preparing",
+    "statement": "For every k≥1, partition λ of k and F_0 in C(b)[x], the vector w_λ defined by ch^(b)(w_λ)=J_λ^(b)/(hook_b(λ) hook′_b(λ)) satisfies F_0(S_k)w_λ=F_0(Σ_(i,j)∈λ ((1+b)(j−1)−(i−1)))w_λ.",
+    "target": null,
+    "title": "[Formalization] For every k≥1, partition λ of k and F_0 in C(b)[x], the vector w_λ defined by ch^(b)(w_λ)=J_λ^(b)/(hook_b(λ) hook′_b(λ)) satisfies F_… | No DOI | Definition 2.14, pp.11–12; equations (18)–(19), pp.36–37; restricted case of Conjecture 5.7(b)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2506.04002v1\n- Public source: https://arxiv.org/abs/2506.04002v1\n- Source location: Definition 4.1, Step 3, p.21\n- Note location: Section 5, first paragraph, graph-charge identification",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 5, first paragraph, graph-charge identification, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every k≥1 and pair partition p of {1,...,2k}, assigning a vertex the parity of the first visit to the component maximum along the alternating identity/matching walk yields the unique two-colourin… | No DOI | Definition 4.1, Step 3, p.21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "States the exact graph-colouring bridge for the finite coefficient model; the existing maximum/SameCycle characterization supplies related formal structure.",
+    "references": [
+      "https://arxiv.org/abs/2506.04002v1"
+    ],
+    "request": 1812,
+    "request_kind": "formalization",
+    "source_digest": "8da67a09130e74b64720f71e806eeee81a7c33619af6d8b859e630f749e354f6",
+    "state": "preparing",
+    "statement": "For every k≥1 and pair partition p of {1,...,2k}, assigning a vertex the parity of the first visit to the component maximum along the alternating identity/matching walk yields the unique two-colouring that is opposite along every identity and matching edge and positive at that maximum.",
+    "target": null,
+    "title": "[Formalization] For every k≥1 and pair partition p of {1,...,2k}, assigning a vertex the parity of the first visit to the component maximum along the alternating identity/matching walk yields the unique two-colourin… | No DOI | Definition 4.1, Step 3, p.21",
     "translations": {}
   }
 ]
