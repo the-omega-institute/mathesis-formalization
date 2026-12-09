@@ -46,7 +46,7 @@
     ],
     "request": 1825,
     "request_kind": "formalization",
-    "source_digest": "b57207119b78306249b79d53c368149246bf6e5d470e54f8614195c22dbdb005",
+    "source_digest": "1b3c3bd787eb7d50d5bc234bd630c3b7809de49bbc7d1b040e00c4789ffd4b29",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -157,6 +157,224 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Flat real-product Gram ranks and sharp three-level purity | No DOI | Chapter 39 composition and normalized-square update",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Parity of the sharp real two-by-n flat purity | No DOI | Chapter 39 composition and normalized-square update” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8449",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8453",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1827"
+    ],
+    "request": 1828,
+    "request_kind": "formalization",
+    "source_digest": "3ed5a7565561a4b83b8fc6d8be9a267652a9f8b953683847ba6bee9b9eadef8e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Parity of the sharp real two-by-n flat purity | No DOI | Chapter 39 composition and normalized-square update",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] A nonzero rational fourfold cup product requires at least 23 vertices” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1120#issuecomment-7537215513",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1120#issuecomment-7537215595"
+    ],
+    "request": 1829,
+    "request_kind": "formalization",
+    "source_digest": "3e7b1c43cadc141cf0ba289f83ee1f234a93d0699d9354aa0552cd8c3a123fea",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] A nonzero rational fourfold cup product requires at least 23 vertices",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Two-flag ordinary Petz lower bound C(3) ≥ 8” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/918",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/919"
+    ],
+    "request": 1830,
+    "request_kind": "formalization",
+    "source_digest": "6fc9b2e393c81558e19fd9d9f24df85088494f15370a8bce128d36bc6948fbc7",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Two-flag ordinary Petz lower bound C(3) ≥ 8",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp real three-by-n flat purity modulo four | No DOI | Chapter 39 composition” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/1102.3440#page=1",
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8449",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8453",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1827",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1828"
+    ],
+    "request": 1831,
+    "request_kind": "formalization",
+    "source_digest": "ed8724f0709387dc52c25f3813f9c4308bfe1d5de8447348d6be8157150fd801",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp real three-by-n flat purity modulo four | No DOI | Chapter 39 composition",
     "translations": {}
   }
 ]
