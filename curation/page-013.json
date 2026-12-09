@@ -209,7 +209,7 @@
     ],
     "request": 1828,
     "request_kind": "formalization",
-    "source_digest": "9c74a9a4e804073b12f6faaf406743a112248dbb883e38daeab22ea70dff76f7",
+    "source_digest": "b95e02e962b61c9dead53b521746faa9afc79782db5cff4c3cba7e6b9fb2e295",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -1550,7 +1550,7 @@
     ],
     "request": 1853,
     "request_kind": "formalization",
-    "source_digest": "4fb3ffa93569eeb2cd2b05cd5346a63b55a4d9530ab55652ea32233874694fcd",
+    "source_digest": "3cbca2b2bbc2813cea63bb6e1e14d28c2acb34964f9d3404efdef3e1fddd9916",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -3211,6 +3211,114 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Signed coface-pair defect gap and exact central occupation budget",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Signed energy-cutoff entropy error with finite quantum memory” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/1507.07775v6#S4",
+      "https://arxiv.org/html/1602.05930v1#S4.SS1",
+      "https://arxiv.org/html/2607.24687v2#S2",
+      "https://arxiv.org/html/2612.11891v1#S5",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1884"
+    ],
+    "request": 1887,
+    "request_kind": "formalization",
+    "source_digest": "7b45f35ffc7e840caf13e6f888f7c49ff66eb1427d911ecc79b746e476024a56",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Signed energy-cutoff entropy error with finite quantum memory",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Extremal E8 exterior contraction spectrum forces a golden-ratio H4 root action” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1885"
+    ],
+    "request": 1888,
+    "request_kind": "formalization",
+    "source_digest": "2df0fbb905458df53ee9cc77c1fc4200cfb2174ec9e50fac8f55b953d443f8ee",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Extremal E8 exterior contraction spectrum forces a golden-ratio H4 root action",
     "translations": {}
   }
 ]
