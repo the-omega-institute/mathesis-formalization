@@ -16,4 +16,4 @@ No rows in this public snapshot.
 
 No rows in this public snapshot.
 
-Snapshot: `2026-12-09T19:09:49.824900377Z`. See [machine-readable data](leaderboard.json).
+Snapshot: `2026-12-09T22:37:44.747219755Z`. See [machine-readable data](leaderboard.json).
