@@ -203,11 +203,13 @@
       "https://github.com/the-omega-institute/trureturing",
       "https://github.com/the-omega-institute/trureturing-books/issues/8449",
       "https://github.com/the-omega-institute/trureturing-books/issues/8453",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/1827"
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1827",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1828#issuecomment-7546034044",
+      "https://github.com/the-omega-institute/trureturing/pull/42014"
     ],
     "request": 1828,
     "request_kind": "formalization",
-    "source_digest": "a2c3314c3aba8b831339c87cbfceb98be1d0a90ab8e45adfaa0c1ce2c20d1273",
+    "source_digest": "9c74a9a4e804073b12f6faaf406743a112248dbb883e38daeab22ea70dff76f7",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -1539,12 +1541,16 @@
       "https://annals.math.princeton.edu/wp-content/uploads/annals-v165-n3-p05.pdf#page=1",
       "https://github.com/the-omega-institute/trureturing",
       "https://github.com/the-omega-institute/trureturing-books/issues/8453",
+      "https://github.com/the-omega-institute/trureturing-experiments/pull/2375",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1843",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1853#issuecomment-7552803848",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1853#issuecomment-7557812521",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1853#issuecomment-7559061859",
       "https://github.com/the-omega-institute/trureturing/pull/42031"
     ],
     "request": 1853,
     "request_kind": "formalization",
-    "source_digest": "e4bea737f0ff1b46b76043603c9a2633633edc76faaf333ec955fa2efdff8cdb",
+    "source_digest": "4fb3ffa93569eeb2cd2b05cd5346a63b55a4d9530ab55652ea32233874694fcd",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -2437,6 +2443,324 @@
     "statement": "Reuse the finite occupation-space CAR carrier and matrix positivity and trace infrastructure. The main formal target is the inverse estimate on the thermal hard ball, including the noncommuting pairwise remainder and the uniform constants. Its consumer is the weighted block-model reduction with the same copy schedule. The first Library and Scribe update will cite the source results and record the statement and its precision window.\n\n```text\ncold fermionic encoding -> fixed channel -> thermal hard ball\n                                         -> inverse trace-distance estimate\ncapped qudit simulation -----------------> gap-dependent sample lower bound\n```",
     "target": null,
     "title": "[Formalization] Gap-dependent lower bound for few-copy fermionic Gaussian tomography",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Recover the marked Q134 Ward coefficient from finite contact terms” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing/pull/42221"
+    ],
+    "request": 1871,
+    "request_kind": "formalization",
+    "source_digest": "c91bc6743a29ce45ad7fdfe09d6cf01492038b9b7e5d1142a7b1518e4b186c17",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Recover the marked Q134 Ward coefficient from finite contact terms",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Weighted cross-star boundary separation for Huang saturation” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2610.09483"
+    ],
+    "request": 1872,
+    "request_kind": "formalization",
+    "source_digest": "7e8eb883f0b7854629db45dabd2bbf67027ab9e0a423c19a15ba2fe53e855b00",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Weighted cross-star boundary separation for Huang saturation",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Retain a certified seed and enforce finite target caps through complete F-bank monomials” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1873,
+    "request_kind": "formalization",
+    "source_digest": "266606f9fced32ac0095b2ead52da21f848f5a8e49a82823971eedbc38c62423",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Retain a certified seed and enforce finite target caps through complete F-bank monomials",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Optimal few-copy tomography of cold fermionic Gaussian states with pairing” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2611.07271v2#S7",
+      "https://arxiv.org/html/2611.13428v3#S10",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1870"
+    ],
+    "request": 1874,
+    "request_kind": "formalization",
+    "source_digest": "aeaa07062ebad0aacafffa8215707a76df871efa647f0f5764a3b5cf031db441",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Optimal few-copy tomography of cold fermionic Gaussian states with pairing",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Few-copy tomography upper bound in shrinking fermionic occupation bands” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2611.13428v3#S10",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1870",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1874"
+    ],
+    "request": 1875,
+    "request_kind": "formalization",
+    "source_digest": "90f29246cd3043a41b93394cfa0ccfca2976ee93f52c746a985a6ab0b8e2a695",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Few-copy tomography upper bound in shrinking fermionic occupation bands",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sparse particle-sector Fisher bound for few-copy fermionic Gaussian tomography” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2611.07271v2#S3",
+      "https://arxiv.org/html/2611.13428v3#S10",
+      "https://doc.sagemath.org/html/en/reference/combinat/sage/combinat/rsk.html#sage.combinat.rsk.RuleDualRSK",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1870",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1875"
+    ],
+    "request": 1876,
+    "request_kind": "formalization",
+    "source_digest": "232b649659dc14207dbba9b26388da64af7240e833bacf718711e23ed65641e5",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sparse particle-sector Fisher bound for few-copy fermionic Gaussian tomography",
     "translations": {}
   }
 ]
