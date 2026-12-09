@@ -1544,7 +1544,7 @@
     ],
     "request": 1853,
     "request_kind": "formalization",
-    "source_digest": "0c03b30a952b54ef72b8df6582fca5b8c255476eecfe62916942ebf807f9ad03",
+    "source_digest": "e4bea737f0ff1b46b76043603c9a2633633edc76faaf333ec955fa2efdff8cdb",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -1860,8 +1860,8 @@
     ],
     "request": 1859,
     "request_kind": "formalization",
-    "source_digest": "bb6ec5f3d788e44035c8d3838c95805367a6c031e7452563a655811d729fb493",
-    "state": "preparing",
+    "source_digest": "62ce757756e03f6464f1c9e0a751adfa3c04071909045645dc3dc65df67951f7",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Two-copy realization of the normalized-square update | No DOI | Chapter 39 §39.13.1",
@@ -2278,7 +2278,7 @@
     ],
     "request": 1867,
     "request_kind": "formalization",
-    "source_digest": "7eb29fd66dede03388df8734322cc768a909457aed5e76775760e5a553c21256",
+    "source_digest": "5204c8f207b78cfdbacab01b09fd5da5be9cd6f609b04d42348e5cf604253594",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -2333,6 +2333,110 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp Q134 marginal bounds and a marked phase test",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the three literal Hurwitz half-turns and multiplication reflection” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-experiments/pull/2111",
+      "https://github.com/the-omega-institute/trureturing/blob/3557ee26b192ffe610238ee44023abf7063306b5/D5/S3/Quantum/AURICOmega/Hurwitz/NativeBalancedMask.lean"
+    ],
+    "request": 1869,
+    "request_kind": "formalization",
+    "source_digest": "2cbee2b727ee579016aafbc5b4e3add1b764d627fd4f9abe82a9565e99fe0c9b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the three literal Hurwitz half-turns and multiplication reflection",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Gap-dependent lower bound for few-copy fermionic Gaussian tomography” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2611.07271v2",
+      "https://arxiv.org/html/2611.07271v2#S5.SS4",
+      "https://arxiv.org/html/2611.13428#S10",
+      "https://arxiv.org/html/2611.13428v3#S10"
+    ],
+    "request": 1870,
+    "request_kind": "formalization",
+    "source_digest": "2c0972b44f4e8d6d2b27574fd66598169b77b326914029e229048a1529318572",
+    "state": "preparing",
+    "statement": "Reuse the finite occupation-space CAR carrier and matrix positivity and trace infrastructure. The main formal target is the inverse estimate on the thermal hard ball, including the noncommuting pairwise remainder and the uniform constants. Its consumer is the weighted block-model reduction with the same copy schedule. The first Library and Scribe update will cite the source results and record the statement and its precision window.\n\n```text\ncold fermionic encoding -> fixed channel -> thermal hard ball\n                                         -> inverse trace-distance estimate\ncapped qudit simulation -----------------> gap-dependent sample lower bound\n```",
+    "target": null,
+    "title": "[Formalization] Gap-dependent lower bound for few-copy fermionic Gaussian tomography",
     "translations": {}
   }
 ]
