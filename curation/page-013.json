@@ -5938,5 +5938,261 @@
     "target": null,
     "title": "Formalize sharp postselection stability under one-sided Lindblad noise in Quantum Nature Import",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact sixth-moment obstruction for equal-short split signed reset clocks” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1941,
+    "request_kind": "formalization",
+    "source_digest": "9820da235cea5e31f3ecf756eb067a7f583915df3a90b1b5787db558da5661db",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact sixth-moment obstruction for equal-short split signed reset clocks",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- Reuse the finite density, support, positive block and matrix functional-calculus infrastructure.\n- Prove the regularized reciprocal identity and its bias, then the three spectral divided-difference bounds for the unequal middle operators.\n- Verify the unique intermediate-index identity in the common product basis and the mixed sharpness family with unequal middle marginals.\n\nThe full mixed-state exponent for $\\delta$ comparable to $\\epsilon$ remains open. The shared-middle result is in #1939 and the sharp pure result is in #1937. [Gao–Yu](https://arxiv.org/abs/2209.02240) · [Hayden–Jozsa–Petz–Winter](https://arxiv.org/abs/quant-ph/0304007) · [Liu–Wild](https://arxiv.org/abs/2603.07037v1)\n\nTwo independent Codex CLI audits checked the estimates, supported spectral projections and matching examples. The NyxID Pro seat identified the smooth reciprocal kernel. Lean verification remains pending.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2209.02240",
+      "https://arxiv.org/abs/2603.07037v1",
+      "https://arxiv.org/abs/quant-ph/0304007"
+    ],
+    "request": 1942,
+    "request_kind": "formalization",
+    "source_digest": "453937402805072a08482c0f24a5a0f050f7007b8f50e6fd2cc80c5ce5a5adaa",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize inverse stability for quantum Markov states with changing middle marginals",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact all-degree heat ambiguity with arbitrary cyclic torsion and CSS distances” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/994c65af48c97001e1ddb5de5370c11f97109328/Meta/Digestion/atoms/sha256/1566bde1b4d50d99e48b37c6c659cb7e238a4b46e5d8547a5f892ce859501551",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/994c65af48c97001e1ddb5de5370c11f97109328/Meta/Digestion/atoms/sha256/b512113f8e1112db3e8d0b6491a6ed187c024ca61eaa4217c0468c14f4f4af73",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/994c65af48c97001e1ddb5de5370c11f97109328/Meta/Digestion/atoms/sha256/e5d1bd6591a2e3dc5491f73fd9c9c531703097b97ef2229015491b42dde00dfd",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/994c65af48c97001e1ddb5de5370c11f97109328/Meta/Digestion/atoms/sha256/f1d484944f78e5217dfaf60a895f9d32fce0f7a8791e22b20bee82f2d2d4348e",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/994c65af48c97001e1ddb5de5370c11f97109328/docs/develop/theory/ZERO_NET_CONTROL_AND_HEAT_SPECTRAL_INVERSION_CONTINUATION_I.md#73-exact-all-degree-heat-ambiguity-with-arbitrary-cyclic-torsion-and-css-distances",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/1168"
+    ],
+    "request": 1943,
+    "request_kind": "formalization",
+    "source_digest": "3bfc107a5a21685c8493b35244e7c3fef5fd9b9a728d09dae8ba5721dd53d10b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact all-degree heat ambiguity with arbitrary cyclic torsion and CSS distances",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Rational exclusion of critical local-right trace coincidences for unequal outer legs” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1944,
+    "request_kind": "formalization",
+    "source_digest": "68b3482f84e60aaf21f89733ae7d2d7eb5ae6a3b0bf536989782393d667b58a4",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Rational exclusion of critical local-right trace coincidences for unequal outer legs",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- Reuse finite partial traces, trace-norm block compression and matrix SVD.\n- Prove the same-orientation and opposite-orientation rectangular sector estimates, allowing zero sector weights and unequal dimensions.\n- Sum the estimates with the sector dimensions as weights and verify the small-middle corollary. Relate its sharpness to #1939.\n\nThe fixed-dimension general square-root baseline is in Gao–Yu. The decomposition comes from Hayden–Jozsa–Petz–Winter. [Gao–Yu](https://arxiv.org/abs/2209.02240) · [Hayden–Jozsa–Petz–Winter](https://arxiv.org/abs/quant-ph/0304007)\n\nAn independent Codex CLI audit checked the SVD argument and the dimension threshold. A separate seat recovered the weighted trace-norm proof. Lean verification remains pending.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2209.02240",
+      "https://arxiv.org/abs/quant-ph/0304007"
+    ],
+    "request": 1945,
+    "request_kind": "formalization",
+    "source_digest": "ef84ad69c785db7018b06de0ff428e94792407c5e04d3d3b8780b95bea627fa1",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize linear quantum Markov reconstruction for one-sided sectors and the small-middle threshold",
+    "translations": {}
   }
 ]
