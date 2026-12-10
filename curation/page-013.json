@@ -1541,16 +1541,19 @@
       "https://annals.math.princeton.edu/wp-content/uploads/annals-v165-n3-p05.pdf#page=1",
       "https://github.com/the-omega-institute/trureturing",
       "https://github.com/the-omega-institute/trureturing-books/issues/8453",
+      "https://github.com/the-omega-institute/trureturing-books/pull/9476",
       "https://github.com/the-omega-institute/trureturing-experiments/pull/2375",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1843",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1853#issuecomment-7552803848",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1853#issuecomment-7557812521",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1853#issuecomment-7559061859",
-      "https://github.com/the-omega-institute/trureturing/pull/42031"
+      "https://github.com/the-omega-institute/trureturing/actions/runs/48409286953",
+      "https://github.com/the-omega-institute/trureturing/pull/42031",
+      "https://github.com/the-omega-institute/trureturing/pull/42345"
     ],
     "request": 1853,
     "request_kind": "formalization",
-    "source_digest": "3cbca2b2bbc2813cea63bb6e1e14d28c2acb34964f9d3404efdef3e1fddd9916",
+    "source_digest": "abff915eea1564582b9ccea012172940ce2d3243ddbf35df15dcd528f9e32d78",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -3319,6 +3322,216 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Extremal E8 exterior contraction spectrum forces a golden-ratio H4 root action",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Reuse the existing finite orthogonal mixture entropy theorem, the Gibbs variational identity and Ky Fan variational inequalities. Formalize the rank-one interlacing reduction first, the strict binary-entropy comparison for the rank-two input next, and the fixed-head semidefinite rank reduction and passive tail placement together. The trace-norm approximation is a separate extension. GPT Pro independently derived the qubit pure optimum through NyxID. Two independent Codex CLI seats derived the pure optimum in arbitrary finite memory, and one also derived the strict mixed advantage. A separate proof audit verified the rank bound, passive rearrangement, and entropy control under trace-norm approximation. The rank argument uses the standard dimension count for affine sections of the positive cone.\n\nWinter's projection bounds, Shirokov's energy-constrained entropy discontinuity results, and Berta et al.'s continuity modulus for arbitrary pairs supply the surrounding theory. The present signs compare an input to its own normalized spectral projection. Tu et al.'s general infinite-index trace comparison remains open.\n\n[Tu et al., Section 5](https://arxiv.org/html/2612.11891v1#S5) · [Previous signed estimates](https://github.com/the-omega-institute/trureturing-requests/issues/1887) · [Winter, Section IV](https://arxiv.org/html/1507.07775v6#S4) · [Shirokov, Section 4.1](https://arxiv.org/html/1602.05930v1#S4.SS1) · [Berta et al., Proposition 2.1](https://arxiv.org/html/2607.24687v2#S2) · [Weis and Shirokov, affine constraints](https://arxiv.org/abs/2003.14302v2)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2003.14302v2",
+      "https://arxiv.org/html/1507.07775v6#S4",
+      "https://arxiv.org/html/1602.05930v1#S4.SS1",
+      "https://arxiv.org/html/2607.24687v2#S2",
+      "https://arxiv.org/html/2612.11891v1#S5",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1887"
+    ],
+    "request": 1889,
+    "request_kind": "formalization",
+    "source_digest": "ceadca329113fc531144595013b220d064a7bf22320038913f4b9454614dc17d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Pure-state criterion and finite spectral reduction for the signed cutoff error",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] E8 root-energy parity via complementary finite quadratic forms and Gauss sums” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1890,
+    "request_kind": "formalization",
+    "source_digest": "23087cb8384d6b963a836f40956ae0ffb0704d9fbb5fa2db3117f277cd977e81",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] E8 root-energy parity via complementary finite quadratic forms and Gauss sums",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "Reuse the exact finite reduction in #1889, Ky Fan variational inequalities, ordered eigenvalue majorization for matrix sums, and the entropy formula for orthogonal records. Prove the equality case of the merged spectrum bound and the passive energy criterion, then verify the one-direction optimizer using the common singular weights. The arbitrary multi-direction problem below the threshold and Tu et al.'s general infinite-index trace comparison remain open. Tu et al. ask for a trace comparison with additional physical input. A spectral projection and a mean-energy bound are additional inputs of this model.\n\nThe literature review checked Winter's normalized projection estimates, Becker–Datta–Jabbour–Shirokov's energy-constrained continuity bounds, and Berta–Lami–Tomamichel's equal-marginal bounds. Those results optimize over different feasible sets. Klyachko's spectral compatibility results concern feasible marginal spectra. The fixed-block entropy optimization and simultaneous-attainment condition here also use the energy bound and coherent completions.\n\n[Tu et al., Section 5](https://arxiv.org/html/2612.11891v1#S5) · [Finite spectral reduction #1889](https://github.com/the-omega-institute/trureturing-requests/issues/1889) · [Winter, Section IV](https://arxiv.org/html/1507.07775v6#S4) · [Berta et al., Proposition 2.1](https://arxiv.org/html/2607.24687v2#S2)",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp energy threshold and one-direction entropy completion” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/1507.07775v6#S4",
+      "https://arxiv.org/html/2607.24687v2#S2",
+      "https://arxiv.org/html/2612.11891v1#S5",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1889"
+    ],
+    "request": 1891,
+    "request_kind": "formalization",
+    "source_digest": "966d9d12d2ee1d996a267d3f067f618fc9f53616ef608087588c99125b5da18b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp energy threshold and one-direction entropy completion",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp fixed-block cutoff entropy for qubit memory at all tail energies” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/1507.07775v6#S4",
+      "https://arxiv.org/html/2607.24687v2#S2",
+      "https://arxiv.org/html/2612.11891v1#S5",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1889",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1891"
+    ],
+    "request": 1892,
+    "request_kind": "formalization",
+    "source_digest": "727747c63267f6cbd58605478b3f8fedc00f1eb0a9e949a33160b3b11a0b8b63",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp fixed-block cutoff entropy for qubit memory at all tail energies",
     "translations": {}
   }
 ]
