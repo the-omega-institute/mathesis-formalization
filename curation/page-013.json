@@ -3900,5 +3900,356 @@
     "target": null,
     "title": "[Formalization] Uniform gap for repeated Heisenberg triples with noisy pairs",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Coordinate-deletion integer potentials and clean-wedge boundary obstruction for weighted Huang saturation” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1900,
+    "request_kind": "formalization",
+    "source_digest": "bca708296682920b45a74fc009fa7b2298e7548aaf61e492ecd00a223d1fa65d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Coordinate-deletion integer potentials and clean-wedge boundary obstruction for weighted Huang saturation",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Formalize sector support under number-conserving unitary evolution and local Pauli jumps, and integrate it against the Poisson law for the total number of flipping jumps. Verify the sector test against the uniform reference, the finite-time trace lower bound and its asymptotic front. Reuse the depolarizing tensor log-Sobolev inequality for the upper comparison and verify the exact polarized product trajectory for the interacting Hamiltonian.\n\n    Number conservation and integrated Pauli rate\n      -> excitation-sector support bound\n      -> universal finite-time trace lower bound\n      -> comparison with uniform-rate cutoff\n\n[Choe and Kang, Conclusion](https://arxiv.org/html/2612.13133v1#S0.SS0.SSS0.Px8) · [Kastoryano and Temme, Lemma 25 and Theorem 22](https://arxiv.org/html/1207.3261v2) · [Observation kernels #1897](https://github.com/the-omega-institute/trureturing-requests/issues/1897) · [Repeated-layout mixing #1899](https://github.com/the-omega-institute/trureturing-requests/issues/1899)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/1207.3261v2",
+      "https://arxiv.org/html/2612.13133v1#S0.SS0.SSS0.Px8",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1897",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1899"
+    ],
+    "request": 1901,
+    "request_kind": "formalization",
+    "source_digest": "d322a25fbdbc645c1177d759c53e3809c93898f422f5f619ed3921358b65a696",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Charge-resolved fixed-rate mixing front and uniform Heisenberg cutoff",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Dominant-coordinate contraction to universal weighted Huang Gram saturation on the projected cube” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1902,
+    "request_kind": "formalization",
+    "source_digest": "57424d2426ff47bb802e15589b36fef1ca3860ae8eee718d44b2ba8087c00a17",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Dominant-coordinate contraction to universal weighted Huang Gram saturation on the projected cube",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Use the Pauli-weight parity splitting and the finite-dimensional Hermitian Schur complement. Treat the boundary where the even block becomes singular by constructing a weight-one vector with zero coupling to the singular part. Verify the uniform gap and the path-flow formula for the perturbative coefficient. The fixed-tolerance trace-mixing minimax question remains open.\n\n    Heisenberg Pauli-weight parity and site rates\n      -> Hermitian Schur complement at real decay parameter\n      -> real eigenvalue below uniform decay\n      -> strict regional spectral-gap optimum\n\n[Published placement and scaling questions](https://arxiv.org/html/2612.13133v1#S0.SS0.SSS0.Px8) · [Model](https://arxiv.org/html/2612.13133v1#as1_S5.SS1) · [Mixing front and uniform cutoff #1901](https://github.com/the-omega-institute/trureturing-requests/issues/1901)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.13133v1#S0.SS0.SSS0.Px8",
+      "https://arxiv.org/html/2612.13133v1#as1_S5.SS1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1901"
+    ],
+    "request": 1903,
+    "request_kind": "formalization",
+    "source_digest": "2f2001768191a2755beb1d330c5bb5519785c35397bd9c5046e44e9779d56e23",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Regional spectral-gap optimality of uniform Heisenberg damping",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exclude order90 centered minority cut33 via eight- and nine-row dominant projections” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1904,
+    "request_kind": "formalization",
+    "source_digest": "e551d913899483e06d61e6a1f927df344bf9d03c9971c6e6adc808080b587649",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exclude order90 centered minority cut33 via eight- and nine-row dominant projections",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exclude three 9:6 axes and close universal weighted order90 Q9 supports” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1905,
+    "request_kind": "formalization",
+    "source_digest": "7337566cb1729884862a9276e87205c314c25bfef9090290488535c4361dd79b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exclude three 9:6 axes and close universal weighted order90 Q9 supports",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Formalize the diagonal identity on every visible derivative layer and use it to obtain the terminal Rayleigh minimum. Reuse the exact polynomial pivot and the repository Pauli primitives. The semigroup asymptotic needs the finite-dimensional short-time scaling argument if no existing Lean theorem supplies the Achleitner–Arnold–Carlen bridge. The fixed-budget optimization should consume the chain-specific minimum.\n\nExact arithmetic independently checked 246 placements and 139,416 Pauli-layer columns on chains of two through eight sites, including both reservoirs observing one farthest site and configurations in which the optimal strictly positive allocation only has a supremum.\n\nThis refines the finite observation kernels in #1897. It settles a restricted short-time form of the placement question. The long-time spectral gap and fixed-tolerance trace mixing are separate objectives.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2109.10784v5#S2.Thmthm7",
+      "https://arxiv.org/html/2612.13133v1",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Observer/Linear/DerivativeLayerExactPivot.lean"
+    ],
+    "request": 1906,
+    "request_kind": "formalization",
+    "source_digest": "36d1b3b8e79bfa804884161acb65f0348a5a1afc6302209eba3d956963fca0dd",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp short-time Heisenberg contraction and optimal restricted reservoir placement",
+    "translations": {}
   }
 ]
