@@ -3814,14 +3814,18 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://books.trureturing.org/quantum-geometry/en/appendix-j-s02-klein64-path-sampling.html#thm-klein64-gaussian-tetra",
+      "https://books.trureturing.org/quantum-geometry/zh/appendix-j-s02-klein64-path-sampling.html#thm-klein64-gaussian-tetra",
       "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/actions/runs/48492757661",
       "https://github.com/the-omega-institute/trureturing-books/issues/7351#issuecomment-7427915618",
-      "https://github.com/the-omega-institute/trureturing-books/issues/7351#issuecomment-7428120581"
+      "https://github.com/the-omega-institute/trureturing-books/issues/7351#issuecomment-7428120581",
+      "https://github.com/the-omega-institute/trureturing-books/pull/9571"
     ],
     "request": 1518,
     "request_kind": "formalization",
-    "source_digest": "1b8d4a2bab7ce36d89b197bdad470c3224b94176604253bcc2965dbab150e96b",
-    "state": "preparing",
+    "source_digest": "82d934c324d0f344f927d323eb679c90240cdbf68c7a882717f425feda720bf8",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Rational realizations of the tetrahedral table | No DOI | Appendix J.2, Rational realizations of the tetrahedral table",

@@ -4304,5 +4304,742 @@
     "target": null,
     "title": "[Formalization] Global fixed-budget spectral-gap optimality for the three-spin XXX chain",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact weighted first-layer contraction with shared Heisenberg reservoirs” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2109.10784v5#S2.Thmthm7",
+      "https://arxiv.org/html/2612.13133v1#as1_S5.SS6"
+    ],
+    "request": 1908,
+    "request_kind": "formalization",
+    "source_digest": "f7d5d3940ec28b79caaf8930780830d6ad882a6b2ffc5514b3d94b729c3555f4",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact weighted first-layer contraction with shared Heisenberg reservoirs",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exclude the 8:8 dimer split in Q9 by signed sector capacity and second-order contraction” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1909,
+    "request_kind": "formalization",
+    "source_digest": "0068ca048d688848fec1c74f676fb1434d0858c40586bd3c85ec7e75b697f755",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exclude the 8:8 dimer split in Q9 by signed sector capacity and second-order contraction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Two-minority first-order obstruction forces twelve-row critical blocks at order 96 in Q9” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1910,
+    "request_kind": "formalization",
+    "source_digest": "13fd50cf9984f833735aa8045cb23b3433871a59b0edc28c584057bb7c05c656",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Two-minority first-order obstruction forces twelve-row critical blocks at order 96 in Q9",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Two-minority first-order obstruction forces twelve-row critical blocks at order 96 in Q9” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1911,
+    "request_kind": "formalization",
+    "source_digest": "13fd50cf9984f833735aa8045cb23b3433871a59b0edc28c584057bb7c05c656",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Two-minority first-order obstruction forces twelve-row critical blocks at order 96 in Q9",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exclude order-96 11:5 axes by passive-sector rigidity and reciprocal eleven-dimer lifts” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1912,
+    "request_kind": "formalization",
+    "source_digest": "410fbefeb92481307dd88e84351bfe64d223fce0aaa79825f1f518cdbb607721",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exclude order-96 11:5 axes by passive-sector rigidity and reciprocal eleven-dimer lifts",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2506.14523v6\n- Public source: https://arxiv.org/abs/2506.14523v6\n- Source location: Section III.C.1, Conjecture 1, Eq. (98); the parameter states are defined in this note, Eq. (1).\n- Note location: Section 1.1, Eq. (1), paragraph before Theorem 1 and paragraph after it.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1.1, Eq. (1), paragraph before Theorem 1 and paragraph after it., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1+x,1… | No DOI | Section III.C.1, Conjecture 1, Eq. (98); the parameter states are defined in this note, Eq. (1).” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the strengthened commuting/full-rank hypothesis and both boundary cases, beyond the pinned density lemmas for one fixed pair.",
+    "references": [
+      "https://arxiv.org/abs/2506.14523v6"
+    ],
+    "request": 1913,
+    "request_kind": "formalization",
+    "source_digest": "1bc26667c2c2bc80fb9d8ca3a7877d085d8e0701aca06fcbdc99320b091c8a88",
+    "state": "preparing",
+    "statement": "Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1+x,1+x,1-x,1-x)/4 and sigma_x=diag(1-x,1-x,1+x,1+x)/4. For every real x in [0,1], rho_x and sigma_x are commuting mixed density matrices; they have full rank for x<1 and rank two for x=1.",
+    "target": null,
+    "title": "[Formalization] Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1+x,1… | No DOI | Section III.C.1, Conjecture 1, Eq. (98); the parameter states are defined in this note, Eq. (1).",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2506.14523v6\n- Public source: https://arxiv.org/abs/2506.14523v6\n- Source location: Section II.A, Eq. (1), and Section III.C.1, Eq. (98); the operator certificate is established in this note, Section 2.1.\n- Note location: Section 2.1, four invariant block decompositions after Eq. (4).",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2.1, four invariant block decompositions after Eq. (4)., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1… | No DOI | Section II.A, Eq. (1), and Section III.C.1, Eq. (98); the operator certificate is established in thi” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the exact unrestricted cross lower bound Q(rho_x,sigma_x)>=x, which is absent from the fixed-instance sufficient-bound formalization.",
+    "references": [
+      "https://arxiv.org/abs/2506.14523v6"
+    ],
+    "request": 1914,
+    "request_kind": "formalization",
+    "source_digest": "3c9bbc8edc9e8f5e6d7425ac9720d03f0f58fb4d65d1b6d9e24eac4f2910953d",
+    "state": "preparing",
+    "statement": "Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1+x,1+x,1-x,1-x)/4 and sigma_x=diag(1-x,1-x,1+x,1+x)/4. With C0=5I-H1 tensor H1-H2 tensor H2, P=diag(1,1,0,0) and E=P tensor (I-P)+(I-P) tensor P, C0-E is positive semidefinite.",
+    "target": null,
+    "title": "[Formalization] Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1… | No DOI | Section II.A, Eq. (1), and Section III.C.1, Eq. (98); the operator certificate is established in thi",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Order-96 dominant block direction connectivity and two-axis collapse in Q9” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1915,
+    "request_kind": "formalization",
+    "source_digest": "0c4519f5efe5f45418894773b8a0c0819ac55034b3ae2857ec4b81f7d663e1db",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Order-96 dominant block direction connectivity and two-axis collapse in Q9",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Reduce the order-96 all-axis minority-height regime to twelve single-seam population profiles” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1916,
+    "request_kind": "formalization",
+    "source_digest": "b1b27ba7ea744940e1d1d9356c4626574b443b0892be3268eec2dcac573774a6",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Reduce the order-96 all-axis minority-height regime to twelve single-seam population profiles",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2506.14523v6\n- Public source: https://arxiv.org/abs/2506.14523v6\n- Source location: Eqs. (1),(12),(13),(90) define the costs; Conjecture 1, Eq. (98), is the comparison answered by this exact family.\n- Note location: Theorem 1; Sections 2.2–2.3, Eqs. (5),(6) and the displayed self-couplings/purification vector.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1; Sections 2.2–2.3, Eqs. (5),(6) and the displayed self-couplings/purification vector., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1… | No DOI | Eqs. (1),(12),(13),(90) define the costs; Conjecture 1, Eq. (98), is the comparison answered by this” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Upgrades a single refutation by sufficient bounds to an exact all-parameter solution, including the attaining-coupling dependencies and endpoints.",
+    "references": [
+      "https://arxiv.org/abs/2506.14523v6"
+    ],
+    "request": 1917,
+    "request_kind": "formalization",
+    "source_digest": "05287d07c24fb0c12173983e2dc404864b0f17ab55d65fad8822517f287ef45d",
+    "state": "preparing",
+    "statement": "Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1+x,1+x,1-x,1-x)/4 and sigma_x=diag(1-x,1-x,1+x,1+x)/4. For every real x in [0,1], using the two observables H1,H2 and the coupling definitions of Section 1.1, S(rho_x,sigma_x)=1+2x, S(rho_x,rho_x)=S(sigma_x,sigma_x)=1, Q(rho_x,sigma_x)=x and Q(rho_x,rho_x)=Q(sigma_x,sigma_x)=0; hence modified S=2x and modified Q=x. The parameter couplings in Eqs. (5),(6) attain these values, and the self vectors in Section 2.3 attain zero.",
+    "target": null,
+    "title": "[Formalization] Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1… | No DOI | Eqs. (1),(12),(13),(90) define the costs; Conjecture 1, Eq. (98), is the comparison answered by this",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2506.14523v6\n- Public source: https://arxiv.org/abs/2506.14523v6\n- Source location: Appendix C, discussion of the PPT relaxation of Eq. (13).\n- Note location: Corollary 2 and its proof.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2 and its proof., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1+x,1+x,1-x,1-x)/4 and sigma_x=diag(1-x,1-x,… | No DOI | Appendix C, discussion of the PPT relaxation of Eq. (13).” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Proves exactness of the semidefinite relaxation for this family and all three optima; the pinned module only uses separability as a sufficient PPT condition.",
+    "references": [
+      "https://arxiv.org/abs/2506.14523v6"
+    ],
+    "request": 1918,
+    "request_kind": "formalization",
+    "source_digest": "8a9eee273b0bd99661263ede02dadfa6e9f8bdc5da3ce8b640b14154a53262dc",
+    "state": "preparing",
+    "statement": "Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1+x,1+x,1-x,1-x)/4 and sigma_x=diag(1-x,1-x,1+x,1+x)/4. For every real x in [0,1], define the PPT cost as the infimum of Tr(C0 gamma) over positive trace-one gamma with gamma^Gamma positive semidefinite and the same prescribed marginals. Its cross value at (rho_x,sigma_x) is 1+2x and both self values are 1.",
+    "target": null,
+    "title": "[Formalization] Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1+x,1+x,1-x,1-x)/4 and sigma_x=diag(1-x,1-x,… | No DOI | Appendix C, discussion of the PPT relaxation of Eq. (13).",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2506.14523v6\n- Public source: https://arxiv.org/abs/2506.14523v6\n- Source location: Section III.C.1, Conjecture 1, Eq. (98); the perturbation family is defined in this note, Section 3.\n- Note location: Corollary 3, first display and strict-comparison sentence.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, first display and strict-comparison sentence., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1… | No DOI | Section III.C.1, Conjecture 1, Eq. (98); the perturbation family is defined in this note, Section 3.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the formally covered fixed point x=1/2,t=1/4 to an explicit two-parameter range without claiming exact perturbed optima.",
+    "references": [
+      "https://arxiv.org/abs/2506.14523v6"
+    ],
+    "request": 1919,
+    "request_kind": "formalization",
+    "source_digest": "6f671314283bd7ab6be46ec8711202bef68597e87ebfe6271a6f6df288021e3a",
+    "state": "preparing",
+    "statement": "Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1+x,1+x,1-x,1-x)/4 and sigma_x=diag(1-x,1-x,1+x,1+x)/4. For every real x in [0,1] and every real t, use observables H1,H2,tT and modified costs with their own self-cost subtractions. Then modified S_t(rho_x,sigma_x)>=2x-t^2 and modified Q_t(rho_x,sigma_x)<=x+t^2; therefore modified S_t>modified Q_t whenever x>2t^2.",
+    "target": null,
+    "title": "[Formalization] Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1… | No DOI | Section III.C.1, Conjecture 1, Eq. (98); the perturbation family is defined in this note, Section 3.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2506.14523v6\n- Public source: https://arxiv.org/abs/2506.14523v6\n- Source location: Section III.C.1, arbitrary Hermitian families preceding Section III.C.2; the commutant assertion is established in this note, Corollary 3.\n- Note location: Corollary 3, common-commutant sentence and final three proof sentences.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, common-commutant sentence and final three proof sentences., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1… | No DOI | Section III.C.1, arbitrary Hermitian families preceding Section III.C.2; the commutant assertion is ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Shows that the strict counterexample persists for observable families with scalar common commutant; the t=0 block symmetry is not necessary.",
+    "references": [
+      "https://arxiv.org/abs/2506.14523v6"
+    ],
+    "request": 1920,
+    "request_kind": "formalization",
+    "source_digest": "80113fa910fc2b7670350cb1931848d33d676e272eef04f3f91cbade82fb135a",
+    "state": "preparing",
+    "statement": "Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1+x,1+x,1-x,1-x)/4 and sigma_x=diag(1-x,1-x,1+x,1+x)/4. For every nonzero real t, a complex 4-by-4 matrix commuting with each of H1,H2,tT is a scalar multiple of I.",
+    "target": null,
+    "title": "[Formalization] Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1… | No DOI | Section III.C.1, arbitrary Hermitian families preceding Section III.C.2; the commutant assertion is ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp paired-angle separation with common drift | No DOI | Omega Unification native seam Cayley calibration” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/pull/9590"
+    ],
+    "request": 1921,
+    "request_kind": "formalization",
+    "source_digest": "ff79c082d86dd06b375740537ef3f49c32aa1db356ca50e2ec030e13b85b0291",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp paired-angle separation with common drift | No DOI | Omega Unification native seam Cayley calibration",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exterior mod-three and signed integer row certificates exclude eleven order-96 seam profiles” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1922,
+    "request_kind": "formalization",
+    "source_digest": "d435d87c9af34e0dc2f1eb0a253d0598c2d74073c66f972fa4f3c0e6dc6f7251",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exterior mod-three and signed integer row certificates exclude eleven order-96 seam profiles",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2506.14523v6\n- Public source: https://arxiv.org/abs/2506.14523v6\n- Source location: Eqs. (81)–(83), Theorem 5 and its following N=2 equality, and Theorem 6/Eq. (92).\n- Note location: Corollary 4 and the paragraph following its proof.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4 and the paragraph following its proof., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1+x,1+x,1-x,1-x)/4 a… | No DOI | Eqs. (81)–(83), Theorem 5 and its following N=2 equality, and Theorem 6/Eq. (92).” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the explicit simultaneous zero-expectation decompositions, credits the known t=0 consequence, and certifies strictness of the separate source inequality (92).",
+    "references": [
+      "https://arxiv.org/abs/2506.14523v6"
+    ],
+    "request": 1923,
+    "request_kind": "formalization",
+    "source_digest": "1cba02ca24d7013544ef63751016c11bda3c4a59a55e00cc411e47c17788f0f2",
+    "state": "preparing",
+    "statement": "Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1+x,1+x,1-x,1-x)/4 and sigma_x=diag(1-x,1-x,1+x,1+x)/4. For every real x in [0,1] and real t, the separable-decomposition modified squared cost for rho_x,sigma_x and observables H1,H2,tT, defined as the infimum of the paired mean pure-state cost (1/2) sum_n(<H_n>_psi-<H_n>_phi)^2, equals zero. Thus at t=0 it is strictly below modified S=2x for x>0, and the same strictness holds for x>2t^2.",
+    "target": null,
+    "title": "[Formalization] Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1+x,1+x,1-x,1-x)/4 a… | No DOI | Eqs. (81)–(83), Theorem 5 and its following N=2 equality, and Theorem 6/Eq. (92).",
+    "translations": {}
   }
 ]
