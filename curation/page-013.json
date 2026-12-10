@@ -3626,7 +3626,7 @@
         "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
       }
     ],
-    "known_evidence": "Reuse the finite coherent completion reduction in #1889 and the merged-spectrum inequality in #1891. Prove the ground-projection rank and energy estimate for the tail memory spectrum, then use it to separate the value achievable by the ground-mode construction from all smaller joint discarded ranks. Verify the finite uniform-head family and the explicit rational three-rank instance.\n\n    Fixed uniform head and independent tail energy gap\n      -> dimension bound on weight visible to the memory\n      -> entropy gap against all low-rank discarded blocks\n      -> optimal rank N and sharp first-order value\n\nWeis and Shirokov's affine-face theory gives the rank upper bound of the fixed-head completion from the number of constraints. The result below supplies a lower bound on the discarded rank of every optimizer. The independent asymptotics seat derived the proof, which was checked against the coherent model and the fixed-block equality analysis. The exact finite-q optimum outside the displayed bounds is open. The energy cutoff is an additional model assumption motivated by the trace comparison in Tu et al.\n\n[Tu et al., Section 5](https://arxiv.org/html/2612.11891v1#S5) · [Weis and Shirokov, Lemma 4.1 and Theorem 4.2](https://doi.org/10.68381/jca28049) · [Finite reduction #1889](https://github.com/the-omega-institute/trureturing-requests/issues/1889) · [Threshold #1891](https://github.com/the-omega-institute/trureturing-requests/issues/1891) · [Two-mode qutrit result #1893](https://github.com/the-omega-institute/trureturing-requests/issues/1893)",
+    "known_evidence": "Reuse the finite coherent completion reduction in #1889 and the merged-spectrum inequality in #1891. Prove the ground-projection rank and energy estimate for the tail memory spectrum, then use it to separate the value achievable by the ground-mode construction from all smaller joint discarded ranks. Verify the finite uniform-head family and the explicit rational three-rank instance.\n\n    Fixed uniform head and independent tail energy gap\n      -> dimension bound on weight visible to the memory\n      -> entropy gap against all low-rank discarded blocks\n      -> optimal rank N and sharp first-order value\n\nWeis and Shirokov's affine-face theory gives the rank upper bound of the fixed-head completion from the number of constraints. The result below supplies a lower bound on the discarded rank of every optimizer. The independent asymptotics seat derived the proof, which was checked against the coherent model and the fixed-block equality analysis. The final sections evaluate the second-order coefficient for simple tail spectra below Gibbs saturation and the exact finite-q optimum when the memory fits the entire purified tail. The general intermediate-energy finite-q optimum remains open. The energy cutoff is an additional model assumption motivated by the trace comparison in Tu et al.\n\n[Tu et al., Section 5](https://arxiv.org/html/2612.11891v1#S5) · [Weis and Shirokov, Lemma 4.1 and Theorem 4.2](https://doi.org/10.68381/jca28049) · [Finite reduction #1889](https://github.com/the-omega-institute/trureturing-requests/issues/1889) · [Threshold #1891](https://github.com/the-omega-institute/trureturing-requests/issues/1891) · [Two-mode qutrit result #1893](https://github.com/the-omega-institute/trureturing-requests/issues/1893)",
     "motivation": "",
     "references": [
       "https://arxiv.org/html/2612.11891v1#S5",
@@ -3637,11 +3637,268 @@
     ],
     "request": 1894,
     "request_kind": "formalization",
-    "source_digest": "fc5633c23b4f5c623b3689c855fca2073522728c0c3a269bb2fa9bdb52fd4730",
+    "source_digest": "5af55ca0adc667f3a8bb840c519293d42ca217f562e2638e058f186139572516",
     "state": "preparing",
     "statement": "",
     "target": null,
     "title": "[Formalization] Optimal discarded rank is unbounded in fixed-block entropy completion",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Bipartite component potentials for universal weighted cube cancellation” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2610.09483v1#Thmproblem2"
+    ],
+    "request": 1895,
+    "request_kind": "formalization",
+    "source_digest": "233d89cfda7366d6a25e7cd3fcecc8856f86d4c37e63133a0407465d6635bb5a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Bipartite component potentials for universal weighted cube cancellation",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Acyclic weighted ratio-component transport and local Laurent closure” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2610.09483v1#Thmproblem2"
+    ],
+    "request": 1896,
+    "request_kind": "formalization",
+    "source_digest": "8371b4e76f93494eae27ab519d1b2583fb0189f72b932a3746c173049630a604",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Acyclic weighted ratio-component transport and local Laurent closure",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Reuse the finite observer orbit and Pauli algebra infrastructure. For k observations on the compressed undamped space, identify the common kernel of C B^j for 0<=j<k. Verify the paired-prefix swap when k is at most the shorter arm length and the individual-site algebra when the longer arm first becomes unpaired. Prove the centered observation depth and the stationary algebra as separate deductions. Check how overlapping root supports resolve their paired Pauli controls and prove the optimal finite observation-depth formula at fixed m. The size-dependent mixing bound and the optimal total-rate placement remain open.\n\n    Noisy root and two Hamiltonian arms\n      -> finite derivative algebras on growing prefixes\n      -> exact common kernel at every observation order\n      -> complete criterion for convergence to the maximally mixed state\n\nGraph infection and local propagation of Heisenberg couplings are established. The finite derivative grading and the exhaustion of the symmetric and asymmetric common kernels are the mathematical targets here.\n\n[Choe and Kang, Conclusion](https://arxiv.org/html/2612.13133v1#S0.SS0.SSS0.Px8) · [Observation depth](https://arxiv.org/html/2612.13133v1#as1_S5.SS2) · [Reflection obstruction](https://arxiv.org/html/2612.13133v1#as1_S5.SS7) · [Burgarth et al., local controllability](https://arxiv.org/html/0805.3975v2)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/0805.3975v2",
+      "https://arxiv.org/html/2612.13133v1#S0.SS0.SSS0.Px8",
+      "https://arxiv.org/html/2612.13133v1#as1_S5.SS2",
+      "https://arxiv.org/html/2612.13133v1#as1_S5.SS7"
+    ],
+    "request": 1897,
+    "request_kind": "formalization",
+    "source_digest": "b9458ece3cf9f3abe4b245757deca8c3544be456f6626dc71c17da70499a2667",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact finite observation kernels for a depolarized Heisenberg site",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Four-axis eight-cycle tensor construction of a second order-72 weighted Huang support” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2610.09483v1#Thmproblem2"
+    ],
+    "request": 1898,
+    "request_kind": "formalization",
+    "source_digest": "651b5347396ff26f53a6b7bfc28fa5c2b519ff0882b7ec0eeeafa21ec40868e3",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Four-axis eight-cycle tensor construction of a second order-72 weighted Huang support",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Reuse the author's five-spin observation estimate, the finite Gramian certificate, and bound each noisy-to-noisy intercell term as a quadratic form. The proof must verify the local metric inequalities and the two-block form estimate, carry all exchange bonds into the full generator, and account for the product metric condition number when converting to trace distance. No quantitative result follows from finite depth alone.\n\n    Local five-spin coercivity\n      -> product quadratic norm with spare damping\n      -> absorption of all noisy intercell bonds\n      -> spectral gap and worst-case mixing estimates\n\n[Published open scaling question](https://arxiv.org/html/2612.13133v1#S0.SS0.SSS0.Px8) · [Repeated geometry and existing bound](https://arxiv.org/html/2612.13133v1#as1_S5.SS4) · [Finite observation kernels and placement depth #1897](https://github.com/the-omega-institute/trureturing-requests/issues/1897)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.13133v1#S0.SS0.SSS0.Px8",
+      "https://arxiv.org/html/2612.13133v1#as1_S5.SS4",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1897"
+    ],
+    "request": 1899,
+    "request_kind": "formalization",
+    "source_digest": "ff27a7c71a08d7b11cf2e0646c063c48a98c13e9ab04a087b7cc977d67c393c7",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Uniform gap for repeated Heisenberg triples with noisy pairs",
     "translations": {}
   }
 ]

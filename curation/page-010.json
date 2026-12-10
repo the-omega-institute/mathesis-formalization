@@ -7701,7 +7701,7 @@
     "request": 1432,
     "request_kind": "formalization",
     "source_digest": "be6ce1c2ed738b8b340689fa3d4128a8a2063089901beb8dca4cee07f04e57d3",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Rational gates with uniform half fidelity | No DOI | Omega Unification, orthogonal-route comparison",
