@@ -200,7 +200,10 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://books.trureturing.org/quantum-geometry/en/ch39-s43-world-operator-complementarity-and-quantum-gravity-closure.html#thm-ch39-finite-spectator-rebit-disk",
+      "https://books.trureturing.org/quantum-geometry/zh/ch39-s43-world-operator-complementarity-and-quantum-gravity-closure.html#thm-ch39-finite-spectator-rebit-disk",
       "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books/actions/runs/48442817834",
       "https://github.com/the-omega-institute/trureturing-books/issues/8449",
       "https://github.com/the-omega-institute/trureturing-books/issues/8453",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1827",
@@ -209,8 +212,8 @@
     ],
     "request": 1828,
     "request_kind": "formalization",
-    "source_digest": "b95e02e962b61c9dead53b521746faa9afc79782db5cff4c3cba7e6b9fb2e295",
-    "state": "preparing",
+    "source_digest": "de61319ac3ba4fd69c499dfbf0947278184760bfca92d10049f062a3c48cd129",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Parity of the sharp real two-by-n flat purity | No DOI | Chapter 39 composition and normalized-square update",
@@ -1539,7 +1542,10 @@
     "motivation": "",
     "references": [
       "https://annals.math.princeton.edu/wp-content/uploads/annals-v165-n3-p05.pdf#page=1",
+      "https://books.trureturing.org/quantum-geometry/en/ch39-s43-world-operator-complementarity-and-quantum-gravity-closure.html#thm-ch39-five-by-five-flat-product-purity",
+      "https://books.trureturing.org/quantum-geometry/zh/ch39-s43-world-operator-complementarity-and-quantum-gravity-closure.html#thm-ch39-five-by-five-flat-product-purity",
       "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books/actions/runs/48442817834",
       "https://github.com/the-omega-institute/trureturing-books/issues/8453",
       "https://github.com/the-omega-institute/trureturing-books/pull/9476",
       "https://github.com/the-omega-institute/trureturing-experiments/pull/2375",
@@ -1553,8 +1559,8 @@
     ],
     "request": 1853,
     "request_kind": "formalization",
-    "source_digest": "abff915eea1564582b9ccea012172940ce2d3243ddbf35df15dcd528f9e32d78",
-    "state": "preparing",
+    "source_digest": "ae7e5972c50a9802d417292bff721e9c9b043ff6e3d907c758fa5f950c828fed",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp real flat-product purity in dimension five by five | No DOI | Chapter 39 §39.13.1",
@@ -3532,6 +3538,110 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp fixed-block cutoff entropy for qubit memory at all tail energies",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Reuse the rank-preserving reduction in #1889, the factorization and entropy bounds in #1891, and the binary entropy comparisons in #1892. Formalize the sharp three-coordinate majorization and the explicit positive two-qubit block construction. Verify that the constructed purification realizes the required retained state, the tail cap and both entropy spectra. Establish the scalar optimizer and the finite polynomial candidate rule with its boundary cases.\n\n    Fixed rank-two retained block and two tail modes\n      -> compatible qubit-pair spectrum\n      -> closed form or cubic candidate calculation\n      -> exact entropy difference and realizing tail\n\n[Tu et al., Section 5](https://arxiv.org/html/2612.11891v1#S5) · [Bravyi, equation (2)](https://arxiv.org/abs/quant-ph/0301014v2) · [Finite reduction #1889](https://github.com/the-omega-institute/trureturing-requests/issues/1889) · [Threshold #1891](https://github.com/the-omega-institute/trureturing-requests/issues/1891) · [Qubit memory #1892](https://github.com/the-omega-institute/trureturing-requests/issues/1892)\n\nBravyi and Klyachko provide spectral compatibility for quantum marginals. Here a direct two-qubit construction realizes the minimum factor eigenvalue needed by the entropy objective. Winter and Berta et al. give continuity results on different feasible sets. The reviewed literature did not give this two-mode entropy optimum. The fixed-block cutoff uses an independently specified tail Hamiltonian and budget. Tu et al.'s general relative-trace question remains open.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/quant-ph/0301014v2",
+      "https://arxiv.org/html/2612.11891v1#S5",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1889",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1891",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1892"
+    ],
+    "request": 1893,
+    "request_kind": "formalization",
+    "source_digest": "2f500ca87771767f0f34c8f5b0522177a11ee246a11634b7620798befcf6f7e7",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact two-mode entropy completion for pure retained qutrit memory",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Reuse the finite coherent completion reduction in #1889 and the merged-spectrum inequality in #1891. Prove the ground-projection rank and energy estimate for the tail memory spectrum, then use it to separate the value achievable by the ground-mode construction from all smaller joint discarded ranks. Verify the finite uniform-head family and the explicit rational three-rank instance.\n\n    Fixed uniform head and independent tail energy gap\n      -> dimension bound on weight visible to the memory\n      -> entropy gap against all low-rank discarded blocks\n      -> optimal rank N and sharp first-order value\n\nWeis and Shirokov's affine-face theory gives the rank upper bound of the fixed-head completion from the number of constraints. The result below supplies a lower bound on the discarded rank of every optimizer. The independent asymptotics seat derived the proof, which was checked against the coherent model and the fixed-block equality analysis. The exact finite-q optimum outside the displayed bounds is open. The energy cutoff is an additional model assumption motivated by the trace comparison in Tu et al.\n\n[Tu et al., Section 5](https://arxiv.org/html/2612.11891v1#S5) · [Weis and Shirokov, Lemma 4.1 and Theorem 4.2](https://doi.org/10.68381/jca28049) · [Finite reduction #1889](https://github.com/the-omega-institute/trureturing-requests/issues/1889) · [Threshold #1891](https://github.com/the-omega-institute/trureturing-requests/issues/1891) · [Two-mode qutrit result #1893](https://github.com/the-omega-institute/trureturing-requests/issues/1893)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.11891v1#S5",
+      "https://doi.org/10.68381/jca28049",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1889",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1891",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1893"
+    ],
+    "request": 1894,
+    "request_kind": "formalization",
+    "source_digest": "fc5633c23b4f5c623b3689c855fca2073522728c0c3a269bb2fa9bdb52fd4730",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Optimal discarded rank is unbounded in fixed-block entropy completion",
     "translations": {}
   }
 ]
