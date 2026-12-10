@@ -5354,5 +5354,168 @@
     "target": null,
     "title": "Formalize the near-full primary crossover via parabolic modular scaling",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact negative subcap for the physical coupled Q6.1 game” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/6258d4b8f579e63f5ace3e5ececb3b4ad4a239be/Meta/Digestion/atoms/sha256/53f3bdcd24aac685cc06f24c728004084faee14036a3174ff7d7cfa34ae428fe",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/6258d4b8f579e63f5ace3e5ececb3b4ad4a239be/Meta/Digestion/atoms/sha256/fd3750bf654b2c4150dd93595c5038c09638768881dc448a618fa0da249f8dd8",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/6258d4b8f579e63f5ace3e5ececb3b4ad4a239be/Meta/Digestion/backfill/meyerovitch-young-assignment-threshold-and-coupled-rotation-continuation-iv/context/53f3bdcd24aac685cc06f24c728004084faee14036a3174ff7d7cfa34ae428fe.json",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/6258d4b8f579e63f5ace3e5ececb3b4ad4a239be/Meta/Digestion/backfill/meyerovitch-young-assignment-threshold-and-coupled-rotation-continuation-iv/context/fd3750bf654b2c4150dd93595c5038c09638768881dc448a618fa0da249f8dd8.json",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/6258d4b8f579e63f5ace3e5ececb3b4ad4a239be/docs/develop/theory/MEYEROVITCH_YOUNG_ASSIGNMENT_THRESHOLD_AND_COUPLED_ROTATION_CONTINUATION_IV.md",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/1131"
+    ],
+    "request": 1930,
+    "request_kind": "formalization",
+    "source_digest": "55a8e2798b943da6c39b322a2ea9688e8fc7041155dfa9f37aff5971c79349c7",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact negative subcap for the physical coupled Q6.1 game",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the critical double-log law and fixed-interval power for chiral current mixtures” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.02581v1#S5.SS5",
+      "https://github.com/the-omega-institute/trureturing/blob/5c944556f920f3b2806b458e82866ad0544e7b5b/D5/S3/Quantum/Divergence/ForwardHockeyStickIntegral.lean#L186",
+      "https://github.com/the-omega-institute/trureturing/pull/42806"
+    ],
+    "request": 1931,
+    "request_kind": "formalization",
+    "source_digest": "8cdfb22c4dd8fcd015e33b534b1c20392bad91e586ee10d535d617609bff1edb",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the critical double-log law and fixed-interval power for chiral current mixtures",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the sharp Choi conditional-information budget for hidden diamond separation” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/1405.0137",
+      "https://arxiv.org/html/2303.01952v5",
+      "https://arxiv.org/html/2603.07037v1#S5",
+      "https://arxiv.org/html/2611.20366v1",
+      "https://github.com/the-omega-institute/trureturing/blob/3b3bd716ce83052b4b0fce86a695f9718cc55197/D5/S3/Quantum/Information/StrongSubadditivity.lean#L77"
+    ],
+    "request": 1932,
+    "request_kind": "formalization",
+    "source_digest": "7e05f842d30e4cd16a553af696c42392b8cfa23b86e28433f1e5ebafe2190b6d",
+    "state": "preparing",
+    "statement": "Liu–Wild ask for tight diamond bounds from local Choi data under exponential conditional mutual information decay. Existing repository results give explicit obstructions at maximal diamond distance. For a pair of channels of input dimension (D) with equal normalized Choi (AB) and (BC) marginals, the target is the exact minimum of the maximum Choi conditional mutual information for unhalved diamond distance Δ. It is ((\\log 2-h(1/2+\\Delta/4))/D), where (h) is binary entropy in nats. Binary-output marked parity channels attain every value and share all proper paired marginals. [Source §V and Appendix D](https://arxiv.org/html/2603.07037v1#S5)\n\n```text\nBefore   proper Choi observations + exponentially small CMI -> distance-two examples\nAfter    common AB, BC + CMI -> Holevo budget -> sharp bound on diamond separation\n         marked parity with one biased bit -> equality at every distance\n```",
+    "target": null,
+    "title": "Formalize the sharp Choi conditional-information budget for hidden diamond separation",
+    "translations": {}
   }
 ]
