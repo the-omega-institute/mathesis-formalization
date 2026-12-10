@@ -4251,5 +4251,58 @@
     "target": null,
     "title": "[Formalization] Sharp short-time Heisenberg contraction and optimal restricted reservoir placement",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Global fixed-budget spectral-gap optimality for the three-spin XXX chain” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.13133v1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1903"
+    ],
+    "request": 1907,
+    "request_kind": "formalization",
+    "source_digest": "d142a235fde5b640ee28086b5219302b145d0b68d66f4758bce3f9d20b50870d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Global fixed-budget spectral-gap optimality for the three-spin XXX chain",
+    "translations": {}
   }
 ]
