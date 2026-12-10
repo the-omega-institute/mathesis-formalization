@@ -5736,5 +5736,207 @@
     "target": null,
     "title": "Formalize sharp classical stability and quantum instability of noisy Choi windows",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- Reuse the finite matrix, partial trace and relative entropy infrastructure. Prove the root-fidelity bound for the marginals of a positive operator dominated by a product state.\n- Prove the projected-purification identity and derive the uniform upper bound, including different reduced supports.\n- Check the exact weak-link distances, the linear bound when an endpoint is pure and the Choi transfer hypotheses.\n\nTwo Codex CLI seats independently derived projection proofs, one dimension-free and one by spectral truncation. A separate Codex CLI seat audited the ordered-block proof and recomputed the sharpness example. The proofs below are analytic and the Lean targets are pending. [Gao–Yu, Theorem 3.9](https://arxiv.org/html/2209.02240v1#S3.SS3) · [Liu–Wild, §V](https://arxiv.org/html/2603.07037v1#S5)\n\n\n### Dimension-free projection and fidelity proof\n\n```text\nLet T(r,s) = (1/2)||r-s||_1. For normalized pure states rho and sigma\non finite-dimensional ABC, assume I(A:C|B)_rho = I(A:C|B)_sigma = 0.\nSet x = T(rho_AB,sigma_AB), y = T(rho_BC,sigma_BC), and epsilon=max(x,y).\nThen\n\n  T(rho,sigma) <= min{1, 9 epsilon^(2/3)}.                    (T)\n\nNo common Markov decomposition, common endpoint marginal, or restriction\non the relative B unitary is assumed. The supplied weak-link example\nhas dimensions (2,4,2), so exponent 2/3 is optimal both uniformly and in\nthat fixed dimension for this pure class. The coefficient 9 is not\nclaimed optimal.\n\n1. TWO FIDELITY FACTS AND A PRODUCT-DOMINATION LEMMA\n\nUse root fidelity F(R,S)=||sqrt(R)sqrt(S)||_1, allowing subnormalized\npositive R. Powers--Stoermer and Schatten Holder give\n\n |F(R,S)-F(R,S')| <= sqrt(Tr R) ||sqrt(S)-sqrt(S')||_2\n                  <= sqrt(Tr R) sqrt(||S-S'||_1).           (1)\n\nFor vectors z on X tensor C, the function\n  z -> F(Tr_X |z><z|, tau_C)\nis a seminorm: reshape z as a matrix Z:C -> X and it is\n||Z sqrt(tau_C^T)||_1. Thus it satisfies the triangle inequality.\nThe transpose only records the choice of reshaping basis.\n\nProduct-domination lemma. Let R>=0 on A tensor C, tau_A,tau_C be\nnormalized states, K>0, and suppose R <= K tau_A tensor tau_C.\nPut r=Tr R. Then\n\n  r^(3/2) <= sqrt(K) F(R_A,tau_A) F(R_C,tau_C).             (2)\n\nProof. For r=0 both sides are zero. For r>0 let eta=R/r. Domination\nand operator monotonicity of log give\n  D(eta || tau_A tensor tau_C) <= log(K/r).\nAll supports needed for these expressions are contained in the\nreference support. The relative entropy chain identity and\nnonnegativity of mutual information give\n  D(eta_A||tau_A) + D(eta_C||tau_C)\n      <= D(eta || tau_A tensor tau_C).\nUse D(a||b)>=-2 log F(a,b) on both marginals. Consequently\n  F(eta_A,tau_A) F(eta_C,tau_C) >= sqrt(r/K).\nSince F(R_A,tau_A)=sqrt(r) F(eta_A,tau_A), multiplication yields (2).\nThe logarithm convention cancels provided it is consistent. For singular eta, apply log monotonicity after adding delta times the identity on the reference support to both sides of the dominating inequality, then take delta down to zero in the trace against eta. This lemma\nis dimension-free and does not assume commutativity.\n\n2. PUT ONLY THE FIRST PURE STATE IN PRODUCT FORM\n\nWrite rho=|psi><psi| and sigma=|phi><phi|. For a pure tripartite\nstate, I(A:C|B)=I(A:C), so the two Markov assumptions are exactly\n\n  rho_AC = rho_A tensor rho_C,\n  sigma_AC = sigma_A tensor sigma_C.                       (3)\n\nBy the purification structure of a product state, isometrically\nenlarge B, if needed, and identify it with L tensor R so that\n\n  psi = alpha_AL tensor beta_RC\n\nwith alpha,beta normalized pure vectors. This enlargement preserves\nall the trace distances in question. One can map the Schmidt-grid\nsupport of psi to L tensor R and embed the unused B subspace in the\nremaining tensor-product space; it does not constrain phi.\n\nOn the full space let\n  P = |alpha><alpha|_AL tensor I_RC,\n  Q = I_AL tensor |beta><beta|_RC.\nThese projections commute. The support of rho_AB is contained in P,\nand the support of rho_BC is contained in Q. Write the orthogonal\nfour-part decomposition\n\n  phi = m psi + u + v + w,\n  m psi = P Q phi,\n  u = P (I-Q) phi,\n  v = (I-P) Q phi,\n  w = (I-P)(I-Q) phi.                                    (4)\n\nThe global pure-state distance therefore satisfies\n\n  T(rho,sigma)^2 = 1-|m|^2 = ||u||^2+||v||^2+||w||^2.     (5)\n\n3. LOCAL DISTANCES CONTROL THE SINGLE-PROJECTION COMPONENTS\n\nPut z=(I-P)phi and R_C^z=Tr_AB |z><z|. The effect I-P on AB gives\n\n  ||z||^2 <= x.                                          (6)\n\nProjected-purification identity:\n\n  F(R_C^z,sigma_C) = ||(I-P) sigma_AB||_1 <= 2x.            (7)\n\nTo verify the identity directly, reshape phi as F:C -> AB. Then\nsigma_AB=F F*, sigma_C=(F*F)^T and R_C^z=(F*(I-P)F)^T.\nPolar decomposition of F gives\n  F(R_C^z,sigma_C)=||(I-P)F sqrt(F*F)||_1\n                =||(I-P)F F*||_1.\nThe final bound in (7) uses (I-P)rho_AB=0 and trace-norm contraction\nunder multiplication by a projection.\n\nLet c=T(rho_C,sigma_C)<=y, and a=T(rho_A,sigma_A)<=x. By (1),\n\n  F(R_C^z,rho_C) <= 2x+sqrt(2xc).                         (8)\n\nSince v=(I-P)Q phi=Qz and beta purifies rho_C, Uhlmann's inequality\ngives ||v|| <= F(R_C^z,rho_C). More explicitly, v=xi_AL tensor beta_RC;\nits norm is the supremum of |<e tensor beta,z>| over unit e in AL,\nand each e tensor beta is a purification of rho_C. Interchanging\nA,C gives\n\n  ||v|| <= 2x+sqrt(2xc) <= (2+sqrt(2))epsilon <= 4epsilon,\n  ||u|| <= 2y+sqrt(2ya) <= (2+sqrt(2))epsilon <= 4epsilon.  (9)\n\n4. THE DOUBLE-PROJECTION COMPONENT HAS SMALL MARGINAL FIDELITIES\n\nSet tau_A=(rho_A+sigma_A)/2 and tau_C=(rho_C+sigma_C)/2.\nThe unhalved distance ||tau_C-sigma_C||_1 equals c, not 2c.\nEquations (1), (6), and (7) show\n\n  F(R_C^z,tau_C) <= 2x+sqrt(xc).                          (10)\n\nAs w=z-v and v=xi_AL tensor beta_RC, the seminorm triangle inequality\nand F(rho_C,tau_C)<=1 give\n\n  F(w_C,tau_C)\n    <= F(R_C^z,tau_C)+F(v_C,tau_C)\n    <= 2x+sqrt(xc)+||v||\n    <= 4x+(1+sqrt(2))sqrt(xc)\n    <= (5+sqrt(2))epsilon <= 7epsilon.                    (11)\n\nHere w_C denotes Tr_AB |w><w|. Symmetrically,\n\n  F(w_A,tau_A) <= 4y+(1+sqrt(2))sqrt(ya) <= 7epsilon.       (12)\n\nThese are root fidelities of subnormalized marginals. They are not\nordinary marginal trace-distance estimates; keeping this distinction\nis essential to the exponent.\n\n5. PRODUCT DOMINATION OF THE DOUBLE-PROJECTION COMPONENT\n\nThe vector w equals phi-Pphi-Qphi+PQphi. Vector Cauchy--Schwarz gives\n\n  |w><w| <= 4 (|phi><phi|+|Pphi><Pphi|\n                   +|Qphi><Qphi|+|PQphi><PQphi|).\n\nAfter tracing B, the four terms obey respectively\n\n  (phi)_AC        = sigma_A tensor sigma_C,\n  (Pphi)_AC      <= rho_A tensor sigma_C,\n  (Qphi)_AC      <= sigma_A tensor rho_C,\n  (PQphi)_AC     <= rho_A tensor rho_C.\n\nFor example, Pphi=alpha_AL tensor eta_RC and eta_C<=sigma_C, since\npostselection on a projection on AB gives a subnormalized C state\nbounded by sigma_C. The analogous assertion holds for Qphi.\nThus, with R=w_AC,\n\n  R <= 4 (rho_A+sigma_A) tensor (rho_C+sigma_C)\n    = 16 tau_A tensor tau_C.                             (13)\n\nApply (2) with K=16, r=||w||^2 and (11)--(12):\n\n  ||w||^3 <= 4 F(w_A,tau_A)F(w_C,tau_C)\n           <= 196 epsilon^2.\n\nIn particular ||w|| <= 7 epsilon^(2/3), since 196<7^3.\nEquations (5) and (9), and 0<=epsilon<=1, now give\n\n  T(rho,sigma)^2 <= 32 epsilon^2+49 epsilon^(4/3)\n                 <= 81 epsilon^(4/3),\n\nwhich proves (T). The case epsilon=0 follows directly from (6) and\nits A/C counterpart: phi lies in the one-dimensional range PQ.\nZero-rank and zero-support cases therefore cause no inverse or\nregularization problem.\n\nKeeping the unrounded constants gives the valid stronger estimate\n\n T(rho,sigma)^2\n <= 2(2+sqrt(2))^2 epsilon^2\n    + [4(5+sqrt(2))^2]^(2/3) epsilon^(4/3).\n\nThe resulting single coefficient is about 7.30372136551. The bound with coefficient 9 follows from the exact inequalities above.\n\n6. SAME-ENDPOINT SPECIALIZATION AND SHARPNESS\n\nWhen rho_A=sigma_A and rho_C=sigma_C, a=c=0 in the preceding proof,\nand one obtains the particularly simple arbitrary-middle-unitary bound\n\n  T(rho,sigma)^2 <= 4x^2+4y^2+16(xy)^(2/3).              (14)\n\nThis covers all relative B unitaries, including unitaries that mix\nSchmidt sectors. It is not limited to diagonal controlled phases.\n\nFor the existing lower example in requests issue 1936, use\n\n psi_t = (|00>+t|11>)_AL (|00>+t|11>)_RC / (1+t^2),\n phi_t = controlled-Z_LR psi_t,      t>0.\n\nBoth states are pure Markov, and the endpoint marginals agree. The\nlocal and global half trace distances are\n\n  epsilon_t = 2t^3/(1+t^2)^2,\n  delta_t = 2t^2/(1+t^2) sqrt(1-t^4/(1+t^2)^2).\n\nHence delta_t / epsilon_t^(2/3) -> 2^(1/3), and for every alpha>2/3,\ndelta_t/epsilon_t^alpha is unbounded. Together with (T), this fixes\nthe optimal pure-state exponent at 2/3. The same fixed (2,4,2)\ndimensions already witness the obstruction.\n\n7. A LIMITED MIXED-STATE COROLLARY\n\nFor a mixed exact Markov state, an eigenvector attaining its largest\neigenvalue can be chosen to be a pure Markov state: choose the relevant\nHJPW block and product eigenvectors of its two link density matrices.\nFor rho,sigma let eta_r=1-lambda_max(rho), eta_s=1-lambda_max(sigma),\nand eta=eta_r+eta_s. Their selected pure Markov projectors are at\ndistance eta_r,eta_s from the original states. Contraction and the\ntriangle inequality therefore give\n\n  T(rho,sigma) <= min{1, eta + 9 min{1,epsilon+eta}^(2/3)}. (15)\n\nIn particular the 2/3 rate extends to families with eta=O(epsilon).\nFor general mixed states (15) has a nonvanishing purity term and\ndoes not improve the general uniform exponent.\n\n8. THE MIXED-STATE BOUNDARY\n\nThe original target quantifies over arbitrary exact mixed Markov\nrho,sigma, with unrelated decompositions of B. This remains OPEN in\nthis attempt. No upper exponent greater than 1/2 is established for\nthat full class, and no new lower obstruction is claimed.\n\nPurity is used in three distinct, non-optional places above:\n(a) the first state supplies commuting link projections P,Q with\n    one-dimensional intersection;\n(b) the second state's AC marginal is a product, enabling (13);\n(c) the two local density matrices belong to the same purification\n    phi, giving the projected-purification identity (7) simultaneously\n    on the two sides.\n\nAn arbitrary mixed Markov state can have classically correlated AC,\nand its HJPW link factors can be mixed. Choosing spectral pure Markov\ncomponents does not supply a common coupling of the two marginal\nensembles with O(epsilon) cost. Choosing separate Uhlmann alignments\non AB and BC does not prove they are the same joint realization.\nA square-root loss in such a lift would destroy the improvement.\nConsequently neither spectral decomposition nor purification alone\ntransfers this theorem to arbitrary mixed Markov pairs.\n\nA precise reusable sufficient condition for a mixed extension is a\nreplacement of (4)--(5) by a trace-distance-controlled decomposition\nwhose interaction term has product domination with a bounded K and\nwhose two marginal root fidelities are O(epsilon), all for the same\njoint realization. Equation (2) would then supply the 2/3 term. This\ncondition is not proved here. No claim is made that regularized Petz\nmaps or pinching solve this missing mixed-state alignment problem.\n```\n\n### Ordered blocks, spectral truncation and low-dimensional cases\n\n```text\nThe sharp two-thirds modulus for pure quantum Markov states\n\nLet psi and phi be unit vectors on finite-dimensional A,B,C whose pure\nstates rho and sigma each satisfy I(A:C|B)=0. Write\n  e=max{T(rho_AB,sigma_AB), T(rho_BC,sigma_BC)},   T(X,Y)=||X-Y||_1/2.\nThere is a constant depending only on dim A and dim C such that\n  T(rho,sigma) <= K_(dim A,dim C) e^(2/3).\nIn dimensions (2,4,2) the exponent is sharp, by the controlled-phase\npair from #1936. The upper bound also applies when reduced states have\ndifferent supports, and its constant is independent of dim B.\n\n1. Gram matrices and the two observed operator blocks\n\nFor a pure state I(A:C|B)=I(A:C). Hence rho_AC and sigma_AC are products\nof their respective A and C states. Choose fixed orthonormal bases of\nA and C diagonalizing the two factors for rho, with basis vectors\ni=0 and j=0 chosen for largest eigenvalues. Use the same bases for sigma.\nLet b_ij=(<i| tensor 1 tensor <j|) psi be a column vector in B.\nWrite tildes for the corresponding quantities for phi. Let P and Q\nbe the transposes of rho_A and rho_C in these bases, so\n  <b_(i'j'), b_ij> = P_(i'i) Q_(j'j).\nHere inner products are conjugate-linear in the first argument.\nPut p_i=P_ii and q_j=Q_jj. The unadorned P,Q are diagonal and\np_0>=1/dim A, q_0>=1/dim C. The tilded matrices need not be diagonal.\nContraction under partial trace gives ||P-Ptilde||_op,\n||Q-Qtilde||_op<=2e.\n\nLet E_i map C's coordinate space to B with columns b_ij as j varies,\nand let F_j map A's coordinate space to B with columns b_ij as i varies.\nThe Gram identity gives E_i^* E_i=p_i Q and F_j^* F_j=q_j P, so\n||E_i||<=sqrt(p_i), ||F_j||<=sqrt(q_j). This holds for tildes\nwith their own diagonal weights. The AB blocks\nA_i=E_i E_0^* and BC blocks C_j=F_j F_0^* are directly observed. For\nevery i,j their operator norm differences from the tilded blocks\nare at most 2e, by compression of the measured marginal difference.\nAlso ||A_i||<=sqrt(p_i), ||C_j||<=sqrt(q_j).\n\n2. Fix a phase using a well-weighted entry\n\nMultiplication of the two observed positive blocks gives\n  A_0 C_0 = (E_0 Q e_0^C)(F_0 P e_0^A)^*.\nIndeed (E_0^* F_0)_(j,i)=Q_(j,0) P_(0,i).\nFor rho the product is precisely p_0 q_0 b_00 b_00^*.\nFor sigma the vectors Etilde_0 Qtilde e_0^C and\nFtilde_0 Ptilde e_0^A are within 2e of q_0 btilde_00 and\np_0 btilde_00 respectively, by the Gram norm estimates and the\noperator differences of P,Q. The two observed block products are\nwithin 4e of one another in operator norm. Their norms and the\nnorms of all the vectors discussed here are bounded by one.\nIt follows that\n  ||b_00 b_00^* - btilde_00 btilde_00^*||_op <= C_(dim A,dim C) e.\nBoth squared norms are p_0 q_0 and ptilde_0 qtilde_0 respectively,\nand they are bounded below by a positive dimension-dependent\nconstant for sufficiently small e. Align their phase by\nmultiplying phi by a scalar of modulus one. Then\n  ||b_00-btilde_00||=O_(dim A,dim C)(e).\nFor instance the rank-one operator difference has rank at most\ntwo, hence trace norm at most twice operator norm. Its normalized\nprojectors are at the same order of distance because the norms\nare bounded below and their squared norm difference is O(e).\nThe aligned unit vectors are within sqrt(2) times their projector\noperator distance. The difference of their lengths is also O(e).\n\n3. Recover individual coefficients with the better marginal weight\n\nThe Gram identity yields the following two identities, in any bases,\nwhere b=b_00 and e_j^C,e_i^A are standard coordinate vectors:\n  A_i C_j b = q_0 (P^2)_00 E_i Q e_j^C,\n  C_j A_i b = p_0 (Q^2)_00 F_j P e_i^A.\nFor example F_0^* b=q_0 P e_0^A and\nE_0^* F_j=(Q e_j^C)(e_0^A)^*P, giving the first identity.\nThe second follows by exchanging A and C. In the chosen eigenbases\nfor rho the right hand sides are\n  gamma q_j b_ij and nu p_i b_ij,\nwhere gamma=q_0 p_0^2 and nu=p_0 q_0^2 are bounded below in fixed\nA,C dimensions.\n\nLet M=max(p_i,q_j). First suppose M>=e^(2/3) for 0<e<=1 and\nq_j=M. The block bounds, phase alignment and ptilde_i<=p_i+2e,\nqtilde_j<=q_j+2e show\n  ||A_i C_j b - Atilde_i Ctilde_j btilde||=O(e sqrt(M)).\nIndeed the two product terms from one block difference are\nbounded by 2e times the norm of the other block, which is O(sqrt M).\nThe term from phase alignment is O(e) times their product O(M).\nIn the tilded identity the constant gammatilde differs from gamma\nby O(e) and\n  ||Etilde_i Qtilde e_j^C - q_j btilde_ij||\n    <= ||Etilde_i|| ||Qtilde-Q|| <= O(e sqrt(M)).\nBecause ||btilde_ij||=O(M), the resulting tilded vector differs\nfrom gamma q_j btilde_ij by O(e sqrt M). Dividing by gamma q_j\ntherefore gives\n  ||b_ij-btilde_ij|| = O(e/sqrt M) = O(e^(2/3)).\nIf instead p_i=M, use the second product identity and nu p_i.\nIf M<e^(2/3), both coefficient norms are at most M+2e, by their\nproduct squared norms. Their difference is again O(e^(2/3)).\nFor e=0 the identities give exact agreement when M>0 and the\nzero-weight coefficients both vanish. For larger e where anchor\nnormalization is not used, increase the dimension-dependent\nconstant using T<=1.\n\nSum squares of the coefficient differences in the two fixed\northonormal bases to bound ||psi-phi|| by K e^(2/3). The exact pure\nstate trace-distance formula yields T(rho,sigma)<=||psi-phi|| after\nphase alignment. This completes the inverse modulus.\n\n4. Sharpness, and the interpretation for finite observations\n\nThe weak-link example in #1936 takes two pure qubit links with\nSchmidt amplitudes proportional to 1,t and applies a controlled\nsign on the two qubits at B. Both states are exact Markov, the\ntwo marginal half trace distances equal 2t^3/(1+t^2)^2, and\nthe global half trace distance equals\n  2t^2/(1+t^2) sqrt(1-t^4/(1+t^2)^2).\nThe ratio of the global error to e^(2/3) tends to 2^(1/3).\nThus for (2,4,2) no larger exponent can hold. This also gives\na sharp consequence for pure-output replacer channels. Their\nnormalized Choi states include independent mixed input references,\nand the distance statements reduce to the corresponding output\nstate statements. More generally the upper applies to comparisons\nwhose full paired Choi states themselves are pure and exact Markov,\nusing the usual D-factor transfer from Choi trace to diamond distance\nfor fixed input dimension D.\n\nThe stated upper relies on purity through the Gram factorization.\nThe sharp exponent for arbitrary mixed exact Markov pairs remains\nopen. Reference anchors are Gao–Yu's stability bound for general\nquantum Markov chains and Liu–Wild's diamond reconstruction question,\ntogether with the controlled-phase obstruction and Choi normalization\nin request #1936.\n\n5. A dimension-explicit bound and the small-middle boundary\n\nThe geometry seat independently proved the bound\nT(rho,sigma)<=25 max(dim A,dim C)^(1/3) e^(2/3).\nHere is its projection argument.\n\nIndependently purify the two factors of rho_AC as a_AL and c_RC.\nUniqueness of purification embeds L tensor R in B by an isometry.\nOn AB let P_a be the embedded projection |a><a| tensor I_R,\nand on BC let P_c be I_L tensor |c><c|. Extend both by zero on the\nunused part of B before extending to ABC. They commute and their\nproduct is |psi><psi|.\n\nFor a threshold tau>0 let E,F be the spectral projections of\nsigma_A,sigma_C for eigenvalues at least tau. A Schmidt\ndecomposition phi=sum_j sqrt(s_j) f_j tensor g_j across AB:C\ngives\n  ||(1-P_a) F phi||^2\n    <= tau^(-1) sum_j s_j^2 ||(1-P_a) f_j||^2\n    = tau^(-1) ||(1-P_a) sigma_AB||_2^2\n    <= 4 e^2/tau .\nThe last inequality uses (1-P_a)rho_AB=0 and the bound of the\nHilbert-Schmidt norm by trace norm. Similarly\n||(1-P_c) E phi||<=2 e/sqrt(tau).\n\nFor clarity put x=T(rho_AB,sigma_AB), y=T(rho_BC,sigma_BC).\nThe two projected vectors take the forms F phi=a tensor u+r,\nE phi=v tensor c+s, with ||r||<=2x/sqrt(tau), ||s||<=2y/sqrt(tau).\nThe vectors a tensor u and v tensor c are understood in the B\nisometry. The residuals include any unused B component. The\nvectors u and v have norm at most one. Apply E and F to these\nequations and compare them to get ||Ea tensor u-v tensor Fc||<=h\nwhere h=||r||+||s||. If ||Ea|| and ||Fc|| are at least 1/sqrt(2),\ncontraction with <Ea|/||Ea||^2 gives\n  ||u-z Fc||<=sqrt(2)h,  z=<Ea,v>/||Ea||^2,\nand substitution gives ||v-z Ea||<=2sqrt(2)h. Also |z|<=sqrt(2).\nThe projection E+F-EF retains all but the joint discarded sector.\nThe triangle inequality on this projection gives\n||(E+F-EF)(phi-z psi)||<=(1+3sqrt(2))h.\n\nThe discarded probabilities of sigma_A and sigma_C are at most\n(dim A) tau and (dim C) tau. For rho the bounds have additional\nx,y respectively. Since both outer marginals are products,\nthe norms of the joint discarded components of phi and psi are\nat most sqrt(dim A dim C) tau and\nsqrt(((dim A)tau+x)((dim C)tau+y)) respectively. The pure state\ndistance is at most ||phi-z psi||. With d=max(dim A,dim C) and\ntau=(e/d)^(2/3), put z0=d^(1/3)e^(2/3). If z0<1/4, the discarded\nprobabilities of rho are at most z0+e<=2z0, so the retained\nnorms meet the hypothesis. The entire bound is at most\n  [4(1+3sqrt(2))+1+2sqrt(2)] z0 <25 z0.\nFor z0>=1/4 use T<=1. For e=0 take the limit as tau tends to zero.\n\nIf rho_A is pure, put E=|a_A><a_A| and r=Tr(E sigma_A).\nIn the exact Markov purification of sigma the AB off-diagonal\nblock E sigma_AB(1-E) has trace norm sqrt(r(1-r)). The corresponding\nblock in rho_AB vanishes, so sqrt(r(1-r))<=x. This uses the bound\nof one off-diagonal block of a Hermitian matrix by half its trace\nnorm, obtained by subtracting conjugation by 2E-I. Measurement\ncontraction gives 1-r<=x. For x<1/2 the normalized projection E phi\nis within half trace distance sqrt(2)x of phi. It shares the pure\nA factor of rho. Comparing their BC marginals after that projection\ngives T(rho,sigma)<=y+2sqrt(2)x. The same bound follows from T<=1\nif x>=1/2. An exchange of endpoints gives the result if rho_C is\npure. For dim B<=3, rank(rho_A) rank(rho_C)<=dim B forces a pure\nendpoint. If an outer dimension equals one, a measured marginal\nis the full state. Varying a product pure state on one nontrivial\nsite attains linear order in each of these dimensions. If all\nthree dimensions equal one, the modulus is zero.\n```",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2209.02240v1#S3.SS3",
+      "https://arxiv.org/html/2603.07037v1#S5"
+    ],
+    "request": 1937,
+    "request_kind": "formalization",
+    "source_digest": "7c21706d20f14e25434d93862082e5056c05ef1403813633dd16ed960be7932e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp two-thirds modulus for pure quantum Markov reconstruction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Small support gaps for simplicial cycles in coherent Q9 fillings” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2610.09483v1#Thmproblem2",
+      "https://github.com/the-omega-institute/trureturing/blob/a17410d94c0d0b5bfe703806c73af84b4c5a72dc/D5/S3/Combinatorics/Graph/HypercubeCritical/ComponentBoundary/Q9ShellTetrahedronCycle.lean"
+    ],
+    "request": 1938,
+    "request_kind": "formalization",
+    "source_digest": "7124a2015e8eee95a66de26ae7820da58d3f6da67d4257a77a8cf766992decb8",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Small support gaps for simplicial cycles in coherent Q9 fillings",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- Reuse existing positive matrix, pseudoinverse, spectral decomposition and partial trace lemmas. State the Markov block structure on the support of the middle marginal.\n- Prove the reciprocal spectral identity using actual spectral projections, including repeated eigenvalues.\n- Derive an explicit uniform constant at fixed dimensions. Verify that the matching lower example from #1936 has the same middle marginal.\n\nThe pure-state result in #1937 covers differing middle marginals. The unrestricted mixed-state exponent remains open. [Gao–Yu](https://arxiv.org/html/2209.02240v1#S3.SS3) · [Hayden–Jozsa–Petz–Winter](https://arxiv.org/abs/quant-ph/0304007) · [Liu–Wild](https://arxiv.org/html/2603.07037v1#S5)\n\nAn independent Codex CLI audit verified the spectral identity, explicit constant and sharpness, and found no matching result in the sources checked. Lean verification remains pending.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/quant-ph/0304007",
+      "https://arxiv.org/html/2209.02240v1#S3.SS3",
+      "https://arxiv.org/html/2603.07037v1#S5"
+    ],
+    "request": 1939,
+    "request_kind": "formalization",
+    "source_digest": "9a51449b4d6d667e66aa04942470169695c86eee82c335081e03299c0f2ca362",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize sharp quantum Markov stability with a shared middle marginal",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- Reuse normalized Choi operators, finite channels and the trace-norm pairing to verify the accepted-effect identity and the two norm bounds.\n- Verify the Weyl circuit, orthogonal Bell sectors and the single-jump probabilities at arbitrary dimension.\n- Prove the sharp asymptotic exponents and the acceptance-weighted missed-jump formula for a classical record channel.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2009.13493v2",
+      "https://arxiv.org/abs/2103.05179v2",
+      "https://arxiv.org/abs/2612.13846v1"
+    ],
+    "request": 1940,
+    "request_kind": "formalization",
+    "source_digest": "267339d01ae6ac172760a78e99608d1ea6163e58053d47a1fd4aa4b6c4d290bb",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize sharp postselection stability under one-sided Lindblad noise in Quantum Nature Import",
+    "translations": {}
   }
 ]
