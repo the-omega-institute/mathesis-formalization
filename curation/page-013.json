@@ -5041,5 +5041,55 @@
     "target": null,
     "title": "[Formalization] Let H1=[[0,2,0,0],[2,0,0,0],[0,0,0,1],[0,0,1,0]], H2=diag(1,-1,2,-2), T=[[0,0,1,0],[0,0,0,1],[1,0,0,0],[0,1,0,0]], rho_x=diag(1+x,1+x,1-x,1-x)/4 a… | No DOI | Eqs. (81)–(83), Theorem 5 and its following N=2 equality, and Theorem 6/Eq. (92).",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Order-102 universal components require at least fifteen minority edges” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1924,
+    "request_kind": "formalization",
+    "source_digest": "3b36473d2c6956de2fb5c5d74233ec9ec076c5fc018742023ab2ce3e025d9d78",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Order-102 universal components require at least fifteen minority edges",
+    "translations": {}
   }
 ]
