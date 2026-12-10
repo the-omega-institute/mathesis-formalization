@@ -5507,15 +5507,71 @@
       "https://arxiv.org/html/2303.01952v5",
       "https://arxiv.org/html/2603.07037v1#S5",
       "https://arxiv.org/html/2611.20366v1",
-      "https://github.com/the-omega-institute/trureturing/blob/3b3bd716ce83052b4b0fce86a695f9718cc55197/D5/S3/Quantum/Information/StrongSubadditivity.lean#L77"
+      "https://github.com/the-omega-institute/trureturing/blob/3b3bd716ce83052b4b0fce86a695f9718cc55197/D5/S3/Quantum/Information/StrongSubadditivity.lean#L77",
+      "https://github.com/the-omega-institute/trureturing/pull/42826"
     ],
     "request": 1932,
     "request_kind": "formalization",
-    "source_digest": "7e05f842d30e4cd16a553af696c42392b8cfa23b86e28433f1e5ebafe2190b6d",
+    "source_digest": "0d27fda00ea3af69a51c7b579ada229c2702e3c16d0a723bc48c3fee90c46f48",
     "state": "preparing",
     "statement": "Liu–Wild ask for tight diamond bounds from local Choi data under exponential conditional mutual information decay. Existing repository results give explicit obstructions at maximal diamond distance. For a pair of channels of input dimension (D) with equal normalized Choi (AB) and (BC) marginals, the target is the exact minimum of the maximum Choi conditional mutual information for unhalved diamond distance Δ. It is ((\\log 2-h(1/2+\\Delta/4))/D), where (h) is binary entropy in nats. Binary-output marked parity channels attain every value and share all proper paired marginals. [Source §V and Appendix D](https://arxiv.org/html/2603.07037v1#S5)\n\n```text\nBefore   proper Choi observations + exponentially small CMI -> distance-two examples\nAfter    common AB, BC + CMI -> Holevo budget -> sharp bound on diamond separation\n         marked parity with one biased bit -> equality at every distance\n```",
     "target": null,
     "title": "Formalize the sharp Choi conditional-information budget for hidden diamond separation",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the sharp exponential diamond ambiguity rate from short Choi windows” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/1405.0137",
+      "https://arxiv.org/html/2603.07037v1",
+      "https://arxiv.org/html/2603.07037v1#S5",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1932"
+    ],
+    "request": 1933,
+    "request_kind": "formalization",
+    "source_digest": "f746b8dac57a589845d78ce843ddda7b80d68118484ae2c219281fbcb9922a3e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp exponential diamond ambiguity rate from short Choi windows",
     "translations": {}
   }
 ]
