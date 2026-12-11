@@ -4455,11 +4455,13 @@
     "motivation": "",
     "references": [
       "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/6721f890d969700b8011db39667dffa3784bd714/books/quantum-geometry/en/ch39-s41-octarcon-klein64-master-blueprint-and-holographic-dissector.md#L424-L442",
+      "https://github.com/the-omega-institute/trureturing-books/blob/6721f890d969700b8011db39667dffa3784bd714/books/quantum-geometry/zh/ch39-s41-octarcon-klein64-master-blueprint-and-holographic-dissector.md#L424-L442",
       "https://github.com/the-omega-institute/trureturing-books/issues/7351#issuecomment-7429100536"
     ],
     "request": 1530,
     "request_kind": "formalization",
-    "source_digest": "003285cee3cbb62b688df1af3ef37e4216b8f4c8582bdf472c04c5f65eb0883f",
+    "source_digest": "a38e07d506a4954a990c3b7bd1658f9148b91ddb40792f4c1cbc09ebf9901606",
     "state": "preparing",
     "statement": "",
     "target": null,
