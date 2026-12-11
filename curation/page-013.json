@@ -7646,5 +7646,117 @@
     "target": null,
     "title": "Formalize a four-party purity inequality beyond Rains and all three-party coarsenings",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Publish the accepted Lean4Human proof of Hooshmand Problem 3.24(ii) and its positive-iterate subgroup lemma” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2604.08724v1#S3.I4.i2",
+      "https://github.com/lean4human/L4H-20261208-081219-55F6-Hooshmand324iiInfiniteDifferenceLengthOfPowers/blob/aed91d6736edc72efcd9b58e82e83fab6f457e34/lean/proofs/proposition/Solution.lean",
+      "https://github.com/lean4human/L4H-20261208-081219-55F6-Hooshmand324iiInfiniteDifferenceLengthOfPowers/blob/aed91d6736edc72efcd9b58e82e83fab6f457e34/lean/targets/proposition/Target.lean",
+      "https://github.com/lean4human/L4H-20261208-081219-55F6-Hooshmand324iiInfiniteDifferenceLengthOfPowers/pull/2",
+      "https://github.com/lean4human/L4H-20261208-081219-55F6-Hooshmand324iiInfiniteDifferenceLengthOfPowers/releases/download/paper-proof-pr-2-aed91d6736edc72efcd9b58e82e83fab6f457e34/receipt.json",
+      "https://github.com/lean4human/L4H-20261208-085504-2416-HooshmandFibonacciInfiniteDifferenceLength/blob/5990106a309bc0211a59b07c7af7543799b95ab6/lean/targets/proposition/Target.lean",
+      "https://github.com/the-omega-institute/lean4human/issues/564"
+    ],
+    "request": 1978,
+    "request_kind": "formalization",
+    "source_digest": "c4c165154b6d3e821008657d56b022838e39aeb06f5df8597baf34d8fea49f0c",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "Publish the accepted Lean4Human proof of Hooshmand Problem 3.24(ii) and its positive-iterate subgroup lemma",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Signed spectrum of the large-spacing Hankel operator | No DOI | Issue #9909, comment 7618556410, Corollary” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/9909#issuecomment-7618556410",
+      "https://github.com/the-omega-institute/trureturing/blob/f2e2e72c3eba0be6c2a2168a18147d1ed495b240/Golden/Frozen/state/D5/S3/Quantum/Analysis/CompactEigenbasis.lean.json"
+    ],
+    "request": 1979,
+    "request_kind": "formalization",
+    "source_digest": "ba7c4bd95947c684c275127dde654f68e83e94de1bae315330b103d56280577c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Signed spectrum of the large-spacing Hankel operator | No DOI | Issue #9909, comment 7618556410, Corollary",
+    "translations": {}
   }
 ]
