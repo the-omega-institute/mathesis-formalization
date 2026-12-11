@@ -6928,5 +6928,468 @@
     "target": null,
     "title": "Formalize sharp first-click tomography with a fixed weak detector",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the sharp nonobtuse ternary Gram determinant bound from a Rayleigh cap” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1962,
+    "request_kind": "formalization",
+    "source_digest": "7a0715fb4c70ced0f845b6aa7dd1d71dbb6992c4aac791e258b074e43c8ff99a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp nonobtuse ternary Gram determinant bound from a Rayleigh cap",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2510.24280v2\n- Public source: https://arxiv.org/abs/2510.24280v2\n- Source location: Section 2, Definition 2 and Conjecture 4; Section 6, Problems 5–6.\n- Note location: Theorem 1; Section 2 final-move tables; Appendix A.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1; Section 2 final-move tables; Appendix A., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For S0={4,22,35,38}, o_FvA(161)=(83,78), o_AvF(161)=(84,77), o_FvF(199)=o_FvA(199)=(115,84), and o_AvF(199)=o_AvA(199)=(116,83), with outcomes in starting-player… | No DOI | Section 2, Definition 2 and Conjecture 4; Section 6, Problems 5–6.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds exact declarations for the uncovered four-action finite outcomes; the cited result already contains the two symmetric heap-161 values.",
+    "references": [
+      "https://arxiv.org/abs/2510.24280v2"
+    ],
+    "request": 1963,
+    "request_kind": "formalization",
+    "source_digest": "c43b18e20c6935fe1249588b02e0c6c4a12fe9c7179688007890f3b331c58f06",
+    "state": "preparing",
+    "statement": "For S0={4,22,35,38}, o_FvA(161)=(83,78), o_AvF(161)=(84,77), o_FvF(199)=o_FvA(199)=(115,84), and o_AvF(199)=o_AvA(199)=(116,83), with outcomes in starting-player/opponent order.",
+    "target": null,
+    "title": "[Formalization] For S0={4,22,35,38}, o_FvA(161)=(83,78), o_AvF(161)=(84,77), o_FvF(199)=o_FvA(199)=(115,84), and o_AvF(199)=o_AvA(199)=(116,83), with outcomes in starting-player… | No DOI | Section 2, Definition 2 and Conjecture 4; Section 6, Problems 5–6.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2510.24280v2\n- Public source: https://arxiv.org/abs/2510.24280v2\n- Source location: Section 6, Problem 5 and Problem 6.\n- Note location: Corollary 2.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For S0={4,22,35,38}, o_FvA^2(161)-o_FvF^2(161)=o_AvA^2(161)-o_AvF^2(161)=1 and o_AvF^1(199)-o_FvF^1(199)=o_AvA^1(199)-o_FvA^1(199)=1. | No DOI | Section 6, Problem 5 and Problem 6.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the same four-action set’s profitable unilateral deviation for either player against either fixed opponent convention, including both negative answers to Problem 6.",
+    "references": [
+      "https://arxiv.org/abs/2510.24280v2"
+    ],
+    "request": 1964,
+    "request_kind": "formalization",
+    "source_digest": "0f560074041abed39fc8f39dea064ea08b32f401ad457e6856811f52b6dfb704",
+    "state": "preparing",
+    "statement": "For S0={4,22,35,38}, o_FvA^2(161)-o_FvF^2(161)=o_AvA^2(161)-o_AvF^2(161)=1 and o_AvF^1(199)-o_FvF^1(199)=o_AvA^1(199)-o_FvA^1(199)=1.",
+    "target": null,
+    "title": "[Formalization] For S0={4,22,35,38}, o_FvA^2(161)-o_FvF^2(161)=o_AvA^2(161)-o_AvF^2(161)=1 and o_AvF^1(199)-o_FvF^1(199)=o_AvA^1(199)-o_FvA^1(199)=1. | No DOI | Section 6, Problem 5 and Problem 6.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize exact fixed native orthogonal splice fibre and signed half guards” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1965,
+    "request_kind": "formalization",
+    "source_digest": "c6f8407ff1b57ed3c58d6fb8a3f80383b7125cb45cfe5089e2afad358147bd2e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize exact fixed native orthogonal splice fibre and signed half guards",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2510.24280v2\n- Public source: https://arxiv.org/abs/2510.24280v2\n- Source location: Section 2, Definition 2.\n- Note location: Proposition 3, equation (3).",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3, equation (3)., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite nonempty S contained in the positive integers, every X in {FvF,FvA,AvF,AvA}, and natural k,h,r with k>=1 and 0<=r<k, let kS={ks:s in S}; then o_(kS,X)(kh+r)=k o_(S,X)(h), with multiplica… | No DOI | Section 2, Definition 2.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the all-parameter dilation law, including residual heaps and role reversal, beyond the existing recurrence and finite refutation declarations.",
+    "references": [
+      "https://arxiv.org/abs/2510.24280v2"
+    ],
+    "request": 1966,
+    "request_kind": "formalization",
+    "source_digest": "909a51fa662f869ff73bd1c535af61187b0bcb1ce5e5c511a8e9c8ede33fa6c1",
+    "state": "preparing",
+    "statement": "For every finite nonempty S contained in the positive integers, every X in {FvF,FvA,AvF,AvA}, and natural k,h,r with k>=1 and 0<=r<k, let kS={ks:s in S}; then o_(kS,X)(kh+r)=k o_(S,X)(h), with multiplication coordinatewise.",
+    "target": null,
+    "title": "[Formalization] For every finite nonempty S contained in the positive integers, every X in {FvF,FvA,AvF,AvA}, and natural k,h,r with k>=1 and 0<=r<k, let kS={ks:s in S}; then o_(kS,X)(kh+r)=k o_(S,X)(h), with multiplica… | No DOI | Section 2, Definition 2.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2510.24280v2\n- Public source: https://arxiv.org/abs/2510.24280v2\n- Source location: Section 2, Conjecture 4; Section 6, Problems 5–6.\n- Note location: Corollary 4.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each integer k>=1 and 0<=r<k, set Sk={4k,22k,35k,38k}. At heap 161k+r, o_FvF=o_AvF=(84k,77k) and o_FvA=o_AvA=(83k,78k); at heap 199k+r, o_FvF=o_FvA=(115k,84k) and o_AvF=o_AvA… | No DOI | Section 2, Conjecture 4; Section 6, Problems 5–6.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the universal dilation law to exact infinite families of symmetric counterexamples and profitable deviations.",
+    "references": [
+      "https://arxiv.org/abs/2510.24280v2"
+    ],
+    "request": 1967,
+    "request_kind": "formalization",
+    "source_digest": "06866b280a0b6c80bec76ed0a9ebe01c0faeffd676dd441e270311c05420ee8e",
+    "state": "preparing",
+    "statement": "For each integer k>=1 and 0<=r<k, set Sk={4k,22k,35k,38k}. At heap 161k+r, o_FvF=o_AvF=(84k,77k) and o_FvA=o_AvA=(83k,78k); at heap 199k+r, o_FvF=o_FvA=(115k,84k) and o_AvF=o_AvA=(116k,83k). Thus each of the four unilateral gains in Corollary 2 equals k.",
+    "target": null,
+    "title": "[Formalization] For each integer k>=1 and 0<=r<k, set Sk={4k,22k,35k,38k}. At heap 161k+r, o_FvF=o_AvF=(84k,77k) and o_FvA=o_AvA=(83k,78k); at heap 199k+r, o_FvF=o_FvA=(115k,84k) and o_AvF=o_AvA… | No DOI | Section 2, Conjecture 4; Section 6, Problems 5–6.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2510.24280v2\n- Public source: https://arxiv.org/abs/2510.24280v2\n- Source location: Section 6, Problem 1; Conjecture 17 for the distinct fixed-set boundedness question.\n- Note location: Section 3, paragraph after Corollary 4.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, paragraph after Corollary 4., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every positive integer k, with M=38k and S={4k,22k,35k,38k}, define delta^i(h)=o_AvA^i(h)-o_FvF^i(h). Then (delta^1,delta^2)(161k)=(-k,k) a… | No DOI | Section 6, Problem 1; Conjecture 17 for the distinct fixed-set boundedness question.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Makes the exact linear lower-bound consequence explicit without asserting fixed-set unboundedness or a sharp bound.",
+    "references": [
+      "https://arxiv.org/abs/2510.24280v2"
+    ],
+    "request": 1968,
+    "request_kind": "formalization",
+    "source_digest": "be6fc86c9c79eec7c4979c99ac67261002a08232ee77763bb2ed11e89bc14da2",
+    "state": "preparing",
+    "statement": "For every positive integer k, with M=38k and S={4k,22k,35k,38k}, define delta^i(h)=o_AvA^i(h)-o_FvF^i(h). Then (delta^1,delta^2)(161k)=(-k,k) and (delta^1,delta^2)(199k)=(k,-k); hence discrepancies of either sign and magnitude M/38 occur along maxima M=38k and no absolute bound uniform over all subtraction sets exists.",
+    "target": null,
+    "title": "[Formalization] For every positive integer k, with M=38k and S={4k,22k,35k,38k}, define delta^i(h)=o_AvA^i(h)-o_FvF^i(h). Then (delta^1,delta^2)(161k)=(-k,k) a… | No DOI | Section 6, Problem 1; Conjecture 17 for the distinct fixed-set boundedness question.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2510.24280v2\n- Public source: https://arxiv.org/abs/2510.24280v2\n- Source location: Appendix, Table 3, rows 61 and 70.\n- Note location: Section 3, first paragraph, cited contextual examples.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, first paragraph, cited contextual examples., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For S={4,5,9}, o_FvF(61)=(33,28), o_FvA(61)=(32,29), o_FvF(70)=(37,33), and o_AvF(70)=(38,32). | No DOI | Appendix, Table 3, rows 61 and 70.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the posing authors’ existing unilateral-gain examples used for attribution; these are known source results, not new contributions.",
+    "references": [
+      "https://arxiv.org/abs/2510.24280v2"
+    ],
+    "request": 1969,
+    "request_kind": "formalization",
+    "source_digest": "c8e7a1aab5afbf14914190fb14705c031e59036f7a128d0b43522e40c0997ef1",
+    "state": "preparing",
+    "statement": "For S={4,5,9}, o_FvF(61)=(33,28), o_FvA(61)=(32,29), o_FvF(70)=(37,33), and o_AvF(70)=(38,32).",
+    "target": null,
+    "title": "[Formalization] For S={4,5,9}, o_FvF(61)=(33,28), o_FvA(61)=(32,29), o_FvF(70)=(37,33), and o_AvF(70)=(38,32). | No DOI | Appendix, Table 3, rows 61 and 70.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2609.03081\n- arXiv: https://arxiv.org/abs/2609.03081v1\n- Public source: https://arxiv.org/abs/2609.03081v1\n- Source location: Lewis-Won, Section 4.6, Question 4.5, p. 23; definitions in Section 2, p. 3.\n- Note location: Corollary 2 and its proof, note.tex:161; equation (1).",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2 and its proof, note.tex:161; equation (1)., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer r>=1, W_r in equation (1) is edge-connected, has exactly 6r-5 white cells, and has exactly r complete placemen… | DOI:10.48550/arxiv.2609.03081 | Lewis-Won, Section 4.6, Question 4.5, p. 23; definitions in Section 2, p. 3.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the pinned square-grid declarations to connected thin rectangular realizations, the exact white-cell count and black-padding invariance.",
+    "references": [
+      "https://arxiv.org/abs/2609.03081v1",
+      "https://doi.org/10.48550/arxiv.2609.03081"
+    ],
+    "request": 1970,
+    "request_kind": "formalization",
+    "source_digest": "8fdb3b9fb6376a0a117da2fba4c0ee5a66adacb44bb805d4ae312d6ac82e5e7b",
+    "state": "preparing",
+    "statement": "For every integer r>=1, W_r in equation (1) is edge-connected, has exactly 6r-5 white cells, and has exactly r complete placements in a (2r-1)-by-5 rectangle. Adding one all-black row gives a non-square 2r-by-5 grid with the same placements. Adjoining or deleting outer all-black rows or columns preserves maximal white runs and complete placements.",
+    "target": null,
+    "title": "[Formalization] For every integer r>=1, W_r in equation (1) is edge-connected, has exactly 6r-5 white cells, and has exactly r complete placemen… | DOI:10.48550/arxiv.2609.03081 | Lewis-Won, Section 4.6, Question 4.5, p. 23; definitions in Section 2, p. 3.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2609.03081\n- arXiv: https://arxiv.org/abs/2609.03081v1\n- Public source: https://arxiv.org/abs/2609.03081v1\n- Source location: Lewis-Won, Section 4.5, definition of fractional placements and Question 4.4, p. 23.\n- Note location: Corollary 3 and its proof, note.tex:182; equation (4).",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3 and its proof, note.tex:182; equation (4)., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer r>=1, restricting a fractional placement on W_r to x_j at (2j,2), 0<=j<r, is an affine bijection to {x… | DOI:10.48550/arxiv.2609.03081 | Lewis-Won, Section 4.5, definition of fractional placements and Question 4.4, p. 23.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the full fractional solution set, its affine structure, dimension and exact vertices beyond the pinned ordinary count.",
+    "references": [
+      "https://arxiv.org/abs/2609.03081v1",
+      "https://doi.org/10.48550/arxiv.2609.03081"
+    ],
+    "request": 1971,
+    "request_kind": "formalization",
+    "source_digest": "329803d85d55e933ceb4070004036d95238141f955c400b86452fa0b9045e9a5",
+    "state": "preparing",
+    "statement": "For every integer r>=1, restricting a fractional placement on W_r to x_j at (2j,2), 0<=j<r, is an affine bijection to {x in R^r: x_j>=0 and sum_j x_j=1}. Its inverse has tips equal to 1, other odd-row weights 0, weights sum_{j>i}x_j at (2i,s_i), and sum_{j<=i}x_j at (2i+2,s_i), for 0<=i<r-1. This polytope has dimension r-1 and vertices precisely the incidence functions of R_0,...,R_{r-1}.",
+    "target": null,
+    "title": "[Formalization] For every integer r>=1, restricting a fractional placement on W_r to x_j at (2j,2), 0<=j<r, is an affine bijection to {x… | DOI:10.48550/arxiv.2609.03081 | Lewis-Won, Section 4.5, definition of fractional placements and Question 4.4, p. 23.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2609.03081\n- arXiv: https://arxiv.org/abs/2609.03081v1\n- Public source: https://arxiv.org/abs/2609.03081v1\n- Source location: Lewis-Won, Section 4.5, Question 4.4, p. 23; scaled integral consequence for equation (1) of this note.\n- Note location: Corollary 4 and its proof, note.tex:217.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4 and its proof, note.tex:217., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For all integers r>=1 and m>=0, every nonnegative integer filling of W_r with all across- and down-word … | DOI:10.48550/arxiv.2609.03081 | Lewis-Won, Section 4.5, Question 4.4, p. 23; scaled integral consequence for equation (1) of this no” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the exact lattice enumeration and unique decomposition for every word sum, beyond the finite computed range.",
+    "references": [
+      "https://arxiv.org/abs/2609.03081v1",
+      "https://doi.org/10.48550/arxiv.2609.03081"
+    ],
+    "request": 1972,
+    "request_kind": "formalization",
+    "source_digest": "3bd9fd526ee2c26cd9b54648e688b9e853ca7ede8e64868905dfde6cdaaab150",
+    "state": "preparing",
+    "statement": "For all integers r>=1 and m>=0, every nonnegative integer filling of W_r with all across- and down-word sums m is uniquely sum_{k=0}^{r-1} a_k 1_{R_k}, where the a_k are nonnegative integers summing to m. The multiplicity a_k equals the filling's value at (2k,2). Consequently there are binom(m+r-1,r-1) fillings, including m=0 and r=1.",
+    "target": null,
+    "title": "[Formalization] For all integers r>=1 and m>=0, every nonnegative integer filling of W_r with all across- and down-word … | DOI:10.48550/arxiv.2609.03081 | Lewis-Won, Section 4.5, Question 4.4, p. 23; scaled integral consequence for equation (1) of this no",
+    "translations": {}
   }
 ]
