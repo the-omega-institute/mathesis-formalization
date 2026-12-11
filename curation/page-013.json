@@ -7391,5 +7391,158 @@
     "target": null,
     "title": "[Formalization] For all integers r>=1 and m>=0, every nonnegative integer filling of W_r with all across- and down-word … | DOI:10.48550/arxiv.2609.03081 | Lewis-Won, Section 4.5, Question 4.4, p. 23; scaled integral consequence for equation (1) of this no",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Reuse finite spin averaging, graph compression and the repository's Hidden Matching definitions where they match the protocol. Verify compression monotonicity for the normalized ferromagnetic partition function, threshold ordering and nested clique neighborhoods. Prove the simplex envelope and verify the rational bounds, including the final comparison to `(53/50)^12801`. State the finite success bound for the original uniform query law. Add the result to Scribe and Library with the source locator, proof, and verification status. Use normal gate and checked Scribe emission for publication.\n\nExecuted `python3.12 verify_255.py` with exit 0. The 210 small and 141 medium envelopes, the near-clique comparison and the final rational power inequality all passed. Lean verification remains pending.\n\n[Preprint, §III](https://arxiv.org/html/2612.16703v1#S3) · [Existing Hidden Matching library entry](https://github.com/the-omega-institute/trureturing/blob/dev/Library/HilbertOperators/amiriarrazola2016hiddenmatching.md)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.16703v1#S3",
+      "https://arxiv.org/html/2612.16703v1#S3.SS2",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/Library/HilbertOperators/amiriarrazola2016hiddenmatching.md"
+    ],
+    "request": 1973,
+    "request_kind": "formalization",
+    "source_digest": "09bc9b14ee7bd5922f1555df09eab34636f32342711e36453c3e8cc13c91bae1",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the 255-edge Ising optimum and eight-bit Hidden Matching success bound",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Order-two disturbance on a fixed logarithmic-depth lattice | No DOI | Issue #9881, comment 7614230672, Theorem (2)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/9881#issuecomment-7614230672"
+    ],
+    "request": 1974,
+    "request_kind": "formalization",
+    "source_digest": "e30633e902294c443b1615b4b233c8f8edd4dd263ab6c59d9f96158363b98da7",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Order-two disturbance on a fixed logarithmic-depth lattice | No DOI | Issue #9881, comment 7614230672, Theorem (2)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Reuse finite-dimensional channel and matrix infrastructure. Formalize the joint marginal linear map, its maximal-rank injectivity, the equality algebra, and the two-channel realization. Prove the equality criterion without assuming unitality or input dimension equal to output dimension. Add the analytic result to Scribe and Library with evidence and citations. Use scoped Scribe emission and the required gates for publication.\n\nGPT Pro through the NyxID oracle independently derived the same rigidity proof. Lean kernel verification is pending.\n\n[Primary question](https://arxiv.org/html/2612.17255v1#S4) · [Earlier qubit and sufficient conditions](https://arxiv.org/html/2612.03461) · [Honeycutt–Murray–Chitambar](https://arxiv.org/abs/2510.09456)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2510.09456",
+      "https://arxiv.org/html/2612.03461",
+      "https://arxiv.org/html/2612.17255v1#S4"
+    ],
+    "request": 1975,
+    "request_kind": "formalization",
+    "source_digest": "a40c3121afcac17aaefc17d4e4d2b3121f3732b2465423a98ab1cd9d9ab1def8",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp dimension and equality structure of bipartite channel masking",
+    "translations": {}
   }
 ]
