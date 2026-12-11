@@ -6710,11 +6710,223 @@
     ],
     "request": 1957,
     "request_kind": "formalization",
-    "source_digest": "29a8238d5ee2b8f2e5b3f124f003c7ca135c3fae99d403760e22ac3402c8e2d2",
+    "source_digest": "a2b1cf5d2d62aac97f3e508800826c5387ee42f89c14943e591027e2a2bdf7a4",
     "state": "preparing",
     "statement": "",
     "target": null,
     "title": "Formalize minimax jump-record estimation of qubit bare heat with a clock budget",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize sharp sign-free outer-product stability for native auxiliary compensation” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1958,
+    "request_kind": "formalization",
+    "source_digest": "529d51e0b7ed13c09db527be89d2dd9526387d46bb83fc173f32003f377d0285",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize sharp sign-free outer-product stability for native auxiliary compensation",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the sharp three-symbol record threshold for timestamped qubit energy recovery” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1411.3474v2",
+      "https://arxiv.org/abs/2010.02689v1",
+      "https://arxiv.org/html/2612.15480v1",
+      "https://dlmf.nist.gov/10.40.E1"
+    ],
+    "request": 1959,
+    "request_kind": "formalization",
+    "source_digest": "b61460dad89a2740db9fc179adb47dbd14b709161b9a47cb861a65f0396fa593",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp three-symbol record threshold for timestamped qubit energy recovery",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize maximal-minor divisibility and nonzero Gram covolume lower bound for integral shells” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1960,
+    "request_kind": "formalization",
+    "source_digest": "7926f54bb682226f388e72a51ff18b951d71c5b391ca9a255f10be0081208cd5",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize maximal-minor divisibility and nonzero Gram covolume lower bound for integral shells",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize sharp first-click tomography with a fixed weak detector” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1605.06786v2",
+      "https://arxiv.org/abs/2004.00966v2",
+      "https://arxiv.org/abs/2506.21168v1",
+      "https://arxiv.org/abs/2612.15267v1",
+      "https://arxiv.org/abs/math/0611439v1",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/Blueprint/D5/S3/Quantum/Measurement/GeneralInstrumentEffectClosure.md"
+    ],
+    "request": 1961,
+    "request_kind": "formalization",
+    "source_digest": "dad36bbe5fda77e60bb54e3ac9d4199f3433a81fd9d9c25b34e0e4e71d5456ec",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize sharp first-click tomography with a fixed weak detector",
     "translations": {}
   }
 ]
