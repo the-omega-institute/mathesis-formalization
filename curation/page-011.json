@@ -6778,13 +6778,20 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://books.trureturing.org/omega-unification/en/ch03-s04-s08-s03-component-readouts-and-zero-clocks.html#prop-ou-klein64-spectral-visibility",
+      "https://books.trureturing.org/omega-unification/zh/ch03-s04-s08-s03-component-readouts-and-zero-clocks.html#prop-ou-klein64-spectral-visibility",
       "https://github.com/the-omega-institute/trureturing-books",
-      "https://github.com/the-omega-institute/trureturing-books/issues/6142#issuecomment-7433931778"
+      "https://github.com/the-omega-institute/trureturing-books/actions/runs/48889948033",
+      "https://github.com/the-omega-institute/trureturing-books/issues/6142#issuecomment-7433931778",
+      "https://github.com/the-omega-institute/trureturing-books/pull/10011",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1573#issuecomment-7628192892",
+      "https://github.com/the-omega-institute/trureturing/actions/runs/48855378010",
+      "https://github.com/the-omega-institute/trureturing/pull/43422"
     ],
     "request": 1573,
     "request_kind": "formalization",
-    "source_digest": "6cd01506a2b0dd1e0946c3584907f7d48602fb4d1a82851828c03746c069c72c",
-    "state": "preparing",
+    "source_digest": "9809cc724f1bbc842d939aca9e1945d45fa1a7f2f31564aca853dbdea9325657",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Signed visibility from finite-spectrum cosine readouts | No DOI | Issue #6142, comment 7433931778",
@@ -9684,60 +9691,6 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Exact concurrence range of the spin-1 alignment fibre",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "",
-    "gaps": [
-      {
-        "code": "statement",
-        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
-      },
-      {
-        "code": "value",
-        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
-      },
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "credit",
-        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact record alphabet for real state and process tomography” at exact revisions before choosing a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "",
-    "references": [
-      "https://arxiv.org/abs/0904.4483v2",
-      "https://arxiv.org/abs/1605.08034v3",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/1630#issuecomment-7438410160"
-    ],
-    "request": 1630,
-    "request_kind": "formalization",
-    "source_digest": "d624468ce5513679eee8be5b3ec52e5660a9b6e0610fd30b5ce254aa75cbe4ee",
-    "state": "preparing",
-    "statement": "",
-    "target": null,
-    "title": "[Formalization] Exact record alphabet for real state and process tomography",
     "translations": {}
   }
 ]

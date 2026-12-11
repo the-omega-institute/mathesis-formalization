@@ -34,6 +34,60 @@
       },
       {
         "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact record alphabet for real state and process tomography” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0904.4483v2",
+      "https://arxiv.org/abs/1605.08034v3",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1630#issuecomment-7438410160"
+    ],
+    "request": 1630,
+    "request_kind": "formalization",
+    "source_digest": "d624468ce5513679eee8be5b3ec52e5660a9b6e0610fd30b5ce254aa75cbe4ee",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact record alphabet for real state and process tomography",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
         "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp projective angular separation of 64 bilateral trigram outputs | No DOI | Sharp angular resolution of a projective probe” at exact revisions before choosing a library profile."
       }
     ],
@@ -9331,64 +9385,6 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Early Robin heat inverse and grounded flux aliases on fixed metric graphs",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "",
-    "gaps": [
-      {
-        "code": "statement",
-        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
-      },
-      {
-        "code": "value",
-        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
-      },
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "credit",
-        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Positive radial modular loss measure and physical flag coarsening” at exact revisions before choosing a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "",
-    "references": [
-      "https://github.com/the-omega-institute/trureturing-source-theories/blob/60589ed30fba364d8e0dde448fdca09ec1768337/Meta/Digestion/atoms/sha256/060e833551105a93df2726de9832717b334d340267d89fc0fc098b227dd9e22b",
-      "https://github.com/the-omega-institute/trureturing-source-theories/blob/60589ed30fba364d8e0dde448fdca09ec1768337/Meta/Digestion/atoms/sha256/4551f434760b167d39d8dd5719ce8087450d0b986b3c5c6164401ed4d9dd5e8c",
-      "https://github.com/the-omega-institute/trureturing-source-theories/blob/60589ed30fba364d8e0dde448fdca09ec1768337/Meta/Digestion/atoms/sha256/62f45e61862591e1ef808edfc093492156e26037abb9aea3edace41da650c5f7",
-      "https://github.com/the-omega-institute/trureturing-source-theories/blob/60589ed30fba364d8e0dde448fdca09ec1768337/Meta/Digestion/atoms/sha256/997237c5aab181ed022db4aa982383afc227a6a4b15fdac8ae5f2e9942c2be47",
-      "https://github.com/the-omega-institute/trureturing-source-theories/blob/60589ed30fba364d8e0dde448fdca09ec1768337/Meta/Digestion/atoms/sha256/c822587accc8d4549b6ce1d80ea622917b2aafa56061c89dd0e1ddeb6a2fa286",
-      "https://github.com/the-omega-institute/trureturing-source-theories/blob/60589ed30fba364d8e0dde448fdca09ec1768337/Meta/Digestion/atoms/sha256/fd44691c94bc469aafa3c9f464d3deb9a4d3e91eca8c1d60373f291ce4d6f78d",
-      "https://github.com/the-omega-institute/trureturing-source-theories/pull/889"
-    ],
-    "request": 1824,
-    "request_kind": "formalization",
-    "source_digest": "4d5c008d14be8c660e03ad165ac6ccb7861af618ff00e10e28ee9637c2b6c26b",
-    "state": "preparing",
-    "statement": "",
-    "target": null,
-    "title": "[Formalization] Positive radial modular loss measure and physical flag coarsening",
     "translations": {}
   }
 ]
