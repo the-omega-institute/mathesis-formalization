@@ -7916,5 +7916,259 @@
     "target": null,
     "title": "[Formalization] Native all-place cuspidal restriction and marked theta nonvanishing",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Cubic logarithmic terms of the order-two small-spacing coefficient | No DOI | Issue #9949, comment 7624567041, Theorem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/9949#issuecomment-7624567041"
+    ],
+    "request": 1983,
+    "request_kind": "formalization",
+    "source_digest": "e24e2a4c6f97d416f429f45ad2d7a8eae8cab031b9d6d716f8e90119ea3adb72",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Cubic logarithmic terms of the order-two small-spacing coefficient | No DOI | Issue #9949, comment 7624567041, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Formalize the line and circle rearrangement theorem over finite ordered profiles. Use tagged retained lengths so that an outer solution can host the inner problems of its tight partition, including touching tags after a gap vanishes. Extract the BTZ retained-length equality using the source's geometry hypotheses as explicit inputs. The proof below generalizes the earlier three-gap argument in this request. The finite partition induction, first-contact step, and gluing under flank enlargement are the substantive proof obligations.\n\nFor every positive circumference and temperature in the nonrotating leading-order continuum BTZ model, and every integer \\(m\\ge 1\\), the unrestricted erased-length supremum is\n\\[\nE_{\\le m}^{\\max}=C-\\mathcal P_m(C-L_1).\n\\]\nHere \\(L_1\\) is the one-gap threshold and \\(\\mathcal P_m\\) is the infimum of the final retained length for the disk-rule recursion with \\(m\\) leaves. This proves Conjecture 4.8 of Chakraborty, Kibe, Mukhopadhyay and Pinochet. [Source, §4.4 and Appendices A.3–A.4 and C.1–C.2](https://arxiv.org/html/2612.15638v1)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.15638v1"
+    ],
+    "request": 1984,
+    "request_kind": "formalization",
+    "source_digest": "289c10a79e2c6b4f927e39e1a1a4c4b6e0ae7c37b9b601dcef4447fde5cbd1b6",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize global optimality of recursive erasure for every finite gap count in nonrotating BTZ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the signed axial Spin of a four-station return” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1985,
+    "request_kind": "formalization",
+    "source_digest": "673eaa814d3db7526a06717748b3d30cb39b7016b87a04f5a4175ce5fe3cf0c8",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the signed axial Spin of a four-station return",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Use the existing unified conjugate measure and real Kraus representation. Prioritize the explicit qutrit two-probe theorem including its one-probe counterexample, then the sharp larger-output calibration count. The central new arguments are a determinant-square identity for qutrits and the independent two-dimensional increment in the traceless symmetric test space.\n\nThe source's full-channel unitarity conclusions also admit a block-pinching counterexample and an exact Gram-correlation replacement. [Correction of Theorems 2 and 3](https://github.com/the-omega-institute/trureturing-requests/issues/1986#issuecomment-7627769444)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.16373v1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1986#issuecomment-7627769444"
+    ],
+    "request": 1986,
+    "request_kind": "formalization",
+    "source_digest": "771a2354bac0a18f9264a8599bd385081575f37704b1cbbc477b92530ba8d522",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize sharp real-channel calibration by maximally imaginary probes",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Uniform finite-width comparison at order two | No DOI | Issue #9957, comment 7627558536, Theorem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/9957#issuecomment-7627558536",
+      "https://github.com/the-omega-institute/trureturing/issues/43389"
+    ],
+    "request": 1987,
+    "request_kind": "formalization",
+    "source_digest": "ea21fdafa86bbdd2257009e58d7c90178ff98723031a272042f8175c61611a71",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Uniform finite-width comparison at order two | No DOI | Issue #9957, comment 7627558536, Theorem",
+    "translations": {}
   }
 ]
