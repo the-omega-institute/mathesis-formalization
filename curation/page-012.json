@@ -691,15 +691,18 @@
     "motivation": "",
     "references": [
       "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/actions/runs/48651970183",
       "https://github.com/the-omega-institute/trureturing-books/blob/5a8837358817be46dca3764a6cc7940c32678c14/books/omega-unification/en/ch03-mixed-prime-power-windows.md?plain=1#L413",
+      "https://github.com/the-omega-institute/trureturing-books/pull/9771",
       "https://github.com/the-omega-institute/trureturing-experiments",
       "https://github.com/the-omega-institute/trureturing-experiments/blob/3d448f49132fed0c62eae847b96f65c4cca660e2/experiments/ch39-omega-research/replay/route-readout-certificates/query-notes/shared-preparation.md",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/1642"
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1642",
+      "https://github.com/the-omega-institute/trureturing/pull/42919"
     ],
     "request": 1643,
     "request_kind": "formalization",
-    "source_digest": "831f0133c5a47357fc76b2834bdcd02fa57816f089a99f887d638a4547a77260",
-    "state": "preparing",
+    "source_digest": "8884da9f78d4b5b2d80a52f750351a96d2061d661affdb64727342f967af24e6",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Minimax discrimination from repeated unlabelled ray preparations | No DOI | Can repeated preparations reveal the hidden depth without a ray label?",

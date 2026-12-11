@@ -5873,7 +5873,7 @@
         "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
       }
     ],
-    "known_evidence": "- Reuse existing positive matrix, pseudoinverse, spectral decomposition and partial trace lemmas. State the Markov block structure on the support of the middle marginal.\n- Prove the reciprocal spectral identity using actual spectral projections, including repeated eigenvalues.\n- Derive an explicit uniform constant at fixed dimensions. Verify that the matching lower example from #1936 has the same middle marginal.\n\nThe pure-state result in #1937 covers differing middle marginals. The unrestricted mixed-state exponent remains open. [Gao–Yu](https://arxiv.org/html/2209.02240v1#S3.SS3) · [Hayden–Jozsa–Petz–Winter](https://arxiv.org/abs/quant-ph/0304007) · [Liu–Wild](https://arxiv.org/html/2603.07037v1#S5)\n\nAn independent Codex CLI audit verified the spectral identity, explicit constant and sharpness, and found no matching result in the sources checked. Lean verification remains pending.",
+    "known_evidence": "- Reuse existing positive matrix, pseudoinverse, spectral decomposition and partial trace lemmas. State the Markov block structure on the support of the middle marginal.\n- Prove the reciprocal spectral identity using actual spectral projections, including repeated eigenvalues.\n- Derive an explicit uniform constant at fixed dimensions. Verify that the matching lower example from #1936 has the same middle marginal.\n\nThe pure-state result in #1937 covers differing middle marginals. The subsequent fixed-dimension theorem in #1951 determines the sharp exponent for general exact Markov pairs. [Gao–Yu](https://arxiv.org/html/2209.02240v1#S3.SS3) · [Hayden–Jozsa–Petz–Winter](https://arxiv.org/abs/quant-ph/0304007) · [Liu–Wild](https://arxiv.org/html/2603.07037v1#S5)\n\nAn independent Codex CLI audit verified the spectral identity, explicit constant and sharpness, and found no matching result in the sources checked. Lean verification remains pending.",
     "motivation": "",
     "references": [
       "https://arxiv.org/abs/quant-ph/0304007",
@@ -5882,7 +5882,7 @@
     ],
     "request": 1939,
     "request_kind": "formalization",
-    "source_digest": "9a51449b4d6d667e66aa04942470169695c86eee82c335081e03299c0f2ca362",
+    "source_digest": "3398b31854c079b47c39708f132e5d2ad7613f5305abab1c5824fc5942229f89",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -6023,7 +6023,7 @@
         "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
       }
     ],
-    "known_evidence": "- Reuse the finite density, support, positive block and matrix functional-calculus infrastructure.\n- Prove the regularized reciprocal identity and its bias, then the three spectral divided-difference bounds for the unequal middle operators.\n- Verify the unique intermediate-index identity in the common product basis and the mixed sharpness family with unequal middle marginals.\n\nThe full mixed-state exponent for $\\delta$ comparable to $\\epsilon$ remains open. The shared-middle result is in #1939 and the sharp pure result is in #1937. [Gao–Yu](https://arxiv.org/abs/2209.02240) · [Hayden–Jozsa–Petz–Winter](https://arxiv.org/abs/quant-ph/0304007) · [Liu–Wild](https://arxiv.org/abs/2603.07037v1)\n\nTwo independent Codex CLI audits checked the estimates, supported spectral projections and matching examples. The NyxID Pro seat identified the smooth reciprocal kernel. Lean verification remains pending.",
+    "known_evidence": "- Reuse the finite density, support, positive block and matrix functional-calculus infrastructure.\n- Prove the regularized reciprocal identity and its bias, then the three spectral divided-difference bounds for the unequal middle operators.\n- Verify the unique intermediate-index identity in the common product basis and the mixed sharpness family with unequal middle marginals.\n\nThe subsequent fixed-dimension theorem in #1951 determines the sharp exponent for general exact Markov pairs. The shared-middle result is in #1939 and the sharp pure result is in #1937. [Gao–Yu](https://arxiv.org/abs/2209.02240) · [Hayden–Jozsa–Petz–Winter](https://arxiv.org/abs/quant-ph/0304007) · [Liu–Wild](https://arxiv.org/abs/2603.07037v1)\n\nTwo independent Codex CLI audits checked the estimates, supported spectral projections and matching examples. The NyxID Pro seat identified the smooth reciprocal kernel. Lean verification remains pending.",
     "motivation": "",
     "references": [
       "https://arxiv.org/abs/2209.02240",
@@ -6032,7 +6032,7 @@
     ],
     "request": 1942,
     "request_kind": "formalization",
-    "source_digest": "453937402805072a08482c0f24a5a0f050f7007b8f50e6fd2cc80c5ce5a5adaa",
+    "source_digest": "26374df7bf6249211f3ceb9dbb4042334b2e28fe7c06510979b697ca9ec4118b",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -6193,6 +6193,528 @@
     "statement": "",
     "target": null,
     "title": "Formalize linear quantum Markov reconstruction for one-sided sectors and the small-middle threshold",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- Reuse finite Hermitian spectral projectors, positive block trace-norm estimates and the sector reconstruction identities.\n- Formalize alignment of the principal eigenspaces and of the rank-two spectral planes.\n- Prove the centered link and phase estimates with unequal or singular middle marginals, and connect them to the controlled-phase witness.\n\nThe subsequent fixed-dimension theorem in #1951 determines the sharp exponent for general exact Markov pairs. [Gao–Yu](https://arxiv.org/abs/2209.02240) · [Hayden–Jozsa–Petz–Winter](https://arxiv.org/abs/quant-ph/0304007) · [Liu–Wild](https://arxiv.org/abs/2603.07037v1)\n\nTwo independent analytic audits verified the principal-line proof and the rank-two comparison. Independent proofs for the full-sector pair and the cross type recover the same exponent. Lean verification remains pending.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2209.02240",
+      "https://arxiv.org/abs/2603.07037v1",
+      "https://arxiv.org/abs/quant-ph/0304007"
+    ],
+    "request": 1946,
+    "request_kind": "formalization",
+    "source_digest": "7d04e760df665f3924b2cfc4dfaf30932517e61b2ff265bf78e2e6972e3a002b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp two-thirds exponent for exact quantum Markov reconstruction at middle dimension four",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1608.08784v2\n- Public source: https://arxiv.org/abs/1608.08784v2\n- Source location: Appendix/Дополнение, Problem 11, p. 28\n- Note location: Proposition 2, Eq. (1)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 2, Eq. (1), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every fixed integer n≥1 and k≥2, lim_{x↓0} Δ^k g_n(x)=(−1)^k k!/∏_{i=2}^{k+2}(n+i). | No DOI | Appendix/Дополнение, Problem 11, p. 28” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would certify the exact near-zero limit and its nonzero parity sign for every index and every order at least two.",
+    "references": [
+      "https://arxiv.org/abs/1608.08784v2"
+    ],
+    "request": 1947,
+    "request_kind": "formalization",
+    "source_digest": "92cc42c257c016afa258ec013a7d7254cb7b3870aebc4268203c0ac780540fd1",
+    "state": "preparing",
+    "statement": "For every fixed integer n≥1 and k≥2, lim_{x↓0} Δ^k g_n(x)=(−1)^k k!/∏_{i=2}^{k+2}(n+i).",
+    "target": null,
+    "title": "[Formalization] For every fixed integer n≥1 and k≥2, lim_{x↓0} Δ^k g_n(x)=(−1)^k k!/∏_{i=2}^{k+2}(n+i). | No DOI | Appendix/Дополнение, Problem 11, p. 28",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- Reuse finite positive matrices, partial traces, pseudoinverse on support, and trace-norm block compression.\n- Verify the two commuting conditional identities on a sector and the norm bound for each matrix block of a conditional operator.\n- Prove the comparison of rectangular blocks in independent middle eigenbases, including zero-weight sectors and varying orientations.\n\nIndependent Codex CLI review verified this linear bound and its support and orientation cases. The later fixed-dimension theorem in #1951 determines the unrestricted exponent. [HJPW](https://arxiv.org/abs/quant-ph/0304007) · [Gao–Yu](https://arxiv.org/abs/2209.02240) · [Four-dimensional result](https://github.com/the-omega-institute/trureturing-requests/issues/1946)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2209.02240",
+      "https://arxiv.org/abs/quant-ph/0304007",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1946"
+    ],
+    "request": 1948,
+    "request_kind": "formalization",
+    "source_digest": "0d82f649c7a706a3ddeb3a855d9c3ad7b6afcfd194aa99ae7a0dff8b5922ca69",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize linear Markov reconstruction with one commuting link per sector",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1608.08784v2\n- Public source: https://arxiv.org/abs/1608.08784v2\n- Source location: Appendix/Дополнение, Problem 11, p. 28\n- Note location: Proposition 2, Eq. (2) and its sign-change conclusion",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 2, Eq. (2) and its sign-change conclusion, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every fixed integer n≥1 and k≥2, lim_{x→∞} exp(x)Δ^k g_n(x)/x^(n+k)=1/(n+k)!. For every odd integer k≥3 and n≥1, x↦Δ^k g_n(x) takes both signs on (0,∞) and has a positive zero. | No DOI | Appendix/Дополнение, Problem 11, p. 28” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would certify the positive large-argument regime used by the classification proof and the all-index odd-order sign changes and zero existence.",
+    "references": [
+      "https://arxiv.org/abs/1608.08784v2"
+    ],
+    "request": 1949,
+    "request_kind": "formalization",
+    "source_digest": "8b38bb723ecb8984b53fc621d8da5c8186833df4bd5ddc9fac6e3c6a608969af",
+    "state": "preparing",
+    "statement": "For every fixed integer n≥1 and k≥2, lim_{x→∞} exp(x)Δ^k g_n(x)/x^(n+k)=1/(n+k)!. For every odd integer k≥3 and n≥1, x↦Δ^k g_n(x) takes both signs on (0,∞) and has a positive zero.",
+    "target": null,
+    "title": "[Formalization] For every fixed integer n≥1 and k≥2, lim_{x→∞} exp(x)Δ^k g_n(x)/x^(n+k)=1/(n+k)!. For every odd integer k≥3 and n≥1, x↦Δ^k g_n(x) takes both signs on (0,∞) and has a positive zero. | No DOI | Appendix/Дополнение, Problem 11, p. 28",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1608.08784v2\n- Public source: https://arxiv.org/abs/1608.08784v2\n- Source location: Appendix/Дополнение, Problem 11, p. 28\n- Note location: Lemma 3 and its proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 3 and its proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let A_n(x)=Σ_{j≥0}x^j/(n+2)_j, where (a)_j is the rising factorial. For integers n≥1 and real x>0 with n+2>x, g_n(x)=(n+1)/x+A'_n(x)/A_n(x) and 0<A'_n(x)/A_n(x)≤1/[(n+2)(1−x/(n+2))²]. Conse… | No DOI | Appendix/Дополнение, Problem 11, p. 28” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would certify the quantitative remainder estimate and the index limit that supplies the new all-order telescoping argument.",
+    "references": [
+      "https://arxiv.org/abs/1608.08784v2"
+    ],
+    "request": 1950,
+    "request_kind": "formalization",
+    "source_digest": "aa525671c30e26cbdc0053a3b3558e643e1fb6c0ecd3eb2b446e472efd61df77",
+    "state": "preparing",
+    "statement": "Let A_n(x)=Σ_{j≥0}x^j/(n+2)_j, where (a)_j is the rising factorial. For integers n≥1 and real x>0 with n+2>x, g_n(x)=(n+1)/x+A'_n(x)/A_n(x) and 0<A'_n(x)/A_n(x)≤1/[(n+2)(1−x/(n+2))²]. Consequently, for each fixed x>0 and integer r≥2, lim_{n→∞}Δ^r g_n(x)=0.",
+    "target": null,
+    "title": "[Formalization] Let A_n(x)=Σ_{j≥0}x^j/(n+2)_j, where (a)_j is the rising factorial. For integers n≥1 and real x>0 with n+2>x, g_n(x)=(n+1)/x+A'_n(x)/A_n(x) and 0<A'_n(x)/A_n(x)≤1/[(n+2)(1−x/(n+2))²]. Conse… | No DOI | Appendix/Дополнение, Problem 11, p. 28",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- Reuse finite-dimensional Hermitian spectral calculus, block compression and trace norm bounds on positive operators.\n- Verify the reciprocal intermediate weights in Markov product sectors, including zero support and repeated eigenvalues.\n- Verify the cutoff estimates and empty-interval argument, then the mixed-basis regrouping and comparison.\n- Verify the anti-diagonal reflection family and the exact distances.\n- Derive the fixed-dimension sharpness statement. The optimal dimension-uniform modulus up to constant factors remains open.\n\nThe proof extends the four-dimensional result in #1946. Gao–Yu give the dimension-uniform square-root upper bound, and the sector structure is due to Hayden, Jozsa, Petz and Winter. The analytic derivation was supplied by the GPT Pro seat through NyxID, with exact matrix distance checks reproduced locally. Separate Codex CLI audits verified the analytic upper bound and the reflection lower bound. The literature search found no matching fixed-dimension exponent in the sources checked. Lean verification is pending. [Gao–Yu](https://arxiv.org/abs/2209.02240) · [HJPW](https://arxiv.org/abs/quant-ph/0304007)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2209.02240",
+      "https://arxiv.org/abs/quant-ph/0304007"
+    ],
+    "request": 1951,
+    "request_kind": "formalization",
+    "source_digest": "a7aea31a11f47a02a256e284c59187304240d57c2a8c8eae60a593fbf8866318",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp dimension-dependent inverse exponent for exact quantum Markov states",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1608.08784v2\n- Public source: https://arxiv.org/abs/1608.08784v2\n- Source location: Appendix/Дополнение, Problem 11, p. 28\n- Note location: Section 3, paragraph following the proof of Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, paragraph following the proof of Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every even integer k≥4 and integer N≥1 there exist an integer n≥N and two distinct reals 0<a<b such that Δ^k g_n(a)=Δ^k g_n(b)=0. | No DOI | Appendix/Дополнение, Problem 11, p. 28” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would extend the formal zero-existence conclusion to every even order at some index beyond any threshold, rather than only the finite displayed examples.",
+    "references": [
+      "https://arxiv.org/abs/1608.08784v2"
+    ],
+    "request": 1952,
+    "request_kind": "formalization",
+    "source_digest": "6cfdcd5e6bbbc999532ab3fbc50aa9c7df8801a5c47d150aefb762741274d32f",
+    "state": "preparing",
+    "statement": "For every even integer k≥4 and integer N≥1 there exist an integer n≥N and two distinct reals 0<a<b such that Δ^k g_n(a)=Δ^k g_n(b)=0.",
+    "target": null,
+    "title": "[Formalization] For every even integer k≥4 and integer N≥1 there exist an integer n≥N and two distinct reals 0<a<b such that Δ^k g_n(a)=Δ^k g_n(b)=0. | No DOI | Appendix/Дополнение, Problem 11, p. 28",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1608.08784v2\n- Public source: https://arxiv.org/abs/1608.08784v2\n- Source location: Appendix/Дополнение, Problem 11, p. 28\n- Note location: Proposition 4 and its bound table",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 4 and its bound table, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] At index n=1, Δ^k g_1(x)<0 for (k,x)=(4,5),(6,4),(8,3),(10,3),(12,2), with respective strict upper bounds −10^(−3), −10^(−5), −10^(−5), −10^(−5), −10^(−6). Each of these five functions has … | No DOI | Appendix/Дополнение, Problem 11, p. 28” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would connect the exact rational witnesses and endpoint signs in a formal proof of the five explicit index-one two-zero cases.",
+    "references": [
+      "https://arxiv.org/abs/1608.08784v2"
+    ],
+    "request": 1953,
+    "request_kind": "formalization",
+    "source_digest": "7329de8f95dc149737f4e52ae2ad8db35d79e639f0a57a15c6488b9907b47f5f",
+    "state": "preparing",
+    "statement": "At index n=1, Δ^k g_1(x)<0 for (k,x)=(4,5),(6,4),(8,3),(10,3),(12,2), with respective strict upper bounds −10^(−3), −10^(−5), −10^(−5), −10^(−5), −10^(−6). Each of these five functions has at least two distinct positive zeros.",
+    "target": null,
+    "title": "[Formalization] At index n=1, Δ^k g_1(x)<0 for (k,x)=(4,5),(6,4),(8,3),(10,3),(12,2), with respective strict upper bounds −10^(−3), −10^(−5), −10^(−5), −10^(−5), −10^(−6). Each of these five functions has … | No DOI | Appendix/Дополнение, Problem 11, p. 28",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1608.08784v2\n- Public source: https://arxiv.org/abs/1608.08784v2\n- Source location: Appendix/Дополнение, Problem 11, p. 28\n- Note location: Section 4, displayed rational upper bound before Proposition 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 4, displayed rational upper bound before Proposition 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Δ³g₁(1)<−0.019196. | No DOI | Appendix/Дополнение, Problem 11, p. 28” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The pinned Lean witness declaration states strict negativity; this exact quantitative upper bound is a stronger retained numerical statement.",
+    "references": [
+      "https://arxiv.org/abs/1608.08784v2"
+    ],
+    "request": 1954,
+    "request_kind": "formalization",
+    "source_digest": "3e3c86235edbfdf2c7c345f8236538bbf434afe8be7e6e4229b57daf6558ed81",
+    "state": "preparing",
+    "statement": "Δ³g₁(1)<−0.019196.",
+    "target": null,
+    "title": "[Formalization] Δ³g₁(1)<−0.019196. | No DOI | Appendix/Дополнение, Problem 11, p. 28",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1608.08784v2\n- Public source: https://arxiv.org/abs/1608.08784v2\n- Source location: Original problem list, Problem 7, actual PDF/printed p. 23\n- Note location: Section 5, displayed fixed-argument limit for Problem 7",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 5, displayed fixed-argument limit for Problem 7, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each fixed real x>0, lim_{n→∞} xR_{n−1}(x)/(nR_n(x))=1. | No DOI | Original problem list, Problem 7, actual PDF/printed p. 23” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would certify the sibling fixed-argument limit computed by the same index estimate, with its argument held fixed.",
+    "references": [
+      "https://arxiv.org/abs/1608.08784v2"
+    ],
+    "request": 1955,
+    "request_kind": "formalization",
+    "source_digest": "5a59a61d757230c8d6e6518c8ae9fd6b6e62404a03e98bf6da71cc849e68d889",
+    "state": "preparing",
+    "statement": "For each fixed real x>0, lim_{n→∞} xR_{n−1}(x)/(nR_n(x))=1.",
+    "target": null,
+    "title": "[Formalization] For each fixed real x>0, lim_{n→∞} xR_{n−1}(x)/(nR_n(x))=1. | No DOI | Original problem list, Problem 7, actual PDF/printed p. 23",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1608.08784v2\n- Public source: https://arxiv.org/abs/1608.08784v2\n- Source location: Appendix/Дополнение, Problem 11, p. 28\n- Note location: Theorem 1 and its proof in Section 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and its proof in Section 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For g_n(x)=(exp(x)−Σ_{j=0}^{n−1}x^j/j!)/(exp(x)−Σ_{j=0}^{n}x^j/j!), a positive integer k satisfies Δ^k g_n(x)≥0 for all integers n≥1 and all real x>0 if and only if k∈{1,2}. Moreover, for e… | No DOI | Appendix/Дополнение, Problem 11, p. 28” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would certify the complete classification of globally nonnegative orders and the negative-instance assertion beyond every index threshold, including all even orders. The known first and second order inputs are part of this statement and are not covered by the pinned Lean refutation.",
+    "references": [
+      "https://arxiv.org/abs/1608.08784v2"
+    ],
+    "request": 1956,
+    "request_kind": "formalization",
+    "source_digest": "2212c5ca9ec8774f41c8ca5c0eeaab9a5f48b556e3a6560cf2e5a97a139e6a5e",
+    "state": "preparing",
+    "statement": "For g_n(x)=(exp(x)−Σ_{j=0}^{n−1}x^j/j!)/(exp(x)−Σ_{j=0}^{n}x^j/j!), a positive integer k satisfies Δ^k g_n(x)≥0 for all integers n≥1 and all real x>0 if and only if k∈{1,2}. Moreover, for every integer k≥3 and N≥1 there exist an integer n≥N and real x>0 such that Δ^k g_n(x)<0.",
+    "target": null,
+    "title": "[Formalization] For g_n(x)=(exp(x)−Σ_{j=0}^{n−1}x^j/j!)/(exp(x)−Σ_{j=0}^{n}x^j/j!), a positive integer k satisfies Δ^k g_n(x)≥0 for all integers n≥1 and all real x>0 if and only if k∈{1,2}. Moreover, for e… | No DOI | Appendix/Дополнение, Problem 11, p. 28",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize minimax jump-record estimation of qubit bare heat with a clock budget” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2303.06108v2",
+      "https://arxiv.org/abs/2612.15480v1"
+    ],
+    "request": 1957,
+    "request_kind": "formalization",
+    "source_digest": "29a8238d5ee2b8f2e5b3f124f003c7ca135c3fae99d403760e22ac3402c8e2d2",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize minimax jump-record estimation of qubit bare heat with a clock budget",
     "translations": {}
   }
 ]
