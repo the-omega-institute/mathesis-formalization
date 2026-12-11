@@ -7488,7 +7488,7 @@
     ],
     "request": 1974,
     "request_kind": "formalization",
-    "source_digest": "e30633e902294c443b1615b4b233c8f8edd4dd263ab6c59d9f96158363b98da7",
+    "source_digest": "5042d9bffbc11411bddec255a53c96af3dddf14e834e8fb4bd9b02e6c943f665",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -7543,6 +7543,108 @@
     "statement": "",
     "target": null,
     "title": "Formalize the sharp dimension and equality structure of bipartite channel masking",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact large-spacing Hankel coefficient | No DOI | Issue #9889, comment 7615546344, Theorem (1)–(2)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/9889#issuecomment-7615546344"
+    ],
+    "request": 1976,
+    "request_kind": "formalization",
+    "source_digest": "301b8a92be4b7b3dbdec185b2df68aa4eab78e61a6d6693a9c933848a0709a0c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact large-spacing Hankel coefficient | No DOI | Issue #9889, comment 7615546344, Theorem (1)–(2)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Reuse finite quantum partial traces, Schatten norms and purity identities. Verify the ten coarsening mixtures, full shadow rows, active matrix and rational norm bound, and the convex hull separation. The product-face estimate gives a second target and identifies the binary corners in arbitrary party count. Publish the proof and scope in EnvironmentRecords and Library. Verify the Scribe output and use the required gates.\n\nThe exact rational checker exits successfully. This result settles the sufficiency of the specified relaxation in the negative. Polyhedrality of the actual four-party hull remains open.\n\n[Morelli–Huber, Eqs. (2)–(5) and §VI](https://arxiv.org/html/2612.17074v1) · [Audenaert](https://arxiv.org/abs/0705.1276)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0705.1276",
+      "https://arxiv.org/html/2612.17074v1"
+    ],
+    "request": 1977,
+    "request_kind": "formalization",
+    "source_digest": "a6d0e4d0c0a04acf4f701743d59327c4a76840f2ac4a4aea503328706ee063a4",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize a four-party purity inequality beyond Rains and all three-party coarsenings",
     "translations": {}
   }
 ]
