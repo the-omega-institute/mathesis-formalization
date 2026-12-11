@@ -8223,5 +8223,193 @@
     "target": null,
     "title": "[Formalization] Ultrafine log-depth contrast at order two | No DOI | Issue #9967, comment 7628883620, opening theorem",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "`ec6625952a2f73a05a98094ffd3c5096349faa73` on `dev`. Searched Cauchy window, Toeplitz, Szegő, Fejér, trace class, finite pinching, integral-kernel Gram and Hilbert–Schmidt. `CauchyWindowTraceSquare` handles traces, `CauchyInputProjection` gives the ultrafine projection, and `FinitePinching` and `IntegralKernelGram` supply trace ideal and kernel ingredients. The inspected frozen modules do not state the varying-depth Cauchy crossover or the requisite trace-norm passage from equal physical cells to the geometric partition.",
+    "motivation": "Identify the finite positive width-spacing product limit of the actual trace-norm disturbance and recover the two extreme regimes in one statement.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/9998#issuecomment-7633126011"
+    ],
+    "request": 1989,
+    "request_kind": "formalization",
+    "source_digest": "b503090a1f721f457753e33da8241513fc3368916f91e1bfd17c7f8ca7dd6fdc",
+    "state": "preparing",
+    "statement": "In the cutoff-first full-weight order-two Cauchy model of the source, take either depth floor `floor((log A - log 2)/ℓ)` or `floor(log A/ℓ)`, with arbitrary alternation allowed. For `A → ∞`, `ℓ → 0`, and `Aℓ → c` in the extended nonnegative interval, the reference disturbance converges to `Q(c)` and the physical full trace-norm disturbance scaled by `A/log A` converges to `(2/π)(2 + Q(c))`. For finite positive `c`, `Q(c) = ∫₀¹ q(cd/4) dd`, where `q(b)` is the phase-probability mean of the trace norm of `F_b(θ) - C₀(b)`, divided by `b`. The source defines the exact Cauchy compression and phase alias sum. The function `Q` is continuous and strictly decreasing with endpoints 2 and 0. Within the stated joint limit class the full-norm endpoints occur precisely when `Aℓ` tends to zero and infinity, respectively. The half norms divide the limits by two.",
+    "target": null,
+    "title": "[Formalization] Finite-product crossover for the order-two Cauchy contrast | No DOI | Issue #9998, comment 7633126011, Model and theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize efficient near-optimal Pauli verification for every graph state” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.17315v1"
+    ],
+    "request": 1990,
+    "request_kind": "formalization",
+    "source_digest": "5e497cfc61edcf1e49f724e8d256d0bfff36daf5972feeb5089dfa6dcd95ab06",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize efficient near-optimal Pauli verification for every graph state",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the all-replica rank formula for odd-characteristic stabilizer multi-entropy” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2610.27080v1",
+      "https://arxiv.org/html/2612.15680v1",
+      "https://arxiv.org/pdf/quant-ph/0610267"
+    ],
+    "request": 1991,
+    "request_kind": "formalization",
+    "source_digest": "1186b6506379557ae9fc4234408e63e94c9d50249e3c48980db6fb34dfb49c8e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the all-replica rank formula for odd-characteristic stabilizer multi-entropy",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Scoped frozen declarations at 6962eb8d1f0e3aa6affdd34df1a04bf224abb129 include CauchyWindowTraceSquare for the trace, CauchyInputProjection for the ultrafine projection, and PureGNSExtensionSectors for the equal-weight finite-dimensional pure-state norm. Those results address ingredients or other regimes. The inspected frozen sources do not contain the threshold-integrated cell expansion or the physical profile coefficients.",
+    "motivation": "Give the first two terms of the approach to the ultrafine endpoint of the full trace-norm profile.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10016#issuecomment-7635787674"
+    ],
+    "request": 1992,
+    "request_kind": "formalization",
+    "source_digest": "bc1506a320625ada5fc05cfe978ce2adde513bc40de6d9377f440e2036c58af9",
+    "state": "preparing",
+    "statement": "Use the cutoff-first order-two Cauchy covariance, cell symbol and two depth floors defined in the source. The normalized cell deficit is 2 − q(b) = (b/π)(log(2π/b) + 1) + O(b³ log³(e/b)) as b decreases to zero. For each fixed c > 0, first take A → ∞, ℓ → 0, Aℓ → c with either floor allowed at each step. The limiting full trace-norm profile has deficit 8/π − Φ(c) = (c/(4π²))(log(8π/c) + 3/2) + O(c³ log³(e/c)) as c decreases to zero. The half trace-norm statement divides the profile and deficit by two.",
+    "target": null,
+    "title": "[Formalization] Small-product endpoint expansion of the Cauchy contrast | No DOI | Issue #10016, comment 7635787674, Model and theorem",
+    "translations": {}
   }
 ]
