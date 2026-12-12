@@ -8323,7 +8323,7 @@
     ],
     "request": 1989,
     "request_kind": "formalization",
-    "source_digest": "d795def943ac533fbb4878658b5949552fb6d30f0789c939b6fc546928fd6bde",
+    "source_digest": "2b9577a4633f3002d78e0e9f412a863a0d72cbcbf2ea1bdd616c9063463f7d38",
     "state": "preparing",
     "statement": "In the cutoff-first full-weight order-two Cauchy model of the source, take either depth floor `floor((log A - log 2)/ℓ)` or `floor(log A/ℓ)`, with arbitrary alternation allowed. For `A → ∞`, `ℓ → 0`, and `Aℓ → c` in the extended nonnegative interval, the reference disturbance converges to `Q(c)` and the physical full trace-norm disturbance scaled by `A/log A` converges to `(2/π)(2 + Q(c))`. For finite positive `c`, `Q(c) = ∫₀¹ q(cd/4) dd`, where `q(b)` is the phase-probability mean of the trace norm of `F_b(θ) - C₀(b)`, divided by `b`. The source defines the exact Cauchy compression and phase alias sum. The function `Q` is continuous and strictly decreasing with endpoints 2 and 0. Within the stated joint limit class the full-norm endpoints occur precisely when `Aℓ` tends to zero and infinity, respectively. The half norms divide the limits by two.",
     "target": null,
@@ -8470,7 +8470,7 @@
     ],
     "request": 1992,
     "request_kind": "formalization",
-    "source_digest": "bc1506a320625ada5fc05cfe978ce2adde513bc40de6d9377f440e2036c58af9",
+    "source_digest": "43a3342012048bce4adbd149654b9f8b7f75d8b919e207ef522e800595b79298",
     "state": "preparing",
     "statement": "Use the cutoff-first order-two Cauchy covariance, cell symbol and two depth floors defined in the source. The normalized cell deficit is 2 − q(b) = (b/π)(log(2π/b) + 1) + O(b³ log³(e/b)) as b decreases to zero. For each fixed c > 0, first take A → ∞, ℓ → 0, Aℓ → c with either floor allowed at each step. The limiting full trace-norm profile has deficit 8/π − Φ(c) = (c/(4π²))(log(8π/c) + 3/2) + O(c³ log³(e/c)) as c decreases to zero. The half trace-norm statement divides the profile and deficit by two.",
     "target": null,
@@ -8515,7 +8515,7 @@
     ],
     "request": 1993,
     "request_kind": "formalization",
-    "source_digest": "4e25f72a74483292ce710be8e0c39ea3ec55c28f238ec30ed436c21f334bd931",
+    "source_digest": "27b1b67810a2bd5c50a8460400c153e1cb9155bbf02d76586ed04c1cc036380d",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -8723,7 +8723,7 @@
     ],
     "request": 1997,
     "request_kind": "formalization",
-    "source_digest": "1eca5c018c5b55f39845ba0a08c03758a86f892a9141f688e9ffdbab3633fc09",
+    "source_digest": "886736ee37e1cfb2310dfa81900686f8127551e70489aa328f122f9e82ce8148",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -8764,7 +8764,7 @@
     ],
     "request": 1998,
     "request_kind": "formalization",
-    "source_digest": "cd6cdf759bcc703227f14cf759a6c92327d066f10804e17bb589b6623dc0ae79",
+    "source_digest": "2e5223c63b2c856797cbf618f171bf60caf81994e6d35ce15757987bebeddc1f",
     "state": "preparing",
     "statement": "For the signed unit-cell symbol \\(S_b=R_b-C_b\\) and channel \\(T_c\\) defined in the source, let \\(q(b)=\\|S_b\\|_{L^1}\\). For every \\(b,c>0\\) the pointwise phase triangle loss is strictly positive at every phase, so \\(G(b,c)=q(b)-\\|T_c S_b\\|_{L^1}>0\\). The function \\(G\\) is jointly continuous. For \\(0<b_1<b_2\\), \\(q(b_1)-q(b_2)\\ge(1-b_1/b_2)G(b_1,b_2)>0\\). On each \\([a,B]\\) with \\(0<a<B\\), the lower slope is at least \\(B^{-1}\\min_{[a,B]^2}G>0\\) and the upper slope is at most \\(4/(ea)\\). The theorem also gives the logarithmic upper modulus, local absolute continuity and the corresponding almost-everywhere derivative bounds.",
     "target": null,
@@ -8814,11 +8814,426 @@
     "references": [],
     "request": 1999,
     "request_kind": "formalization",
-    "source_digest": "bedd88dacc34174c3a585682025edfd3ce3fb54c07d4bb1114483dbca84af93e",
+    "source_digest": "d1d341ef0ad3543e1c7b150371b8e59b4003f9dcd40878dca76a6806501603f8",
     "state": "preparing",
     "statement": "",
     "target": null,
     "title": "Prove sharp physical Pauli-moment sensitivity for conditional closure",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Scoped Fourier, Cauchy, and trace-class catalogue at dev 21249a936ba580012e90c379f1f08c5bbe83a1cd. The inspected Cauchy window, slab Gram, Hilbert–Schmidt product, Fourier, and trace-class results supply local ingredients. No matching frozen expansion appeared in the checked scope.",
+    "motivation": "Resolve the first two higher-order terms of the small-product endpoint of the exact phase-averaged Cauchy disturbance.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10052#issuecomment-7641323422"
+    ],
+    "request": 2000,
+    "request_kind": "formalization",
+    "source_digest": "b020732147a92f55897f11bf419aab96ac39fe21dbc696a150e0f05898d63bec",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Cubic logarithmic terms of the Cauchy endpoint | No DOI | Issue #10052, comment 7641323422, theorem at the start",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the zero-step Gibbs bias of support-conditioned Patchwork Propagation” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.06180v1",
+      "https://github.com/MSRudolph/PatchworkPropagation.jl/blob/76e7478b0185927100c1669420b7f8a27ffb67b3/src/closures/closures.jl#L78"
+    ],
+    "request": 2001,
+    "request_kind": "formalization",
+    "source_digest": "14f0ee7ccf4d5c46a52e6c7fa1757609d30448a04ee455575dd00012e08aaf6b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the zero-step Gibbs bias of support-conditioned Patchwork Propagation",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize a volume-uniform high-temperature Gibbs error bound for Patchwork Propagation on paths” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 2002,
+    "request_kind": "formalization",
+    "source_digest": "b9633a1480640a6e70626bf57d9c4dad601826108e42ea90cd5cb4b33d0e1279",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize a volume-uniform high-temperature Gibbs error bound for Patchwork Propagation on paths",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the width-independent Gibbs bias from the fixed Patchwork probability cutoff” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/MSRudolph/PatchworkPropagation.jl/blob/76e7478b0185927100c1669420b7f8a27ffb67b3/src/closures/paulis.jl#L129-L157"
+    ],
+    "request": 2003,
+    "request_kind": "formalization",
+    "source_digest": "883b1e08f7cade8128a0de563126b3d66e92f2bc7c652ad8be0f796c89b2e0e8",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the width-independent Gibbs bias from the fixed Patchwork probability cutoff",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the fixed-conditioning-depth Gibbs obstruction on nearest-neighbor paths” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2004#issuecomment-7642165811"
+    ],
+    "request": 2004,
+    "request_kind": "formalization",
+    "source_digest": "de9fc9b290bae746be0a26215cee1a65af02ab99ffec575e02a8fd71ab6052c4",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the fixed-conditioning-depth Gibbs obstruction on nearest-neighbor paths",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Trace norm of a rectangular Cauchy corner with unequal sides | No DOI | Issue #10057, comment 7642171826, Theorem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10057#issuecomment-7642171826"
+    ],
+    "request": 2005,
+    "request_kind": "formalization",
+    "source_digest": "246bb58df05eebcfc782cdc93284cf8054724876a821f8303489a9d5f288d7b5",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Trace norm of a rectangular Cauchy corner with unequal sides | No DOI | Issue #10057, comment 7642171826, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize sharp inversion of inhomogeneous exchange and refresh from boundary records” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1",
+      "https://doi.org/10.1016/0024-3795(78)90086-1"
+    ],
+    "request": 2006,
+    "request_kind": "formalization",
+    "source_digest": "96238e0217db93a37dee8beeca485e55c05bb241393abc01b73f508c1aa3181e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize sharp inversion of inhomogeneous exchange and refresh from boundary records",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the Cantor-limit recovery obstruction in two vacuum free-field nets” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/quant-ph/0302031v2",
+      "https://arxiv.org/html/1903.00109v3#S3.SS3",
+      "https://arxiv.org/html/2012.14401v3#S4.SS1",
+      "https://arxiv.org/html/2612.15638v1#S5.SS7",
+      "https://doi.org/10.1063/1.1703912",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1981"
+    ],
+    "request": 2007,
+    "request_kind": "formalization",
+    "source_digest": "5b48484c8e80c0fd3855d8547932e7cfe1f509080d62309ccd77bf02b818082f",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the Cantor-limit recovery obstruction in two vacuum free-field nets",
     "translations": {}
   }
 ]
