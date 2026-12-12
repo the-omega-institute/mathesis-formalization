@@ -9235,5 +9235,272 @@
     "target": null,
     "title": "Formalize the Cantor-limit recovery obstruction in two vacuum free-field nets",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize sharp coherent energy of a current Weyl commutator under spatial cutoff” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1809.00026",
+      "https://arxiv.org/html/2012.14401v3#S4.SS1",
+      "https://arxiv.org/html/2612.15638v1#S5.SS7",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2007"
+    ],
+    "request": 2008,
+    "request_kind": "formalization",
+    "source_digest": "26410cb15b5198e9c1ee79c70b81063415b1f1ee53f05048e2b897065763531f",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize sharp coherent energy of a current Weyl commutator under spatial cutoff",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the sharp rotation-energy versus interval relative-entropy frontier for a Weyl phase” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2209.00035",
+      "https://arxiv.org/html/2012.14401v3#S4.SS1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2008"
+    ],
+    "request": 2009,
+    "request_kind": "formalization",
+    "source_digest": "6b474921ff1db92a3bc353c5593c7c28ae177ae4bce34cef3977495b904a0a5d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp rotation-energy versus interval relative-entropy frontier for a Weyl phase",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize sharp multi-sensor observation cost of one hidden refresh rate on a graph” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1",
+      "https://doi.org/10.1109/LCSYS.2018.2846630",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2006"
+    ],
+    "request": 2010,
+    "request_kind": "formalization",
+    "source_digest": "6f0fdeaa5bf50d69540b783f7d0c43c452acf28cfaf2a3bc9908b4c84729d0fc",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize sharp multi-sensor observation cost of one hidden refresh rate on a graph",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Uniform thin-side Cauchy trace-norm deficit | No DOI | Issue #10078, comment 7645398868, Theorem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10078#issuecomment-7645398868"
+    ],
+    "request": 2011,
+    "request_kind": "formalization",
+    "source_digest": "85f34c7f03d27ab4a5b51a602a468f3df2998134d30a8120bb9a742f884ad146",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Uniform thin-side Cauchy trace-norm deficit | No DOI | Issue #10078, comment 7645398868, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "1. Reuse the stationary covariance reduction from #2006, the exact block-Hankel realization in the Oymak–Ozay Library entry, and the signed forcing identity. Prove the compression-to-operator quotient reconstruction at equally spaced lags and the dual-basis exponential zero argument for arbitrary distinct lags.\n2. Define the active Jacobi family on the clique–path graph and its open positive-rate parameter domain. Prove the covariance reduction and the fixed-design lower bound.\n3. Prove the parallel-depth right-inverse bound for equally spaced lags and the divided difference contraction for arbitrary short lags. Check the four-cycle witness and the locally nonconstant graph-preserving covariance fiber.\n\nThe lower bound uses unknown independent refresh rates. The theorem concerns exact population covariances. Request #2010 addresses the observation cost for one unknown rate. The coherent quantum problem in the source remains open.\n\n[Source open question](https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1) · [Path proof](https://github.com/the-omega-institute/trureturing-requests/issues/2006) · [All-moment zero-forcing identifiability](https://arxiv.org/abs/1803.05247) · [Oymak–Ozay Library entry](https://github.com/the-omega-institute/trureturing/blob/dev/Library/Dynamics/oymakozay2019lti.md)\n\n<details>\n<summary>Analytic proof</summary>",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1803.05247",
+      "https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2006",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/Library/Dynamics/oymakozay2019lti.md"
+    ],
+    "request": 2012,
+    "request_kind": "formalization",
+    "source_digest": "4ec325e05e24b79042d9f3fe626240c4e794ddaa89d83630c133a541eb0927e9",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp finite covariance lag count for zero-forcing observation sets",
+    "translations": {}
   }
 ]
