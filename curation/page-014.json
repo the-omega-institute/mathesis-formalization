@@ -597,5 +597,162 @@
     "target": null,
     "title": "Formalize a bounded-ancilla test for fixed-order spacetime chains",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "1. Formalize the single-contraction reduction and the rational trace sum-of-squares verifier. Verify the coefficient identity and strict positivity over rational arithmetic.\n2. Formalize the rational Cayley and Julia dilations for the upper witness. Verify the trace ratio and its strict comparison to the upper bound.\n3. Prove the exact two-value Schmidt boundary using row and column normalization and the matching two-coordinate witness.\n4. Formalize the sharp ordered-fidelity inequality, then derive the one-isometry equivalence and the fixed-contraction least-eigenvalue formula. The existing finite trace norm and fidelity transport modules supply the starting lemmas.\n\nThe test allows two laboratories to probe an initially shared ancilla. The ordered criterion of #2025 describes interventions along a specified causal chain. The two tests use different ancillary index contractions.\n\n[Source lower bound, Appendix V.D](https://arxiv.org/html/2612.13442v1#A5.SS4) · [Source upper bound, Appendix V.F](https://arxiv.org/html/2612.13442v1#A5.SS6) · [Fixed-order criterion](https://github.com/the-omega-institute/trureturing-requests/issues/2025)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.13442v1#A5.SS4",
+      "https://arxiv.org/html/2612.13442v1#A5.SS6",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2025",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2026#issuecomment-7648367390",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2026#issuecomment-7648739717",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2026#issuecomment-7648798554",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2026#issuecomment-7649012268",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2026#issuecomment-7649055832",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2026#issuecomment-7649182460"
+    ],
+    "request": 2026,
+    "request_kind": "formalization",
+    "source_digest": "f3dbcc37b6efd982faf88f164ea8591e3f7acfce10ce23b9476bbf813edf2b92",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize improved rational completeness bounds for the two-qubit spacetime family",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "1. Reuse the two-event left correlator and initial-memory setup from #2025. Formalize the cyclic-filter normalization and its commutation with input insertions.\n2. Prove the anchored trace-norm extremum and compute the singular values of its two weight sectors.\n3. Formalize the isotropic twirl and the exact conditional Schmidt-number criterion. State the additional classical register explicitly.\n\nThe score witnesses the initial memory required by finite observations. It refers to neither a calibrated time scale nor a reset operation.\n\n[Lie, Definition 2](https://arxiv.org/html/2612.13442v1) · [Hoogsteder-Riera, Theorem 3.14](https://arxiv.org/html/2611.18001v1) · [State-over-time realization](https://github.com/the-omega-institute/trureturing-requests/issues/2025)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/quant-ph/9911117",
+      "https://arxiv.org/html/2611.18001v1",
+      "https://arxiv.org/html/2612.13442v1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2025"
+    ],
+    "request": 2027,
+    "request_kind": "formalization",
+    "source_digest": "49e76cb490c8a01d653929d8d9b1353350f9aadde679fe59ba6fe5a5f4f7c64f",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize sharp initial quantum memory thresholds for two-event spacetime records",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "1. Reuse finite-dimensional trace norm and the root-fidelity variational estimate. The candidate suppliers are FiniteTraceDistance and BuresWassersteinTransport, with the positive transport identity upstream in the latter's dependencies.\n2. Formalize the periodic matrix comparison with Loewner-order iteration and its explicit one-site lower bound.\n3. Prove the sharp ratios using diagonal pairs and a cyclic permutation. Formalize the independent rank bound for arbitrary unitary conjugation.\n\nThe variational formula and positive transport are established ingredients. Searches of the project Library and the cited sources located no exact finite-period comparison. The literature search remains bounded.\n\n[Root-fidelity variational formula](https://arxiv.org/abs/1207.5726v2) · [Bures–Wasserstein transport](https://arxiv.org/abs/1712.01504v1)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1207.5726v2",
+      "https://arxiv.org/abs/1712.01504v1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2026#issuecomment-7649182460"
+    ],
+    "request": 2028,
+    "request_kind": "formalization",
+    "source_digest": "dbabb9b864c7426292dc7f686c8ce84b4dfd0962ac044012d1b5a541f7747f15",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize sharp Bures distortion of ordered positive operators under finite-order conjugation",
+    "translations": {}
   }
 ]
