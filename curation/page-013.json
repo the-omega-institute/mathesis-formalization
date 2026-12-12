@@ -7804,14 +7804,21 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://books.trureturing.org/omega-unification/en/appendix-h-gaussian-fractional-distance.html#cor-ou-hankel-right-tail-inertia",
+      "https://books.trureturing.org/omega-unification/zh/appendix-h-gaussian-fractional-distance.html#cor-ou-hankel-right-tail-inertia",
       "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/actions/runs/48896610136",
       "https://github.com/the-omega-institute/trureturing-books/issues/9909#issuecomment-7618556410",
-      "https://github.com/the-omega-institute/trureturing/blob/f2e2e72c3eba0be6c2a2168a18147d1ed495b240/Golden/Frozen/state/D5/S3/Quantum/Analysis/CompactEigenbasis.lean.json"
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1979#issuecomment-7635596814",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1979#issuecomment-7635853854",
+      "https://github.com/the-omega-institute/trureturing/actions/runs/48888687343",
+      "https://github.com/the-omega-institute/trureturing/blob/f2e2e72c3eba0be6c2a2168a18147d1ed495b240/Golden/Frozen/state/D5/S3/Quantum/Analysis/CompactEigenbasis.lean.json",
+      "https://github.com/the-omega-institute/trureturing/pull/43495"
     ],
     "request": 1979,
     "request_kind": "formalization",
-    "source_digest": "ba7c4bd95947c684c275127dde654f68e83e94de1bae315330b103d56280577c",
-    "state": "preparing",
+    "source_digest": "ac57e3c41a54abb533c1cd4fda3359e06ae2a609791e5b782ea986d8904b1fbc",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Signed spectrum of the large-spacing Hankel operator | No DOI | Issue #9909, comment 7618556410, Corollary",
@@ -8627,6 +8634,191 @@
     "statement": "",
     "target": null,
     "title": "Formalize arbitrary-party replica-two factorization for pure qubit stabilizers",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "1. Reuse Mathlib's Coxeter length and right descents. Supply the finite standard parabolic coset maximum fact and the triangular coset indicator basis simultaneously adapted to all color constraints.\n2. Identify compatible binary stabilizer labels with the direct sum of the supported label spaces indexed by right descents. Relate the cardinality to Eq. (48) by Boolean Möbius inversion.\n3. Derive the normalized graph-state quadratic sum, compute its radical and prove that the quadratic phase vanishes on it. This establishes the squared contraction with the paper's replica normalization.\n4. Use chamber reflection for the sign and rewrite the result as a product of reduced purities indexed by unordered cuts.\n\nThe primary source, citing follow-ups on graph states and Gaussian multi-entropy, and the project Library were checked. The related Coxeter coset and descent facts are classical. Direct integer and binary computations checked the coset maxima, contraction polar rank and Gauss-sum sign on 64 graph instances in \\(A_2,A_3,B_3,A_4\\). Kernel verification is pending.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2601.16258v1#S5.SS3",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1995"
+    ],
+    "request": 1996,
+    "request_kind": "formalization",
+    "source_digest": "dc9145270f74358e02a8c63ca5746a3a7cde8305211b03d0d9e9904e02249f14",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the finite Coxeter stabilizer multi-invariant formula of Akella, Gadde and Pandey",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "dev 9727317fd18c7ece01b4a6bc69a8a0af4bf2581d. The frozen CauchySlabGram result supplies the local deformation estimate. AngularFejerKernel treats scalar angular integrals, and the Hankel right-tail theorem concerns the defect kernel. The scoped catalog search found no frozen quantitative finite-window convergence theorem for the varying physical cells and the actual contrast.",
+    "motivation": "Give error bounds for the exact finite-width Cauchy disturbance at the actual product \\(x=A\\ell\\), including both prescribed floor conventions.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10041#issuecomment-7639933522"
+    ],
+    "request": 1997,
+    "request_kind": "formalization",
+    "source_digest": "1eca5c018c5b55f39845ba0a08c03758a86f892a9141f688e9ffdbab3633fc09",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Finite-window estimates for the order-two Cauchy crossover | No DOI | Issue #10041, comment 7639933522, Exact model and estimates",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Scoped Fourier/Cauchy and trace-class catalog on dev, including CauchySlabGram, AngularFejerKernel, finite pinching and trace duality. Existing results provide local deformation, scalar Fourier tools and trace-norm bounds. The search found no matching statement for this aliased signed field under phase and modulation averaging.",
+    "motivation": "Determine how the local Cauchy trace-norm disturbance changes as an equal-cell width increases, before averaging over physical distance.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10047#issuecomment-7640515412"
+    ],
+    "request": 1998,
+    "request_kind": "formalization",
+    "source_digest": "cd6cdf759bcc703227f14cf759a6c92327d066f10804e17bb589b6623dc0ae79",
+    "state": "preparing",
+    "statement": "For the signed unit-cell symbol \\(S_b=R_b-C_b\\) and channel \\(T_c\\) defined in the source, let \\(q(b)=\\|S_b\\|_{L^1}\\). For every \\(b,c>0\\) the pointwise phase triangle loss is strictly positive at every phase, so \\(G(b,c)=q(b)-\\|T_c S_b\\|_{L^1}>0\\). The function \\(G\\) is jointly continuous. For \\(0<b_1<b_2\\), \\(q(b_1)-q(b_2)\\ge(1-b_1/b_2)G(b_1,b_2)>0\\). On each \\([a,B]\\) with \\(0<a<B\\), the lower slope is at least \\(B^{-1}\\min_{[a,B]^2}G>0\\) and the upper slope is at most \\(4/(ea)\\). The theorem also gives the logarithmic upper modulus, local absolute continuity and the corresponding almost-everywhere derivative bounds.",
+    "target": null,
+    "title": "[Formalization] Strict decrease of the exact equal-cell Cauchy profile | No DOI | Issue #10047, comment 7640515412, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Prove sharp physical Pauli-moment sensitivity for conditional closure” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1999,
+    "request_kind": "formalization",
+    "source_digest": "bedd88dacc34174c3a585682025edfd3ce3fb54c07d4bb1114483dbca84af93e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Prove sharp physical Pauli-moment sensitivity for conditional closure",
     "translations": {}
   }
 ]
