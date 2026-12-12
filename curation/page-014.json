@@ -754,5 +754,221 @@
     "target": null,
     "title": "Formalize sharp Bures distortion of ordered positive operators under finite-order conjugation",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Formalize the finite mode rank, including completeness and nonzero-mass controllability, then prove the all-mode cancellation and singular-value formulas from a justified harmonic expansion. The three-shell quadrupole witness gives a rational rejection test for any sufficient two-shell rule in the shared-profile model.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/0906.1366v2",
+      "https://arxiv.org/html/1004.4939",
+      "https://arxiv.org/html/2611.00389",
+      "https://arxiv.org/html/2612.16548v1#S7"
+    ],
+    "request": 2029,
+    "request_kind": "formalization",
+    "source_digest": "024a7ab0b7116f7d122716f152f5d00fa4c0bf517f31086cd611a08bb147419d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize sharp static tidal shielding and observation ranks for concentric clocks",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize finite-record inversion of vacuum interval modular flow” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1102.0440",
+      "https://arxiv.org/abs/2008.01123v2",
+      "https://arxiv.org/html/2612.16545v1#S3.SS1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2030#issuecomment-7650333388"
+    ],
+    "request": 2030,
+    "request_kind": "formalization",
+    "source_digest": "c27874f7926e13fdf31155c0fc6b00048282fccd5396895fa198484c55ca5b43",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize finite-record inversion of vacuum interval modular flow",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Formalize the weighted Cauchy–Schwarz inequality, the aligned phase bound and strict monotonicity of the optimizer equation. Reuse the finite pure-state orbit measurement or its covariance proof, the pinching/block entropy identity and the usual channel monotonicity for purification. Prove uniqueness of the optimal classical guess POVM at full sector support and the full postinteraction timing frontier.\n\n[Reset with specified initial bath and final register](https://arxiv.org/abs/1306.4352)",
+    "motivation": "",
+    "references": [
+      "https://api.github.com/repos/the-omega-institute/trureturing-source-theories/git/blobs/9a9a0846680dd2fa84c73a2f50ec665d5cdd2674",
+      "https://arxiv.org/abs/1306.4352",
+      "https://arxiv.org/abs/quant-ph/0005132",
+      "https://arxiv.org/html/2612.16548v1#S3.SS1",
+      "https://cqi.inf.usi.ch/qic/wheeler.pdf#page=2",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2031#issuecomment-7650314957"
+    ],
+    "request": 2031,
+    "request_kind": "formalization",
+    "source_digest": "da373dc0b357a94b4f0ef4558e100b1df363cb1575b036f9f715a7746d52c3e2",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp periodic-clock visibility, timing success and report-entropy frontier",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the five-slot reflection-invariant reconstruction obstruction and four-sector repair” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2606.11701v1",
+      "https://arxiv.org/abs/math/0603415",
+      "https://arxiv.org/html/2408.09599v4#S3.SS3",
+      "https://arxiv.org/html/2408.09599v4#S3.Thmtheorem1",
+      "https://arxiv.org/html/2605.25533v1#S3.SS2",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2031#issuecomment-7650774751"
+    ],
+    "request": 2032,
+    "request_kind": "formalization",
+    "source_digest": "6f1d93509ff254cdf8bad71649c614af94351e791611fff219a8781959498f61",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the five-slot reflection-invariant reconstruction obstruction and four-sector repair",
+    "translations": {}
   }
 ]
