@@ -9502,5 +9502,61 @@
     "target": null,
     "title": "Formalize the sharp finite covariance lag count for zero-forcing observation sets",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "1. Prove the CAR invariant subspace for centered quadratics and the passive two-time covariance formula. Reuse the repository graph forcing and divided-difference reasoning from #2012.\n2. Formalize the bipartite phase recovery and complex symmetric signed forcing recurrence, including the uniform short-interval conclusion.\n3. Formalize the path return-walk estimates with dephasing. Prove the matching dimension lower bound for fixed designs.\n4. Check the magnetic first-visible coefficient and the odd-parity-safe Fock split for the all-record diamond.\n\nThe semigroup, rates, instrument, and physical clock are explicit hypotheses. The source question in interacting monitored matter remains wider than this finite model.\n\n[Primary question](https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1) · [Classical finite-lag result](https://github.com/the-omega-institute/trureturing-requests/issues/2012) · [Quasi-free covariance dynamics](https://arxiv.org/html/2112.08344) · [Gateway identification](https://arxiv.org/html/0903.0612) · [Open-system time-trace identification](https://arxiv.org/html/1503.06918)\n\n<details>\n<summary>Analytic proof</summary>",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0903.0612",
+      "https://arxiv.org/abs/1605.06973",
+      "https://arxiv.org/abs/2112.08344",
+      "https://arxiv.org/html/0903.0612",
+      "https://arxiv.org/html/1503.06918",
+      "https://arxiv.org/html/1503.06918\\nYue–Thunberg–Gonçalves",
+      "https://arxiv.org/html/2112.08344",
+      "https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2012"
+    ],
+    "request": 2013,
+    "request_kind": "formalization",
+    "source_digest": "3971d7113bf8fc171fbaafdee3133bd0471978b5461acecb9565529e410bde6e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize finite occupation-record reconstruction of coherent hopping and gain or loss",
+    "translations": {}
   }
 ]

@@ -1,0 +1,601 @@
+[
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "1. Build the even-algebra fresh-bath dilation and the continuous map from measurement-mode Grams to finite outcome laws. Reuse the balanced CAR setup from #2013.\n2. Prove the full-record analogue of the one-rate transfer criterion, including the six-site witness.\n3. Prove the three-readout equivalence by rephasing and the four-readout separation by the centered determinant identity. Check the strict-time and full equivalence statements for the phase family.\n\n[Source open question](https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1) · [Two-point precursor](https://github.com/the-omega-institute/trureturing-requests/issues/2013) · [Fermionic measurements](https://arxiv.org/html/quant-ph/0404180) · [Quasi-free completely positive maps](https://arxiv.org/html/0709.1061) · [Fock trace determinants](https://arxiv.org/html/cond-mat/0209642) · [Hadamard family](https://arxiv.org/html/quant-ph/0512154)\n\n<details>\n<summary>Analytic proof</summary>",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0709.1061",
+      "https://arxiv.org/abs/cond-mat/0209642",
+      "https://arxiv.org/abs/quant-ph/0404180",
+      "https://arxiv.org/html/0709.1061",
+      "https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1",
+      "https://arxiv.org/html/cond-mat/0209642",
+      "https://arxiv.org/html/quant-ph/0404180",
+      "https://arxiv.org/html/quant-ph/0512154",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2013",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/Library/HilbertOperators/chien2013projective.md"
+    ],
+    "request": 2014,
+    "request_kind": "formalization",
+    "source_digest": "b56a4e975d1344fcd50a64bb9a97fe80711c230f5bd2e40a5dd8ece2df228279",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize multitime occupation visibility and the sharp four-readout boundary",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "1. Reuse the Gram-law and balanced CAR setup in #2014. Derive the real temporal triangle from the nonselective one-mode reflection.\n2. Prove the analytic phase-defect rigidity and the connected sign synchronization lemma. Verify the three-site scalar obstruction and the two-site minimality calculation.\n3. Formalize the cyclic cell swaps, the forest rephasing at orders below \\(N\\), and the full-path term in the chronological reflection expansion. Derive the order-\\(N\\) witness for both parities.\n\nThe static frame-cycle ambiguity and optical interference cycle phases have prior treatments. This construction realizes the hierarchy inside a single stationary Hamiltonian family and compares unconditional passive occupation laws.\n\n[Gram-law precursor](https://github.com/the-omega-institute/trureturing-requests/issues/2014) · [Static frame cycles](https://arxiv.org/abs/1312.5393v1) · [Multiport cycle phases](https://arxiv.org/abs/1707.03893) · [Noise-record question](https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1)\n\n<details>\n<summary>Analytic proof</summary>",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1312.5393v1",
+      "https://arxiv.org/abs/1707.03893",
+      "https://arxiv.org/abs/2109.10006v1",
+      "https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2014"
+    ],
+    "request": 2015,
+    "request_kind": "formalization",
+    "source_digest": "8ada820e2fb16192ea6338df37d70e761c756b47df3fd334eb07c4f18fb8af51",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize sharp occupation readout order and the arbitrary cyclic hierarchy",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "1. Reuse #2014’s Gram law and Klich’s finite exterior-power trace identity to prove the palindrome determinant for the binary record.\n2. Prove the rank-one edge expansion, chronological local coefficients, and the adaptive total-variation optimum. Verify the first-lobe reduction and balanced clock optimization.\n3. Prove the Gram-determinant lower bound on leaf probabilities, the relative-entropy estimate under adaptive choices, and the repetition bounds. Verify the two-epoch transfer law and the strict improvement in the full likelihood exponent.\n\n[Cycle hierarchy](https://github.com/the-omega-institute/trureturing-requests/issues/2015) · [Gram law](https://github.com/the-omega-institute/trureturing-requests/issues/2014) · [Klich’s trace identity](https://arxiv.org/abs/cond-mat/0209642) · [Source noise-record question](https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1)\n\n<details>\n<summary>Analytic proof</summary>",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1312.5393v1",
+      "https://arxiv.org/abs/cond-mat/0209642",
+      "https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2014",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2015"
+    ],
+    "request": 2016,
+    "request_kind": "formalization",
+    "source_digest": "5b1d6055e57c4e9ce755ec76a4bceb738160430a45584b41a2c7eb21708d922a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize sharp phase distinguishability at the first informative cyclic readout order",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "1. Extend the rank-one slot determinant in #2016 with the local degree-two contraction and the positive transfer law for arbitrary chronology.\n2. Formalize the determinant/phase relation and the uniform projective contraction estimate for likelihood expansion, including adaptive leaves.\n3. Prove the invariant rational-kernel cone and the all-fixed-clock optimum at half filling, with the odd-order construction.\n4. Prove analytic weak-overlap pressure perturbation and check the period-four and two-epoch crossover coefficients.\n\n[Cycle statistics](https://github.com/the-omega-institute/trureturing-requests/issues/2016) · [Gram law](https://github.com/the-omega-institute/trureturing-requests/issues/2014) · [Klich’s trace identity](https://arxiv.org/abs/cond-mat/0209642) · [Monomer–dimer Library entry](https://github.com/the-omega-institute/trureturing/blob/dev/Library/Quantum/heilmannlieb1972monomerdimer.md)\n\n<details>\n<summary>Analytic proof</summary>",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/cond-mat/0209642",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2014",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2016",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/Library/Quantum/heilmannlieb1972monomerdimer.md"
+    ],
+    "request": 2017,
+    "request_kind": "formalization",
+    "source_digest": "8b900026cda2e4c05dd8104af9286116a1b9ce3c42ac9993679a2dd7c278f76b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize chronological occupation likelihood and the optimal fixed-clock testing exponent",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Search of the available trureturing checkout at commit bb03d208a83893ece118e77901e43310203e144a covered D5/S3/Observer/ProbabilisticClosure and D5/S3/Quantum/AURICOmega using native-record density, retained-record reflection, posterior and rare-wait terminology. The book lock's different commit was unavailable in this clone, so no complete search at that lock is claimed. No exact match for this h-dependent Hurwitz suspension theorem was found. Current D5/S3/Observer/ProbabilisticClosure/TrajectoryLaws contains finite-record and conditional-history results for separately defined models; they do not by name supply this P7/P8 continuous-age construction or its stated sharp constants. No new Lean build or kernel verification is claimed.\n\nThe established riemannHypothesis : RiemannHypothesis in module D5.S3.Zeros.GRH is used in the source only to express actual nontrivial zeros as 1/2+i*gamma. Counting, compact finiteness, nonvanishing at 1/2, normalization, preparation and operational controls remain separately stated inputs. The present claim does not derive physical realization or the full unification objective.\n\n\nNo DOI | Appendix H, all-outcome native observation and return cost\n\nSource repository: https://github.com/the-omega-institute/trureturing-books\nBook repository: https://github.com/the-omega-institute/trureturing-books\n\n- Book and chapter: Omega Unification, books/omega-unification/en/appendix-h-native-record-posteriors.md (and its Chinese edition), environment `thm-ou-native-record-cost`.\n- Use: Compare bounded all-outcome observation and native-state return with divergent full-prior old49 waiting cost.\n- Exact statement to formalize: the quantified source statement above, retaining all model and record boundaries.\n- Lean search: available checkout bb03d208a83893ece118e77901e43310203e144a in the bounded scopes above, with the model distinction stated above and no complete lock-revision search claim; no matching exact h-dependent theorem identified in this bounded search.",
+    "motivation": "Compare bounded all-outcome observation and native-state return with divergent full-prior old49 waiting cost.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/2839899472c5da8c4d311e8cce007ae7740f77de/books/omega-unification/en/appendix-h-native-record-posteriors.md#thm-ou-native-record-cost"
+    ],
+    "request": 2018,
+    "request_kind": "formalization",
+    "source_digest": "0668113a9b29f5000b95db8d4fc0ca72c08a491033eea5991f5e229f37537199",
+    "state": "preparing",
+    "statement": "the quantified source statement above, retaining all model and record boundaries.",
+    "target": null,
+    "title": "[Formalization] Cost boundary for bounded observation, native return, and rare waiting | No DOI | Appendix H, all-outcome native observation and return cost",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Search of the available trureturing checkout at commit bb03d208a83893ece118e77901e43310203e144a covered D5/S3/Observer/ProbabilisticClosure and D5/S3/Quantum/AURICOmega using native-record density, retained-record reflection, posterior and rare-wait terminology. The book lock's different commit was unavailable in this clone, so no complete search at that lock is claimed. No exact match for this h-dependent Hurwitz suspension theorem was found. Current D5/S3/Observer/ProbabilisticClosure/TrajectoryLaws contains finite-record and conditional-history results for separately defined models; they do not by name supply this P7/P8 continuous-age construction or its stated sharp constants. No new Lean build or kernel verification is claimed.\n\nThe established riemannHypothesis : RiemannHypothesis in module D5.S3.Zeros.GRH is used in the source only to express actual nontrivial zeros as 1/2+i*gamma. Counting, compact finiteness, nonvanishing at 1/2, normalization, preparation and operational controls remain separately stated inputs. The present claim does not derive physical realization or the full unification objective.\n\n\nNo DOI | Appendix H, native record density and posterior\n\nSource repository: https://github.com/the-omega-institute/trureturing-books\nBook repository: https://github.com/the-omega-institute/trureturing-books\n\n- Book and chapter: Omega Unification, books/omega-unification/en/appendix-h-native-record-posteriors.md (and its Chinese edition), environment `thm-ou-native-record-density`.\n- Use: Keep both pending selections and the initial age in the likelihood; distinguish short and slow posterior regimes.\n- Exact statement to formalize: the quantified source statement above, retaining all model and record boundaries.\n- Lean search: available checkout bb03d208a83893ece118e77901e43310203e144a in the bounded scopes above, with the model distinction stated above and no complete lock-revision search claim; no matching exact h-dependent theorem identified in this bounded search.",
+    "motivation": "Keep both pending selections and the initial age in the likelihood; distinguish short and slow posterior regimes.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/2839899472c5da8c4d311e8cce007ae7740f77de/books/omega-unification/en/appendix-h-native-record-posteriors.md#thm-ou-native-record-density"
+    ],
+    "request": 2019,
+    "request_kind": "formalization",
+    "source_digest": "834a493f2452fc8c344d057060544aac12bb570051f58e817842fa3311e265b7",
+    "state": "preparing",
+    "statement": "the quantified source statement above, retaining all model and record boundaries.",
+    "target": null,
+    "title": "[Formalization] Complete native record density and short/slow posteriors | No DOI | Appendix H, native record density and posterior",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "1. Reuse #2017's exact phase coefficient and positive transfer matrices to formalize the predictable auxiliary law and the uniform log expansion.\n2. Prove the uniform fixed-clock bounded-differences bound and the four-cell adaptive improvement. Verify the calibrated clock realizes the prescribed edge magnitudes.\n3. Formalize monotonicity in each leaf overlap and the finite ordering Bellman recurrence. Keep the physical half-filling optimum as a separate open statement.\n\n[Likelihood precursor](https://github.com/the-omega-institute/trureturing-requests/issues/2017) · [Phase coefficient](https://github.com/the-omega-institute/trureturing-requests/issues/2016)\n\n<details>\n<summary>Analytic proof</summary>",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2015",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2016",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2017",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2020#issuecomment-7647006488"
+    ],
+    "request": 2020,
+    "request_kind": "formalization",
+    "source_digest": "7eeaae5ad93eb86b0eecf26b42ac20a916a5d13c1a3afc7ceb80e7a1610cefca",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize a strict adaptive testing advantage in biased fermionic cycles",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "1. Reuse the predictable bit law and uniform log-likelihood expansion of #2020.\n2. Formalize the causal peak-counting argument with a bounded martingale error charged to bad edges.\n3. Formalize the shifted-grid estimate and the uniform quadratic loss for the calibrated damped sine. Combine them with conditional Hoeffding and the fixed-clock lower scale.\n\n[Biased adaptive construction](https://github.com/the-omega-institute/trureturing-requests/issues/2020) · [Chronological transfer formula](https://github.com/the-omega-institute/trureturing-requests/issues/2017) · [Cycle phase coefficient](https://github.com/the-omega-institute/trureturing-requests/issues/2016)\n\n<details>\n<summary>Analytic proof</summary>",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2016",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2017",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2020"
+    ],
+    "request": 2021,
+    "request_kind": "formalization",
+    "source_digest": "f9e6fb08fe20634cf8e25d97e57f593786b81bb643b4e1fbfa75a25fa788f1fc",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp filling threshold for weak-overlap adaptive phase testing",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Logarithmic finite part of the symmetric Cauchy corner | No DOI | Issue #10092, comment 7647247132, Theorem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10092#issuecomment-7647247132"
+    ],
+    "request": 2022,
+    "request_kind": "formalization",
+    "source_digest": "3fdce05be052b32131a9fe45c895d754aa406895eafcfe00002c2856184fa98b",
+    "state": "preparing",
+    "statement": "On (L^2((0,infty);mathbb C)) with Lebesgue measure, let (P_r) multiply by the indicator of ((0,r)) and let (C_r) have kernel (mathbf 1_{(0,r)}(x)mathbf 1_{(0,r)}(y)/(1-i(x+y))). Each (C_r) is trace class. Put (F(r)=|C_r|_1-\tfrac12log(1+2r)) and (h(x)=(1+4x^2)^{-1/2}-(1+2x)^{-1}). For (0<r<R), (F(R)-F(r)geint_r^R h(x),dx>0). Also (F(0)=0), (F(r)=r^2+O(r^3)) at zero, and (F(r)) increases to a universal constant (d) with (\tfrac12log 2le dlesqrt2int_0^infty e^{-u}|sin u|/u,du<sqrt2). For (r>0), (d-F(r)geint_r^infty h(x),dx=\tfrac12[log 2-operatorname{arsinh}(2r)+log(1+2r)]>0). This lower bound is (1/(4r)+O(r^{-2})) at infinity.\n\nThe real kernel (1/(1+x+y)) gives a bounded positive operator (B). The full complex kernel gives (C_infty=iB+D) with (D) trace class. Put (T=-iC_infty=B+E) and (E=-iD). Then (operatorname{Re}operatorname{tr}E=0). For contractions (U) with (U-I) of finite rank, (d=sup_Uoperatorname{Re}operatorname{tr}((U-I)T)=sup_U[operatorname{Re}operatorname{tr}(UE)+operatorname{Re}operatorname{tr}((U-I)B)]). For positive regularizer (a) and a physical square of side (L), these norm statements use (r=L/a).\n\n[Reviewed written proof](https://github.com/the-omega-institute/trureturing-books/issues/10092#issuecomment-7647247132)\n\n\n**Agent** `codex/root` · **session** `174e18c6-5579-4ef2-8ef9-bf2f44672fb3` · **model** `unknown` · **action** `issue` · **state** `started` · **target** `self` · **machine** `solar-acorn-research`",
+    "target": null,
+    "title": "[Formalization] Logarithmic finite part of the symmetric Cauchy corner | No DOI | Issue #10092, comment 7647247132, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "1. Reuse the distinct-cell phase coefficient and transfer representation from #2017 and the causal-prefix law from #2020. Define the reciprocal series by connected edge supports and prove its factorization over vertex-disjoint intervals.\n2. Prove the activity bounds using vertex deletion. Formalize the low-order interval table and the injection from transitions to uncharged mixed vertices.\n3. Prove that conditional partition values, divided by their predictable conditional ratios, form a positive martingale. Combine the quartic loss and a tail bound summed only over intervals containing mixed vertices.\n4. Recover the physical supremum and exponent using the overlap comparison and the even and odd clocks from #2017.\n\nThe model specifies the physical readout and the calibrated damped dynamics. The reciprocal comparison itself starts with the finite classical probability law and its causal filtration.\n\nThe Library's channel discrimination results of Salek, Hayashi and Winter treat adaptive uses of classical–quantum channels. The within-preparation ring protocol uses sequential interventions on one correlated state. Scott and Sokal supply the hard-core partition function context. The proof below uses reciprocal coefficients and an adaptive comparison.\n\n[Fixed-clock optimization and model](https://github.com/the-omega-institute/trureturing-requests/issues/2017) · [Adaptive likelihood](https://github.com/the-omega-institute/trureturing-requests/issues/2020) · [Leading filling threshold](https://github.com/the-omega-institute/trureturing-requests/issues/2021) · [Channel discrimination in the Library](https://github.com/the-omega-institute/trureturing/blob/dev/Library/Divergence/salekhayashiwinter2022adaptive.md) · [Hard-core partition functions](https://doi.org/10.1007/s10955-004-2055-4)",
+    "motivation": "",
+    "references": [
+      "https://doi.org/10.1007/s10955-004-2055-4",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2017",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2020",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2021",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/Library/Divergence/salekhayashiwinter2022adaptive.md"
+    ],
+    "request": 2023,
+    "request_kind": "formalization",
+    "source_digest": "49cd56f0afc8a7692be9587e28168df185a1f5fc523d353673966354f5336143",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize exact adaptive clock optimality at half filling and weak overlap",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "1. Reuse the open and cyclic record likelihoods from #2017 and the optimal weak-overlap clock from #2023.\n2. Formalize the conditional score identity, binary threshold reduction and the bound relating (K)-symbol information to the best binary information.\n3. Identify the variance of the tilted transfer eigenvalue and obtain anti-concentration and a typical window for the score.\n4. Prove the sharp alphabet dependence and construct the signed logarithmic quantizer.\n\nTsitsiklis supplies the likelihood-ratio quantizer context. Hwang supplies the Gaussian approximation from the analytic transfer eigenvalue. The result concerns the information-weighted score distribution of the calibrated ring.\n\n[Clock optimum](https://github.com/the-omega-institute/trureturing-requests/issues/2023) · [Quasi-powers](https://doi.org/10.1006/eujc.1997.0179) · [Likelihood-ratio quantizers](https://doi.org/10.1109/26.223779)",
+    "motivation": "",
+    "references": [
+      "https://doi.org/10.1006/eujc.1997.0179",
+      "https://doi.org/10.1109/26.223779",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2017",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2023"
+    ],
+    "request": 2024,
+    "request_kind": "formalization",
+    "source_digest": "9a6564b72e4b4c16f53c9b032d098f9e10482f3929c6f33b5e9ba2ab839b7190",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp retained record alphabet for fermion-ring phase testing",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "1. Reuse finite Choi and process interfaces. Specify the ordered multilinear correlator and prove the amplified contraction bound for isometric sequential realizations.\n2. Formalize the one-switch compression of coefficient words. Prove that the test at size \\(Q\\) is equivalent to all amplification levels.\n3. Prove the exact history Gram formulation and reconstruct the inter-event isometries. The Christensen–Sinclair theorem supplies a second sufficiency route using sequential defect dilations.\n4. Formalize the explicit two-event reshuffling and the three-event scalar-versus-ancilla separation, including every pair marginal and the common witness over order mixtures.\n\nClassical or quantum memory, a measurement order and a direction of influence are additional realization conditions on the finite tensor. No time scale or energy assignment enters the test. The PSD constraints are the established deterministic comb recursion in matrix-unit coordinates, with explicit correlator rows. The norm criterion reuses the ordered multilinear representation theorem. The contribution is the normalized causal realization, the finite test size and the explicit multievent obstruction in the spacetime setting.\n\n[Source question, Appendix VIII.A](https://arxiv.org/html/2612.13442v1#A8.SS1) · [Christensen–Sinclair](https://doi.org/10.1016/0022-1236(87)90084-x) · [Ordered forms in quantum query algorithms](https://arxiv.org/abs/1711.07285)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0904.4483v2",
+      "https://arxiv.org/abs/1711.07285",
+      "https://arxiv.org/html/2612.13442v1",
+      "https://arxiv.org/html/2612.13442v1#A8.SS1",
+      "https://doi.org/10.1016/0022-1236(87)90084-x"
+    ],
+    "request": 2025,
+    "request_kind": "formalization",
+    "source_digest": "37638ddfc6c08a00d8b696e6e3026b6ab645ed0947c3d270f7d4a8f1ee14fb4c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize a bounded-ancilla test for fixed-order spacetime chains",
+    "translations": {}
+  }
+]
