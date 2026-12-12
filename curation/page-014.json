@@ -1648,5 +1648,95 @@
     "target": null,
     "title": "[Formalization] Signature and rational form of the flat logarithmic Hessian metric of the dual Hesse nonic | No DOI | Theorem 2 and Corollary, sections \"Signature at real points\" and \"The rational form and the norm form of ℚ(∛3)\"",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Searched D5 and the frozen state index at `f113335e0d0196d9d37c9de178470ee886e10dba` for Octant, MirrorLine, TribonacciEdge and Subdivision. Tribonacci.Values provides the constant. I found no matching mixed-word trace exclusion.",
+    "motivation": "Exclude an entire exponent for arbitrary period lengths in [books #9504](https://github.com/the-omega-institute/trureturing-books/issues/9504).",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/f820c745ff39c33499cfee74f1846776c7382d66/books/quantum-geometry/zh/ch30-s07-octant-information-atom-and-taiji-self-similar-sphere.md",
+      "https://github.com/the-omega-institute/trureturing-books/issues/9504",
+      "https://github.com/the-omega-institute/trureturing-experiments",
+      "https://github.com/the-omega-institute/trureturing-experiments/tree/10a60338a37a08423a693f26b4550fe5d9fabef7/experiments/quantum-geometry/octant-tribonacci-periods"
+    ],
+    "request": 2048,
+    "request_kind": "formalization",
+    "source_digest": "3f7d4205e409ee2cd615bfdc272b0bd01ab7a0af580e8524520b4970818f1813",
+    "state": "preparing",
+    "statement": "Let $\\theta$ be real with $1<\\theta<2$ and $\\theta^3=\\theta^2+\\theta+1$. Put $A=\\begin{pmatrix}1&-1\\\\0&\\theta\\end{pmatrix}$ and $B=\\begin{pmatrix}\\theta&0\\\\-1&1\\end{pmatrix}$. For every finite word of length $n$ containing both letters, the trace of its ordered matrix product differs from $\\theta^{-1}+\\theta^{n+1}$. Higher negative exponents and nonperiodic escape are outside this request.",
+    "target": null,
+    "title": "[Formalization] Tribonacci edge period exclusion at exponent minus one | No DOI | Tribonacci edge cycles at exponent minus one",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Searched D5 and the frozen state index at `f113335e0d0196d9d37c9de178470ee886e10dba` for Octant, MirrorLine, TribonacciEdge and Subdivision. MirrorLineAddress.face_hits_iff assumes a real conjugate below -1. The proposals [#43262](https://github.com/the-omega-institute/trureturing/issues/43262) and [#43270](https://github.com/the-omega-institute/trureturing/issues/43270) concern mirror lines. I found no full classification through degree eight.",
+    "motivation": "Determine when the constant is forced for the family in [books #8493](https://github.com/the-omega-institute/trureturing-books/issues/8493).",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/f820c745ff39c33499cfee74f1846776c7382d66/books/quantum-geometry/zh/ch30-s07-octant-information-atom-and-taiji-self-similar-sphere.md",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8493",
+      "https://github.com/the-omega-institute/trureturing-experiments",
+      "https://github.com/the-omega-institute/trureturing-experiments/tree/9af1243ab6cf72d1bcaaac7e9d0dcc78a5d8bd3a/experiments/quantum-geometry/octant-mirror-coverage",
+      "https://github.com/the-omega-institute/trureturing/issues/43262",
+      "https://github.com/the-omega-institute/trureturing/issues/43270"
+    ],
+    "request": 2049,
+    "request_kind": "formalization",
+    "source_digest": "8fad74e6adf43a32ff07332d7e5887accf70cf1774156a062ec30f34124fe989",
+    "state": "preparing",
+    "statement": "For every positive real algebraic $\\lambda$ of degree at most eight over $\\mathbb Q$, all nonzero triples of nonnegative integers reach a coordinate ray or the centre in finitely many steps under the $T_\\lambda$ subdivision if and only if $\\lambda=1$. Include boundary directions. In backward coordinates, when $x_i\\ge x_j+x_k$ use $(x_i-x_j-x_k,x_j/\\lambda,x_k/\\lambda)$ in the indicated coordinate order. Otherwise use $(x+y-z,y+z-x,z+x-y)$. Stop at a coordinate ray or at a triple of three equal positive coordinates. For the negative direction, a witness never reaching either a vertex or a centre suffices. Follow the fixed source for the edge convention.",
+    "target": null,
+    "title": "[Formalization] Whole-face rational coverage through degree eight | No DOI | Rational directions on a subdivided octant",
+    "translations": {}
   }
 ]
