@@ -970,5 +970,461 @@
     "target": null,
     "title": "Formalize the five-slot reflection-invariant reconstruction obstruction and four-sector repair",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Start with the finite mixed probe construction and the entropy-to-constant-coefficient comparison. Reuse `D5/S3/Quantum/Divergence/VonNeumannEntropyPinching.lean` for entropy, `D5/S3/Quantum/PureState/BargmannRealRephasing.lean` for the phase gauge and existing finite Schur-channel interfaces. Verify an explicit mixed witness and the two directions of the entropy reconstruction theorem, including a disconnected support example. Extend the clock target with the circular-order parametrization once the principal determinant bridge in #2032 is available.\n\nIndependent Codex CLI seats derived the reconstruction and mixed entropy separation and checked masked determinants, sparse reconstruction with zero entries, and both signs of the entropy witness. A separate matrix review proved the circular-order classification and checked 41,808 principal determinants in exact cyclotomic arithmetic. The Lean declarations remain pending.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1510.02515",
+      "https://arxiv.org/abs/2109.10006",
+      "https://arxiv.org/abs/2111.12428",
+      "https://arxiv.org/abs/2410.01961",
+      "https://arxiv.org/html/1312.5393#S4.Thmtheorem3",
+      "https://arxiv.org/html/1404.7694v1#S2",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2031#issuecomment-7650774751",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2032#issuecomment-7651114206"
+    ],
+    "request": 2033,
+    "request_kind": "formalization",
+    "source_digest": "5e6171e2d692ea51ea78253b3f63dc95000739138c2fe8cff456269797881695",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize Schur channel reconstruction from mixed-probe output entropies",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A400645\n- Source location: COMMENTS and NAME motivate the square-root signed special case; the general theorem is stated and proved in this note.\n- Note location: Theorem 1, note.tex:113–136 and 299–361",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, note.tex:113–136 and 299–361, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let k≥1 be an integer. Set F=(∑ a_i u_i^k)^(1/k) for i=0,…,m−1, with all a_i=1 in A (m≥2), and a_0=−1, all other a_i=1 in B (m≥… | No DOI | COMMENTS and NAME motivate the square-root signed special case; the general theorem is stated and pr” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Covers arbitrary integer powers, memories and unrounded real seeds beyond either pinned declaration.",
+    "references": [
+      "https://oeis.org/A400645"
+    ],
+    "request": 2034,
+    "request_kind": "formalization",
+    "source_digest": "b528cf94cae83da13c0631b1385e063af97fbd1b41df02f7cfc16ac03c85c503",
+    "state": "preparing",
+    "statement": "Let k≥1 be an integer. Set F=(∑ a_i u_i^k)^(1/k) for i=0,…,m−1, with all a_i=1 in A (m≥2), and a_0=−1, all other a_i=1 in B (m≥4). Let R>1 solve R^m=∑ a_i R^i and Λ=R^(1/k). On nonnegative nondecreasing windows the unrounded recurrence from nonzero real seeds and the recurrence with any fixed floor, nearest or ceiling rule from integer seeds exist and are nondecreasing. The unrounded orbit and every unbounded rounded orbit satisfy x_n=CΛ^n+O(1) with C>0. For the latter x_(n+1)/x_n=Λ+O(Λ^(−n)) once denominators are positive. Bounded rounded orbits are eventually constant.",
+    "target": null,
+    "title": "[Formalization] Let k≥1 be an integer. Set F=(∑ a_i u_i^k)^(1/k) for i=0,…,m−1, with all a_i=1 in A (m≥2), and a_0=−1, all other a_i=1 in B (m≥… | No DOI | COMMENTS and NAME motivate the square-root signed special case; the general theorem is stated and pr",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1608.00024v1\n- Public source: https://arxiv.org/abs/1608.00024v1\n- Source location: Definition (2) and Theorem 1.1(i) for the first-order bounded-residual comparison after taking roots; direct product argument in this note.\n- Note location: Section 3, note.tex:203–275, 315–324, Lemma 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, note.tex:203–275, 315–324, Lemma 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] If R>1, k>=2, P_n>0 tends to infinity and P_(n+1)=R P_n+e_n with |e_n|<=D P_n^(1-1/k) eventually, then P_n/R^n tends to U>0 and… | No DOI | Definition (2) and Theorem 1.1(i) for the first-order bounded-residual comparison after taking roots” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the nonvanishing leading coefficient despite power-dependent signed errors.",
+    "references": [
+      "https://arxiv.org/abs/1608.00024v1"
+    ],
+    "request": 2035,
+    "request_kind": "formalization",
+    "source_digest": "38b347dabae4675f3b035691be9a61134986b74c3d4527069f83dc3c473a2a6a",
+    "state": "preparing",
+    "statement": "If R>1, k>=2, P_n>0 tends to infinity and P_(n+1)=R P_n+e_n with |e_n|<=D P_n^(1-1/k) eventually, then P_n/R^n tends to U>0 and e_n=O(R^((1-1/k)n)). For the two companion power recurrences the weights w_0=a_0/R, w_i=(w_(i-1)+a_i)/R satisfy w_(m-1)=1 and produce this scalar recurrence, with P_n comparable to the largest window power. Specifically, with y_n=x_n^k, P_n=∑ w_i y_(n+i) and y_(n+m)=∑ a_i y_(n+i)+e_n, one has P_(n+1)=R P_n+e_n, c y_(n+m−1)≤P_n≤(∑|w_i|) y_(n+m−1) for c=1 in A and 1−1/R in B, and ∑ w_i R^i=p'(R)>0 for p(t)=t^m−∑a_i t^i. For rounded divergent windows the stated error hypothesis holds.",
+    "target": null,
+    "title": "[Formalization] If R>1, k>=2, P_n>0 tends to infinity and P_(n+1)=R P_n+e_n with |e_n|<=D P_n^(1-1/k) eventually, then P_n/R^n tends to U>0 and… | No DOI | Definition (2) and Theorem 1.1(i) for the first-order bounded-residual comparison after taking roots",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A400645\n- Source location: NAME gives the signed square-root rule motivating the extension; Proposition 5 proves the general criterion.\n- Note location: Proposition 5, note.tex:363–424",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 5, note.tex:363–424, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For Theorem 1 integer orbits let d=m in A, d=m−2 in B, K=x_(m−1), T=T_Q(d,k). Constant heights are exactly 0,…,T. For the state… | No DOI | NAME gives the signed square-root rule motivating the extension; Proposition 5 proves the general cr” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Makes the divergence hypothesis decidable on all covered integer seeds.",
+    "references": [
+      "https://oeis.org/A400645"
+    ],
+    "request": 2036,
+    "request_kind": "formalization",
+    "source_digest": "e81041537276b9175461ff0ed4c6f010c75eb38628093030aeb4a1228cee79be",
+    "state": "preparing",
+    "statement": "For Theorem 1 integer orbits let d=m in A, d=m−2 in B, K=x_(m−1), T=T_Q(d,k). Constant heights are exactly 0,…,T. For the stated monotone integer seeds and k>=1, T_Q(d,k) is the largest constant height, with floor and nearest cutoffs dK^k<(K+1)^k and 2^k dK^k<(2K+1)^k, respectively, and ceiling cutoff zero. In A boundedness is equivalent to K<=T_Q(m,k), with eventual value K. In B exceeding T=T_Q(m-2,k) implies divergence; if starting K<=T, at most m(T-K+1) new steps either exceed T or give a permanent constant tuple. In either family dK^k>=(K+1)^k suffices for escape under all three rules.",
+    "target": null,
+    "title": "[Formalization] For Theorem 1 integer orbits let d=m in A, d=m−2 in B, K=x_(m−1), T=T_Q(d,k). Constant heights are exactly 0,…,T. For the state… | No DOI | NAME gives the signed square-root rule motivating the extension; Proposition 5 proves the general cr",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A063827\n- Source location: A063827 revision 12 NAME and COMMENTS, A400644 revision 28 and A400645 revision 21 NAME and COMMENTS. Floor and ceiling are variants in Section 5.\n- Note location: Section 5, nearest-integer examples, note.tex:427–462",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 5, nearest-integer examples, note.tex:427–462, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] At k=2 the A seeds (1,2), (0,0,1) and B seed (0,0,0,1) under nearest rounding diverge with x_n=CΛ^n+O(1), C>0, and ratio Λ+O(Λ^… | No DOI | A063827 revision 12 NAME and COMMENTS, A400644 revision 28 and A400645 revision 21 NAME and COMMENTS” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Covers the two-term example, all three quantitative bounds and changes of rounding beyond the two original nearest-integer ratio declarations.",
+    "references": [
+      "https://oeis.org/A063827"
+    ],
+    "request": 2037,
+    "request_kind": "formalization",
+    "source_digest": "714447dd70eb5da200b41b7fef5ae33d8d27b6031f2dd9f3208b71fd82e066fb",
+    "state": "preparing",
+    "statement": "At k=2 the A seeds (1,2), (0,0,1) and B seed (0,0,0,1) under nearest rounding diverge with x_n=CΛ^n+O(1), C>0, and ratio Λ+O(Λ^(−n)), where Λ is respectively the square root of the golden ratio, the tribonacci constant or (1+sqrt(13)+sqrt(2sqrt(13)−2))/4. Floor leads to constants 2,1,1 respectively and ceiling gives divergence in all three cases.",
+    "target": null,
+    "title": "[Formalization] At k=2 the A seeds (1,2), (0,0,1) and B seed (0,0,0,1) under nearest rounding diverge with x_n=CΛ^n+O(1), C>0, and ratio Λ+O(Λ^… | No DOI | A063827 revision 12 NAME and COMMENTS, A400644 revision 28 and A400645 revision 21 NAME and COMMENTS",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Formalize the trace-power walk decomposition and recovery of both complex quadratures from one masked-cycle coefficient, with exact-support and allowed-support statements. Use the concrete \\(p=3\\) phase assignment to certify the gap between integral generation and generation over \\(\\mathbb F_2\\). The witness can use a primitive cube root, explicit triangle and square checks, and sufficiently small modulus for positivity. The Smith diagonal is a separate exact certificate for the three-class count. SymPy verified the triangle products, the square obstruction and the complete Smith diagonals at \\(p=2,3,4,5,7\\). [Von Neumann baseline and Schur suppliers in #2033](https://github.com/the-omega-institute/trureturing-requests/issues/2033)\n\nIndependent Codex CLI review verified the full cubic trace polynomial in arbitrary ordered input entries and separated all three classes with the two quartic probes. An additional witness uses an 11-vertex graph from Adamaszek’s classification to obtain an order-two ambiguity. The 17-vertex order-three torsion example addresses the literal mod-two premise.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1208.3892v1",
+      "https://arxiv.org/abs/2111.12428",
+      "https://arxiv.org/html/1312.5393v1#S4",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2033"
+    ],
+    "request": 2038,
+    "request_kind": "formalization",
+    "source_digest": "072ad038a11b739838ea268ed3c8c5d6065982956b9e635fe185927a8608b45c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the Rényi cycle cutoff and integral torsion obstruction for Schur channels",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://hojaynumeros.blogspot.com/2016/10/hipotenuseando.html\n- Source location: Hipotenuseando, October 13, 2016, first ratio conjecture, initial pair (10,30).\n- Note location: Section 5, note.tex:463–466",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 5, note.tex:463–466, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For x_0=10, x_1=30 and x_(n+2)=floor(sqrt(x_n^2+x_(n+1)^2)), x_n=Cφ^(n/2)+O(1) for some C>0 and x_(n+1)/x_n tends to sqrt(φ), φ=(1+sqrt(5))/2. | No DOI | Hipotenuseando, October 13, 2016, first ratio conjecture, initial pair (10,30).” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects Roldán’s stated ratio to the floor escape criterion at height 30.",
+    "references": [
+      "https://hojaynumeros.blogspot.com/2016/10/hipotenuseando.html"
+    ],
+    "request": 2039,
+    "request_kind": "formalization",
+    "source_digest": "0a659bf5bfdcd6377617011c36fa0cb83c0c33a7d060b68236e9bdf9dad73193",
+    "state": "preparing",
+    "statement": "For x_0=10, x_1=30 and x_(n+2)=floor(sqrt(x_n^2+x_(n+1)^2)), x_n=Cφ^(n/2)+O(1) for some C>0 and x_(n+1)/x_n tends to sqrt(φ), φ=(1+sqrt(5))/2.",
+    "target": null,
+    "title": "[Formalization] For x_0=10, x_1=30 and x_(n+2)=floor(sqrt(x_n^2+x_(n+1)^2)), x_n=Cφ^(n/2)+O(1) for some C>0 and x_(n+1)/x_n tends to sqrt(φ), φ=(1+sqrt(5))/2. | No DOI | Hipotenuseando, October 13, 2016, first ratio conjecture, initial pair (10,30).",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A114833\n- Source location: A114833 FORMULA, Steinerberger, February 21, 2006, and A114834 NAME/FORMULA define the recurrences and locate the constant; Proposition 7 contains the written contraction proof.\n- Note location: Proposition 7, note.tex:525–569",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 7, note.tex:525–569, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a_(n+1)=a_n+Q(sqrt((a_n^2+a_(n−1)^2)/2)), starting from (1,2) with Q=ceiling (A114833 after its zero) or floor (A114834), a… | No DOI | A114833 FORMULA, Steinerberger, February 21, 2006, and A114834 NAME/FORMULA define the recurrences a” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Proves the exact common limit for recurrences that add outside the root.",
+    "references": [
+      "https://oeis.org/A114833"
+    ],
+    "request": 2040,
+    "request_kind": "formalization",
+    "source_digest": "0a4cb6702334b8d3c2a68ad505ac2f1c5c7c7e55d6f1fd709993bcd273ccb9f5",
+    "state": "preparing",
+    "statement": "For a_(n+1)=a_n+Q(sqrt((a_n^2+a_(n−1)^2)/2)), starting from (1,2) with Q=ceiling (A114833 after its zero) or floor (A114834), a_(n+1)/a_n converges to the unique s in (1,2) with s=1+sqrt((1+s^(−2))/2), equivalently 2s^4−4s^3+s^2−1=0.",
+    "target": null,
+    "title": "[Formalization] For a_(n+1)=a_n+Q(sqrt((a_n^2+a_(n−1)^2)/2)), starting from (1,2) with Q=ceiling (A114833 after its zero) or floor (A114834), a… | No DOI | A114833 FORMULA, Steinerberger, February 21, 2006, and A114834 NAME/FORMULA define the recurrences a",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the integer Rényi cutoff for cyclic correcting-record entropy” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/math/0603415",
+      "https://arxiv.org/abs/quant-ph/0209025",
+      "https://arxiv.org/html/1404.7694v1#S2",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2031#issuecomment-7650774751",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2038"
+    ],
+    "request": 2041,
+    "request_kind": "formalization",
+    "source_digest": "a2773d53768f48c4612336c8ba1f92cb4257cae4fd31f5d6de11327bd65036d5",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the integer Rényi cutoff for cyclic correcting-record entropy",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "The literature search compared §5.1 with the authors' polynomial moments, the real-signal marching and projected alignment papers, and Katz's cyclic and Heisenberg examples. The cited successor work supplies related methods. No proof of this one-conjugate dihedral reconstruction was found in the works checked. On real signals all ordinary pair magnitudes are equal, so the generic conditions here exclude the real five-slot ambiguity in #2032. [Published paper](https://doi.org/10.1007/s00041-025-10209-z) · [Real frequency marching](https://arxiv.org/abs/2606.11701) · [Projected alignment](https://arxiv.org/abs/2605.25533) · [Cyclic and Heisenberg unitary invariants](https://arxiv.org/abs/2602.13373) · [Five-slot timing problem](https://github.com/the-omega-institute/trureturing-requests/issues/2032)\n\nFormalize the Fourier entry identity using finite character orthogonality, the unordered-root argument with complex numbers, and the sparse marching and closing relations. Reuse the cyclic character-to-translation bridge in the existing finite Fourier library. Define the nonvanishing locus directly and prove nonemptiness with the displayed constant magnitude ratios. The resulting theorem should give the full fiber, the sharp degree and the shared-action two-copy consequence.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2602.13373",
+      "https://arxiv.org/abs/2605.25533",
+      "https://arxiv.org/abs/2606.11701",
+      "https://arxiv.org/html/2408.09599v4#S2.SS1",
+      "https://arxiv.org/html/2408.09599v4#S5.SS1",
+      "https://doi.org/10.1007/s00041-025-10209-z",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2032"
+    ],
+    "request": 2042,
+    "request_kind": "formalization",
+    "source_digest": "4034c6f73d0cf47e3b8ab2af9780a0a338677fd410ab6489f28138f22e4962ee",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize Edidin–Katz §5.1: third unitary moment recovers generic complex dihedral orbits",
+    "translations": {}
   }
 ]
