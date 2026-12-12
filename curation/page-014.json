@@ -1426,5 +1426,167 @@
     "target": null,
     "title": "Formalize Edidin–Katz §5.1: third unitary moment recovers generic complex dihedral orbits",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "The program of the source record uses the Python standard library with exact arithmetic. It checks the signature of $\\partial^2\\mathrm{Nm}$ at the 728 nonzero integer points with coordinates of absolute value at most 4, and statement B in the form $\\mathrm{Nm}^2\\cdot g(\\theta^i,\\theta^j)=\\operatorname{Tr}(\\operatorname{adj}(x)^2\\theta^{i+j})$ at the 342 nonzero integer points with coordinates of absolute value at most 3. The companion record [`flat-log-hessian-classification`](https://github.com/the-omega-institute/trureturing-experiments/blob/a49c3363e0061491a6792872dc1eb7f6da308d16/experiments/quantum-geometry/flat-log-hessian-classification/README.md) checks both signatures at a rational point for eleven algebras of degree two to five.\n\nNo literature search was made. For $s=0$ statement A is the Hessian signature of a product of coordinates, as in the theory of Lorentzian polynomials. Statement B restates the logarithmic embedding of the unit theorem for the metric $-\\partial^2\\log\\lvert N\\rvert$.\n\nExisting formal evidence. A search of `trureturing` at `origin/dev` commit `3838d0d1fd642781d3196a1afb98bc92fcf7b742` covered `D5`, the Markdown files of `Blueprint`, and `Library`. The declarations cited by the book section are present: `freudenthalCubic_homogeneous_degree_3`, `freudenthalCubic_z3_cyclic_invariant` and `trinif_cubic_stabilizer` in `D5/S3/Quantum/Gauge/E6TrinificationUnification4D`, and `eq_smul_minkowski_of_null` in `D5/S0/Certificates/MinkowskiNullConeRigidity`. The terms \"logarithmic Hessian\", \"Hesse nonic\", \"dual Hesse\" and \"Maschke sextic, nonic or invariant\" occur in no file. Of the 189 files that contain \"Hessian\", 21 also contain \"signature\", \"Lorentz\" or \"negative direction, eigenvalue or square\"; the nearest are `D5/S3/Combinatorics/Permanental/SraReciprocalPermanentLorentzianRefutation`, which defines `quadraticHessian` and `Lorentzian` for multivariate polynomials, and the literature note `Library/Combinatorics/brandenhuh2020lorentzian.md`. The theorems `pure_cubic_squarefree_maximality`, `pure_cubic_three_saturation` and `pure_cubic_prime_saturation` in `D5/S3/Arith/Lattices` concern, by their module digests, the saturation and maximality of the order of a pure cubic field. The search read file names, module headers and declaration names; no declaration was found that states the signature of the Hessian of a norm form or a logarithmic Hessian metric. No Lean was built or run for this request.\n\nLean target. Define $N$ on $\\mathbb R^r\\times\\mathbb C^s$. Prove A at the unit point from the displayed decomposition of $e_2$ and carry it to every point by the multiplicative identity; the case distinction $r+s=2$ is arithmetic. Prove consequence 1 of B directly in coordinates. The version of B for a general commutative algebra needs the derivative of $\\log\\det$. Admission under the rules of the main repository has not been assessed.\n\nProduced in a Claude Code session (`b4f0c961-87c6-49b0-835b-666e27c1d249`, resume with `claude --resume b4f0c961-87c6-49b0-835b-666e27c1d249`), main loop without a review seat.",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books/blob/4af5c45f743d3637ed5331e6ce8096dc004a1667/books/quantum-geometry/en/ch32-s10-cubic-ternary-norm-3x3-confinement-and-lorentz-cone.md",
+      "https://github.com/the-omega-institute/trureturing-experiments/blob/a49c3363e0061491a6792872dc1eb7f6da308d16/experiments/quantum-geometry/cubic-norm-form-cbrt3-arithmetic/README.md",
+      "https://github.com/the-omega-institute/trureturing-experiments/blob/a49c3363e0061491a6792872dc1eb7f6da308d16/experiments/quantum-geometry/flat-log-hessian-classification/README.md",
+      "https://github.com/the-omega-institute/trureturing-research/issues/5"
+    ],
+    "request": 2043,
+    "request_kind": "formalization",
+    "source_digest": "e66bae6caffbbf5ebd4924797e19a5401714ee3c90ab3665877cbf5cfa390bb4",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the Hessian signature law and the flat logarithmic metric of the norm form of ℝ^r × ℂ^s",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "The program of the source record uses the Python standard library with exact integer and rational arithmetic and takes about 15 s. Besides B′ and C it verifies flatness a third time through the criterion $(d-1)^2S(f)f^2=(d-2)^2H(f)^2$ for the Clebsch covariant $S$ and the Hessian determinant $H$, which rests on Theorem 3.1 of [Totaro](https://arxiv.org/abs/math/0401381): $S(C_9)=571536 c_{12}^2$ and $8^2S(C_9)C_9^2=7^2H(C_9)^2$.\n\nLiterature. The statements were not found in the passages consulted of [Dubrovin](https://arxiv.org/abs/math/0307374), who gives the flat coordinates of $\\partial^2C_6$ and the associativity criterion, of Totaro, and of [Ferapontov](https://arxiv.org/abs/math/0205248). The work of Couwenberg, Heckman and Looijenga on Dunkl connections, arXiv:1904.12410 and the centroaffine literature after 2002 were not consulted, so nothing is claimed about priority.\n\nExisting formal evidence. A search of `trureturing` at `origin/dev` commit `3838d0d1fd642781d3196a1afb98bc92fcf7b742` covered `D5`, the Markdown files of `Blueprint`, and `Library`. The terms \"logarithmic Hessian\", \"Hesse nonic\", \"dual Hesse\" and \"Maschke sextic, nonic or invariant\" occur in no file. The two modules whose names contain Hesse, `D5/S3/QuantumContext/HesseSicCertificate` and `D5/S3/Quantum/Measurement/Dephasing/HesseQutritReversiblePinching`, concern by their digests the Hesse SIC configuration in dimension three and a qutrit pinching construction. The search read file names and module headers. No Lean was built or run for this request.\n\nLean target. Statements A, B′, C and the identities of E are polynomial identities over $\\mathbb Z$ in three variables, of degree up to 124; the cost of checking them in the kernel has not been measured, and $C_6$, $C_9$ and $C_{12}$ are polynomials in $x^3,y^3,z^3$, which may lower the degrees. Statement D follows from A and B by the argument above, and the real statement of E by substitution. Flatness can be stated in the associativity form C, which needs no curvature tensor. Statement B needs the roots of a cubic and can be replaced by B′. Admission under the rules of the main repository has not been assessed; the statement concerns one explicit form and its proof reduces to finite polynomial identities.\n\nProduced in a Claude Code session (`b4f0c961-87c6-49b0-835b-666e27c1d249`, resume with `claude --resume b4f0c961-87c6-49b0-835b-666e27c1d249`), main loop without a review seat.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/math/0205248",
+      "https://arxiv.org/abs/math/0307374",
+      "https://arxiv.org/abs/math/0401381",
+      "https://github.com/the-omega-institute/trureturing-books/blob/4af5c45f743d3637ed5331e6ce8096dc004a1667/books/quantum-geometry/en/ch32-s10-cubic-ternary-norm-3x3-confinement-and-lorentz-cone.md",
+      "https://github.com/the-omega-institute/trureturing-experiments/blob/a49c3363e0061491a6792872dc1eb7f6da308d16/experiments/quantum-geometry/hesse-nonic-flat-log-hessian/README.md",
+      "https://github.com/the-omega-institute/trureturing-research/issues/3",
+      "https://github.com/the-omega-institute/trureturing-research/issues/5"
+    ],
+    "request": 2044,
+    "request_kind": "formalization",
+    "source_digest": "93dde197afe1117e37449c5e2482a102333167d27bdc0f00f7f63d4a4bf3e516",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the flat logarithmic Hessian metric of the dual Hesse nonic, its signature and its rational form",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the faithful qubit composite Chernoff gap in MSW Remark IV.11” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/quant-ph/0610027",
+      "https://arxiv.org/html/2011.04645v2",
+      "https://arxiv.org/html/2508.12889v2",
+      "https://arxiv.org/html/2508.12901v3",
+      "https://arxiv.org/html/2611.39836v1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2042#issuecomment-7654602568"
+    ],
+    "request": 2045,
+    "request_kind": "formalization",
+    "source_digest": "664bc8fb3c895df2a362ae0560bf5da4f2139f825bd2cbc0277909079030af43",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the faithful qubit composite Chernoff gap in MSW Remark IV.11",
+    "translations": {}
   }
 ]
