@@ -1719,24 +1719,74 @@
         "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
       }
     ],
-    "known_evidence": "Searched D5 and the frozen state index at `f113335e0d0196d9d37c9de178470ee886e10dba` for Octant, MirrorLine, TribonacciEdge and Subdivision. MirrorLineAddress.face_hits_iff assumes a real conjugate below -1. The proposals [#43262](https://github.com/the-omega-institute/trureturing/issues/43262) and [#43270](https://github.com/the-omega-institute/trureturing/issues/43270) concern mirror lines. I found no full classification through degree eight.",
+    "known_evidence": "Searched D5 and the frozen state index at `f113335e0d0196d9d37c9de178470ee886e10dba` for Octant, MirrorLine, TribonacciEdge and Subdivision. MirrorLineAddress.face_hits_iff assumes a real conjugate below -1. The proposals [#43262](https://github.com/the-omega-institute/trureturing/issues/43262) and [#43270](https://github.com/the-omega-institute/trureturing/issues/43270) concern mirror lines. I found no full classification through degree ten.",
     "motivation": "Determine when the constant is forced for the family in [books #8493](https://github.com/the-omega-institute/trureturing-books/issues/8493).",
     "references": [
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/blob/f820c745ff39c33499cfee74f1846776c7382d66/books/quantum-geometry/zh/ch30-s07-octant-information-atom-and-taiji-self-similar-sphere.md",
       "https://github.com/the-omega-institute/trureturing-books/issues/8493",
       "https://github.com/the-omega-institute/trureturing-experiments",
-      "https://github.com/the-omega-institute/trureturing-experiments/tree/9af1243ab6cf72d1bcaaac7e9d0dcc78a5d8bd3a/experiments/quantum-geometry/octant-mirror-coverage",
+      "https://github.com/the-omega-institute/trureturing-experiments/tree/160ff41cb81a22e7557bd2ea0f899b209aba688f/experiments/quantum-geometry/octant-mirror-coverage",
       "https://github.com/the-omega-institute/trureturing/issues/43262",
       "https://github.com/the-omega-institute/trureturing/issues/43270"
     ],
     "request": 2049,
     "request_kind": "formalization",
-    "source_digest": "8fad74e6adf43a32ff07332d7e5887accf70cf1774156a062ec30f34124fe989",
+    "source_digest": "f02e720296bfd23df8d53cd545fe2ccf83649be54e38c67c4bcf7659002d54c0",
     "state": "preparing",
-    "statement": "For every positive real algebraic $\\lambda$ of degree at most eight over $\\mathbb Q$, all nonzero triples of nonnegative integers reach a coordinate ray or the centre in finitely many steps under the $T_\\lambda$ subdivision if and only if $\\lambda=1$. Include boundary directions. In backward coordinates, when $x_i\\ge x_j+x_k$ use $(x_i-x_j-x_k,x_j/\\lambda,x_k/\\lambda)$ in the indicated coordinate order. Otherwise use $(x+y-z,y+z-x,z+x-y)$. Stop at a coordinate ray or at a triple of three equal positive coordinates. For the negative direction, a witness never reaching either a vertex or a centre suffices. Follow the fixed source for the edge convention.",
+    "statement": "For every positive real algebraic $\\lambda$ of degree at most ten over $\\mathbb Q$, all nonzero triples of nonnegative integers reach a coordinate ray or the centre in finitely many steps under the $T_\\lambda$ subdivision if and only if $\\lambda=1$. Include boundary directions. In backward coordinates, when $x_i\\ge x_j+x_k$ use $(x_i-x_j-x_k,x_j/\\lambda,x_k/\\lambda)$ in the indicated coordinate order. Otherwise use $(x+y-z,y+z-x,z+x-y)$. Stop at a coordinate ray or at a triple of three equal positive coordinates. For the negative direction, a witness never reaching either a vertex or a centre suffices. Follow the fixed source for the edge convention.",
     "target": null,
-    "title": "[Formalization] Whole-face rational coverage through degree eight | No DOI | Rational directions on a subdivided octant",
+    "title": "[Formalization] Whole-face rational coverage through degree ten | No DOI | Rational directions on a subdivided octant",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “RH07: classify strict gaps between integer multiplicity tails and their linear relaxation” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 2050,
+    "request_kind": "formalization",
+    "source_digest": "783dc4a5f4ad5c10826ea2cb7a3cc46c1ea1eae0e9f9f072636111a0de4b58ac",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "RH07: classify strict gaps between integer multiplicity tails and their linear relaxation",
     "translations": {}
   }
 ]
