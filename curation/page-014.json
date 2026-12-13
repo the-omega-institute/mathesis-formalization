@@ -1834,5 +1834,60 @@
     "target": null,
     "title": "[Checkpoint] XIII160.34 countable higher-dimensional coatoms and antipodes",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact phase range of the half-line Cauchy cycle | No DOI | Issue #10057, comment 7671081596, sharp bounds and attainment” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://books.trureturing.org/omega-unification/en/appendix-h-cauchy-unequal-corner.html",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10057#issuecomment-7671081596",
+      "https://github.com/the-omega-institute/trureturing/tree/f8774445b384104e7fa27ee01fe3c0cb19fdf277"
+    ],
+    "request": 2052,
+    "request_kind": "formalization",
+    "source_digest": "095ecc1388da0d8821a144484dedac8f4f4d8b9539b818c375f42303255a9f9a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact phase range of the half-line Cauchy cycle | No DOI | Issue #10057, comment 7671081596, sharp bounds and attainment",
+    "translations": {}
   }
 ]
