@@ -1932,14 +1932,20 @@
     "motivation": "",
     "references": [
       "https://books.trureturing.org/omega-unification/en/appendix-h-cauchy-unequal-corner.html",
+      "https://books.trureturing.org/omega-unification/en/appendix-h-cauchy-unequal-corner.html#lem-ou-cauchy-tail-ordered-minors",
+      "https://books.trureturing.org/omega-unification/zh/appendix-h-cauchy-unequal-corner.html#lem-ou-cauchy-tail-ordered-minors",
       "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/actions/runs/49160939085",
       "https://github.com/the-omega-institute/trureturing-books/issues/10057#issuecomment-7674053114",
-      "https://github.com/the-omega-institute/trureturing/blob/a466eb97b730abe70c418674680c60dae7be5d1f/D5/S3/Arith/Lattices/HilbertSmith/CauchyDeterminant.lean#L85"
+      "https://github.com/the-omega-institute/trureturing-books/pull/10365",
+      "https://github.com/the-omega-institute/trureturing/actions/runs/49153540857",
+      "https://github.com/the-omega-institute/trureturing/blob/a466eb97b730abe70c418674680c60dae7be5d1f/D5/S3/Arith/Lattices/HilbertSmith/CauchyDeterminant.lean#L85",
+      "https://github.com/the-omega-institute/trureturing/pull/44001"
     ],
     "request": 2053,
     "request_kind": "formalization",
-    "source_digest": "cd59fc07e193a1fafe4573685429a98bf123415973f98097402514f80fa59526",
-    "state": "preparing",
+    "source_digest": "ee2413e4103ee5a460ec7f4d13bdedb722a88f7b10e782e3a1ebbed678add351",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Strict ordered minors of the continued Cauchy tail | No DOI | Issue #10057, comment 7674053114, Ordered minors and exterior operators",
@@ -1994,11 +2000,589 @@
     ],
     "request": 2054,
     "request_kind": "formalization",
-    "source_digest": "56325e1e2e36ca4c259ecc0a54be074336c4ef5ca0d4fac11f56cf3380bbe5ad",
+    "source_digest": "d3c5d02dfb14916e60a11d11c25d069b067f12cd48841ebcfb6fef10f0f43054",
     "state": "preparing",
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp uniform log curvature of the continued Cauchy compound kernel | No DOI | Issue #10057, comment 7676524711, Theorem and equation (1)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Recover exceptional primes from the leading coefficient of failed two-prime extensions” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/16#issuecomment-7676763893"
+    ],
+    "request": 2055,
+    "request_kind": "formalization",
+    "source_digest": "f1328e0a7fdfdb217e5b2017123b80e21e2ac08e2d9fad2bb993040e8c735bc6",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Recover exceptional primes from the leading coefficient of failed two-prime extensions",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "at ec0e5b2d6f7dc0d47dc12f8e7ee4f8a72f793a87, the frozen ordered factorization, fixed-axis intertwiner, arbitrary-input normalization and Klein isometry supply the pieces. The joint statement with the explicit Einstein and Möbius formulas remains open. [Quaternion factors](https://github.com/the-omega-institute/trureturing/blob/ec0e5b2d6f7dc0d47dc12f8e7ee4f8a72f793a87/D5/S3/Geometry/Lorentz/QuaternionBoostFactor.lean) · [Normalized map](https://github.com/the-omega-institute/trureturing/blob/ec0e5b2d6f7dc0d47dc12f8e7ee4f8a72f793a87/D5/S3/Geometry/Lorentz/QuaternionBlochNoncentral.lean#L180).",
+    "motivation": "label the pre-rotation half-velocity and the actual outgoing Bloch velocity with one fixed coordinate convention.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b61192afebab98f4f632fdc287e5217e02642e2f/books/quantum-geometry/en/ch39-s42-rfog-axioms-foveal-connection-and-rational-bell-tsirelson.md#sec-ch39-42-1",
+      "https://github.com/the-omega-institute/trureturing/blob/ec0e5b2d6f7dc0d47dc12f8e7ee4f8a72f793a87/D5/S3/Geometry/Lorentz/QuaternionBlochNoncentral.lean#L180",
+      "https://github.com/the-omega-institute/trureturing/blob/ec0e5b2d6f7dc0d47dc12f8e7ee4f8a72f793a87/D5/S3/Geometry/Lorentz/QuaternionBoostFactor.lean"
+    ],
+    "request": 2056,
+    "request_kind": "formalization",
+    "source_digest": "f81693dc27bb58c974da4956b82ee082355301900b9a913c000b6003ba33f8e5",
+    "state": "preparing",
+    "statement": "the normalized one- and two-filter identities and rotation above.",
+    "target": null,
+    "title": "[Formalization] Ordered strict quaternion filters in Einstein and Möbius coordinates | No DOI | §§39.10.2 and 39.12.1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Harmonic cancellation via prime-power prefixes” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/16"
+    ],
+    "request": 2057,
+    "request_kind": "formalization",
+    "source_digest": "8c01525704d77a3cf67336a8f28c0af6949c6d492cccf5720fd0d42945f05c8f",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Harmonic cancellation via prime-power prefixes",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp harmonic cancellation bounds at 3 and 5 by finite numerator certificates” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/16",
+      "https://github.com/the-omega-institute/trureturing/pull/44019"
+    ],
+    "request": 2058,
+    "request_kind": "formalization",
+    "source_digest": "eacb442229d6d3dcb6418f3e1b5b3fe81ecc3ef05dc2f5ab0ee2416a0e980aec",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp harmonic cancellation bounds at 3 and 5 by finite numerator certificates",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Strict eigenvector correction at the center of the signed Cauchy tail | No DOI | Issue #10057, comment 7680449844, Theorem and spectral series” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://books.trureturing.org/omega-unification/en/appendix-h-cauchy-unequal-corner.html",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10057#issuecomment-7680449844",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2054",
+      "https://github.com/the-omega-institute/trureturing/blob/3b461d0bd2ce2178c3804e4a5ae7a24deeaac162/Golden/Frozen/state/D5/S3/Arith/Lattices/HilbertSmith/CauchyDeterminant.lean.json"
+    ],
+    "request": 2059,
+    "request_kind": "formalization",
+    "source_digest": "ead65e6cc6728002fdc666ffa2858c15485519fd85e5f0b3f37a346d66f7ca2b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Strict eigenvector correction at the center of the signed Cauchy tail | No DOI | Issue #10057, comment 7680449844, Theorem and spectral series",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact endpoint norms for the ordered Cauchy compounds | No DOI | Issue #10057, comment 7680815792, norm law and concentration” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10057#issuecomment-7672838897",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10057#issuecomment-7674053114",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10057#issuecomment-7680815792",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2054"
+    ],
+    "request": 2060,
+    "request_kind": "formalization",
+    "source_digest": "0395b982e52f799cf09cb9f40e1e40a5981c6af41a9e3596ff33daa1d9f2b802",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact endpoint norms for the ordered Cauchy compounds | No DOI | Issue #10057, comment 7680815792, norm law and concentration",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Common nonneighbors of an uncovered pair in a linear block packing” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7681063023"
+    ],
+    "request": 2061,
+    "request_kind": "formalization",
+    "source_digest": "8cc42d435adab91d2645f56774c875886e9b530906968e9ddda8c2e584b7f2bd",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Common nonneighbors of an uncovered pair in a linear block packing",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Trace norm and singular values at the ordered Cauchy endpoint | No DOI | Issue #10057, comment 7681698326, equations (1)–(3) and (13)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10057#issuecomment-7681698326",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2054",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2060"
+    ],
+    "request": 2062,
+    "request_kind": "formalization",
+    "source_digest": "ee03c2e3c3f97c0dd49f4f01a1f0c4c39c07849ec3810cc4a7620073f7514d79",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Trace norm and singular values at the ordered Cauchy endpoint | No DOI | Issue #10057, comment 7681698326, equations (1)–(3) and (13)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Force a product lower bound for two points of an exceptional cooling shadow” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7682397211",
+      "https://github.com/the-omega-institute/trureturing/pull/44052"
+    ],
+    "request": 2063,
+    "request_kind": "formalization",
+    "source_digest": "8479d857a4f656e20bba7f2b411b0fd835def2bf0065a0cf389f90aa037fe89e",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Force a product lower bound for two points of an exceptional cooling shadow",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Linear finite part of the Cauchy Fredholm endpoint | No DOI | Books Issue #10383, equations (1), (2), (11), and (13)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10383#issuecomment-7683110940"
+    ],
+    "request": 2064,
+    "request_kind": "formalization",
+    "source_digest": "c916dc2b6e7645525fc73a80329c0a5bf73f23d4de66d9b5f462c160e9b64ea2",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Linear finite part of the Cauchy Fredholm endpoint | No DOI | Books Issue #10383, equations (1), (2), (11), and (13)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Simultaneous extension of the points missed by every maximum clique at minimum support” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7683702043",
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7683727308"
+    ],
+    "request": 2065,
+    "request_kind": "formalization",
+    "source_digest": "307f97a7c76d3dbc0d7b108a3eceaf0be32ffdacf1d9d2adf55f460a9e98e396",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Simultaneous extension of the points missed by every maximum clique at minimum support",
     "translations": {}
   }
 ]
