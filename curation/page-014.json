@@ -4190,7 +4190,7 @@
     "request": 2094,
     "request_kind": "formalization",
     "source_digest": "08934af400fbe1858a68e82bd67ddcbdbc487d0b2516811b34a1abe601c9c987",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Cooling codes: 56 full points and equality in the two-pencil incidence count",
@@ -4252,6 +4252,368 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] All fixed-order Legendre to Bessel corrections and inertia | No DOI | Books #10465, all fixed-order corrections and exact inertia",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: force all rows to meet the residual block by full point witnesses” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7707985940"
+    ],
+    "request": 2096,
+    "request_kind": "formalization",
+    "source_digest": "3d0bef38ea7fcf19d7537d4ebfabe1d82d378f9bc9bf7b814be699fdd713d513",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: force all rows to meet the residual block by full point witnesses",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact rank and spectral crossing of two finite Legendre compressions | No DOI | Books #10467, unequal-aperture rank comparison and spectral crossing” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/61f6b865bff545954b0bc223fd9d69260e54286a/books/omega-unification/en/appendix-h-cauchy-racah-grid.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/61f6b865bff545954b0bc223fd9d69260e54286a/books/omega-unification/zh/appendix-h-cauchy-racah-grid.md",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10467#issuecomment-7709410574",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2093",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2095",
+      "https://github.com/the-omega-institute/trureturing/blob/e72d3574a610380e83d973af970e93a28702239a/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285",
+      "https://github.com/the-omega-institute/trureturing/pull/44136"
+    ],
+    "request": 2097,
+    "request_kind": "formalization",
+    "source_digest": "5643bf6b9a9bdbbbaa7d75979e6394be374ab64e2bdf02964f37ff416413ec72",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact rank and spectral crossing of two finite Legendre compressions | No DOI | Books #10467, unequal-aperture rank comparison and spectral crossing",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: exact defect identity for two families of disjoint traces” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7710088820"
+    ],
+    "request": 2098,
+    "request_kind": "formalization",
+    "source_digest": "bcbccaf3b20b83855e282c31fc6e19605aa8c6895a6309557205f3d38a7c4726",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: exact defect identity for two families of disjoint traces",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Leading coefficients of two-rank Legendre spectral crossings | No DOI | Books #10474, individual crossing coefficients and the full aperture” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://books.trureturing.org/omega-unification/en/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-racah-orthogonality",
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/61f6b865bff545954b0bc223fd9d69260e54286a/books/omega-unification/en/appendix-h-cauchy-racah-grid.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/61f6b865bff545954b0bc223fd9d69260e54286a/books/omega-unification/zh/appendix-h-cauchy-racah-grid.md",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10465#issuecomment-7707415373",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10467#issuecomment-7709410574",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10474",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10474#issuecomment-7711015683",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/HilbertGramRatio.lean#L44",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Quantum/Algebra/ZeitlinSixJ/GridNormalization.lean#L95",
+      "https://github.com/the-omega-institute/trureturing/commit/d1b302a57012d2132cc51f90b6b5c80ab45435c8"
+    ],
+    "request": 2099,
+    "request_kind": "formalization",
+    "source_digest": "11dfaa6a12804a1863f3bb262f535f596f6928ab64b8d79271d70fbcc7c73f11",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Leading coefficients of two-rank Legendre spectral crossings | No DOI | Books #10474, individual crossing coefficients and the full aperture",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Legendre spectral transitions at a common zero aperture | No DOI | Books #10477, vanishing-aperture spectrum against rank one” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2407.17047v2#S4",
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/61f6b865bff545954b0bc223fd9d69260e54286a/books/omega-unification/en/appendix-h-cauchy-racah-grid.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/61f6b865bff545954b0bc223fd9d69260e54286a/books/omega-unification/zh/appendix-h-cauchy-racah-grid.md",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10467#issuecomment-7709410574",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10477",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10477#issuecomment-7711141605",
+      "https://github.com/the-omega-institute/trureturing-books</code>",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2097",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/HilbertGramRatio.lean#L44",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/QuadraticForms/StructuredRankOneScaledInertia.lean#L222"
+    ],
+    "request": 2100,
+    "request_kind": "formalization",
+    "source_digest": "5b55d7b9c534d43306377b9758bfa67530c5207978c68ed653b540bf5b9a4330",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Legendre spectral transitions at a common zero aperture | No DOI | Books #10477, vanishing-aperture spectrum against rank one",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Signed spectral growth under common Legendre aperture scaling | No DOI | Books #10484, fixed-ratio aperture scaling” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e9c3802ca4f3eef1735e4e89840260d70fd48b0c/books/omega-unification/en/appendix-h-cauchy-racah-grid.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e9c3802ca4f3eef1735e4e89840260d70fd48b0c/books/omega-unification/zh/appendix-h-cauchy-racah-grid.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e9c3802ca4f3eef1735e4e89840260d70fd48b0c/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10467#issuecomment-7709410574",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10474#issuecomment-7711015683",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10484",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10484#issuecomment-7712027199",
+      "https://github.com/the-omega-institute/trureturing-books</code>",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/HilbertGramRatio.lean#L44",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/QuadraticForms/FiniteHermitianCongruence.lean#L22",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/SpectralTopology/HalfFluxHofstadterMassGap.lean#L256",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/SpectralTopology/HermitianEigenvaluePerturbation.lean#L172",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Weil/Pick/InvertibleHermitianInertiaPullback.lean#L116",
+      "https://github.com/the-omega-institute/trureturing/blob/e72d3574a610380e83d973af970e93a28702239a/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285",
+      "https://github.com/the-omega-institute/trureturing/commit/1cdc8e117daf83d43e20bab581426d220ee41f7f",
+      "https://github.com/the-omega-institute/trureturing/commit/d1b302a57012d2132cc51f90b6b5c80ab45435c8",
+      "https://nhigham.com/2021/03/09/eigenvalue-inequalities-for-hermitian-matrices/"
+    ],
+    "request": 2101,
+    "request_kind": "formalization",
+    "source_digest": "60ea932537efd4cbd2f7476c7a7000e4041ff3a025aaa8836be539eb3ac56327",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Signed spectral growth under common Legendre aperture scaling | No DOI | Books #10484, fixed-ratio aperture scaling",
     "translations": {}
   }
 ]
