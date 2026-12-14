@@ -3265,5 +3265,319 @@
     "target": null,
     "title": "[Formalization] Exceptional interior singular values of fixed-rank Cauchy cuts | No DOI | Books #10425, Theorem and equations (1)–(25)",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Concentration of full misses outside a twelve-point transversal” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7694548126"
+    ],
+    "request": 2079,
+    "request_kind": "formalization",
+    "source_digest": "a7da8b784ab935e0ccb19f53e6f04a7d018ba0d1901929715a678c5f2a2e67e8",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Concentration of full misses outside a twelve-point transversal",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp two-time Hopf stability for bilateral octant rotors | No DOI | Omega Unification, observation geometry” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books/tree/main/books/omega-unification"
+    ],
+    "request": 2080,
+    "request_kind": "formalization",
+    "source_digest": "ebc18a7844860cdb7537613739a5283c19553048ed62c6c8da500c477ad9f8e8",
+    "state": "preparing",
+    "statement": "Please integrate and freeze the sharp stability theorem for two observations of an unknown unit quaternion under a known bilateral step. The intended use in [Omega Unification](https://github.com/the-omega-institute/trureturing-books/tree/main/books/omega-unification) is to identify when changing observation time has the same effect as changing the spatial probe. The eight sign rotors follow the convention in #1404. That request identifies discrete addresses at a fixed input. Here the address is known and the input ranges over all unit quaternions.\n\nFor pure unit v, set H(q,v) = q v conjugate(q). Let D(p,q) = 1 − Re(conjugate(p) q)². Compare the two readings at p and q, then again at l p r and l q r for fixed unit l,r. Write E for the sum of the two squared Euclidean differences. The second difference has the same length as the difference measured at the spatial direction H(r,v). The original reading in that direction is recovered by applying H(conjugate(l), ·) to the delayed reading.\n\nThe greatest K satisfying K D ≤ E for all unit p,q is 4(1 − |⟨v,H(r,v)⟩|). For v = (x,y,z) and all 64 steps l = u_a, r = conjugate(u_b), the greatest common K is 4(1 − |xy| − |xz| − |yz|). Exactly the coordinate axes attain 4 uniformly. The proofs include sharpness witnesses and the degenerate parallel case. The model assumes the same known step for both inputs.",
+    "target": null,
+    "title": "[Formalization] Sharp two-time Hopf stability for bilateral octant rotors | No DOI | Omega Unification, observation geometry",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Prime-driven Hopf stream criterion for RH | No DOI | Omega Unification, three-scale observations” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books/tree/main/books/omega-unification"
+    ],
+    "request": 2081,
+    "request_kind": "formalization",
+    "source_digest": "51654c8b5209b81dd02c58472e42e6e28049b0c61103134be372e5d7dab12d49",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Prime-driven Hopf stream criterion for RH | No DOI | Omega Unification, three-scale observations",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Ordered cubic competition and the reduced Cauchy tail | No DOI | Books #10433, Sections 2–6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10433#issuecomment-7695857217",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10437",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2078"
+    ],
+    "request": 2082,
+    "request_kind": "formalization",
+    "source_digest": "9763bc650a41df236341784db883b2d6118bc84470958ff48be3e2ea4e4e57fb",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Ordered cubic competition and the reduced Cauchy tail | No DOI | Books #10433, Sections 2–6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Compatible ten-plus-nine replacement from the light exterior points” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7697018495"
+    ],
+    "request": 2083,
+    "request_kind": "formalization",
+    "source_digest": "2696824954c52354e60a34617eac0fdebd23c971769c8cc113f91404955bc99d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Compatible ten-plus-nine replacement from the light exterior points",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fourth interior mode of separated Cauchy cuts | No DOI | Books #10437, Sections 1–4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10437#issuecomment-7697154160",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2078",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2082"
+    ],
+    "request": 2084,
+    "request_kind": "formalization",
+    "source_digest": "9f5847fa7d9d3af30baeb45e2f834cd65027ce499925e9880ee2dfc8d26428d5",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Fourth interior mode of separated Cauchy cuts | No DOI | Books #10437, Sections 1–4",
+    "translations": {}
   }
 ]
