@@ -2961,5 +2961,102 @@
     "target": null,
     "title": "[Formalization] Exclude core sizes three through seven in the 19-point packing shadow",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Finite Legendre to Bessel relative spectral crossover | No DOI | Books #10412, equations (1) and (8)–(15)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10412#issuecomment-7688546253",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2070",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2071"
+    ],
+    "request": 2073,
+    "request_kind": "formalization",
+    "source_digest": "cd8ce232159a8043f696655f11d3ca7a61fbf6edb345518c8e26b3e4a7860db0",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Finite Legendre to Bessel relative spectral crossover | No DOI | Books #10412, equations (1) and (8)–(15)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "The frozen source comparison above defines the current reuse scope.",
+    "motivation": "Determine when the exact ordered cut angles inherit the relative spectrum of the finite Legendre tail and quantify the transition when they depart.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10415#issuecomment-7689263029",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2073"
+    ],
+    "request": 2074,
+    "request_kind": "formalization",
+    "source_digest": "24e6f2b7943658975e7c42585a8b57f9bfb8e193debd3c48dfc22b3ce60e4703",
+    "state": "preparing",
+    "statement": "The fixed-rank theorem and ordered formulas above, with the operators and constants at the source location.",
+    "target": null,
+    "title": "[Formalization] Sharp fixed-rank Cauchy cut transfer for every principal angle | No DOI | Books #10415, Theorem and equations (1)–(14)",
+    "translations": {}
   }
 ]
