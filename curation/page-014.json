@@ -3853,7 +3853,7 @@
     "request": 2088,
     "request_kind": "formalization",
     "source_digest": "66a54b565755dd4020bc1857692e6555fde56f28d981509b57ce74fde0b8c372",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Cooling codes: a common exterior miss for the light points of a packing clique",
@@ -3976,6 +3976,282 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Seventh through ninth Cauchy singular modes on positive rays | No DOI | Books #10454, Theorem and equations (3)–(5)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: rigidity of two exterior pencils for nine lights” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7703636344"
+    ],
+    "request": 2091,
+    "request_kind": "formalization",
+    "source_digest": "4f816fafcf4c6229963f4d03aef49f279c65f070828bc1c571ed2e21996e1505",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: rigidity of two exterior pencils for nine lights",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Tenth and eleventh Cauchy singular modes on positive rays | No DOI | Books #10459, equations (6)–(21)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/98484d8bc8d18f43ce09bf50b0c5d0d751aaefc6/books/omega-unification/en/appendix-h-cauchy-finite-window.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/98484d8bc8d18f43ce09bf50b0c5d0d751aaefc6/books/omega-unification/zh/appendix-h-cauchy-finite-window.md",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10459#issuecomment-7705609609",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2090"
+    ],
+    "request": 2092,
+    "request_kind": "formalization",
+    "source_digest": "1ad54d70b8d5d16382d179ce33b8d845957ef614e3bb5f0a03f25ea8e923a4b5",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Tenth and eleventh Cauchy singular modes on positive rays | No DOI | Books #10459, equations (6)–(21)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Legendre to Bessel trace-class correction and exact inertia | No DOI | Books #10463, trace-class correction and exact inertia” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2611.10990v1#S4.SS2",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/009e446508e0217230ce4d92e1cd4dd6950e910f/books/omega-unification/en/appendix-h-cauchy-racah-grid.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/009e446508e0217230ce4d92e1cd4dd6950e910f/books/omega-unification/zh/appendix-h-cauchy-racah-grid.md",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10463#issuecomment-7705824501",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2070",
+      "https://github.com/the-omega-institute/trureturing/blob/e72d3574a610380e83d973af970e93a28702239a/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285"
+    ],
+    "request": 2093,
+    "request_kind": "formalization",
+    "source_digest": "1a604c33323cef95a64131993545f1b6a229226e4d8014ee0cef49497d9559e9",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Legendre to Bessel trace-class correction and exact inertia | No DOI | Books #10463, trace-class correction and exact inertia",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: 56 full points and equality in the two-pencil incidence count” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7706022607"
+    ],
+    "request": 2094,
+    "request_kind": "formalization",
+    "source_digest": "08934af400fbe1858a68e82bd67ddcbdbc487d0b2516811b34a1abe601c9c987",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: 56 full points and equality in the two-pencil incidence count",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] All fixed-order Legendre to Bessel corrections and inertia | No DOI | Books #10465, all fixed-order corrections and exact inertia” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2611.10990v1#S4.SS2",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/5180a0737ebe040482c97bad33a547ddbfc638ba/books/omega-unification/en/appendix-h-cauchy-racah-grid.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/5180a0737ebe040482c97bad33a547ddbfc638ba/books/omega-unification/zh/appendix-h-cauchy-racah-grid.md",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10465#issuecomment-7707415373",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2093",
+      "https://github.com/the-omega-institute/trureturing/blob/e72d3574a610380e83d973af970e93a28702239a/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285"
+    ],
+    "request": 2095,
+    "request_kind": "formalization",
+    "source_digest": "123602d8390c37b68b4642f884d6c67ca022761a04b6c675631dc61b67a7baba",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] All fixed-order Legendre to Bessel corrections and inertia | No DOI | Books #10465, all fixed-order corrections and exact inertia",
     "translations": {}
   }
 ]

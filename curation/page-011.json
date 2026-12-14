@@ -3289,13 +3289,18 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://books.trureturing.org/quantum-geometry/en/appendix-j-s02-klein64-path-sampling.html#thm-klein64-finite-copy-child",
+      "https://books.trureturing.org/quantum-geometry/zh/appendix-j-s02-klein64-path-sampling.html#thm-klein64-finite-copy-child",
       "https://github.com/the-omega-institute/trureturing-books",
-      "https://github.com/the-omega-institute/trureturing-books/issues/7351#issuecomment-7426876142"
+      "https://github.com/the-omega-institute/trureturing-books/actions/runs/49324766647",
+      "https://github.com/the-omega-institute/trureturing-books/issues/7351#issuecomment-7426876142",
+      "https://github.com/the-omega-institute/trureturing-books/pull/10452",
+      "https://github.com/the-omega-institute/trureturing/pull/44214"
     ],
     "request": 1508,
     "request_kind": "formalization",
-    "source_digest": "11f6256c60ab9efbd929c02c02a468cbadc00eeeb3d13f1d02f7f5d46e30c79b",
-    "state": "preparing",
+    "source_digest": "de800eaee5601835d6f7e12fc27f4b8baa93c76274338da3cf87912483e92828",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Finite-copy child dimension for cyclic shifts | No DOI | Appendix J.2, Finite-copy child dimension for cyclic shifts",

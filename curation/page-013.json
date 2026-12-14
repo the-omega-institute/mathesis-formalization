@@ -8816,13 +8816,18 @@
     "known_evidence": "Scoped Fourier/Cauchy and trace-class catalog on dev, including CauchySlabGram, AngularFejerKernel, finite pinching and trace duality. Existing results provide local deformation, scalar Fourier tools and trace-norm bounds. The search found no matching statement for this aliased signed field under phase and modulation averaging.",
     "motivation": "Determine how the local Cauchy trace-norm disturbance changes as an equal-cell width increases, before averaging over physical distance.",
     "references": [
+      "https://books.trureturing.org/omega-unification/en/appendix-h-cauchy-finite-window.html#thm-ou-cauchy-cell-strict-decrease",
+      "https://books.trureturing.org/omega-unification/zh/appendix-h-cauchy-finite-window.html#thm-ou-cauchy-cell-strict-decrease",
       "https://github.com/the-omega-institute/trureturing-books",
-      "https://github.com/the-omega-institute/trureturing-books/issues/10047#issuecomment-7640515412"
+      "https://github.com/the-omega-institute/trureturing-books/actions/runs/49324766647",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10047#issuecomment-7640515412",
+      "https://github.com/the-omega-institute/trureturing-books/pull/10452",
+      "https://github.com/the-omega-institute/trureturing/pull/44226"
     ],
     "request": 1998,
     "request_kind": "formalization",
-    "source_digest": "2e5223c63b2c856797cbf618f171bf60caf81994e6d35ce15757987bebeddc1f",
-    "state": "preparing",
+    "source_digest": "cdcf4b5d73e6130e8931f93f194025b70f9b77b9cdb2362cf457a9faee61cfb8",
+    "state": "historical",
     "statement": "For the signed unit-cell symbol \\(S_b=R_b-C_b\\) and channel \\(T_c\\) defined in the source, let \\(q(b)=\\|S_b\\|_{L^1}\\). For every \\(b,c>0\\) the pointwise phase triangle loss is strictly positive at every phase, so \\(G(b,c)=q(b)-\\|T_c S_b\\|_{L^1}>0\\). The function \\(G\\) is jointly continuous. For \\(0<b_1<b_2\\), \\(q(b_1)-q(b_2)\\ge(1-b_1/b_2)G(b_1,b_2)>0\\). On each \\([a,B]\\) with \\(0<a<B\\), the lower slope is at least \\(B^{-1}\\min_{[a,B]^2}G>0\\) and the upper slope is at most \\(4/(ea)\\). The theorem also gives the logarithmic upper modulus, local absolute continuity and the corresponding almost-everywhere derivative bounds.",
     "target": null,
     "title": "[Formalization] Strict decrease of the exact equal-cell Cauchy profile | No DOI | Issue #10047, comment 7640515412, Theorem",
