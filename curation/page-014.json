@@ -2521,11 +2521,13 @@
     "motivation": "",
     "references": [
       "https://github.com/the-omega-institute/trureturing-books",
-      "https://github.com/the-omega-institute/trureturing-books/issues/10383#issuecomment-7683110940"
+      "https://github.com/the-omega-institute/trureturing-books/issues/10383#issuecomment-7683110940",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2064#issuecomment-7683963463",
+      "https://github.com/the-omega-institute/trureturing/pull/44081"
     ],
     "request": 2064,
     "request_kind": "formalization",
-    "source_digest": "c916dc2b6e7645525fc73a80329c0a5bf73f23d4de66d9b5f462c160e9b64ea2",
+    "source_digest": "df4bf44b75eb7dfab468ea08151b19ed40a17bcaba3ba75dc20923e01dc19b54",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -2583,6 +2585,220 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Simultaneous extension of the points missed by every maximum clique at minimum support",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Complex Cauchy endpoint and sharp Fredholm jump | No DOI | Books Issue #10388, equations (4), (10), (12), (21), (22), and (27)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10388#issuecomment-7683879136"
+    ],
+    "request": 2066,
+    "request_kind": "formalization",
+    "source_digest": "f0dcc59784ed094875c9cd894a1f95e850a81cad66df52fa08bcb994ede4fd31",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Complex Cauchy endpoint and sharp Fredholm jump | No DOI | Books Issue #10388, equations (4), (10), (12), (21), (22), and (27)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Complex Cauchy angular mass and two-ray distance | No DOI | Books Issue #10390, equations (1)–(9), (13), and (15)–(16)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10390#issuecomment-7684514648"
+    ],
+    "request": 2067,
+    "request_kind": "formalization",
+    "source_digest": "6cc9547523f9f7f5d5105a0f0216cd2813976d0d534ed43715bc214cd5ab122a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Complex Cauchy angular mass and two-ray distance | No DOI | Books Issue #10390, equations (1)–(9), (13), and (15)–(16)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Singular spectrum of the complex Cauchy bank jump | No DOI | Equations (1)–(20)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10394#issuecomment-7684976110",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2066"
+    ],
+    "request": 2068,
+    "request_kind": "formalization",
+    "source_digest": "6a3d1ff7c03d833519623bb9d4bc34a7ec6d89f1898f01d0904fff768803067c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Singular spectrum of the complex Cauchy bank jump | No DOI | Equations (1)–(20)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Singular directions of the complex Cauchy bank jump | No DOI | Equations (4)–(24)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10397#issuecomment-7685663775",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2068"
+    ],
+    "request": 2069,
+    "request_kind": "formalization",
+    "source_digest": "fdfbd371eb3e3eb66cca7a3e7ed15c301dd2cab1c72d69cdebe88249ee0518ef",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Singular directions of the complex Cauchy bank jump | No DOI | Equations (4)–(24)",
     "translations": {}
   }
 ]
