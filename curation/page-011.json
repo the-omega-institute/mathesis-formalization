@@ -1955,14 +1955,19 @@
     "known_evidence": "",
     "motivation": "isolate what local solvability proves for the remaining seven-slot rational frame problem.",
     "references": [
+      "https://books.trureturing.org/quantum-geometry/en/appendix-j-s03-s01-klein64-arithmetic-index.html#prop-klein64-seven-slot-hasse",
+      "https://books.trureturing.org/quantum-geometry/zh/appendix-j-s03-s01-klein64-arithmetic-index.html#prop-klein64-seven-slot-hasse",
       "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/actions/runs/49291529974/attempts/1",
       "https://github.com/the-omega-institute/trureturing-books/blob/main/books/quantum-geometry/en/appendix-j-s03-s01-klein64-arithmetic-index.md#prop-klein64-seven-slot-hasse",
-      "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7424813453"
+      "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7424813453",
+      "https://github.com/the-omega-institute/trureturing-books/pull/10439",
+      "https://github.com/the-omega-institute/trureturing/pull/44182"
     ],
     "request": 1483,
     "request_kind": "formalization",
-    "source_digest": "af92af9a05e9942a2f7319022a8fc9185f51fad0ca77aecfe926616882392c09",
-    "state": "preparing",
+    "source_digest": "fdfef2783fffd77df0fb02b1e40c0a18472e2040d6eb39e64a66608cbfe593af",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Local-global failure for a three-cycle invariant seven-slot projection | No DOI | Issue 7381, comment 7424813453",
@@ -9533,15 +9538,21 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://books.trureturing.org/omega-unification/en/appendix-g-octant-path-clock-readouts.html#prop-ou-hexagram-depth-inputs",
+      "https://books.trureturing.org/omega-unification/zh/appendix-g-octant-path-clock-readouts.html#prop-ou-hexagram-depth-inputs",
       "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/actions/runs/49291529974/attempts/1",
       "https://github.com/the-omega-institute/trureturing-books/blob/61a001a53363e74491dbb5ce9579a2ed8799939b/books/omega-unification/en/appendix-g-octant-path-clock-readouts.md?plain=1#L308",
       "https://github.com/the-omega-institute/trureturing-experiments",
-      "https://github.com/the-omega-institute/trureturing-experiments/blob/448cc098bee4cd2d0d6b2b617d548f8f70d6e5c1/experiments/ch39-omega-research/replay/route-readout-certificates/query-notes/projective-depth.md"
+      "https://github.com/the-omega-institute/trureturing-experiments/blob/448cc098bee4cd2d0d6b2b617d548f8f70d6e5c1/experiments/ch39-omega-research/replay/route-readout-certificates/query-notes/projective-depth.md",
+      "https://github.com/the-omega-institute/trureturing/pull/44109",
+      "https://github.com/the-omega-institute/trureturing/pull/44144",
+      "https://github.com/the-omega-institute/trureturing/pull/44207"
     ],
     "request": 1626,
     "request_kind": "formalization",
-    "source_digest": "11b98c52f25c167465a9eee1c9f52fbff2c2fe123f5b654264cb5fa645645a2c",
-    "state": "preparing",
+    "source_digest": "fd88d40124424c69020fc49632ef45f52a7451d21a5de23c5a2909d2b2761a6f",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Optimal tetrahedral preparations for distinguishing one gate from a longer projective route | No DOI | Endpoint depth from projective readouts",
@@ -9645,61 +9656,6 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Two prime clocks on one zeta ordinate calibrate the bilateral gate-depth experiment | No DOI | Bilateral gates from two prime clocks",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "",
-    "gaps": [
-      {
-        "code": "statement",
-        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
-      },
-      {
-        "code": "value",
-        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
-      },
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "credit",
-        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact concurrence range of the spin-1 alignment fibre” at exact revisions before choosing a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "",
-    "references": [
-      "https://arxiv.org/abs/quant-ph/9709029v2",
-      "https://arxiv.org/html/2404.16279v1",
-      "https://arxiv.org/html/2612.04428v1",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/1629#issuecomment-7438191192"
-    ],
-    "request": 1629,
-    "request_kind": "formalization",
-    "source_digest": "a784d4e54c3263f9c7b5fb6374f950ad2e6d0b74b7208012cb040c7abf88979e",
-    "state": "preparing",
-    "statement": "",
-    "target": null,
-    "title": "[Formalization] Exact concurrence range of the spin-1 alignment fibre",
     "translations": {}
   }
 ]

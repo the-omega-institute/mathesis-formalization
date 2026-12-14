@@ -34,6 +34,61 @@
       },
       {
         "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact concurrence range of the spin-1 alignment fibre” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/quant-ph/9709029v2",
+      "https://arxiv.org/html/2404.16279v1",
+      "https://arxiv.org/html/2612.04428v1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1629#issuecomment-7438191192"
+    ],
+    "request": 1629,
+    "request_kind": "formalization",
+    "source_digest": "a784d4e54c3263f9c7b5fb6374f950ad2e6d0b74b7208012cb040c7abf88979e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact concurrence range of the spin-1 alignment fibre",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
         "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact record alphabet for real state and process tomography” at exact revisions before choosing a library profile."
       }
     ],
@@ -9328,63 +9383,6 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Local tomography obstruction for the normalized-square Klein64 throat | No DOI | Chapter 39, §§39.11 and 39.13",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "",
-    "gaps": [
-      {
-        "code": "statement",
-        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
-      },
-      {
-        "code": "value",
-        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
-      },
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "credit",
-        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Early Robin heat inverse and grounded flux aliases on fixed metric graphs” at exact revisions before choosing a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "",
-    "references": [
-      "https://github.com/the-omega-institute/trureturing-source-theories/blob/d72c0016e62b3f5ed49375e415fdbf3956c642fe/Meta/Digestion/atoms/sha256/ac01648360ac94ab7ee9f4542645748df4cf95ba3e869d87ba2ea06c3633fb0c",
-      "https://github.com/the-omega-institute/trureturing-source-theories/blob/d72c0016e62b3f5ed49375e415fdbf3956c642fe/Meta/Digestion/atoms/sha256/bb22fc8b9075b86f159b8ee500270eadd1119fab7e7c47bad032a50b20fe557a",
-      "https://github.com/the-omega-institute/trureturing-source-theories/blob/d72c0016e62b3f5ed49375e415fdbf3956c642fe/Meta/Digestion/atoms/sha256/c23a20d3c6672eff1c4661efe10774e89c573cafc41da8379e126e4eedd68498",
-      "https://github.com/the-omega-institute/trureturing-source-theories/blob/d72c0016e62b3f5ed49375e415fdbf3956c642fe/Meta/Digestion/atoms/sha256/c76e650b281ae614f35ae3aaa79e2f4eb817eeb2dee6a939d1bd57b9f2282874",
-      "https://github.com/the-omega-institute/trureturing-source-theories/pull/887",
-      "https://github.com/the-omega-institute/trureturing-source-theories/pull/888"
-    ],
-    "request": 1823,
-    "request_kind": "formalization",
-    "source_digest": "cbbb24369640d12793e5aa70579647f8500434b1a7fdd7798900a5194575baeb",
-    "state": "preparing",
-    "statement": "",
-    "target": null,
-    "title": "[Formalization] Early Robin heat inverse and grounded flux aliases on fixed metric graphs",
     "translations": {}
   }
 ]

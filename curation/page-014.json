@@ -33,6 +33,62 @@
         "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
       }
     ],
+    "known_evidence": "1. Prove the CAR invariant subspace for centered quadratics and the passive two-time covariance formula. Reuse the repository graph forcing and divided-difference reasoning from #2012.\n2. Formalize the bipartite phase recovery and complex symmetric signed forcing recurrence, including the uniform short-interval conclusion.\n3. Formalize the path return-walk estimates with dephasing. Prove the matching dimension lower bound for fixed designs.\n4. Check the magnetic first-visible coefficient and the odd-parity-safe Fock split for the all-record diamond.\n\nThe semigroup, rates, instrument, and physical clock are explicit hypotheses. The source question in interacting monitored matter remains wider than this finite model.\n\n[Primary question](https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1) · [Classical finite-lag result](https://github.com/the-omega-institute/trureturing-requests/issues/2012) · [Quasi-free covariance dynamics](https://arxiv.org/html/2112.08344) · [Gateway identification](https://arxiv.org/html/0903.0612) · [Open-system time-trace identification](https://arxiv.org/html/1503.06918)\n\n<details>\n<summary>Analytic proof</summary>",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0903.0612",
+      "https://arxiv.org/abs/1605.06973",
+      "https://arxiv.org/abs/2112.08344",
+      "https://arxiv.org/html/0903.0612",
+      "https://arxiv.org/html/1503.06918",
+      "https://arxiv.org/html/1503.06918\\nYue–Thunberg–Gonçalves",
+      "https://arxiv.org/html/2112.08344",
+      "https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2012"
+    ],
+    "request": 2013,
+    "request_kind": "formalization",
+    "source_digest": "3971d7113bf8fc171fbaafdee3133bd0471978b5461acecb9565529e410bde6e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize finite occupation-record reconstruction of coherent hopping and gain or loss",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
     "known_evidence": "1. Build the even-algebra fresh-bath dilation and the continuous map from measurement-mode Grams to finite outcome laws. Reuse the balanced CAR setup from #2013.\n2. Prove the full-record analogue of the one-rate transfer criterion, including the six-site witness.\n3. Prove the three-readout equivalence by rephasing and the four-readout separation by the centered determinant identity. Check the strict-time and full equivalence statements for the phase family.\n\n[Source open question](https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1) · [Two-point precursor](https://github.com/the-omega-institute/trureturing-requests/issues/2013) · [Fermionic measurements](https://arxiv.org/html/quant-ph/0404180) · [Quasi-free completely positive maps](https://arxiv.org/html/0709.1061) · [Fock trace determinants](https://arxiv.org/html/cond-mat/0209642) · [Hadamard family](https://arxiv.org/html/quant-ph/0512154)\n\n<details>\n<summary>Analytic proof</summary>",
     "motivation": "",
     "references": [
@@ -3519,7 +3575,7 @@
     "request": 2083,
     "request_kind": "formalization",
     "source_digest": "2696824954c52354e60a34617eac0fdebd23c971769c8cc113f91404955bc99d",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Compatible ten-plus-nine replacement from the light exterior points",
@@ -3578,6 +3634,348 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Fourth interior mode of separated Cauchy cuts | No DOI | Books #10437, Sections 1–4",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fifth interior mode at the equal Cauchy cut | No DOI | Books #10441, Theorem and equations (2)–(5)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/ff27f00c4057f659fb2d6303f1c8f7263c67f148/books/omega-unification/en/appendix-h-cauchy-finite-window.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/ff27f00c4057f659fb2d6303f1c8f7263c67f148/books/omega-unification/zh/appendix-h-cauchy-finite-window.md",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10437#issuecomment-7697154160",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10441#issuecomment-7698438172",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2084",
+      "https://github.com/the-omega-institute/trureturing/blob/86e7d6a538d84c33288afa380a6e3377bbba696b/Golden/Frozen/state/D5/S3/Analytic/Fourier/CauchyCompound/LeadingSpectrum.lean.json",
+      "https://github.com/the-omega-institute/trureturing/blob/86e7d6a538d84c33288afa380a6e3377bbba696b/Golden/Frozen/state/D5/S3/Analytic/Fourier/CauchyCornerTailOrderedMinors.lean.json"
+    ],
+    "request": 2085,
+    "request_kind": "formalization",
+    "source_digest": "43c5a7fa8d55fea191a0bc3a1e3c34e3250a9199b4bc3f0714eeaefd2fd81edb",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Fifth interior mode at the equal Cauchy cut | No DOI | Books #10441, Theorem and equations (2)–(5)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: prove the 17-point bound for grouped traces and the 32-point obstruction” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7699061753"
+    ],
+    "request": 2086,
+    "request_kind": "formalization",
+    "source_digest": "301467015ceff26999ec05e569fe3f3c08879f83f48a5e2445b7e6cf0e881d3a",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: prove the 17-point bound for grouped traces and the 32-point obstruction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Full interior spectrum at the equal Cauchy cut | No DOI | Books #10442, Theorem and equations (5)–(12)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/ff27f00c4057f659fb2d6303f1c8f7263c67f148/books/omega-unification/en/appendix-h-cauchy-finite-window.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/ff27f00c4057f659fb2d6303f1c8f7263c67f148/books/omega-unification/zh/appendix-h-cauchy-finite-window.md",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10441#issuecomment-7698438172",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10442#issuecomment-7699643977",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2084",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2085",
+      "https://github.com/the-omega-institute/trureturing/blob/86e7d6a538d84c33288afa380a6e3377bbba696b/Golden/Frozen/state/D5/S3/Analytic/Fourier/CauchyCompound/LeadingSpectrum.lean.json",
+      "https://github.com/the-omega-institute/trureturing/blob/86e7d6a538d84c33288afa380a6e3377bbba696b/Golden/Frozen/state/D5/S3/Analytic/Fourier/CauchyCornerTailOrderedMinors.lean.json"
+    ],
+    "request": 2087,
+    "request_kind": "formalization",
+    "source_digest": "5fd714cb7a0330f2f9bd2e1fbe896bc13be4d04ba6b750a543c7583a50a70513",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Full interior spectrum at the equal Cauchy cut | No DOI | Books #10442, Theorem and equations (5)–(12)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: a common exterior miss for the light points of a packing clique” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7701334295"
+    ],
+    "request": 2088,
+    "request_kind": "formalization",
+    "source_digest": "66a54b565755dd4020bc1857692e6555fde56f28d981509b57ce74fde0b8c372",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: a common exterior miss for the light points of a packing clique",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fifth and sixth Cauchy singular modes on positive rays | No DOI | Books #10451, Theorem and equations (1)–(5)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/471e315c890c282f313736091c3c8a01fca16642/books/omega-unification/en/appendix-h-cauchy-finite-window.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/471e315c890c282f313736091c3c8a01fca16642/books/omega-unification/zh/appendix-h-cauchy-finite-window.md",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10451#issuecomment-7702349798",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2084",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2085",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2087",
+      "https://github.com/the-omega-institute/trureturing/blob/d44c09246e08390e3ca5b1453484b6aebb7c17c5/Golden/Frozen/state/D5/S3/Analytic/Fourier/CauchyCompound/LeadingSpectrum.lean.json",
+      "https://github.com/the-omega-institute/trureturing/blob/d44c09246e08390e3ca5b1453484b6aebb7c17c5/Golden/Frozen/state/D5/S3/Analytic/Fourier/CauchyCornerTailOrderedMinors.lean.json"
+    ],
+    "request": 2089,
+    "request_kind": "formalization",
+    "source_digest": "c686cbfcb5e62876af69e62eb10784eec33b84068e027a10f87704eddf1e4a11",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Fifth and sixth Cauchy singular modes on positive rays | No DOI | Books #10451, Theorem and equations (1)–(5)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Seventh through ninth Cauchy singular modes on positive rays | No DOI | Books #10454, Theorem and equations (3)–(5)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/471e315c890c282f313736091c3c8a01fca16642/books/omega-unification/en/appendix-h-cauchy-finite-window.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/471e315c890c282f313736091c3c8a01fca16642/books/omega-unification/zh/appendix-h-cauchy-finite-window.md",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10454#issuecomment-7702905589",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2084",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2087",
+      "https://github.com/the-omega-institute/trureturing/blob/e72d3574a610380e83d973af970e93a28702239a/Golden/Frozen/state/D5/S3/Analytic/Fourier/CauchyCompound/LeadingSpectrum.lean.json",
+      "https://github.com/the-omega-institute/trureturing/blob/e72d3574a610380e83d973af970e93a28702239a/Golden/Frozen/state/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean.json"
+    ],
+    "request": 2090,
+    "request_kind": "formalization",
+    "source_digest": "ca8ec1c098c41d019074e142e1df624cb4936b7f194654459c74809bde1d151e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Seventh through ninth Cauchy singular modes on positive rays | No DOI | Books #10454, Theorem and equations (3)–(5)",
     "translations": {}
   }
 ]
