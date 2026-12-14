@@ -4615,5 +4615,554 @@
     "target": null,
     "title": "[Formalization] Signed spectral growth under common Legendre aperture scaling | No DOI | Books #10484, fixed-ratio aperture scaling",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: shared misses on a six-cycle with one possible gap” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7712878871"
+    ],
+    "request": 2102,
+    "request_kind": "formalization",
+    "source_digest": "6beed57086a4f217469837d2ba1ec3a8c72cd7eb4d24c9a26fb282ec1b4adff1",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: shared misses on a six-cycle with one possible gap",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Searched the full `*.lean` trees at the exact Books lock pin `1cdc8e117daf83d43e20bab581426d220ee41f7f` and archived dev `d1b302a57012d2132cc51f90b6b5c80ab45435c8` with `rg --no-config --hidden --no-ignore -i -n -g '*.lean'` and the expressions below. The full SHA identifies each upstream tree. [Books lockfile](https://github.com/the-omega-institute/trureturing-books/blob/516357b9b071f7226cd64205ef7cda25a8f79691/trureturing.lock.json) · [Archived dev commit](https://github.com/the-omega-institute/trureturing/commit/d1b302a57012d2132cc51f90b6b5c80ab45435c8)\n\n| Search family | Exact expression | Matching lines / files at each pin |\n| --- | --- | ---: |\n| Legendre | `legendre\\|scaled[_ -]?legendre\\|legendre[_ -]?(aperture\\|window\\|compression\\|threshold)` | 1037 / 171 |\n| Small-window thresholds | `small[_ -]?window\\|zero[_ -]?aperture\\|vanishing[_ -]?aperture\\|threshold[_ -]?count\\|exceptional[_ -]?(aperture\\|ratio)\\|singular[_ -]?ratio` | 174 / 38 |\n| Graded leading minors | `graded[_ -]?(leading[_ -]?)?(minor\\|spectrum\\|eigenvalue)\\|leading[_ -]?(principal[_ -]?)?(minor\\|block)\\|principal[_ -]?minor\\|diagonal[_ -]?scaling` | 366 / 106 |\n| Positive ratio | `positive[_ -]?(aperture[_ -]?)?ratio\\|ratio[_ -]?(pos\\|positive)\\|two[_ -]?rank\\|rank[_ -]?one[_ -]?scaled[_ -]?inertia\\|hilbert[_ -]?gram[_ -]?ratio` | 949 / 376 |\n| Theorem key | `thm-ou-cauchy-legendre-all-rank-zero-thresholds` | 0 / 0 |\n\nBoth snapshots contain `ScaledLegendre.spatial_compression_factorization` and `ScaledLegendre.tail_gram_readout` for the spatial columns and one-rank tail Gram, `HilbertGramRatio.normalized_gram_ratio` for a normalized Cauchy determinant, `StructuredRankOneScaledInertia.result` for a scaled rank-one inertia update, and `LeadingSpectrum.continuedCauchyCompoundOp_leadingEigenvalueProducts` for positive spectral products of the continued Cauchy operator. [Spatial compression](https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285) · [Tail Gram](https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L154) · [Gram ratio](https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/HilbertGramRatio.lean#L44) · [Inertia update](https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/QuadraticForms/StructuredRankOneScaledInertia.lean#L222) · [Leading products](https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/CauchyCompound/LeadingSpectrum.lean#L238)\n\nThe source search found no declaration giving the arbitrary-rank leading Legendre threshold count and weak interlacing, the signed compact-uniform graded spectrum, or the all-minor detuning factor and joint terminal spectrum. These are the formalization targets.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2407.17047v2#S4",
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/516357b9b071f7226cd64205ef7cda25a8f79691/books/omega-unification/en/appendix-h-cauchy-racah-grid.md#L37",
+      "https://github.com/the-omega-institute/trureturing-books/blob/516357b9b071f7226cd64205ef7cda25a8f79691/books/omega-unification/zh/appendix-h-cauchy-racah-grid.md#L37",
+      "https://github.com/the-omega-institute/trureturing-books/blob/516357b9b071f7226cd64205ef7cda25a8f79691/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10467#issuecomment-7709410574",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10477#issuecomment-7711141605",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10489",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10489#issuecomment-7713277090",
+      "https://github.com/the-omega-institute/trureturing-books</code>",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/CauchyCompound/LeadingSpectrum.lean#L238",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L154",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/HilbertGramRatio.lean#L44",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/QuadraticForms/StructuredRankOneScaledInertia.lean#L222",
+      "https://github.com/the-omega-institute/trureturing/blob/e72d3574a610380e83d973af970e93a28702239a/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285",
+      "https://github.com/the-omega-institute/trureturing/commit/d1b302a57012d2132cc51f90b6b5c80ab45435c8"
+    ],
+    "request": 2103,
+    "request_kind": "formalization",
+    "source_digest": "7d8e9575c932045a315a3775c5f505c97e6186a13a017a31c4f4f6ca3697b397",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Small-window threshold counts for two Legendre ranks | No DOI | Books #10489, general-rank vanishing-aperture thresholds",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Closed spectral coefficients for the equal-aperture Legendre tail | No DOI | Books #10491, closed tail-grid spectral coefficients” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2407.17047v2#S4",
+      "https://dlmf.nist.gov/18.25.E1",
+      "https://dlmf.nist.gov/18.25.E11",
+      "https://dlmf.nist.gov/18.25.E12",
+      "https://dlmf.nist.gov/18.25.E9",
+      "https://dlmf.nist.gov/18.25.T2",
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/516357b9b071f7226cd64205ef7cda25a8f79691/books/omega-unification/en/appendix-h-cauchy-racah-grid.md#L37",
+      "https://github.com/the-omega-institute/trureturing-books/blob/516357b9b071f7226cd64205ef7cda25a8f79691/books/omega-unification/zh/appendix-h-cauchy-racah-grid.md#L37",
+      "https://github.com/the-omega-institute/trureturing-books/blob/516357b9b071f7226cd64205ef7cda25a8f79691/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10467#issuecomment-7709410574",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10484#issuecomment-7712027199",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10489",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10491",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10491#issuecomment-7713286001",
+      "https://github.com/the-omega-institute/trureturing-books</code>",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Quantum/Algebra/ZeitlinSixJ/GridNormalization.lean#L95",
+      "https://github.com/the-omega-institute/trureturing/blob/d1b302a57012d2132cc51f90b6b5c80ab45435c8/D5/S3/Quantum/Algebra/ZeitlinSixJ/GridNormalization.lean#L95",
+      "https://github.com/the-omega-institute/trureturing/blob/e72d3574a610380e83d973af970e93a28702239a/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285"
+    ],
+    "request": 2104,
+    "request_kind": "formalization",
+    "source_digest": "6225d3972915e6871568ce49d685a85f92a2d26d98de9df15b7114b87a43f78c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Closed spectral coefficients for the equal-aperture Legendre tail | No DOI | Books #10491, closed tail-grid spectral coefficients",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Disparate relative aperture spectral bounds | No DOI | Books #10492, disparate relative aperture spectral bounds” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e9c3802ca4f3eef1735e4e89840260d70fd48b0c/books/omega-unification/en/appendix-h-cauchy-racah-grid.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e9c3802ca4f3eef1735e4e89840260d70fd48b0c/books/omega-unification/zh/appendix-h-cauchy-racah-grid.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e9c3802ca4f3eef1735e4e89840260d70fd48b0c/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10467#issuecomment-7709410574",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10484#issuecomment-7712027199",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10492",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10492#issuecomment-7713437443",
+      "https://github.com/the-omega-institute/trureturing-books</code>",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/HilbertGramRatio.lean#L44",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Weil/Pick/InvertibleHermitianInertiaPullback.lean#L116",
+      "https://github.com/the-omega-institute/trureturing/blob/e72d3574a610380e83d973af970e93a28702239a/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285-L290",
+      "https://github.com/the-omega-institute/trureturing/commit/d1b302a57012d2132cc51f90b6b5c80ab45435c8"
+    ],
+    "request": 2105,
+    "request_kind": "formalization",
+    "source_digest": "fd847f156f864bc663f92da60534ce0762164c51d9e27e46c166e3450ebc8ec7",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Disparate relative aperture spectral bounds | No DOI | Books #10492, disparate relative aperture spectral bounds",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Local crossing orders of Legendre coefficient blocks | No DOI | Books #10500, local crossing orders of Legendre coefficient blocks” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/516357b9b071f7226cd64205ef7cda25a8f79691/books/omega-unification/en/appendix-h-cauchy-racah-grid.md#L10",
+      "https://github.com/the-omega-institute/trureturing-books/blob/516357b9b071f7226cd64205ef7cda25a8f79691/books/omega-unification/zh/appendix-h-cauchy-racah-grid.md#L10",
+      "https://github.com/the-omega-institute/trureturing-books/blob/516357b9b071f7226cd64205ef7cda25a8f79691/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10467#issuecomment-7709410574",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10477#issuecomment-7711141605",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10489",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10500",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10500#issuecomment-7714292713",
+      "https://github.com/the-omega-institute/trureturing-books</code>",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L283-L290",
+      "https://github.com/the-omega-institute/trureturing/commit/d1b302a57012d2132cc51f90b6b5c80ab45435c8"
+    ],
+    "request": 2106,
+    "request_kind": "formalization",
+    "source_digest": "1ce5cd13a38eb93616c61ad2a6f4a93ba1b6598b2567676a5047e5471328fd4f",
+    "state": "preparing",
+    "statement": "Fix integers $`1\\le n\\lt m`$ and $`1\\le k\\le m`$. For the rank-$`m`$ and rank-$`n`$ compressions at physical widths $`m^2\\sigma`$ and $`n^2\\rho`$, transport each positive-width compression to the common space $`L^2(0,1)`$ by unitary dilation. At $`\\rho=0`$ the smaller rank contributes the zero operator on that space. Subtract the smaller-rank operator from the larger-rank operator. Write $`a=\\rho/\\sigma`$ for $`0\\lt\\sigma\\le1`$, $`\\rho=a\\sigma\\in[0,1]`$, and extend the coefficient matrix polynomially in $`a`$. With $`H_N=((i+j+1)^{-1})_{0\\le i,j\\lt N}`$, $`E_n(a)=\\mathrm{diag}(a^i)_{0\\le i\\lt n}`$, and $`\\iota`$ the low-coordinate embedding, define\n\n```math\nB_m(a)=H_m^{-1}-a\\iota E_n(a)H_n^{-1}E_n(a)\\iota^{\\mathsf T},\n\\qquad B_k(a)=B_m(a)[0:k,0:k],\n\\qquad \\Delta_k(a)=\\det B_k(a).\n```\n\nHere $`0:k`$ means the first $`k`$ zero-based indices. For each $`a_0\\gt0`$ with $`\\Delta_k(a_0)=0`$, set $`K=\\ker B_k(a_0)`$, $`s=\\dim K`$, and let $`P`$ be its Euclidean orthogonal projector. Put $`r=\\min(k,n)`$ and $`f_{N,i}=(-1)^i(N+i)!/[(N-1-i)!(i!)^2]`$ for $`0\\le i\\lt N`$. Let $`u_i=f_{m,i}`$ for $`0\\le i\\lt k`$ and $`v_i(t)=f_{n,i}t^i`$ for $`0\\le i\\lt r`$, with $`v_i(t)=0`$ for $`r\\le i\\lt k`$. Define the projected columns $`w_d=P v^{(d)}(a_0)/d!`$, their squared residuals $`\\gamma_d=\\mathrm{dist}(w_d,\\mathrm{span}\\{w_0,\\ldots,w_{d-1}\\})^2`$, and $`h_d=\\det H_{d+1}/\\det H_d=[(2d+1)\\binom{2d}{d}^2]^{-1}`$. Use the zero span for $`d=0`$ and $`\\det H_0=1`$.\n\nFor $`\\varepsilon=a-a_0`$ and the $`s`$ crossing eigenvalues ordered by decreasing absolute value, require the estimates and determinant coefficient below. Put $`Q_0=B_k(a_0)|_{K^\\perp}`$, with empty persistent determinant one.\n\n```math\n\\begin{aligned}\n\\lambda_j(B_k(a_0+\\varepsilon))\n &= - h_{j-1}\\gamma_{j-1}\\varepsilon^{2j-1}\n       (1+O(|\\varepsilon|)) && (1\\le j\\le s),\\\\%\n\\lim_{\\varepsilon\\to0}\n   \\frac{\\Delta_k(a_0+\\varepsilon)}{\\varepsilon^{s^2}}\n &=(-1)^s\\det Q_0\\,\\det H_s\\,\n    \\det [(w_p^{\\mathsf T}w_q)_{0\\le p,q\\lt s}]\\ne0 .\n\\end{aligned}\n```\n\nThe relative error is two-sided with $`m,n,k,a_0`$ fixed. The small eigenvalues are positive on the side $`\\varepsilon\\lt0`$ and negative on the side $`\\varepsilon\\gt0`$. The scope is the finite matrix $`B_k(a)`$ at all fixed positive singular ratios, including $`a_0=1`$ and roots above one. The possible nullities at roots above one and the joint physical limit as $`\\sigma\\to0`$ at a detuned interior ratio are outside this request.",
+    "target": null,
+    "title": "[Formalization] Local crossing orders of Legendre coefficient blocks | No DOI | Books #10500, local crossing orders of Legendre coefficient blocks",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: perfect matching by disjointness at a full diagonal point” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7714820168"
+    ],
+    "request": 2107,
+    "request_kind": "formalization",
+    "source_digest": "e7d0b132d770b084e5b4b00660678087180f832382583f811fb3ec2b5d135d99",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: perfect matching by disjointness at a full diagonal point",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exchange symmetry of the Legendre threshold polynomial | No DOI | Books #10502, exchange of Legendre rank and block size” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/516357b9b071f7226cd64205ef7cda25a8f79691/books/omega-unification/en/appendix-h-cauchy-racah-grid.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/516357b9b071f7226cd64205ef7cda25a8f79691/books/omega-unification/zh/appendix-h-cauchy-racah-grid.md",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10489#issuecomment-7713277090",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10502",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10502#issuecomment-7714899310",
+      "https://github.com/the-omega-institute/trureturing-books</code>",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2097",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2103",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L154-L160",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285-L290",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/Analytic/Fourier/HilbertGramRatio.lean#L44-L49",
+      "https://github.com/the-omega-institute/trureturing/blob/1cdc8e117daf83d43e20bab581426d220ee41f7f/D5/S3/QuadraticForms/StructuredRankOneScaledInertia.lean#L222-L234"
+    ],
+    "request": 2108,
+    "request_kind": "formalization",
+    "source_digest": "6db49d3374a98e4ac23cacb73589ed7a0cd3f3715a1e53efacf9ac9fcddfd68c",
+    "state": "preparing",
+    "statement": "Fix integers $`m\\ge1`$, $`1\\le n,k\\le m`$ and set $`r=\\min(n,k)`$, $`q=\\max(n,k)`$. Use zero-based indices. Let $`H_s=((i+j+1)^{-1})_{0\\le i,j\\lt s}`$, $`C_s=H_s^{-1}`$, $`E_s(a)=\\mathrm{diag}_{0\\le i\\lt s}(a^i)`$ with $`a^0=1`$, and let $`\\iota_n`$ be the inclusion into the first $`n`$ coordinates of $`\\mathbb R^m`$. Let $`B_{m;n,k}(a)`$ be the leading $`k\\times k`$ block of $`C_m-a\\iota_n E_n(a)C_n E_n(a)\\iota_n^{\\mathsf T}`$. For $`0\\le i\\lt r`$ define\n\n```math\nb_i=\\prod_{t=q}^{m-1}\\frac{t-i}{t+i+1},\n\\qquad\nF(a)=\\mathrm{diag}_{0\\le i\\lt r}(b_i a^i),\n\\qquad\nM(a)=H_r-aF(a)H_rF(a).\n```\n\n- [ ] Establish one real invertible $`S`$ and one positive definite trailing block $`T`$ of size $`k-r`$, both independent of $`a`$, such that $`S^{\\mathsf T}B_{m;n,k}(a)S=M(a)\\oplus T`$ for every real $`a`$. Allow empty blocks and products. The inverse-Hilbert diagonal factors and successive scalar Schur complements give the displayed finite products. At negative ratios the coefficient block is positive definite.\n- [ ] Prove the normalized polynomial identity and the full-size evaluations\n\n```math\n\\begin{aligned}\nP_{m;n,k}(a)\n &:=\\frac{\\det B_{m;n,k}(a)}{\\det B_{m;n,k}(0)}\n  =\\frac{\\det M(a)}{\\det H_r}=P_{m;k,n}(a),\\\\\nP_{m;n,k}(a)&=(1-a)^{r^2}\\quad(q=m),\\\\\n\\det B_{m;n,m}(a)&=(\\det H_m)^{-1}(1-a)^{n^2}.\n\\end{aligned}\n```\n\n- [ ] For every real ratio, the negative counts and nullities of the exchanged blocks agree. Their positive counts equal the active positive count plus $`k-r`$ and $`n-r`$, respectively. Positive singular ratios have matching nullities and matching scalar root orders under exchange.\n- [ ] Prove the following generalized characteristic polynomial using the same constant congruence at $`a`$ and at zero. Exchange replaces the exponent $`k-r`$ by $`n-r`$ and retains the active factor.\n\n```math\n\\frac{\\det(\\lambda B_{m;n,k}(0)-B_{m;n,k}(a))}{\\det B_{m;n,k}(0)}\n=(\\lambda-1)^{k-r}\\frac{\\det(\\lambda H_r-M(a))}{\\det H_r}.\n```\n\n- [ ] Show that $`P_{m;n,k}(a)=\\sum_{\\ell=0}^{r^2}(-1)^\\ell c_\\ell a^\\ell`$ with $`c_\\ell>0`$, $`c_0=1`$, $`c_1=(kn/m)^2`$ and $`c_{r^2}=\\prod_{i=0}^{r-1}b_i^2`$. The determinant expansion uses positive complementary Cauchy minors.\n- [ ] At fixed $`k`$, let $`\\alpha_{n,k,j}`$ be the ascending positive singular ratios counted by nullity. For $`1\\le n\\lt m`$ and $`1\\le j\\le\\min(n,k)`$, derive $`\\alpha_{n+1,k,j}\\le\\alpha_{n,k,j}\\le\\alpha_{n+1,k,j+1}`$ with missing upper endpoint $`+\\infty`$. Exchange transfers the leading-block interlacing to comparator ranks. The full-size case handles comparator rank $`m`$ and block size $`m`$. [Books #10489 written proof](https://github.com/the-omega-institute/trureturing-books/issues/10489#issuecomment-7713277090)\n\nThe ordinary spectrum can change under exchange. For $`(m,n,k,a)=(3,1,2,1)`$, the exchanged block has eigenvalue $`5`$ and the first block has $`\\det(B_{3;1,2}(1)-5I_2)=-735`$.",
+    "target": null,
+    "title": "[Formalization] Exchange symmetry of the Legendre threshold polynomial | No DOI | Books #10502, exchange of Legendre rank and block size",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "Searched `trureturing-requests` across open and closed issues using the exact proposed title, the Books issue URL, `Books #10505`, the source repository with `Legendre`, the two background DOIs, and combinations of `Legendre` with `concentration`, `nodal`, `interlacing`, `midpoint` and `half-aperture`. The exact title, direct issue identifiers, both DOIs and the half-aperture combination returned zero hits. The repository plus `Legendre` returned 19. The concentration, nodal, interlacing and midpoint combinations returned 5, 1, 2 and 12 respectively. The source-repository and Legendre search and the nodal, midpoint and interlacing searches had zero closed hits. The related requests concern local crossing orders for leading coefficient blocks, counts in a two-rank vanishing-aperture comparison, or the difference of two finite compressions. The search found no exact request for the spectrum and modes of the single endpoint compression. [Requests #2106](https://github.com/the-omega-institute/trureturing-requests/issues/2106) · [Requests #2103](https://github.com/the-omega-institute/trureturing-requests/issues/2103) · [Requests #2097](https://github.com/the-omega-institute/trureturing-requests/issues/2097) · [Adjacent Books #10500 proof](https://github.com/the-omega-institute/trureturing-books/issues/10500#issuecomment-7714292713)\n\nGilbert–Slepian (1977) established the two-interval polynomial concentration model, here specialized to the numerator interval $`(0,c)`$ and denominator interval $`(0,1)`$. Perlstadt (1988) supplies related oscillation literature, and DLMF §18.2(vi) records the standard root property for positive-weight orthogonal polynomials. The public publisher abstracts establish the model and topic. The exact composite result and proof are sourced to Books #10505 under the DOI-less registration below. [Gilbert–Slepian, DOI 10.1137/0508022](https://doi.org/10.1137/0508022) · [Perlstadt, DOI 10.1137/0519052](https://doi.org/10.1137/0519052) · [DLMF §18.2(vi)](https://dlmf.nist.gov/18.2.vi)",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Zeros and midpoint modes of finite endpoint Legendre concentration | No DOI | Books #10505, Statement” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://dlmf.nist.gov/18.2.vi",
+      "https://doi.org/10.1137/0508022",
+      "https://doi.org/10.1137/0519052",
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/a22288f83a67c45e7f23a54246f244b3919f5991/books/omega-unification/en/appendix-h-cauchy-racah-grid.md#L10",
+      "https://github.com/the-omega-institute/trureturing-books/blob/a22288f83a67c45e7f23a54246f244b3919f5991/books/omega-unification/zh/appendix-h-cauchy-racah-grid.md#L10",
+      "https://github.com/the-omega-institute/trureturing-books/blob/a22288f83a67c45e7f23a54246f244b3919f5991/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10500#issuecomment-7714292713",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10505",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10505#issuecomment-7715656242",
+      "https://github.com/the-omega-institute/trureturing-books</code>",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2097",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2103",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2106",
+      "https://github.com/the-omega-institute/trureturing/blob/3bef128298cb167e525a8f8d7b0c9ef6488ff9c3/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L154-L160",
+      "https://github.com/the-omega-institute/trureturing/blob/3bef128298cb167e525a8f8d7b0c9ef6488ff9c3/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285-L290",
+      "https://github.com/the-omega-institute/trureturing/blob/3bef128298cb167e525a8f8d7b0c9ef6488ff9c3/Golden/Frozen/state/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean.json",
+      "https://github.com/the-omega-institute/trureturing/blob/ebecc1b6853eb81a7cf43849c9d062536311e8df/D5/S3/Analytic/LegendreCenteredMultiplication.lean#L153-L156",
+      "https://github.com/the-omega-institute/trureturing/blob/ebecc1b6853eb81a7cf43849c9d062536311e8df/D5/S3/Analytic/LegendrePrimitiveGap.lean#L256-L260",
+      "https://github.com/the-omega-institute/trureturing/commit/ebecc1b6853eb81a7cf43849c9d062536311e8df"
+    ],
+    "request": 2109,
+    "request_kind": "formalization",
+    "source_digest": "a7f8298695503ad871e10f40091df9d267a99c305fafcee7f1a3c3f78f45b1dd",
+    "state": "preparing",
+    "statement": "Let $`N\\ge1`$ be an integer, let $`V_N=\\mathbb R[t]_{\\lt N}`$, and give this space the whole-interval inner product $`\\langle p,r\\rangle=\\int_0^1 p(t)r(t)\\,dt`$. Write $`P_i`$ for the ordinary Legendre polynomial with $`P_i(1)=1`$ and put $`\\phi_i(t)=\\sqrt{2i+1}\\,P_i(1-2t)`$. This is an orthonormal basis for $`0\\le i\\lt N`$. For the normalized aperture $`c\\in[0,1]`$, define\n\n```math\n\\langle A_c p,r\\rangle=\\int_0^c p(t)r(t)\\,dt,\\qquad\nG_N(c)_{ij}=\\int_0^c\\phi_i(t)\\phi_j(t)\\,dt .\n```\n\nWrite $`\\lambda_{N,j}(c)`$, $`0\\le j\\lt N`$, for the eigenvalues of $`G_N(c)`$ in decreasing order, with multiplicities.\n\n### Interior eigenvalues and zeros\n\nFor $`0\\lt c\\lt1`$ the eigenvalues are simple and belong to $`(0,1)`$. Each nonzero real eigenpolynomial in the $`j`$th eigenline has degree $`N-1`$, is nonzero at $`c`$, and has exactly $`j`$ simple zeros in $`(0,c)`$ and $`N-1-j`$ simple zeros in $`(c,1)`$. These exhaust its zeros. The ordered eigenvalues are real analytic on $`(0,1)`$. For any whole-interval unit eigenpolynomial $`p_j`$ at $`c`$,\n\n```math\n\\lambda_{N,j}'(c)=p_j(c)^2\\gt0.\n```\n\n### Spatial realization\n\nWith $`X=N^2 t`$ and physical width $`h=N^2c`$, let $`B:V_N\\to L^2(0,h;\\mathbb R)`$ send $`p`$ to $`p(X/N^2)/N`$. The Appendix H kernel operator is $`BB^*`$ and $`B^*B=A_c`$. For $`\\lambda\\gt0`$, the maps $`B/\\sqrt\\lambda`$ and $`B^*/\\sqrt\\lambda`$ are inverse isometries on the respective eigenspaces. The unit spatial eigenfunction represented by a unit $`p_j`$ is $`p_j(X/N^2)/(N\\sqrt{\\lambda_{N,j}(c)})`$. Its $`j`$ in-window zeros are the corresponding unit-coordinate zeros multiplied by $`N^2`$. The other zeros lie in $`(h,N^2)`$ in the polynomial extension.\n\n### Rank and aperture\n\nFor every fixed normalized $`0\\lt c\\lt1`$, consecutive ranks satisfy\n\n```math\n\\lambda_{N+1,j+1}(c)\\lt\\lambda_{N,j}(c)\\lt\\lambda_{N+1,j}(c)\n\\qquad(0\\le j\\lt N).\n```\n\nThe ordered eigenvalues extend continuously to $`\\lambda_{N,j}(0)=0`$ and $`\\lambda_{N,j}(1)=1`$. Every $`\\tau\\in(0,1)`$ has a unique crossing $`c_{N,j}(\\tau)`$ on each branch. These crossings increase strictly with $`j`$. Across consecutive ranks they satisfy $`c_{N+1,j}(\\tau)\\lt c_{N,j}(\\tau)\\lt c_{N+1,j+1}(\\tau)`$. Write $`R=\\mathrm{diag}((-1)^i)_{0\\le i\\lt N}`$. Complement reflection satisfies\n\n```math\nG_N(1-c)=I-RG_N(c)R,\\qquad\n\\lambda_{N,j}(1-c)=1-\\lambda_{N,N-1-j}(c),\\qquad\nc_{N,j}(1-\\tau)=1-c_{N,N-1-j}(\\tau).\n```\n\nThe reflected eigenpolynomial is obtained by $`t\\mapsto 1-t`$, exchanging the two nodal intervals.\n\n### Half aperture\n\nAt $`c=1/2`$, let $`m=\\lceil N/2\\rceil`$, $`q=\\lfloor N/2\\rfloor`$, and order the even degrees before the odd degrees. Set\n\n```math\n\\begin{aligned}\ne_i&=2i,\\qquad &a_i&=e_i(e_i+1),\\qquad &\\alpha_i&=\\sqrt{2e_i+1}\\,P_{e_i}(0) &&(0\\le i\\lt m),\\\\\no_j&=2j+1,\\qquad &b_j&=o_j(o_j+1),\\qquad &\\beta_j&=\\sqrt{2o_j+1}\\,P'_{o_j}(0) &&(0\\le j\\lt q).\n\\end{aligned}\n```\n\nThe matrix at half aperture and its mixed block are\n\n```math\nG_N(1/2)-\\tfrac12 I_N=\n\\begin{pmatrix}0&C\\\\ C^{\\mathsf T}&0\\end{pmatrix},\n\\qquad C_{ij}=\\frac{\\alpha_i\\beta_j}{2(b_j-a_i)}.\n```\n\nFor increasing row and column lists $`I=(i_1,\\ldots,i_k)`$, $`J=(j_1,\\ldots,j_k)`$, define $`\\Delta(a_I)=\\prod_{r\\lt s}(a_{i_s}-a_{i_r})`$ and use the same convention for $`\\Delta(b_J)`$. Then\n\n```math\n\\det C_{I,J}=\n\\frac{(-1)^{k(k-1)/2}}{2^k}\n\\frac{ \\bigl(\\prod_{i\\in I}\\alpha_i\\bigr)\n\\bigl(\\prod_{j\\in J}\\beta_j\\bigr)\\Delta(a_I)\\Delta(b_J)}\n{\\prod_{i\\in I,\\,j\\in J}(b_j-a_i)}\\ne0 .\n```\n\nThe empty minor is one. At even rank $`N=2q\\ge2`$,\n\n```math\n\\det(G_{2q}(1/2)-\\tfrac12 I_{2q})=(-1)^q(\\det C)^2\\ne0 .\n```\n\nAt odd rank $`N=2q+1`$ the unique middle eigenvalue is $`\\lambda_{2q+1,q}(1/2)=1/2`$. Its odd coefficients vanish and its even coefficients are proportional to\n\n```math\nx_i=\\frac{1}{\\alpha_i}\\,\n\\frac{\\prod_{j=0}^{q-1}(a_i-b_j)}\n{\\prod_{0\\le \\ell\\le q,\\,\\ell\\ne i}(a_i-a_\\ell)}\n\\qquad(0\\le i\\le q).\n```\n\nThe eigenpolynomial normalized by its value one at $`1/2`$ is\n\n```math\nQ_q(t)=(-1)^q P_q\\bigl(2(1-2t)^2-1\\bigr).\n```\n\nAt $`q=0`$ this gives the constant one, with an empty mixed block and empty products. The crossings at level $`1/2`$ occur in reflected pairs, with a single unpaired crossing at $`c=1/2`$ precisely in odd rank.\n\nAt $`c=0`$ the finite matrix is zero and the spatial space is zero. At $`c=1`$ the finite matrix is the identity and the spatial operator is the orthogonal projection onto the range of $`B`$. Both finite endpoint eigenvalues have multiplicity $`N`$ at their respective endpoints. The interior nodal assertions concern the decreasing simple spectrum on $`0\\lt c\\lt1`$.",
+    "target": null,
+    "title": "[Formalization] Zeros and midpoint modes of finite endpoint Legendre concentration | No DOI | Books #10505, Statement",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Finite-cut polynomial concentration multiplicity | No DOI | Theorem 1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://books.trureturing.org/omega-unification/en/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-scaled-compression",
+      "https://books.trureturing.org/omega-unification/zh/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-scaled-compression",
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/a22288f83a67c45e7f23a54246f244b3919f5991/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10505",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10506",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10506#issuecomment-7715859205",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2097",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2104",
+      "https://github.com/the-omega-institute/trureturing-requests/issues?q=is%3Aissue+%22polynomial+concentration%22",
+      "https://github.com/the-omega-institute/trureturing/blob/3bef128298cb167e525a8f8d7b0c9ef6488ff9c3/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L154",
+      "https://github.com/the-omega-institute/trureturing/tree/ebecc1b6853eb81a7cf43849c9d062536311e8df"
+    ],
+    "request": 2110,
+    "request_kind": "formalization",
+    "source_digest": "ac25886010e533f25f6e9f6b228a83cdd6f5bda2e6eed7aa52da1fb7df770276",
+    "state": "preparing",
+    "statement": "For an integer $`N\\ge1`$, use the full real polynomial space $`P_{\\lt N}=\\mathbb R[t]_{\\lt N}`$ with the Lebesgue inner product on $`(0,1)`$. Fix an integer $`s\\ge1`$ and a level $`0\\lt\\tau\\lt1`$. A window $`E`$ consists of alternate open cells determined by $`0\\lt c_1\\lt\\cdots\\lt c_s\\lt1`$ and the endpoints. Its polarity specifies membership of the first cell, with finite endpoint sets ignored. Define $`\\langle A_E f,g\\rangle=\\int_E fg\\,\\mathrm{d}t`$, and set $`K=\\ker(A_E-\\tau I)`$. Equivalently, $`f\\in K`$ exactly when $`f\\in P_{\\lt N}`$ and $`\\int_0^1(\\mathbf 1_E-\\tau)fg\\,\\mathrm{d}t=0`$ for all $`g\\in P_{\\lt N}`$.\n\nFor each such window, evaluation on any $`r=\\lceil s/2\\rceil`$ cuts injects $`K`$ into $`\\mathbb R^r`$. If $`m=\\dim K>0`$, a unique monic $`p`$ satisfies\n\n```math\nK=pP_{\\lt m},\\qquad\n\\max(0,N+m-1-s)\\le\\deg p\\le N-m.\n```\n\nIf $`s=2m-1`$, then $`\\deg p=N-m`$ and every root of $`p`$ is simple, interior and disjoint from the cuts. For each fixed $`N,s,\\tau`$ and either polarity,\n\n```math\n\\max_{E}\\dim K=\\min(N,\\lceil s/2\\rceil)=M.\n```\n\nEvery integer in $`[\\max(0,N+M-1-s),N-M]`$ occurs as $`\\deg p`$ among the maximizing windows of that polarity. With a cut the spectrum is interior, and with no cuts the compression is $`0`$ or $`I`$.",
+    "target": null,
+    "title": "[Formalization] Finite-cut polynomial concentration multiplicity | No DOI | Theorem 1",
+    "translations": {}
   }
 ]
