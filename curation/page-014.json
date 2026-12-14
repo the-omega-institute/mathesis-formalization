@@ -2736,11 +2736,13 @@
     "references": [
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/10394#issuecomment-7684976110",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/2066"
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2066",
+      "https://github.com/the-omega-institute/trureturing/actions/runs/49228256553",
+      "https://github.com/the-omega-institute/trureturing/pull/44114"
     ],
     "request": 2068,
     "request_kind": "formalization",
-    "source_digest": "6a3d1ff7c03d833519623bb9d4bc34a7ec6d89f1898f01d0904fff768803067c",
+    "source_digest": "fc172fbc2b141587b5f80fff152d2b30d5e7f32f68c4e602097e21f0a3ef0c7f",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -2790,11 +2792,14 @@
     "references": [
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/10397#issuecomment-7685663775",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/2068"
+      "https://github.com/the-omega-institute/trureturing-books/pull/10430",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2068",
+      "https://github.com/the-omega-institute/trureturing/actions/runs/49225717782",
+      "https://github.com/the-omega-institute/trureturing/pull/44118"
     ],
     "request": 2069,
     "request_kind": "formalization",
-    "source_digest": "fdfbd371eb3e3eb66cca7a3e7ed15c301dd2cab1c72d69cdebe88249ee0518ef",
+    "source_digest": "312e7af7c2b1fbd5c2cf8bb5524bc1357bbec08b904d32c89378a0d0cd30ace6",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -2956,7 +2961,7 @@
     "request": 2072,
     "request_kind": "formalization",
     "source_digest": "1d9927b8b9ef71ce1ed0d0dd086bdb96c2d7ed5d550628e382b6bb646da3311c",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Exclude core sizes three through seven in the 19-point packing shadow",
@@ -3057,6 +3062,208 @@
     "statement": "The fixed-rank theorem and ordered formulas above, with the operators and constants at the source location.",
     "target": null,
     "title": "[Formalization] Sharp fixed-rank Cauchy cut transfer for every principal angle | No DOI | Books #10415, Theorem and equations (1)–(14)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Ten-clique distance gap in a nonextendible packing” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7690587842"
+    ],
+    "request": 2075,
+    "request_kind": "formalization",
+    "source_digest": "9a5c58fb8d9cd6cc924cf1ac7dca98eb249c98cff082bbd8ab6644114c5975b3",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Ten-clique distance gap in a nonextendible packing",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "The pinned exact source comparison and distinctions are recorded above.",
+    "motivation": "Give absolute estimates of the physical ordered angles after relative agreement with the finite tail ends.",
+    "references": [
+      "https://doi.org/10.1007/BF01396012",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10420#issuecomment-7690670892",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2074"
+    ],
+    "request": 2076,
+    "request_kind": "formalization",
+    "source_digest": "5b5fed587ec134ab2ff0fd5e8d9e4c075602c0589df8fde806613005d120cbf4",
+    "state": "preparing",
+    "statement": "The two ordered laws, joint second-component Gram and ordered boundary compression in the reviewed proof.",
+    "target": null,
+    "title": "[Formalization] Absolute Cauchy cut eigenvalues and the second interior scale | No DOI | Books #10420, Theorem and equations (1)–(18)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Twelve-point transversal and incidence counts in the core-eight reduction” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7692474813"
+    ],
+    "request": 2077,
+    "request_kind": "formalization",
+    "source_digest": "20c3e49c22e8b6d44c54d7cb770c1e1c04757fa474d742d773535c566008a74a",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Twelve-point transversal and incidence counts in the core-eight reduction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exceptional interior singular values of fixed-rank Cauchy cuts | No DOI | Books #10425, Theorem and equations (1)–(25)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10425#issuecomment-7693098620",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2076",
+      "https://github.com/the-omega-institute/trureturing/pull/44183"
+    ],
+    "request": 2078,
+    "request_kind": "formalization",
+    "source_digest": "91cdfe82c7a3fca25acb48ba021749d38b5c2126757a5330f28fb0c06f9965a1",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exceptional interior singular values of fixed-rank Cauchy cuts | No DOI | Books #10425, Theorem and equations (1)–(25)",
     "translations": {}
   }
 ]
