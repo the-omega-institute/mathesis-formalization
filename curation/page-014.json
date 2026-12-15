@@ -7072,5 +7072,99 @@
     "target": null,
     "title": "Cooling codes: count replication-ten points by the second moment",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Linear packings: uniqueness of completion on k(k-1)+2 points” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7749203638",
+      "https://github.com/the-omega-institute/trureturing/blob/f3c098cdcc9fde159b113a8c28649be80e3534b8/D5/S3/Combinatorics/Hamming/ConstantPowerCooling/CompletionRigidity.lean"
+    ],
+    "request": 2144,
+    "request_kind": "formalization",
+    "source_digest": "f9ef6dcc90ac40b77c94e915c3393cf5533c0029bd2e8dae5dddfb732813dea7",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Linear packings: uniqueness of completion on k(k-1)+2 points",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1411.1477v2\n- Public source: https://cs.uwaterloo.ca/journals/JIS/VOL19/Brent/brent9.pdf\n- Source location: Section 3.3, p.10, conjecture after Theorem 9 gives the diagonal existence case; the unequal-exponent, degree, parity and sharpness conclusions are not posed there.\n- Note location: Theorem 1, section 2, pp.2-3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, section 2, pp.2-3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a,b>=0, set s=a+b and h=floor(s/2), and define M_{a,b}(n)=2^(-4n) sum_{i,j=-n}^n binom(2n,n+i)binom(2n,n+j)(i+j)^(2a)(i-j)^… | No DOI | Section 3.3, p.10, conjecture after Theorem 9 gives the diagonal existence case; the unequal-exponen” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the pinned diagonal existence declaration to unequal exponents and certifies the exact coefficient denominator and both complete parity formulas.",
+    "references": [
+      "https://arxiv.org/abs/1411.1477v2",
+      "https://cs.uwaterloo.ca/journals/JIS/VOL19/Brent/brent9.pdf"
+    ],
+    "request": 2145,
+    "request_kind": "formalization",
+    "source_digest": "f55295c905add329ef2ffdfea25df9314e940c5a97062c090c9a47d900349cdc",
+    "state": "preparing",
+    "statement": "For a,b>=0, set s=a+b and h=floor(s/2), and define M_{a,b}(n)=2^(-4n) sum_{i,j=-n}^n binom(2n,n+i)binom(2n,n+j)(i+j)^(2a)(i-j)^(2b), with 0^0=1. There is a unique P_{a,b} in Z[X] satisfying P_{a,b}(n)=2^h M_{a,b}(n) for all n>=0; it has degree s and leading coefficient 2^h product_{j=1}^a(2j-1) product_{j=1}^b(2j-1). Its reduction in F_2[X] is (X)_h for s=2h and X(X)_h for s=2h+1. The least positive integer D with D M_{a,b} in Z[X] is exactly 2^h. Empty products are 1.",
+    "target": null,
+    "title": "[Formalization] For a,b>=0, set s=a+b and h=floor(s/2), and define M_{a,b}(n)=2^(-4n) sum_{i,j=-n}^n binom(2n,n+i)binom(2n,n+j)(i+j)^(2a)(i-j)^… | No DOI | Section 3.3, p.10, conjecture after Theorem 9 gives the diagonal existence case; the unequal-exponen",
+    "translations": {}
   }
 ]
