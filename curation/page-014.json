@@ -5608,7 +5608,7 @@
     "request": 2118,
     "request_kind": "formalization",
     "source_digest": "3a39e47b93d0e537c28211c755d08c07aa408e8934ce8703d122b9f64e4a03cc",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Cooling codes: weighted pair contradiction for five light neighborhoods",
@@ -5674,6 +5674,168 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Stripe spectra and essential spectral values of Bessel annuli | No DOI | Books #10521, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: threshold witness bound from linear weighted blocks” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7669601974",
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7722524100"
+    ],
+    "request": 2120,
+    "request_kind": "formalization",
+    "source_digest": "823d1ac39855455433811fddab0a6f059e725c676c0aac3cb291b247738633d7",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: threshold witness bound from linear weighted blocks",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Reuse the indexed endpoint estimates $`j_{\\pm\\tau,n}/2=R_n\\pm\\tau T/2+O_\\tau(n^{-1})`$ with $`T=\\pi/2`$, $`R_n=T(n-1/4)`$, and the scalar compression through width $`2`$. [Requests #2115](https://github.com/the-omega-institute/trureturing-requests/issues/2115) owns the scalar Bessel input and phase indexing. [Requests #2116](https://github.com/the-omega-institute/trureturing-requests/issues/2116) owns the doubled Fourier gap and the full-band application. Both are open registrations. The published proof for [Books #10521](https://github.com/the-omega-institute/trureturing-books/issues/10521#issuecomment-7721848807) establishes the exact stripe spectra and their inclusion in the annular essential spectrum by fixed translations. It proves a first-harmonic interval inclusion for every bandwidth above 2 by a curvature-scale two-projection calculation, yielding strictness of the stripe inclusion. The supplied proof derives those inputs for this theorem. [Books #10516 proof](https://github.com/the-omega-institute/trureturing-books/issues/10516#issuecomment-7719745823) · [Requests #2119 formalization scope](https://github.com/the-omega-institute/trureturing-requests/issues/2119)\n\nFor $`p(t)=\\mathbf1_{\\{\\mathop{\\mathrm{dist}}\\nolimits (t,T\\mathbb Z)\\lt\\tau T/2\\}}-\\tau`$, resolve longitudinal Fourier fibers in the sharp disk by the lattice step $`4`$. The stripe extreme values at width $`w`$ are $`\\alpha_{\\lceil w/2\\rceil},\\beta_{\\lceil w/2\\rceil}`$, including at exact stripe thresholds, by the almost-everywhere maximal fiber size. For the annular outer inclusion, use a norm-one Schwartz window of Fourier radius $`\\delta`$, the exact integrated quadratic-form decomposition, and the stripe bounds on $`H_{b+\\delta}`$. Prove the local mask mismatch area estimate at distant centers, the window-tail bound, and the Hilbert–Schmidt near-center bound. Take the singular Weyl sequence limit before sending the center cutoff and window cutoff to infinity, and choose $`\\delta`$ small enough to obtain\n\n```math\n\\sigma_{\\mathrm{ess}}(A_b)\\subseteq\n[\\alpha_{\\lfloor b/2\\rfloor+1},\\beta_{\\lfloor b/2\\rfloor+1}].\n```\n\nFor the generic inner interval, use every size $`m'\\ge2`$ with $`2(m'-1)\\lt b`$ through $`m'=\\lceil b/2\\rceil`$. With $`r=m'-1`$ the carriers are $`(-2r+4j,\\sqrt{b^2-4r^2})`$ for $`0\\le j\\le r`$. Justify the fixed-envelope limits of the disk projections and the Fejér multiplier approximation at curvature scale $`\\sqrt{R_n}`$. In the gauged model the middle projections are identities. Reduce its two endpoint projections to negative position and positive dual frequency, and prove that the overlap on the left range has spectrum $`[0,1]`$. Use the fixed-coordinate $`(2m'-2)`$-dimensional compression of $`T_{m'}\\otimes I_2`$ with endpoint lines $`\\mathbb C e_1`$ and $`\\mathbb C(\\rho e_1+\\sqrt{1-\\rho^2}e_2)`$, $`0\\le\\rho\\le1`$. The two orthogonal-endpoint lattice families are $`0,\\ldots,r-1`$ and $`1,\\ldots,r`$, with distinct endpoints. Derive both extreme eigenvalue paths from the two copies of $`T_{m'-1}`$ at $`\\rho=0`$ and the blocks $`T_{m'},T_{m'-2}`$ at $`\\rho=1`$, omitting the zero-size block. In the Weyl diagonal, choose the model approximate eigenvectors first and the escaping packet radii second, with the physical residual and weak tests controlled on each fixed model vector. [Weyl criterion, Theorem 2.16](https://www.iam.uni-bonn.de/fileadmin/user_upload/brennecke/LectureNotesQM.pdf#page=51) · [Katsnelson, Theorem 3.5](https://arxiv.org/pdf/1710.11494#page=10)\n\nAt $`b=2r`$ use carriers $`(-2r+4j,0)`$, longitudinal scale $`R_n`$ and transverse scale $`\\sqrt{R_n}`$. On envelope space put $`D=-i\\partial`$, $`E(x,z)=\\mathop{\\mathrm{sgn}}\\nolimits (x)e^{2iz^2/x}`$ for $`x\\ne0`$, and define\n\n```math\nP=\\mathbf1_{\\{D_x-D_z^2/(4r)\\gt0\\}},\\qquad\nQ=M_E^{-r}\\mathbf1_{\\{D_x+D_z^2/(4r)\\lt0\\}}M_E^r .\n```\n\nThe partial transverse Fourier phases of $`U_-`$ and $`U_+`$ are $`e^{ix\\zeta^2/(4r)}`$ and $`e^{-ix\\zeta^2/(4r)}`$ respectively, with Fourier phase $`e^{-iz\\zeta}`$. Use the exact chirp–Fourier factorization to prove $`U_+^*M_E^rU_-=i(\\mathop{\\mathrm{sgn}}\\nolimits x)^{r+1}M_{e^{-2irz^2/x}}\\mathcal R`$, where $`\\mathcal R f(x,z)=f(x,-z)`$. For even $`r`$, longitudinal conjugation by $`S_L f(x,z)=\\sqrt L f(Lx,z)`$ gives the limit of the overlap product as the square of the Carleman operator normalized by $`1/\\pi`$. Use its Mellin spectral range to obtain $`\\sigma(PQP|_{\\mathop{\\mathrm{ran}}\\nolimits P})=[0,1]`$. The two paths at size $`r+1`$ add $`[\\alpha_{r+1},\\alpha_r]`$ and $`[\\beta_r,\\beta_{r+1}]`$ to the generic inner interval. For odd $`r`$, use preservation of positive longitudinal frequencies by $`e^{-2irz^2/x}`$ to give the zero overlap in this model. [Yafaev, equations (1.2)–(1.4)](https://arxiv.org/pdf/1210.5709#page=2)\n\nFor the outlier let $`\\epsilon=1/100`$. Prove positivity of $`J_{-1+\\epsilon}(2h)`$ for $`0\\lt h\\lt\\sqrt\\epsilon`$ by the Bessel series, with the first terms giving $`1-h^2/\\epsilon`$ after division by the positive prefactor. Group the absolutely convergent tail as consecutive even–odd differences and use the decreasing term magnitudes. The disk is then unoccupied up to null sets. With the unit vector $`\\mathcal F f=\\mathbf1_{B_3}/\\sqrt{|B_3|}`$, certify\n\n```math\n\\int_{|y|\\lt\\sqrt\\epsilon}|f(y)|^2\\,dy\\ge\\frac{328329}{160000}\\epsilon,\n\\qquad\n\\langle A_3 f,f\\rangle\\le\\epsilon-\\frac{328329}{160000}\\epsilon\n\\lt-\\epsilon\\lt-\\frac{\\sin(\\pi\\tau)}{\\pi}.\n```\n\nCombine this strict Rayleigh bound with the exact width-three essential spectrum and the spectral theorem. [DLMF 10.2.2](https://dlmf.nist.gov/10.2.E2)",
+    "motivation": "Continue the scalar concentration and sharp-bandwidth chain by identifying the localized essential spectral interval where proved and recording the width-three ordinary-spectrum counterexample.",
+    "references": [
+      "https://arxiv.org/pdf/1210.5709#page=2",
+      "https://arxiv.org/pdf/1710.11494#page=10",
+      "https://books.trureturing.org/omega-unification/en/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-scaled-compression",
+      "https://books.trureturing.org/omega-unification/zh/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-scaled-compression",
+      "https://dlmf.nist.gov/10.2.E2",
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10516#issuecomment-7719745823",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10521#issuecomment-7721848807",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10522",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10522#issuecomment-7722985673",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2115",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2116",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2119",
+      "https://github.com/the-omega-institute/trureturing/blob/d42b0b4381e810d88f584f20c48f633d1a523d05/D5/S3/Quantum/Analysis/Hankel/CarlemanFourier.lean#L397",
+      "https://github.com/the-omega-institute/trureturing/blob/d42b0b4381e810d88f584f20c48f633d1a523d05/D5/S3/Quantum/Analysis/Hankel/LargeSpacingSymbol.lean#L83",
+      "https://github.com/the-omega-institute/trureturing/blob/d42b0b4381e810d88f584f20c48f633d1a523d05/Golden/Frozen/state/D5/S3/Quantum/Analysis/Hankel/CarlemanFourier.lean.json",
+      "https://www.iam.uni-bonn.de/fileadmin/user_upload/brennecke/LectureNotesQM.pdf#page=51"
+    ],
+    "request": 2121,
+    "request_kind": "formalization",
+    "source_digest": "79e4e0a6ae8a9eb98c5b443bb0feb4f67ea576145c429b494487063a401917b3",
+    "state": "preparing",
+    "statement": "The setting, six outcomes and dependencies above specify the operator, parameter ranges and conclusions.",
+    "target": null,
+    "title": "[Formalization] Essential spectrum of the centered planar Bessel annulus compression | No DOI | Books #10522, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: derive both irregular-light witness cost bounds” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7669601974"
+    ],
+    "request": 2122,
+    "request_kind": "formalization",
+    "source_digest": "09caeee04bcfca42f176a944573d3b3c1761721cbe01cf4e9d4c65767eb6e288",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: derive both irregular-light witness cost bounds",
     "translations": {}
   }
 ]
