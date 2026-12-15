@@ -5951,7 +5951,7 @@
     "request": 2124,
     "request_kind": "formalization",
     "source_digest": "a6330d7970e79ac02ccc92d8f201e73fe8e1e236eed045f892b9cb744671cd3a",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Cooling codes: derive witness costs from an ordered pair cover",
@@ -6019,7 +6019,7 @@
     ],
     "request": 2125,
     "request_kind": "formalization",
-    "source_digest": "edbad5acae9c48cff02e231235558c5708053d68f176998d63dac6257bf2894b",
+    "source_digest": "c056023684f74e7c021fd2fa02c1407cf468edbdc3cdf5271a9e6a19ad344063",
     "state": "preparing",
     "statement": "The theorem below, with its band, shell and multiplier hypotheses.",
     "target": null,
@@ -6087,6 +6087,239 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] The first Bessel annulus resonance at bandwidth two | No DOI | Books #10543, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: witness costs from linear traces and point degrees” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7725113476"
+    ],
+    "request": 2127,
+    "request_kind": "formalization",
+    "source_digest": "11560ff26430b6f34d8e44d00a0cc5376421f0ef1a7c33e77bf8b8f0db9e7b0f",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: witness costs from linear traces and point degrees",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: omitted pairs in the order-seven orbit obstruction” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7728017906"
+    ],
+    "request": 2128,
+    "request_kind": "formalization",
+    "source_digest": "5f81c148b8999aed7c998c29fe0a16ae738f88638ca5dc11a9297946db74e381",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: omitted pairs in the order-seven orbit obstruction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Higher Fourier resonances of the Bessel annulus defect | No DOI | Books #10546, Theorem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://dlmf.nist.gov/10.16.E1",
+      "https://dlmf.nist.gov/10.17.E5",
+      "https://dlmf.nist.gov/10.18.E18",
+      "https://dlmf.nist.gov/10.4.E6",
+      "https://dlmf.nist.gov/25.12.E12",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/0f6123db5703076de6d2b28115820a4d970c2cec/books/omega-unification/en/appendix-h-cauchy-finite-window.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/0f6123db5703076de6d2b28115820a4d970c2cec/books/omega-unification/en/appendix-h-cauchy-racah-grid.md#L12",
+      "https://github.com/the-omega-institute/trureturing-books/blob/0f6123db5703076de6d2b28115820a4d970c2cec/books/omega-unification/zh/appendix-h-cauchy-finite-window.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/0f6123db5703076de6d2b28115820a4d970c2cec/books/omega-unification/zh/appendix-h-cauchy-racah-grid.md#L12",
+      "https://github.com/the-omega-institute/trureturing-books/blob/ab9343e8eef9f01bb9a924342ae48b312d88911a/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/blob/d228968348ff8c5ac0bb48b817cccb13961650bc/books/omega-unification/en/appendix-h-cauchy-finite-window.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/d228968348ff8c5ac0bb48b817cccb13961650bc/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10530#issuecomment-7724503950",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10543#issuecomment-7726350702",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10546",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10546#issuecomment-7728209333",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2116",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2123",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2126",
+      "https://github.com/the-omega-institute/trureturing/blob/e6b7d56fa9559f9bb69902f93f2128ae2324009c/D5/S3/Analytic/HalfIntegerBessel.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/e6b7d56fa9559f9bb69902f93f2128ae2324009c/D5/S3/Quantum/Analysis/NullConeGravity/NullDiamondShearObstruction4D.lean#L530",
+      "https://github.com/the-omega-institute/trureturing/commit/0862e0ab05e17db849c45ad352e31f1b8fab63ed",
+      "https://github.com/the-omega-institute/trureturing/commit/c7c00182c9aabb22c187cf081e566194b6692a44",
+      "https://github.com/the-omega-institute/trureturing/commit/e6b7d56fa9559f9bb69902f93f2128ae2324009c",
+      "https://github.com/the-omega-institute/trureturing/issues/44469"
+    ],
+    "request": 2129,
+    "request_kind": "formalization",
+    "source_digest": "53768f6516a443a18f3f4fded267866b42d1e3363466886f03187b35e103d647",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Higher Fourier resonances of the Bessel annulus defect | No DOI | Books #10546, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: a fixed triangle and an extra edge from cross-orbit avoidance” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7729779158"
+    ],
+    "request": 2130,
+    "request_kind": "formalization",
+    "source_digest": "305de50398013b42a8188b8c7e0b387b1fc0ae89233a421eea1dac34407ec32f",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: a fixed triangle and an extra edge from cross-orbit avoidance",
     "translations": {}
   }
 ]
