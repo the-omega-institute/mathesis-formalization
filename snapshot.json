@@ -1,6 +1,6 @@
 {
   "api_base": "https://mathesis-omega-research.apps.chrono-ai.fun",
-  "captured_at": "2026-12-15T05:31:25.757750557Z",
+  "captured_at": "2026-12-15T07:19:31.750076732Z",
   "counts": {
     "covered_by_existing_base": 0,
     "curated_targets": 7,
@@ -18,5 +18,5 @@
   "nodes": 1787,
   "papers": 290,
   "schema": "mathesis.formalization-repository.v1",
-  "snapshot_sha256": "8552672965243c881ba51033c7e2f5b261adbaefd9af7d7b488968afb160f5dc"
+  "snapshot_sha256": "b166f3411ee77bb4e9ef07026ae322f9a184f1f9c23d5c4f54b5890333602c31"
 }
