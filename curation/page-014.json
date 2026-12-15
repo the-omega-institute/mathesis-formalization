@@ -6853,7 +6853,7 @@
     "request": 2139,
     "request_kind": "formalization",
     "source_digest": "9bfb674213c60bb41867e579d5fd06014db1c4cacd7926d9fb7ee6774562a2ee",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Cooling codes: force zero surplus at a point of replication ten",
@@ -6915,6 +6915,110 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Finite Abel part of the absolute Bessel energy | No DOI | Books #10578, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: extend a saturated pencil by two disjoint eleven-sets” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7731296012"
+    ],
+    "request": 2141,
+    "request_kind": "formalization",
+    "source_digest": "a20d77e2963f71f374680174790542329b53185488d090fde862e4884c843821",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: extend a saturated pencil by two disjoint eleven-sets",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: extend from a free involution and a replication-ten point” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7731296012"
+    ],
+    "request": 2142,
+    "request_kind": "formalization",
+    "source_digest": "f7a230cb3473b15cfb85f8078767ebfae6132459fffb49fa558caf75f7e6d939",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: extend from a free involution and a replication-ten point",
     "translations": {}
   }
 ]
