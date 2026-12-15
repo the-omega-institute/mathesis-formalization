@@ -6559,10 +6559,362 @@
     "request": 2134,
     "request_kind": "formalization",
     "source_digest": "2a5a3fcb2f84963cb2d4bd7f0460e2e5cd530c2d1f851f04665c2b80dcac0b0f",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Cooling codes: close the local surplus contradiction in the involution bound",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Construct the two indexed endpoint families, the nominal mask and the actual compact core. Prove the disjoint absolute strip decomposition, the radial mass $`|d|+O_\\tau(x^{-2})`$ and the uniform bounded-frequency error $`O_{\\tau,K}(x^{-3/2})`$ for replacing the single-strip Hankel integral by $`|d|J_0(\\rho x)`$. Include the nominal index-zero disk for $`\\tau\\gt1/2`$ and check the exact sine and cosine zero lists at half order. [Indexed endpoint input](https://github.com/the-omega-institute/trureturing-books/issues/10530#issuecomment-7724503950)\n- [ ] Prove (3) for the actual mask. The written route applies $`e^{-\\epsilon(j+\\beta_\\sigma)}`$ to the strip and model terms with $`\\beta_\\sigma=N-\\tfrac14+\\sigma\\tau/2`$. Subtract the poles at $`0,\\pm2\\pi i`$ from $`e^{-\\beta s}/(1-e^{-s})`$. Prove the normalized angular inverse-root identity on the right half-plane and both boundary branches. Prove convergence in tempered distributions and locally in planar $`L^1`$ across both singular sets.\n- [ ] Derive the compression kernel on smooth tensors and construct the compact Riesz operator with kernel $`c/|\\xi-\\eta|`$ for $`c=2|d|/\\pi^2`$. Prove that the actual difference is Hilbert–Schmidt up to and including $`b=2`$. Use the exact open-disk overlap with $`W_b(\\rho)\\sim(4/3)\\sqrt b\\,(2b-\\rho)^{3/2}`$ as $`\\rho\\uparrow2b`$. Prove the trace-class estimate $`\\|A_b(|q+v|-|q|)\\|_{S_1}\\le |B_b|\\|v\\|_1/(2\\pi)^2`$. [Disk overlap input](https://github.com/the-omega-institute/trureturing-books/issues/10543#issuecomment-7726350702) · [Frozen product input](https://github.com/the-omega-institute/trureturing/blob/b8107f5c0503ed4bfe88e76d15185629236322f2/D5/S3/Quantum/Analysis/TraceClass/GeneralProduct.lean#L71)\n- [ ] Establish the specialized bounded-disk Riesz count by a verified specialization of Birman–Solomyak Theorem 1 or a formal proof of the same count. The parameters are $`m=2`$, $`\\alpha=-1`$, $`p=8`$, $`\\beta=2`$, scalar weight one and constant amplitude $`c`$. Check $`2/p-\\alpha/m=3/4\\lt1`$ and the equality case $`m+2\\alpha=0`$ of the branch requiring $`\\beta\\gt2\\alpha/(p-2)=-1/3`$. The unnormalized multiplier of $`|z|^{-1}`$ is $`2\\pi/|x|`$, so their phase-space factors are $`\\gamma_+=\\pi`$ and $`\\gamma_-=0`$. Use the strict counts and the limit in (4). [Birman–Solomyak, Theorem 1 and formulas (2.2)–(2.9)](https://doi.org/10.1070/IM1970v004n05ABEH000948) · [Riesz-potential context, Remark 2.2](https://arxiv.org/abs/1506.06355v2)\n- [ ] Transfer (4) to the concrete compression using the singular-value count inequalities and $`\\mu^2N_D(\\mu)\\to0`$ for the Hilbert–Schmidt difference $`D`$. Invert the strict counts to get (2) with the indexing specified above, including the zero coefficient. Check the compact-change and half-order claims against the concrete operators.\n- [ ] Freeze the matching declarations and record the immutable Lean revision, module and declaration names, statement identifiers and axiom reports. The acceptance evidence must cover the explicit model and its coefficient.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1506.06355v2",
+      "https://doi.org/10.1070/IM1970v004n05ABEH000948",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/d9c22c444e5eed4fe7e413d3f5d0250645af029e/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10530#issuecomment-7724503950",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10543#issuecomment-7726350702",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10555#issuecomment-7730800215",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10556#issuecomment-7730912400",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10560",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10560#issuecomment-7734299454",
+      "https://github.com/the-omega-institute/trureturing/blob/b8107f5c0503ed4bfe88e76d15185629236322f2/D5/S3/Quantum/Analysis/TraceClass/GeneralProduct.lean#L71",
+      "https://github.com/the-omega-institute/trureturing/tree/b8107f5c0503ed4bfe88e76d15185629236322f2/Golden/Frozen/state"
+    ],
+    "request": 2135,
+    "request_kind": "formalization",
+    "source_digest": "e77b318fe3a601636063ad2800222b506f539a6161ab2506e9149d4cf618ea1e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] The first Weyl coefficient of the absolute Bessel annulus defect | No DOI | Books #10560, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The logarithmic spectral mean of the absolute Bessel defect | No DOI | Books #10564, Theorem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://dlmf.nist.gov/10.16.E1",
+      "https://dlmf.nist.gov/10.17.ii",
+      "https://dlmf.nist.gov/10.18.E18",
+      "https://dlmf.nist.gov/10.4.E6",
+      "https://dlmf.nist.gov/10.9.E1",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10516#issuecomment-7719745823",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10530#issuecomment-7724503950",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10543#issuecomment-7726350702",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10546#issuecomment-7728209333",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10555#issuecomment-7730800215",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10560",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10564",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10564#issuecomment-7735380839",
+      "https://github.com/the-omega-institute/trureturing/tree/b8107f5c0503ed4bfe88e76d15185629236322f2/Golden/Frozen/state",
+      "https://www.mathnet.ru/eng/im2462"
+    ],
+    "request": 2136,
+    "request_kind": "formalization",
+    "source_digest": "6989a9a0c093e7b67abae0063376ca5e1d59ac91bb5accbfa8e46b4394c3f25e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] The logarithmic spectral mean of the absolute Bessel defect | No DOI | Books #10564, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: double-count the misses of a point of replication ten” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7731296012"
+    ],
+    "request": 2137,
+    "request_kind": "formalization",
+    "source_digest": "3148b3c8a532f7c7ed4950e8ba94b3b4bc02b6cac7decb7639457ac297f11512",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: double-count the misses of a point of replication ten",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Bounded logarithmic remainders for the absolute Bessel defect | No DOI | Books #10573, Theorem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/66c953f6c62f621666a9e76aa196f401e740ffef/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10546#issuecomment-7728209333",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10555#issuecomment-7730800215",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10560#issuecomment-7734299454",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10564#issuecomment-7735380839",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10573",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10573#issuecomment-7737025035",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2136",
+      "https://github.com/the-omega-institute/trureturing/blob/46dab792ce13c173a602936a98478aee41b36434/Golden/Frozen/state/D5/S3/Quantum/Analysis/TraceClass/LogRegularization.lean.json",
+      "https://github.com/the-omega-institute/trureturing/blob/46dab792ce13c173a602936a98478aee41b36434/Golden/Frozen/state/D5/S3/Quantum/Analysis/TraceClass/Pairing.lean.json",
+      "https://github.com/the-omega-institute/trureturing/blob/46dab792ce13c173a602936a98478aee41b36434/Golden/Frozen/state/D5/S3/Quantum/Analysis/TraceClass/Spectral.lean.json",
+      "https://github.com/the-omega-institute/trureturing/blob/46dab792ce13c173a602936a98478aee41b36434/Golden/Frozen/state/D5/S3/Quantum/Analysis/TraceClass/TraceAlgebra.lean.json"
+    ],
+    "request": 2138,
+    "request_kind": "formalization",
+    "source_digest": "5db531d83037ccf418a8e545feaa8898cf5eb154318ace96656a03a0cf73a940",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Bounded logarithmic remainders for the absolute Bessel defect | No DOI | Books #10573, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: force zero surplus at a point of replication ten” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7731296012"
+    ],
+    "request": 2139,
+    "request_kind": "formalization",
+    "source_digest": "9bfb674213c60bb41867e579d5fd06014db1c4cacd7926d9fb7ee6774562a2ee",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: force zero surplus at a point of replication ten",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Finite Abel part of the absolute Bessel energy | No DOI | Books #10578, Theorem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/c183861b0ab90ee42c570cbc32848c5abae96a1d/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10564#issuecomment-7735380839",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10573#issuecomment-7737025035",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10578",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10578#issuecomment-7738871258",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2136"
+    ],
+    "request": 2140,
+    "request_kind": "formalization",
+    "source_digest": "46423ce56844fded269c4e4d7b2ac1003e7348c8494ad78460d8bcd6ea63de5d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Finite Abel part of the absolute Bessel energy | No DOI | Books #10578, Theorem",
     "translations": {}
   }
 ]
