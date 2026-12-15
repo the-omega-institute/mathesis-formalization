@@ -5832,10 +5832,261 @@
     "request": 2122,
     "request_kind": "formalization",
     "source_digest": "09caeee04bcfca42f176a944573d3b3c1761721cbe01cf4e9d4c65767eb6e288",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Cooling codes: derive both irregular-light witness cost bounds",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "The doubled-gap antecedent supplies the indexed endpoint identities and the exact gap used here. The stripe analysis gives the coefficients of the unshifted centered profile. The neighboring annulus result determines its essential spectrum. [Books #10516](https://github.com/the-omega-institute/trureturing-books/issues/10516#issuecomment-7719745823) · [Requests #2116](https://github.com/the-omega-institute/trureturing-requests/issues/2116) · [Books #10521](https://github.com/the-omega-institute/trureturing-books/issues/10521#issuecomment-7721848807) · [Books #10522](https://github.com/the-omega-institute/trureturing-books/issues/10522#issuecomment-7722985673)\n\nAt the Books Lean pin `a024dc53831fdd30181de8ee0c23bdf129dead07` and protected Lean `dev` snapshot `e6b7d56fa9559f9bb69902f93f2128ae2324009c`, the scoped path and content audit of `D5/`, `Golden/Frozen/state/`, `Blueprint/`, `src/OmegaMath/` and `src/OmegaInit/` found no matching phase-corrected radial annulus or sharp Schatten threshold. The frozen theorems `isTraceClass_mul_of_isHilbertSchmidt` and `traceNorm_mul_le_of_isHilbertSchmidt` give the general ideal product and estimate. Nearby `ScaledLegendre.spatial_compression_factorization` is a finite-window column-map factorization. At the Mathlib pin `56a005855ea17e0b0958f73ec801ae140b0a1679`, the inspected Bessel and Fourier modules supply definitions and general analytic lemmas. The signed endpoint asymptotics, Abel density and disk cutoff still require the result-specific argument. [Books lock](https://github.com/the-omega-institute/trureturing-books/blob/583aa2e8514270b9245d6011476831248503fb06/trureturing.lock.json) · [General product](https://github.com/the-omega-institute/trureturing/blob/a024dc53831fdd30181de8ee0c23bdf129dead07/D5/S3/Quantum/Analysis/TraceClass/GeneralProduct.lean#L71) · [Product norm bound](https://github.com/the-omega-institute/trureturing/blob/a024dc53831fdd30181de8ee0c23bdf129dead07/D5/S3/Quantum/Analysis/TraceClass/IdealNorm.lean#L237) · [Finite spatial factorization](https://github.com/the-omega-institute/trureturing/blob/a024dc53831fdd30181de8ee0c23bdf129dead07/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285)\n\nA bounded issue and PR search across Books, trureturing and Requests used the Books #10530 locator, Bessel annulus terminology and the phase-corrected Schatten defect wording. The relevant hits were the research issue and adjacent results and registrations. The search found no registration or open Lean PR for this exact theorem.",
+    "motivation": "",
+    "references": [
+      "https://books.trureturing.org/omega-unification/en/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-scaled-compression",
+      "https://books.trureturing.org/omega-unification/zh/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-scaled-compression",
+      "https://dlmf.nist.gov/10.16.E1",
+      "https://dlmf.nist.gov/10.17.E3",
+      "https://dlmf.nist.gov/10.18.E18",
+      "https://dlmf.nist.gov/10.4.E6",
+      "https://dlmf.nist.gov/10.6.E2",
+      "https://dlmf.nist.gov/25.12.E12",
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/583aa2e8514270b9245d6011476831248503fb06/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10516#issuecomment-7719745823",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10521#issuecomment-7721848807",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10522#issuecomment-7722985673",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10530",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10530#issuecomment-7724503950",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2116",
+      "https://github.com/the-omega-institute/trureturing/blob/a024dc53831fdd30181de8ee0c23bdf129dead07/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285",
+      "https://github.com/the-omega-institute/trureturing/blob/a024dc53831fdd30181de8ee0c23bdf129dead07/D5/S3/Quantum/Analysis/TraceClass/GeneralProduct.lean#L71",
+      "https://github.com/the-omega-institute/trureturing/blob/a024dc53831fdd30181de8ee0c23bdf129dead07/D5/S3/Quantum/Analysis/TraceClass/IdealNorm.lean#L237"
+    ],
+    "request": 2123,
+    "request_kind": "formalization",
+    "source_digest": "c1e500ca1667a677dde1ad3ab0e53330c592455477bac9f7ac997f5bcf002764",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Phase-corrected Bessel annuli and the sharp Schatten threshold | No DOI | Books #10530, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: derive witness costs from an ordered pair cover” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7725113476"
+    ],
+    "request": 2124,
+    "request_kind": "formalization",
+    "source_digest": "a6330d7970e79ac02ccc92d8f201e73fe8e1e236eed045f892b9cb744671cd3a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: derive witness costs from an ordered pair cover",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "At Books snapshot `9b7c8667a24101bb13f7a8377c1e7d9315b15613`, `trureturing.lock.json` pins Lean to `f20b4c1c6c13142c27bc4c0b40927807194a19fc`. The bounded frozen-state and source audit below describes reusable declarations and the missing implication.",
+    "motivation": "Quantify compactness of the planar Fourier-band compression of the endpoint error between the Bessel annulus mask and its nominal periodic radial model.",
+    "references": [
+      "https://books.trureturing.org/omega-unification/en/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-scaled-compression",
+      "https://books.trureturing.org/omega-unification/zh/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-scaled-compression",
+      "https://dlmf.nist.gov/10.16.E1",
+      "https://dlmf.nist.gov/10.18.E18",
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/1643655f57f938a23002d0f619ebdd9a60034a54/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/blob/9b7c8667a24101bb13f7a8377c1e7d9315b15613/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/blob/main/docs/VERIFICATION.md",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10516#issuecomment-7719745823",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10530#issuecomment-7724503950",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10536",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10536#issuecomment-7726350600",
+      "https://github.com/the-omega-institute/trureturing-requests/issues",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2115",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2116",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2123",
+      "https://github.com/the-omega-institute/trureturing/blob/f20b4c1c6c13142c27bc4c0b40927807194a19fc/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/f20b4c1c6c13142c27bc4c0b40927807194a19fc/D5/S3/Fourier/InverseFourierSupport.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/f20b4c1c6c13142c27bc4c0b40927807194a19fc/D5/S3/Fourier/PaleyWiener.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/f20b4c1c6c13142c27bc4c0b40927807194a19fc/D5/S3/HilbertOperators/Approximation/KyFanTriangle.lean#L342",
+      "https://github.com/the-omega-institute/trureturing/blob/f20b4c1c6c13142c27bc4c0b40927807194a19fc/D5/S3/HilbertOperators/Approximation/MinMaxLowerBound.lean#L63",
+      "https://github.com/the-omega-institute/trureturing/blob/f20b4c1c6c13142c27bc4c0b40927807194a19fc/D5/S3/Quantum/Analysis/TraceClass/GeneralProduct.lean#L71",
+      "https://github.com/the-omega-institute/trureturing/blob/f20b4c1c6c13142c27bc4c0b40927807194a19fc/D5/S3/Quantum/Analysis/TraceClass/IdealNorm.lean#L237",
+      "https://github.com/the-omega-institute/trureturing/blob/f20b4c1c6c13142c27bc4c0b40927807194a19fc/D5/S3/Quantum/Schatten/SingularValueOrder.lean",
+      "https://github.com/the-omega-institute/trureturing/issues/41742",
+      "https://github.com/the-omega-institute/trureturing/issues/41775",
+      "https://github.com/the-omega-institute/trureturing/tree/e6b7d56fa9559f9bb69902f93f2128ae2324009c/Golden/Frozen/state",
+      "https://github.com/the-omega-institute/trureturing/tree/f20b4c1c6c13142c27bc4c0b40927807194a19fc/Golden/Frozen/state",
+      "https://github.com/the-omega-institute/trureturing/tree/fc12bd3c63b537287dc2340fd9ef7c8da25dc98f/Golden/Frozen/state"
+    ],
+    "request": 2125,
+    "request_kind": "formalization",
+    "source_digest": "edbad5acae9c48cff02e231235558c5708053d68f176998d63dac6257bf2894b",
+    "state": "preparing",
+    "statement": "The theorem below, with its band, shell and multiplier hypotheses.",
+    "target": null,
+    "title": "[Formalization] Thin-shell support and weak Schatten bounds for planar Fourier compression | No DOI | Books #10536, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The first Bessel annulus resonance at bandwidth two | No DOI | Books #10543, Theorem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://books.trureturing.org/omega-unification/en/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-scaled-compression",
+      "https://books.trureturing.org/omega-unification/zh/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-scaled-compression",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/1643655f57f938a23002d0f619ebdd9a60034a54/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10530#issuecomment-7724503950",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10543",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10543#issuecomment-7726350702",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2123",
+      "https://github.com/the-omega-institute/trureturing/blob/e6b7d56fa9559f9bb69902f93f2128ae2324009c/D5/S3/Analytic/Fourier/CauchyCornerFinitePart.lean#L432",
+      "https://github.com/the-omega-institute/trureturing/blob/e6b7d56fa9559f9bb69902f93f2128ae2324009c/D5/S3/Quantum/Analysis/NullConeGravity/NullDiamondShearObstruction4D.lean#L530",
+      "https://github.com/the-omega-institute/trureturing/commit/0269ca813b7fd53f6e82ccd98d7b80c1073f688e",
+      "https://mathworld.wolfram.com/CircularSegment.html"
+    ],
+    "request": 2126,
+    "request_kind": "formalization",
+    "source_digest": "702954084b8b2c07c40f66253fbd5fc666e1558be3a0ec7c7931b49b3d71c6ab",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] The first Bessel annulus resonance at bandwidth two | No DOI | Books #10543, Theorem",
     "translations": {}
   }
 ]
