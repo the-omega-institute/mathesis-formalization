@@ -6316,10 +6316,253 @@
     "request": 2130,
     "request_kind": "formalization",
     "source_digest": "305de50398013b42a8188b8c7e0b387b1fc0ae89233a421eea1dac34407ec32f",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Cooling codes: a fixed triangle and an extra edge from cross-orbit avoidance",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp singular-value decay for positive Fourier-band compressions | No DOI | Books #10555, Theorem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/0098571f15eccc172e3290182c996fc7b62c15b6/books/omega-unification/en/appendix-h-cauchy-racah-grid.md#L12",
+      "https://github.com/the-omega-institute/trureturing-books/blob/0098571f15eccc172e3290182c996fc7b62c15b6/books/omega-unification/zh/appendix-h-cauchy-racah-grid.md#L12",
+      "https://github.com/the-omega-institute/trureturing-books/blob/0098571f15eccc172e3290182c996fc7b62c15b6/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10530#issuecomment-7724503950",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10536#issuecomment-7726350600",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10555",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10555#issuecomment-7730800215",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2123",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2125",
+      "https://github.com/the-omega-institute/trureturing/blob/c7594def7aeb0e51c1fed82d08fd7bb1a8f7aa9d/D5/S3/Quantum/Analysis/TraceClass/GeneralProduct.lean#L71",
+      "https://github.com/the-omega-institute/trureturing/blob/c7594def7aeb0e51c1fed82d08fd7bb1a8f7aa9d/D5/S3/Quantum/Analysis/TraceClass/IdealNorm.lean#L237",
+      "https://github.com/the-omega-institute/trureturing/blob/c7594def7aeb0e51c1fed82d08fd7bb1a8f7aa9d/D5/S3/Quantum/Analysis/TraceClass/TruncationCount.lean#L24",
+      "https://github.com/the-omega-institute/trureturing/commit/0ba2b066b3ebdc64478e7d7e640dd23b0c34ebff",
+      "https://github.com/the-omega-institute/trureturing/commit/c7c00182c9aabb22c187cf081e566194b6692a44",
+      "https://github.com/the-omega-institute/trureturing/issues/44469",
+      "https://github.com/the-omega-institute/trureturing/tree/c7594def7aeb0e51c1fed82d08fd7bb1a8f7aa9d/Golden/Frozen/state",
+      "https://www.numdam.org/item/10.5802/aif.3157/"
+    ],
+    "request": 2131,
+    "request_kind": "formalization",
+    "source_digest": "c70053c929e8de0996871eecfa997c1630ea52aaa5ba6fa24141b3bf6b36b830",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp singular-value decay for positive Fourier-band compressions | No DOI | Books #10555, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Individual spectral decay for the signed Bessel annulus defect | No DOI | Books #10556, Theorem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://dlmf.nist.gov/10.16.E1",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/dda5a0e10d3642afea408bd926b2557edb53e8f2/books/omega-unification/en/appendix-h-cauchy-racah-grid.md#L12",
+      "https://github.com/the-omega-institute/trureturing-books/blob/dda5a0e10d3642afea408bd926b2557edb53e8f2/books/omega-unification/zh/appendix-h-cauchy-racah-grid.md#L12",
+      "https://github.com/the-omega-institute/trureturing-books/blob/dda5a0e10d3642afea408bd926b2557edb53e8f2/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10516#issuecomment-7719745823",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10530#issuecomment-7724503950",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10536#issuecomment-7726350600",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10543#issuecomment-7726350702",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10546#issuecomment-7728209333",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10556",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10556#issuecomment-7730912400",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2123",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2125",
+      "https://github.com/the-omega-institute/trureturing/blob/c7594def7aeb0e51c1fed82d08fd7bb1a8f7aa9d/D5/S3/Quantum/Analysis/TraceClass/GeneralProduct.lean#L71",
+      "https://github.com/the-omega-institute/trureturing/blob/c7594def7aeb0e51c1fed82d08fd7bb1a8f7aa9d/D5/S3/Quantum/Analysis/TraceClass/IdealNorm.lean#L237",
+      "https://github.com/the-omega-institute/trureturing/commit/0ba2b066b3ebdc64478e7d7e640dd23b0c34ebff",
+      "https://github.com/the-omega-institute/trureturing/commit/11a497b460e45b002aed7cdd34cd8e7d4857204c",
+      "https://github.com/the-omega-institute/trureturing/tree/c7594def7aeb0e51c1fed82d08fd7bb1a8f7aa9d/Golden/Frozen/state"
+    ],
+    "request": 2132,
+    "request_kind": "formalization",
+    "source_digest": "644aa621d70e86d6f711f48655b71087b32eaa92a50fed071a158b665edb5005",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Individual spectral decay for the signed Bessel annulus defect | No DOI | Books #10556, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: covered pairs force intersection surplus in a missed set” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7731296012"
+    ],
+    "request": 2133,
+    "request_kind": "formalization",
+    "source_digest": "83b6f674e5494d139085a08bd86b0e0dbe4e832ac2ed1533942b18ba19e23778",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: covered pairs force intersection surplus in a missed set",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: close the local surplus contradiction in the involution bound” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7731296012"
+    ],
+    "request": 2134,
+    "request_kind": "formalization",
+    "source_digest": "2a5a3fcb2f84963cb2d4bd7f0460e2e5cd530c2d1f851f04665c2b80dcac0b0f",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: close the local surplus contradiction in the involution bound",
     "translations": {}
   }
 ]
