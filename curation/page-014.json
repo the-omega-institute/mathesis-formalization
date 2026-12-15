@@ -4975,7 +4975,7 @@
     "request": 2107,
     "request_kind": "formalization",
     "source_digest": "e7d0b132d770b084e5b4b00660678087180f832382583f811fb3ec2b5d135d99",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Cooling codes: perfect matching by disjointness at a full diagonal point",
@@ -5163,6 +5163,287 @@
     "statement": "For an integer $`N\\ge1`$, use the full real polynomial space $`P_{\\lt N}=\\mathbb R[t]_{\\lt N}`$ with the Lebesgue inner product on $`(0,1)`$. Fix an integer $`s\\ge1`$ and a level $`0\\lt\\tau\\lt1`$. A window $`E`$ consists of alternate open cells determined by $`0\\lt c_1\\lt\\cdots\\lt c_s\\lt1`$ and the endpoints. Its polarity specifies membership of the first cell, with finite endpoint sets ignored. Define $`\\langle A_E f,g\\rangle=\\int_E fg\\,\\mathrm{d}t`$, and set $`K=\\ker(A_E-\\tau I)`$. Equivalently, $`f\\in K`$ exactly when $`f\\in P_{\\lt N}`$ and $`\\int_0^1(\\mathbf 1_E-\\tau)fg\\,\\mathrm{d}t=0`$ for all $`g\\in P_{\\lt N}`$.\n\nFor each such window, evaluation on any $`r=\\lceil s/2\\rceil`$ cuts injects $`K`$ into $`\\mathbb R^r`$. If $`m=\\dim K>0`$, a unique monic $`p`$ satisfies\n\n```math\nK=pP_{\\lt m},\\qquad\n\\max(0,N+m-1-s)\\le\\deg p\\le N-m.\n```\n\nIf $`s=2m-1`$, then $`\\deg p=N-m`$ and every root of $`p`$ is simple, interior and disjoint from the cuts. For each fixed $`N,s,\\tau`$ and either polarity,\n\n```math\n\\max_{E}\\dim K=\\min(N,\\lceil s/2\\rceil)=M.\n```\n\nEvery integer in $`[\\max(0,N+M-1-s),N-M]`$ occurs as $`\\deg p`$ among the maximizing windows of that polarity. With a cut the spectrum is interior, and with no cuts the compression is $`0`$ or $`I`$.",
     "target": null,
     "title": "[Formalization] Finite-cut polynomial concentration multiplicity | No DOI | Theorem 1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: at most one nonfull diagonal from distinct partners” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7716572692"
+    ],
+    "request": 2111,
+    "request_kind": "formalization",
+    "source_digest": "d9752e8910e82d0cd3007e54178bea82ec99f61ebdd99e91b56456e05dae484a",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: at most one nonfull diagonal from distinct partners",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Geometry and splitting of repeated finite Legendre concentration modes | No DOI | Books #10507, Theorem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://books.trureturing.org/omega-unification/en/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-scaled-compression",
+      "https://books.trureturing.org/omega-unification/zh/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-scaled-compression",
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/812f79a3437625a101808b6ecafc84c1f6ea5485/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10505#issuecomment-7715656242",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10506#issuecomment-7715859205",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10507",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10507#issuecomment-7717275546",
+      "https://github.com/the-omega-institute/trureturing-books</code>",
+      "https://github.com/the-omega-institute/trureturing/blob/3bef128298cb167e525a8f8d7b0c9ef6488ff9c3/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L154",
+      "https://github.com/the-omega-institute/trureturing/blob/3bef128298cb167e525a8f8d7b0c9ef6488ff9c3/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285",
+      "https://github.com/the-omega-institute/trureturing/tree/37f471952e71360a2fd877fad563895a212c7ba5",
+      "https://github.com/the-omega-institute/trureturing/tree/3bef128298cb167e525a8f8d7b0c9ef6488ff9c3"
+    ],
+    "request": 2112,
+    "request_kind": "formalization",
+    "source_digest": "98a486f59c19bbfec7a9a34795e48c603a0ded679356094971e778ff13e663b0",
+    "state": "preparing",
+    "statement": "Let $`N\\ge1`$, $`s\\ge1`$ and $`1\\le m\\le N`$. Use $`V_k=\\mathbb R[t]_{\\lt k}`$ with $`V_0=\\{0\\}`$ and the whole-interval Lebesgue inner product on $`V_N`$. Fix the membership of the first cell. For $`0\\lt c_1\\lt\\cdots\\lt c_s\\lt1`$, let $`E(c)`$ be the union of occupied alternating cells and $`\\epsilon_i`$ the left-minus-right jump at $`c_i`$. For $`0\\lt\\tau\\lt1`$, define\n\n```math\n\\langle A_E f,g\\rangle=\\int_E fg\\,dt,\\qquad\nL(q)=\\int_0^1(\\mathbf 1_E-\\tau)q\\,dt,\\qquad\nK=\\ker(A_E-\\tau I),\\qquad h=N+m-1 .\n```\n\nFor $`0\\le d\\le N-m`$ and $`p(t)=t^d+\\sum_{k=0}^{d-1}a_k t^k`$, set $`F_j(c,a,\\tau)=L(pt^j)`$ for $`0\\le j\\lt h`$. At every zero of $`F`$, let $`\\ell`$ count distinct cuts at which $`p`$ vanishes. Then\n\n```math\nh\\le s+d-2\\ell,\\qquad s-2\\ell\\ge2m-1,\\qquad\n\\mathrm{rank}D_{(c,a)}F=h,\\qquad\n(D_{(c,a)}F)_j(v,r)=\\sum_i\\epsilon_i v_i p(c_i)c_i^j+L(rt^j)\n\\quad(r\\in V_d).\n```\n\nAt each point where $`\\dim K=m`$ and the unique monic generator of $`K=pV_m`$ has degree $`d`$, the exact multiplicity and generator degree stratum in the strict cut simplex at fixed level is an embedded real analytic submanifold of dimension $`s+d-h`$. With level retained it has dimension $`s+d-h+1`$ and projection to the level is a submersion. These conclusions include shared cut and generator roots. The signed Hankel generator and minimum-cut rigidity follow from the preceding finite-cut theorem. [Books #10506, Theorem 1](https://github.com/the-omega-institute/trureturing-books/issues/10506#issuecomment-7715859205)\n\nAt $`s=2m-1`$, the generator has degree $`d=N-m`$ and all its roots are simple, internal and disjoint from the cuts. For either polarity and every interior level there is exactly one cut configuration per word interleaving the $`s`$ cuts and $`d`$ roots. Each word gives a global real analytic graph over the open level interval and an isolated configuration at each fixed level. The projection is proper over compact interior level sets. The total per polarity is $`\\binom{N+m-1}{2m-1}`$. If $`j`$ roots lie in occupied cells, the signed Gram has inertia $`(j,d-j,m)`$ in positive, negative and zero order and the descending repeated block starts at position $`j+1`$ with one-based indexing. The number of sheets at index $`j`$ per polarity is\n\n```math\n\\binom{j+m-1}{m-1}\\binom{d-j+m-1}{m-1},\n\\qquad 0\\le j\\le d .\n```\n\nFor an analytic one-parameter cut path with velocity $`v`$ through an exact stratum point, the slopes of the $`m`$ analytic eigenvalue branches through $`\\tau`$ are the eigenvalues, relative to the whole-interval metric on $`K`$, of\n\n```math\nD_v(pf,pg)=\\sum_i\\epsilon_i v_i p(c_i)^2 f(c_i)g(c_i),\n\\qquad f,g\\in V_m .\n```\n\nThe map from velocities onto Hankel forms in monomial multiplier coordinates has rank $`2m-1`$. Its cut columns vanish exactly at shared roots. The fixed-level tangent is a subspace of $`\\ker D`$ of codimension $`N-m-d`$ there. On a moving-level stratum path, differentiating the kernel pairing gives $`D_v=\\dot\\tau\\langle\\cdot,\\cdot\\rangle|_K`$. At $`s=2m-1`$ this is the unique velocity for each level speed and can be written as\n\n```math\nv_i=\\frac{\\dot\\tau\\int_0^1 p(t)^2\\Lambda_i(t)\\,dt}{\\epsilon_i p(c_i)^2},\n\\qquad\n\\Lambda_i(t)=\\prod_{k\\ne i}\\frac{t-c_k}{c_i-c_k}.\n```\n\nIf the slopes are $`\\alpha_1\\ge\\cdots\\ge\\alpha_m`$, the descending cluster uses slopes in that order on the right and in reverse order on the left. The cluster width is $`(\\alpha_1-\\alpha_m)|u|+O(u^2)`$ in the analytic path parameter $`u`$.\n\nIn the shifted orthonormal Legendre basis $`\\phi_i(t)=\\sqrt{2i+1}\\,P_i(1-2t)`$, the matrix is $`G_N(c)_{ij}=\\int_E\\phi_i\\phi_j\\,dt`$. The spatial set is $`N^2E`$, the normalized cuts are $`c_i=X_i/N^2`$, and $`Bf(X)=f(X/N^2)/N`$ gives $`B^*B=A_E`$ and the spatial compression $`BB^*`$. The positive eigenspaces at $`\\tau`$ are isometrically identified by $`B/\\sqrt{\\tau}`$. One physical left aperture of width $`H`$ has normalized aperture $`H/N^2`$. The $`m=1,s=1`$ count and its index agree with the single-cut crossing and nodal statements. [Books #10505 exact proof](https://github.com/the-omega-institute/trureturing-books/issues/10505#issuecomment-7715656242)",
+    "target": null,
+    "title": "[Formalization] Geometry and splitting of repeated finite Legendre concentration modes | No DOI | Books #10507, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "The earlier cut-count theorem gives sharp existence and uniqueness of the monic eigenspace generator. The written proof establishes ordered scalar cut uniqueness by positive Padé denominator orthogonality and proves strict alternation by positive Gaussian quadrature. The literature supplies the classical signed moment transform, Padé denominators, Jacobi identities and quadrature background for this Legendre window application. [Books #10506, Theorem 1](https://github.com/the-omega-institute/trureturing-books/issues/10506#issuecomment-7715859205) · [Gosse–Runborg, Lemmas 2–3](https://arxiv.org/pdf/0809.3714) · [Driver–Jordaan, Theorem 2](https://arxiv.org/pdf/0901.0435)\n\nThe frozen duplicate screen examined 4,555 entries at the Books lock's Lean pin `c95abfaa13922319d09474bfd64222d703bf1776`. The native source scan used dev snapshot `d1f19d91799a70de9ae97b2476a2b1c202010dad`. Neither screen found an exact matching scalar cut declaration. [Books lock](https://github.com/the-omega-institute/trureturing-books/blob/6a643f55786b55d5f11ff608f895712d26a7cdf1/trureturing.lock.json) · [Locked Lean source tree](https://github.com/the-omega-institute/trureturing/tree/c95abfaa13922319d09474bfd64222d703bf1776) · [Scanned Lean dev snapshot](https://github.com/the-omega-institute/trureturing/tree/d1f19d91799a70de9ae97b2476a2b1c202010dad)\n\nReuse the frozen `ScaledLegendre.tail_gram_readout` for the one-window Gram normalization and `ScaledLegendre.spatial_compression_factorization` for the spatial column bridge. For alternating cells use the same dilation, with normalized cuts $`c_i\\in(0,1)`$ and spatial cuts $`X_i=N^2c_i`$. [Frozen Gram readout](https://github.com/the-omega-institute/trureturing/blob/c95abfaa13922319d09474bfd64222d703bf1776/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L154) · [Frozen spatial factorization](https://github.com/the-omega-institute/trureturing/blob/c95abfaa13922319d09474bfd64222d703bf1776/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/0809.3714",
+      "https://arxiv.org/pdf/0901.0435",
+      "https://books.trureturing.org/omega-unification/en/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-scaled-compression",
+      "https://books.trureturing.org/omega-unification/zh/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-scaled-compression",
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/6a643f55786b55d5f11ff608f895712d26a7cdf1/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10506#issuecomment-7715859205",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10510",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10510#issuecomment-7717910722",
+      "https://github.com/the-omega-institute/trureturing/blob/c95abfaa13922319d09474bfd64222d703bf1776/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L154",
+      "https://github.com/the-omega-institute/trureturing/blob/c95abfaa13922319d09474bfd64222d703bf1776/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285",
+      "https://github.com/the-omega-institute/trureturing/tree/c95abfaa13922319d09474bfd64222d703bf1776",
+      "https://github.com/the-omega-institute/trureturing/tree/d1f19d91799a70de9ae97b2476a2b1c202010dad"
+    ],
+    "request": 2113,
+    "request_kind": "formalization",
+    "source_digest": "000d0e02bc314afdd7cf866c4dcfa9a71237b9a5a4b03dda6ebfaffc1ec6134a",
+    "state": "preparing",
+    "statement": "Let $`N\\ge1`$, $`0\\lt\\tau\\lt1`$, and $`V_N=\\mathbb R[t]_{\\lt N}`$ with the Lebesgue inner product on $`(0,1)`$. A window $`E`$ is a union of alternating occupied open cells between strict internal cuts. The cut points and the two endpoints are omitted. Use the formerly unoccupied open cells as the complement representative. Define $`A_E`$ by $`\\langle A_E f,g\\rangle=\\int_E fg\\,\\mathrm{d}t`$. The minimum number of cuts with $`A_E=\\tau I`$ is $`2N-1`$. At this cut count each polarity has exactly one ordered list. Right polarity occupies the last cell and left polarity occupies the first.\n\nLet $`a=1-\\tau`$ and $`n=N-1`$. For $`2N-1`$ right cuts in increasing order, set $`A(z)=\\prod_{i\\ \\mathrm{odd}}(1-c_i z)`$ and $`B(z)=\\prod_{i\\ \\mathrm{even}}(1-c_i z)`$. The operator equation, the signed cut moments, and the normalized Padé conditions are equivalent. The Taylor orders are at $`z=0`$.\n\n```math\n\\sum_{i\\ \\mathrm{odd}} c_i^k-\\sum_{i\\ \\mathrm{even}}c_i^k=a\n\\quad(1\\le k\\le2N-1).\n```\n\n```math\n\\frac{B(z)}{A(z)}=(1-z)^{-a}+O(z^{2N}),\n```\n\n```math\n\\frac{(B(z)-A(z))/z}{B(z)}\n =\\frac{1-(1-z)^a}{z}+O(z^{2N-1}).\n```\n\nThe types are $`[N-1/N]`$ and $`[n/n]`$. With the classical Jacobi weight convention $`(1-x)^\\alpha(1+x)^\\beta`$, the odd and even cut lists are the zeros in increasing order of\n\n```math\nP_N^{(-a,a-1)}(2t-1),\\qquad P_n^{(a,1-a)}(2t-1).\n```\n\nThey strictly alternate, beginning and ending with an odd cut. The even list is empty at rank one. The two polarities satisfy\n\n```math\nc_i^L(\\tau)=c_i^R(1-\\tau)=1-c_{2N-i}^R(\\tau).\n```\n\nThe derivatives in $`\\tau`$ of the right odd cuts are strictly negative, those of the right even cuts are strictly positive, and the signs reverse on the left. Each occupied set is strictly nested as the level increases at fixed polarity. The cuts are analytic in the interior level and extend individually across both endpoints.\n\nLet $`r_1\\lt\\cdots\\lt r_n`$ be the zeros of $`P_n^{(1,0)}(2t-1)`$ and set $`r_N=1`$. As $`\\tau\\downarrow0`$, right cuts converge to $`(r_1,r_1,\\ldots,r_n,r_n,1)`$. Let $`L_i`$ be the cardinal polynomial for $`r_i`$ on these $`N`$ nodes. The widths of the occupied right cells in increasing order are $`W_i\\tau+O_N(\\tau^2)`$, where the positive right Gauss–Radau weights satisfy\n\n```math\nW_i=\\int_0^1 L_i(t)^2\\,\\mathrm{d}t,\n```\n\n```math\n\\sum_{i=1}^N W_i r_i^k=\\frac{1}{k+1}\\quad(0\\le k\\le2N-2),\n```\n\n```math\nW_N=\\frac1{N^2}.\n```\n\nAs $`\\tau\\uparrow1`$, the unoccupied right cells collapse at $`1-r_N,\\ldots,1-r_1`$ with widths $`W_N(1-\\tau),\\ldots,W_1(1-\\tau)`$ to first order, with remainder $`O_N((1-\\tau)^2)`$. Reflection gives the left endpoint statements. Ordered uniqueness is scoped to the minimal problem at fixed rank, interior level and polarity.",
+    "target": null,
+    "title": "[Formalization] Minimal scalar Legendre concentration windows via Pade and Jacobi polynomials | No DOI | Books #10510, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Cooling codes: exclude the two-center case by matched pencil injectivity” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7718217153"
+    ],
+    "request": 2114,
+    "request_kind": "formalization",
+    "source_digest": "c9d6d8698d1e2000d46bf22fca250b4a8f76f87f4d836bf9131a398291ee8de0",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Cooling codes: exclude the two-center case by matched pencil injectivity",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "The published finite scalar window proof establishes the signed moments and Jacobi cut families. The written proof for this request derives the finite premise independently by positive Gaussian quadrature. Lean formalization of the finite theorem is underway. The exact published band and compact kernel normalization come from the moving-cut proof. [Books #10510, published finite scalar proof](https://github.com/the-omega-institute/trureturing-books/issues/10510#issuecomment-7717910722) · [Lean request #2113, open](https://github.com/the-omega-institute/trureturing-requests/issues/2113) · [Books #10399, published normalization and compact kernel estimates](https://github.com/the-omega-institute/trureturing-books/issues/10399#issuecomment-7686312590)\n\nThe Books lock at `6a643f55786b55d5f11ff608f895712d26a7cdf1` pins Lean dev at `c95abfaa13922319d09474bfd64222d703bf1776`. The frozen candidates for reuse are the finite `ScaledLegendre.tail_gram_readout` and `ScaledLegendre.spatial_compression_factorization`. They provide the finite Gram normalization with parity and the finite spatial column factorization, respectively. [Immutable Books lock](https://github.com/the-omega-institute/trureturing-books/blob/6a643f55786b55d5f11ff608f895712d26a7cdf1/trureturing.lock.json) · [Frozen Gram readout](https://github.com/the-omega-institute/trureturing/blob/c95abfaa13922319d09474bfd64222d703bf1776/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L154) · [Frozen spatial factorization](https://github.com/the-omega-institute/trureturing/blob/c95abfaa13922319d09474bfd64222d703bf1776/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285)",
+    "motivation": "",
+    "references": [
+      "https://books.trureturing.org/omega-unification/en/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-scaled-compression",
+      "https://books.trureturing.org/omega-unification/zh/appendix-h-cauchy-racah-grid.html#sec-ou-cauchy-scaled-compression",
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/6a643f55786b55d5f11ff608f895712d26a7cdf1/trureturing.lock.json",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10399#issuecomment-7686312590",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10510#issuecomment-7717910722",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10513",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10513#issuecomment-7718570423",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2113",
+      "https://github.com/the-omega-institute/trureturing/blob/c95abfaa13922319d09474bfd64222d703bf1776/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L154",
+      "https://github.com/the-omega-institute/trureturing/blob/c95abfaa13922319d09474bfd64222d703bf1776/D5/S3/Analytic/Fourier/CauchyCompound/ScaledLegendre.lean#L285"
+    ],
+    "request": 2115,
+    "request_kind": "formalization",
+    "source_digest": "f1ec0d9444dd1215e9265af0fcb3266eda33a45f28926e7902360b08af6ce23d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Scalar concentration for the order-zero Bessel band | No DOI | Books #10513, Theorem",
     "translations": {}
   }
 ]
