@@ -39,5 +39,514 @@
     "target": null,
     "title": "[Formalization] For every r>=0, with E the forward shift, (E-16)^(2r+1) W_{2r}=0 for all n>=0. No nonzero constant-coefficient recurrence over … | No DOI | Section 3.3, Theorem 9 gives polynomiality; the uniform minimal recurrence and reduced denominator a",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1411.1477v2\n- Public source: https://cs.uwaterloo.ca/journals/JIS/VOL19/Brent/brent9.pdf\n- Source location: Theorem 9, section 3.3, pp.9-10 (published identity).\n- Note location: Equation (1), section 1, p.1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Equation (1), section 1, p.1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every r,n>=0, 2^(2r-4n) W_{2r}(n)=sum_{k=0}^{2r}(-1)^k binom(2r,k)Q_k(n)Q_{2r-k}(n), where Q_k(n)=2^(k-2n) sum_{i=-n}^n binom(2n,n+i)i^(2k). | No DOI | Theorem 9, section 3.3, pp.9-10 (published identity).” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides an exact formal bridge from the original double sum to the published Tuenter convolution used in the coefficient-content corollary.",
+    "references": [
+      "https://arxiv.org/abs/1411.1477v2",
+      "https://cs.uwaterloo.ca/journals/JIS/VOL19/Brent/brent9.pdf"
+    ],
+    "request": 2153,
+    "request_kind": "formalization",
+    "source_digest": "e60472c9f0d8c9da54cba6fdc432d5f7f6d7e90567aad138ada34497e58efc70",
+    "state": "preparing",
+    "statement": "For every r,n>=0, 2^(2r-4n) W_{2r}(n)=sum_{k=0}^{2r}(-1)^k binom(2r,k)Q_k(n)Q_{2r-k}(n), where Q_k(n)=2^(k-2n) sum_{i=-n}^n binom(2n,n+i)i^(2k).",
+    "target": null,
+    "title": "[Formalization] For every r,n>=0, 2^(2r-4n) W_{2r}(n)=sum_{k=0}^{2r}(-1)^k binom(2r,k)Q_k(n)Q_{2r-k}(n), where Q_k(n)=2^(k-2n) sum_{i=-n}^n binom(2n,n+i)i^(2k). | No DOI | Theorem 9, section 3.3, pp.9-10 (published identity).",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [Complete English source](https://github.com/the-omega-institute/trureturing-books/blob/b578bbe17ce5fad685b78a660a6ac69fb050401f/books/omega-unification/en/appendix-h-h16-euclidean-regulator.md#L9-L385), theorem `thm-ou-apph-h16-thermal` and proof `pf-ou-apph-h16-thermal`.\n- [Complete Chinese source](https://github.com/the-omega-institute/trureturing-books/blob/b578bbe17ce5fad685b78a660a6ac69fb050401f/books/omega-unification/zh/appendix-h-h16-euclidean-regulator.md), with the same statement/proof identifiers.\n\nBoth full proof files were read back from GitHub at the immutable revision `b578bbe17ce5fad685b78a660a6ac69fb050401f` and matched the source bytes before this registration.\n\nThe complete source contains the ordered CAR tensor, compact heat factors, all boundary Gauss constraints, exact graded closures, the ordered reflected gluing identities, the positive-time trace-norm estimates and the single-site sign calculation. The frozen Wilson statements below are related background; they do not establish this full interacting construction.",
+    "motivation": "Chapter 7 §7.3.4 and Question 2, thermal regulator and scalar for the comparison in H.3.2.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b578bbe17ce5fad685b78a660a6ac69fb050401f/books/omega-unification/en/appendix-h-h16-euclidean-regulator.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b578bbe17ce5fad685b78a660a6ac69fb050401f/books/omega-unification/en/appendix-h-h16-euclidean-regulator.md#L9-L385",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b578bbe17ce5fad685b78a660a6ac69fb050401f/books/omega-unification/zh/appendix-h-h16-euclidean-regulator.md",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2149",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2150",
+      "https://github.com/the-omega-institute/trureturing/blob/db934ca0da692242411f8bb07b551581a30c3be9/D5/S3/Quantum/Gauge/FiniteTorusWilsonReflectionPositivity.lean#L75",
+      "https://github.com/the-omega-institute/trureturing/blob/db934ca0da692242411f8bb07b551581a30c3be9/D5/S3/Quantum/Gauge/LatticeReflectionPositivity4D.lean#L61",
+      "https://github.com/the-omega-institute/trureturing/blob/db934ca0da692242411f8bb07b551581a30c3be9/D5/S3/Quantum/Gauge/SU5SO10GrandUnification4D.lean#L406"
+    ],
+    "request": 2154,
+    "request_kind": "formalization",
+    "source_digest": "35bbfd549d6ab2deb394b2fdd7827fdbc8609fbff1ea1e380583b61ba50b79be",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Local time lattice and thermal traces for the mirror wall | No DOI | Omega Unification, Appendix H.3.1, thermal wall",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [Complete English source](https://github.com/the-omega-institute/trureturing-books/blob/b578bbe17ce5fad685b78a660a6ac69fb050401f/books/omega-unification/en/appendix-h-h16-euclidean-regulator.md#L387-L552), theorem `thm-ou-apph-h16-weyl` and proof `pf-ou-apph-h16-weyl`.\n- [Complete Chinese source](https://github.com/the-omega-institute/trureturing-books/blob/b578bbe17ce5fad685b78a660a6ac69fb050401f/books/omega-unification/zh/appendix-h-h16-euclidean-regulator.md), with the same statement/proof identifiers.\n\nBoth full proof files were read back from GitHub at the immutable revision `b578bbe17ce5fad685b78a660a6ac69fb050401f` and matched the source bytes before this registration.\n\nThe complete source fixes the five-step Wilson stencil, masses, spin signs and relative orientation. The periodic neutral gap and charged magnetic inertia values are explicitly attributed inputs from the pinned replay sources, not a new kernel-check claim. The finite-field gap and sixteen-sign averaging argument are derived in the source. No equality between twisted and periodic indices is assumed. The scalar/line result does not construct a common chiral action or prove mirror decoupling, continuum locality or first-principles unification.\n\nThe thermal construction and graded closures used in this comparison are tracked separately in [#2154](https://github.com/the-omega-institute/trureturing-requests/issues/2154). This request concerns the restricted Weyl line and the all-spin charged-component conclusion.",
+    "motivation": "Chapter 7 §7.3.1 and Question 2, obstruction to an equivariant Weyl volume on the actual subgroup.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b578bbe17ce5fad685b78a660a6ac69fb050401f/books/omega-unification/en/appendix-h-h16-euclidean-regulator.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b578bbe17ce5fad685b78a660a6ac69fb050401f/books/omega-unification/en/appendix-h-h16-euclidean-regulator.md#L387-L552",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b578bbe17ce5fad685b78a660a6ac69fb050401f/books/omega-unification/zh/appendix-h-h16-euclidean-regulator.md",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2149",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2150",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2154",
+      "https://github.com/the-omega-institute/trureturing/blob/db934ca0da692242411f8bb07b551581a30c3be9/D5/S3/Quantum/Gauge/FiniteTorusWilsonReflectionPositivity.lean#L75",
+      "https://github.com/the-omega-institute/trureturing/blob/db934ca0da692242411f8bb07b551581a30c3be9/D5/S3/Quantum/Gauge/LatticeReflectionPositivity4D.lean#L61",
+      "https://github.com/the-omega-institute/trureturing/blob/db934ca0da692242411f8bb07b551581a30c3be9/D5/S3/Quantum/Gauge/SU5SO10GrandUnification4D.lean#L406"
+    ],
+    "request": 2155,
+    "request_kind": "formalization",
+    "source_digest": "91d989ed7365292382499a8b1fa0db8b08a5ddd453dc70a7b8aa336a614707dd",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Weyl line obstruction on the wall group | No DOI | Omega Unification, Appendix H.3.2, restricted Weyl line",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1407.3533\n- Public source: https://maths-people.anu.edu.au/~brent/pd/rpb259_JIS.pdf\n- Source location: Page 2, equations (4) and (6).\n- Note location: Definition of Q_k in section 1, p.1; supporting identity used by check.rs",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Definition of Q_k in section 1, p.1; supporting identity used by check.rs, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every k>=0, Q_k(n)=2^(k-2n) sum_{i=-n}^n binom(2n,n+i)i^(2k) agrees for all n>=0 with a polynomial Q_k in Z[X] of degree k. With Q_0=1 it satisfies Q_{k+1}(X)=2X^2 Q_k(X)-X(2X-1)Q_k(X-1). | No DOI | Page 2, equations (4) and (6).” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the cited one-variable input with its normalization and independently used recurrence; it is existing mathematics, not a novelty claim.",
+    "references": [
+      "https://arxiv.org/abs/1407.3533",
+      "https://maths-people.anu.edu.au/~brent/pd/rpb259_JIS.pdf"
+    ],
+    "request": 2156,
+    "request_kind": "formalization",
+    "source_digest": "52f56d4716963206e5fdd2e3ad9f835b262f63ff0cceaa488ef584a7636898e7",
+    "state": "preparing",
+    "statement": "For every k>=0, Q_k(n)=2^(k-2n) sum_{i=-n}^n binom(2n,n+i)i^(2k) agrees for all n>=0 with a polynomial Q_k in Z[X] of degree k. With Q_0=1 it satisfies Q_{k+1}(X)=2X^2 Q_k(X)-X(2X-1)Q_k(X-1).",
+    "target": null,
+    "title": "[Formalization] For every k>=0, Q_k(n)=2^(k-2n) sum_{i=-n}^n binom(2n,n+i)i^(2k) agrees for all n>=0 with a polynomial Q_k in Z[X] of degree k. With Q_0=1 it satisfies Q_{k+1}(X)=2X^2 Q_k(X)-X(2X-1)Q_k(X-1). | No DOI | Page 2, equations (4) and (6).",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1411.1477v2\n- Public source: https://cs.uwaterloo.ca/journals/JIS/VOL19/Brent/brent9.pdf\n- Source location: Section 3.3, p.10, displayed W_4 formula.\n- Note location: Worked example in section 1, p.1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Worked example in section 1, p.1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every n>=0, 2^(2-4n)W_4(n)=n(2n-1)(18n^2-33n+17); this polynomial has coefficient of X equal to -17 and takes an even value at every integer n. | No DOI | Section 3.3, p.10, displayed W_4 formula.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the explicit example illustrating the difference between integral values and integral coefficients.",
+    "references": [
+      "https://arxiv.org/abs/1411.1477v2",
+      "https://cs.uwaterloo.ca/journals/JIS/VOL19/Brent/brent9.pdf"
+    ],
+    "request": 2157,
+    "request_kind": "formalization",
+    "source_digest": "2527e2021bee152bcdcbe6635d8309f812832e2ef31ee95d2c0dc61ccafef65a",
+    "state": "preparing",
+    "statement": "For every n>=0, 2^(2-4n)W_4(n)=n(2n-1)(18n^2-33n+17); this polynomial has coefficient of X equal to -17 and takes an even value at every integer n.",
+    "target": null,
+    "title": "[Formalization] For every n>=0, 2^(2-4n)W_4(n)=n(2n-1)(18n^2-33n+17); this polynomial has coefficient of X equal to -17 and takes an even value at every integer n. | No DOI | Section 3.3, p.10, displayed W_4 formula.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1411.1477v2\n- Public source: https://oeis.org/A269877\n- Source location: A268148 and A268152 formulas of 2016-02-11; A269877 generating-function formula, introduced 2016-05-10; source paper section 3.3 gives the corresponding W_2,W_4,W_6 polynomials.\n- Note location: OEIS specialization paragraph after Corollary 4, p.4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For OEIS specialization paragraph after Corollary 4, p.4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Writing G_r(z)=sum_{n>=0}W_{2r}(n)z^n, the numerators of G_1,G_2,G_3 over denominators (1-16z)^3,(1-16z)^5,(1-16z)^7 respective… | No DOI | A268148 and A268152 formulas of 2016-02-11; A269877 generating-function formula, introduced 2016-05-” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the all-order structure to three precisely identified existing sequence formulas; the source package verifies the numerators exactly.",
+    "references": [
+      "https://arxiv.org/abs/1411.1477v2",
+      "https://oeis.org/A269877"
+    ],
+    "request": 2158,
+    "request_kind": "formalization",
+    "source_digest": "b48e7e4cc9fbe4d86afd743a9e8fe5834972de583af4979af0b59b04426556f2",
+    "state": "preparing",
+    "statement": "Writing G_r(z)=sum_{n>=0}W_{2r}(n)z^n, the numerators of G_1,G_2,G_3 over denominators (1-16z)^3,(1-16z)^5,(1-16z)^7 respectively are 8z(1+48z), 8z(1+1024z+67840z^2+417792z^3), and 8z(1+15104z+7953024z^2+585181184z^3+8538456064z^4+19750453248z^5).",
+    "target": null,
+    "title": "[Formalization] Writing G_r(z)=sum_{n>=0}W_{2r}(n)z^n, the numerators of G_1,G_2,G_3 over denominators (1-16z)^3,(1-16z)^5,(1-16z)^7 respective… | No DOI | A268148 and A268152 formulas of 2016-02-11; A269877 generating-function formula, introduced 2016-05-",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.06955v1\n- Public source: https://arxiv.org/abs/2611.06955v1\n- Source location: Section 5.B, page 15, third open question; the ratio-three sharpness for this particular rule is an unposed extension\n- Note location: Section 1, sharpness paragraph following Theorem 1, page 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1, sharpness paragraph following Theorem 1, page 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every K>0, the supremum over finite nonnegative-increment sessions with OPT>0 of C_G/OPT for the defined guarded rule G is … | No DOI | Section 5.B, page 15, third open question; the ratio-three sharpness for this particular rule is an ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It proves that the formalized rule’s competitive constant cannot be improved, while preserving the distinction from optimality among all rules.",
+    "references": [
+      "https://arxiv.org/abs/2611.06955v1"
+    ],
+    "request": 2159,
+    "request_kind": "formalization",
+    "source_digest": "be92726db79bce82eaa64fc6d3a789ce27a8cbefe6a61a19419f0a9e65b1997e",
+    "state": "preparing",
+    "statement": "For every K>0, the supremum over finite nonnegative-increment sessions with OPT>0 of C_G/OPT for the defined guarded rule G is 3. For m≥2, m increments x=2K/[m(m+1)] followed by zero give C_G=3K and OPT≤K+mx, so the ratio tends to 3.",
+    "target": null,
+    "title": "[Formalization] For every K>0, the supremum over finite nonnegative-increment sessions with OPT>0 of C_G/OPT for the defined guarded rule G is … | No DOI | Section 5.B, page 15, third open question; the ratio-three sharpness for this particular rule is an ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.06955v1\n- Public source: https://arxiv.org/abs/2611.06955v1\n- Source location: Theorem 16, Section 5.B, page 13\n- Note location: Section 1, final sentence before Section 2, page 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1, final sentence before Section 2, page 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every K>0, every deterministic horizon-unaware rule π and every η>0, there are a finite session S with one run or two runs whose change is an increase and a schedule r such that C_π(S)≥C_r(S)… | No DOI | Theorem 16, Section 5.B, page 13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This cited prior lower bound establishes deterministic optimality of the two-run additive constant 2K; the pinned Lean chain proves the upper bounds only.",
+    "references": [
+      "https://arxiv.org/abs/2611.06955v1"
+    ],
+    "request": 2160,
+    "request_kind": "formalization",
+    "source_digest": "eef839cdda28ad824c29ce759d8739d53bd7b7a9f7de507adc5ad2293b8130db",
+    "state": "preparing",
+    "statement": "For every K>0, every deterministic horizon-unaware rule π and every η>0, there are a finite session S with one run or two runs whose change is an increase and a schedule r such that C_π(S)≥C_r(S)+2K−η.",
+    "target": null,
+    "title": "[Formalization] For every K>0, every deterministic horizon-unaware rule π and every η>0, there are a finite session S with one run or two runs whose change is an increase and a schedule r such that C_π(S)≥C_r(S)… | No DOI | Theorem 16, Section 5.B, page 13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.06955v1\n- Public source: https://arxiv.org/abs/2611.06955v1\n- Source location: Section 5.B, page 15, first and second open questions; Table 1, page 3\n- Note location: Theorem 2 and its proof, Section 2, pages 2–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2 and its proof, Section 2, pages 2–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every K>0 and every finite nonnegative-increment session with P maximal constant runs, C_drop≤OPT+PK, with C_drop=0 for P=0. On nondecreasing inputs C_th… | No DOI | Section 5.B, page 15, first and second open questions; Table 1, page 3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It formalizes the constant-tail price-splitting argument that answers the two all-run questions and its matching increasing-run sharpness.",
+    "references": [
+      "https://arxiv.org/abs/2611.06955v1"
+    ],
+    "request": 2161,
+    "request_kind": "formalization",
+    "source_digest": "f1330b029b56e93f96065c915bceed91bbc0b0b2de8637745b7ae532390f40da",
+    "state": "preparing",
+    "statement": "For every K>0 and every finite nonnegative-increment session with P maximal constant runs, C_drop≤OPT+PK, with C_drop=0 for P=0. On nondecreasing inputs C_thr=C_drop. For each fixed P≥1, the supremum of either rule’s loss on nondecreasing P-run sessions is PK.",
+    "target": null,
+    "title": "[Formalization] For every K>0 and every finite nonnegative-increment session with P maximal constant runs, C_drop≤OPT+PK, with C_drop=0 for P=0. On nondecreasing inputs C_th… | No DOI | Section 5.B, page 15, first and second open questions; Table 1, page 3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.06955v1\n- Public source: https://arxiv.org/abs/2611.06955v1\n- Source location: Table 1 and price definition, pages 2–3; not posed as a separate assertion\n- Note location: Corollary 3, Section 2, pages 3–4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, Section 2, pages 3–4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every K>0 and fixed P≥1, the drop-aware rule’s loss on nonincreasing P-run sessions has supremum PK. A finite triple (b,d,u) in [0,∞)^3 gives C_drop≤… | No DOI | Table 1 and price definition, pages 2–3; not posed as a separate assertion” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It completes the drop-aware price row, including the decreasing sharpness family and the quantifier order needed for necessity of each finite price.",
+    "references": [
+      "https://arxiv.org/abs/2611.06955v1"
+    ],
+    "request": 2162,
+    "request_kind": "formalization",
+    "source_digest": "192067668ad869071e9fd93ec60bce1e7ae9d9a74d06a0dc1d2d9f339c3b04d7",
+    "state": "preparing",
+    "statement": "For every K>0 and fixed P≥1, the drop-aware rule’s loss on nonincreasing P-run sessions has supremum PK. A finite triple (b,d,u) in [0,∞)^3 gives C_drop≤OPT+(b+dP_-+uP_+)K on every session if and only if b≥1, d≥1 and u≥1.",
+    "target": null,
+    "title": "[Formalization] For every K>0 and fixed P≥1, the drop-aware rule’s loss on nonincreasing P-run sessions has supremum PK. A finite triple (b,d,u) in [0,∞)^3 gives C_drop≤… | No DOI | Table 1 and price definition, pages 2–3; not posed as a separate assertion",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.06955v1\n- Public source: https://arxiv.org/abs/2611.06955v1\n- Source location: Remark 10, page 9, alternative discretization; Section 5 uses the original cost only, so this is an unposed extension\n- Note location: Corollary 4, Section 2, page 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, Section 2, page 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let C′_r=Σ_t(Kr_t+(1−r_t)h_t) for the same histories and decisions. For K>0 and any finite nonnegative-increment session with P… | No DOI | Remark 10, page 9, alternative discretization; Section 5 uses the original cost only, so this is an ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It verifies that terminal carries preserve the new PK bounds under the other billing convention, without extending the guarded competitiveness claim to that model.",
+    "references": [
+      "https://arxiv.org/abs/2611.06955v1"
+    ],
+    "request": 2163,
+    "request_kind": "formalization",
+    "source_digest": "8c8dcb4022188855642bfae8ac89f87296b14c719e23978407a0cdda57fefbb6",
+    "state": "preparing",
+    "statement": "Let C′_r=Σ_t(Kr_t+(1−r_t)h_t) for the same histories and decisions. For K>0 and any finite nonnegative-increment session with P runs, C′_drop≤OPT′+PK. For every fixed P≥1 the loss supremum is PK on either nondecreasing or nonincreasing P-run sessions; the threshold rule has the same sharp bound on nondecreasing sessions.",
+    "target": null,
+    "title": "[Formalization] Let C′_r=Σ_t(Kr_t+(1−r_t)h_t) for the same histories and decisions. For K>0 and any finite nonnegative-increment session with P… | No DOI | Remark 10, page 9, alternative discretization; Section 5 uses the original cost only, so this is an ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.06955v1\n- Public source: https://arxiv.org/abs/2611.06955v1\n- Source location: Remark 11, page 9, and Section 5.B, page 15, fourth open question; the zero-rate extension is not posed\n- Note location: Theorem 5 and its proof, Section 3, pages 4–5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 5 and its proof, Section 3, pages 4–5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For K>0, λ≥1, a nonempty finite nonnegative sequence q with P≥1 maximal constant runs, and a sequence a of the same length sati… | No DOI | Remark 11, page 9, and Section 5.B, page 15, fourth open question; the zero-rate extension is not po” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It formalizes the discounted-candidate potential removing the additional εK and the finite-decision limiting passage for zero baseline entries.",
+    "references": [
+      "https://arxiv.org/abs/2611.06955v1"
+    ],
+    "request": 2164,
+    "request_kind": "formalization",
+    "source_digest": "3f6916bd5f1cb3bf4af5a0bc944f26d5ce67c146f471861e036301d5f5d70a5b",
+    "state": "preparing",
+    "statement": "For K>0, λ≥1, a nonempty finite nonnegative sequence q with P≥1 maximal constant runs, and a sequence a of the same length satisfying q_i≤a_i≤λq_i for every i, the threshold rule satisfies C_thr(a)≤λ(OPT(a)+(2P−1)K).",
+    "target": null,
+    "title": "[Formalization] For K>0, λ≥1, a nonempty finite nonnegative sequence q with P≥1 maximal constant runs, and a sequence a of the same length sati… | No DOI | Remark 11, page 9, and Section 5.B, page 15, fourth open question; the zero-rate extension is not po",
+    "translations": {}
   }
 ]
