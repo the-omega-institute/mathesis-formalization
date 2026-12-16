@@ -548,5 +548,1597 @@
     "target": null,
     "title": "[Formalization] For K>0, λ≥1, a nonempty finite nonnegative sequence q with P≥1 maximal constant runs, and a sequence a of the same length sati… | No DOI | Remark 11, page 9, and Section 5.B, page 15, fourth open question; the zero-rate extension is not po",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Unique invariant completion of linear eleven-set packings under a free involution” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7758156009"
+    ],
+    "request": 2165,
+    "request_kind": "formalization",
+    "source_digest": "fafd55360e9ab2cea27d307c173c2f151b6887b7fcc6cd7083485def7d3c6e9a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Unique invariant completion of linear eleven-set packings under a free involution",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.06955v1\n- Public source: https://arxiv.org/abs/2611.06955v1\n- Source location: Remark 11, page 9, together with the repeated-increase question in Section 5.B, page 15; not posed as a separate statement\n- Note location: Corollary 6, Section 3, page 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, Section 3, page 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Under Theorem 5’s hypotheses, if q is nondecreasing, then C_thr(a)≤λ(OPT(a)+PK), including zero baseline rates. | No DOI | Remark 11, page 9, together with the repeated-increase question in Section 5.B, page 15; not posed a” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It joins the constant-tail benchmark with replay/scaling cancellation to strengthen the perturbation theorem from 2P−1 to P for nondecreasing baselines.",
+    "references": [
+      "https://arxiv.org/abs/2611.06955v1"
+    ],
+    "request": 2166,
+    "request_kind": "formalization",
+    "source_digest": "f67bd2732aec9acc56cad5e5d9ce64bb88be3c996cef46a1ca62f106f045f039",
+    "state": "preparing",
+    "statement": "Under Theorem 5’s hypotheses, if q is nondecreasing, then C_thr(a)≤λ(OPT(a)+PK), including zero baseline rates.",
+    "target": null,
+    "title": "[Formalization] Under Theorem 5’s hypotheses, if q is nondecreasing, then C_thr(a)≤λ(OPT(a)+PK), including zero baseline rates. | No DOI | Remark 11, page 9, together with the repeated-increase question in Section 5.B, page 15; not posed a",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2606.12865\n- arXiv: https://arxiv.org/abs/2606.12865v1\n- Public source: https://arxiv.org/abs/2606.12865v1\n- Source location: §2, Lemmas 2.1 and 2.8 and Example 2.4; §6, Question 6, p.17\n- Note location: §2, Theorem 1, equations (1) and (2) and its constructive proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Theorem 1, equations (1) and (2) and its constructive proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every m≥1 and m-partial isometry T on a finite-dimensional complex Hilbert space, set S_m=Σ(k=1..m)(−1)^(k−1)binom(m,k)(T*)^kT^(k−1), let F … | DOI:10.48550/arxiv.2606.12865 | §2, Lemmas 2.1 and 2.8 and Example 2.4; §6, Question 6, p.17” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the formal negative family to an exact criterion for every order, including the necessary equality condition and positive-form construction.",
+    "references": [
+      "https://arxiv.org/abs/2606.12865v1",
+      "https://doi.org/10.48550/arxiv.2606.12865"
+    ],
+    "request": 2167,
+    "request_kind": "formalization",
+    "source_digest": "735ef465434d1f493417cdc9d399be7edf09ef0613b123aa8c008ffcb90dc556",
+    "state": "preparing",
+    "statement": "For every m≥1 and m-partial isometry T on a finite-dimensional complex Hilbert space, set S_m=Σ(k=1..m)(−1)^(k−1)binom(m,k)(T*)^kT^(k−1), let F be the original orthogonal projection onto ker T, X=(ker T)⊥, A=FT|X and B=(I−F)T|X. A positive definite inner product makes this fixed S_m the Moore–Penrose inverse of T if and only if m‖Ax‖²≤‖x‖² for all x∈X and equality implies Bx=0. A common positive form is obtained from W=Σ(k=1..m)(−1)^(k−1)binom(m,k)(T*)^(k−1)T^(k−1) by adding a sufficiently large multiple of the original projection onto (ker T+ran T)⊥.",
+    "target": null,
+    "title": "[Formalization] For every m≥1 and m-partial isometry T on a finite-dimensional complex Hilbert space, set S_m=Σ(k=1..m)(−1)^(k−1)binom(m,k)(T*)^kT^(k−1), let F … | DOI:10.48550/arxiv.2606.12865 | §2, Lemmas 2.1 and 2.8 and Example 2.4; §6, Question 6, p.17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2606.12865\n- arXiv: https://arxiv.org/abs/2606.12865v1\n- Public source: https://arxiv.org/abs/2606.12865v1\n- Source location: §2, Remark 2.6; §4, Examples 4.3–4.4; §6, Question 6, p.17\n- Note location: §3, Corollaries 2 and 3, equations (3) and (4)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Corollaries 2 and 3, equations (3) and (4), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m≥1 and rank-one m-partial isometry T=[a,0;b,0]⊕0 on C^n, n≥2, with b≥0 and t=|a|², the fixed S_m is Moore–Penrose in some inner product if an… | DOI:10.48550/arxiv.2606.12865 | §2, Remark 2.6; §4, Examples 4.3–4.4; §6, Question 6, p.17” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the rank-one metric classification and sharp parity cutoff, including the affirmative range and both endpoint cases.",
+    "references": [
+      "https://arxiv.org/abs/2606.12865v1",
+      "https://doi.org/10.48550/arxiv.2606.12865"
+    ],
+    "request": 2168,
+    "request_kind": "formalization",
+    "source_digest": "4440d646eb9550cfbfeebabb2cc7024f8a544dd0e20c32515fa78c938e0c709c",
+    "state": "preparing",
+    "statement": "For m≥1 and rank-one m-partial isometry T=[a,0;b,0]⊕0 on C^n, n≥2, with b≥0 and t=|a|², the fixed S_m is Moore–Penrose in some inner product if and only if mb²<1 or a=0. Every such operator admits it for odd m. For even m it admits it precisely for 0≤t<τ_m, where τ_m is the unique root in (1,2) of (1+mτ_m)(τ_m−1)^m=1; the root is excluded and t=0 is included. For m=2 this is equivalent to ‖T‖²<2, with the lower endpoint ‖T‖²=1/2 included and 2 excluded.",
+    "target": null,
+    "title": "[Formalization] For m≥1 and rank-one m-partial isometry T=[a,0;b,0]⊕0 on C^n, n≥2, with b≥0 and t=|a|², the fixed S_m is Moore–Penrose in some inner product if an… | DOI:10.48550/arxiv.2606.12865 | §2, Remark 2.6; §4, Examples 4.3–4.4; §6, Question 6, p.17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2606.12865\n- arXiv: https://arxiv.org/abs/2606.12865v1\n- Public source: https://arxiv.org/abs/2606.12865v1\n- Source location: §2, Example 2.3 and Remark 2.6; §4, Theorem 4.2 and Examples 4.3–4.4; §6, Question 5, p.17\n- Note location: §3, scalar reduction and the paragraph on Questions 1 and 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, scalar reduction and the paragraph on Questions 1 and 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m≥1 and rank-one R on C^n, n≥2, write t=|tr R|², r=‖R‖² and h_m(t)=Σ(k=1..m)(−1)^(k−1)binom(m,k)t^(k−1), with … | DOI:10.48550/arxiv.2606.12865 | §2, Example 2.3 and Remark 2.6; §4, Theorem 4.2 and Examples 4.3–4.4; §6, Question 5, p.17” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the exact rank-one realization and similarity tests, crediting their trace ranges to the posing source and covering trace zero.",
+    "references": [
+      "https://arxiv.org/abs/2606.12865v1",
+      "https://doi.org/10.48550/arxiv.2606.12865"
+    ],
+    "request": 2169,
+    "request_kind": "formalization",
+    "source_digest": "faaf95e304557dcd9add701f26cf20820ffa24e403fa0960dc18e005ae59e412",
+    "state": "preparing",
+    "statement": "For m≥1 and rank-one R on C^n, n≥2, write t=|tr R|², r=‖R‖² and h_m(t)=Σ(k=1..m)(−1)^(k−1)binom(m,k)t^(k−1), with h_m(0)=m. R is m-partial isometric if and only if r h_m(t)=1. It is similar to an m-partial isometry if and only if h_m(t)>0 and t h_m(t)≤1, equivalently |tr R|≤1 for odd m and |tr R|<√2 for even m, including trace zero.",
+    "target": null,
+    "title": "[Formalization] For m≥1 and rank-one R on C^n, n≥2, write t=|tr R|², r=‖R‖² and h_m(t)=Σ(k=1..m)(−1)^(k−1)binom(m,k)t^(k−1), with … | DOI:10.48550/arxiv.2606.12865 | §2, Example 2.3 and Remark 2.6; §4, Theorem 4.2 and Examples 4.3–4.4; §6, Question 5, p.17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2606.12865\n- arXiv: https://arxiv.org/abs/2606.12865v1\n- Public source: https://arxiv.org/abs/2606.12865v1\n- Source location: §2, Lemma 2.8; §6, Question 1, p.16\n- Note location: §3, final part of the paragraph on Questions 1 and 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, final part of the paragraph on Questions 1 and 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m≥1 and rank-one m-partial isometry T=[a,0;b,0]⊕0 on C^n, n≥2, b≥0, the prescribed S_m has sole nonzero row (c,mb,0,…), with ca=1−mb² and c=0 if a=0. It is m-partial… | DOI:10.48550/arxiv.2606.12865 | §2, Lemma 2.8; §6, Question 1, p.16” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Covers the inverse's own membership and similarity properties and explicit failure of similarity, beyond the formal common-metric refutation.",
+    "references": [
+      "https://arxiv.org/abs/2606.12865v1",
+      "https://doi.org/10.48550/arxiv.2606.12865"
+    ],
+    "request": 2170,
+    "request_kind": "formalization",
+    "source_digest": "1bcb58c4612026c275b25d98c949317d43a6d123aef832cb1354311d7b56586f",
+    "state": "preparing",
+    "statement": "For m≥1 and rank-one m-partial isometry T=[a,0;b,0]⊕0 on C^n, n≥2, b≥0, the prescribed S_m has sole nonzero row (c,mb,0,…), with ca=1−mb² and c=0 if a=0. It is m-partial isometric if and only if (|c|²+m²b²)h_m(|c|²)=1; it is similar to one if and only if |c|≤1 for odd m or |c|<√2 for even m. Here h_m(u)=Σ(k=1..m)(−1)^(k−1)binom(m,k)u^(k−1). For m=2, a=7/5, b=24/5 give a 2-partial isometry whose inverse has trace −161/5 and is not similar to a 2-partial isometry.",
+    "target": null,
+    "title": "[Formalization] For m≥1 and rank-one m-partial isometry T=[a,0;b,0]⊕0 on C^n, n≥2, b≥0, the prescribed S_m has sole nonzero row (c,mb,0,…), with ca=1−mb² and c=0 if a=0. It is m-partial… | DOI:10.48550/arxiv.2606.12865 | §2, Lemma 2.8; §6, Question 1, p.16",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1002/mana.202300338\n- arXiv: https://arxiv.org/abs/2307.09868v3\n- Public source: https://arxiv.org/pdf/2307.09868v3\n- Source location: Theorem A, p. 2, and largest-order-prime question, §4 p. 16; the arbitrary-product identity is not posed in the source.\n- Note location: Theorem 1, pp. 1–2; note.tex:59",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, pp. 1–2; note.tex:59, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite groups H,K and a nonempty set π of primes, (H×K)π=Hπ×Kπ and Oπ(H×K)=Oπ(H)×Oπ(K). For h∈Hπ and a∈… | DOI:10.1002/mana.202300338 | Theorem A, p. 2, and largest-order-prime question, §4 p. 16; the arbitrary-product identity is not p” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the dihedral-specific product and core lemmas to arbitrary finite factors and formalizes the exact centrality equality condition.",
+    "references": [
+      "https://arxiv.org/abs/2307.09868v3",
+      "https://arxiv.org/pdf/2307.09868v3",
+      "https://doi.org/10.1002/mana.202300338"
+    ],
+    "request": 2171,
+    "request_kind": "formalization",
+    "source_digest": "9eb247637b0cba578d5798f78330405ebbf7b7807cd1dbe8882f21427a5e6458",
+    "state": "preparing",
+    "statement": "For finite groups H,K and a nonempty set π of primes, (H×K)π=Hπ×Kπ and Oπ(H×K)=Oπ(H)×Oπ(K). For h∈Hπ and a∈Kπ, fπ(H×K,(h,a))=fπ(H,h)fπ(K,a). If K is a π-group, this is fπ(H,h)/[K:C_K(a)] and the core is Oπ(H)×K; for h∉Oπ(H), the pair is outside the core and equality with fπ(H,h) holds exactly when a∈Z(K).",
+    "target": null,
+    "title": "[Formalization] For finite groups H,K and a nonempty set π of primes, (H×K)π=Hπ×Kπ and Oπ(H×K)=Oπ(H)×Oπ(K). For h∈Hπ and a∈… | DOI:10.1002/mana.202300338 | Theorem A, p. 2, and largest-order-prime question, §4 p. 16; the arbitrary-product identity is not p",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1002/mana.202300338\n- arXiv: https://arxiv.org/abs/2307.09868v3\n- Public source: https://arxiv.org/pdf/2307.09868v3\n- Source location: Theorem A, p. 2; §4 p. 16, final paragraph after Theorem 4.7.\n- Note location: Corollary 2, p. 2; note.tex:92",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, p. 2; note.tex:92, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every prime q≥5, π={2,q}, finite π-group K and a∈K of order q, with t=(12), G=S₃×K and x=(t,a), one has Oπ(G)=1×K, x∈Gπ\\Oπ(G), o(x)=2q and fπ(… | DOI:10.1002/mana.202300338 | Theorem A, p. 2; §4 p. 16, final paragraph after Theorem 4.7.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the arbitrary-K formula and sharp cyclic family, beyond the pinned declaration for K=D₂q.",
+    "references": [
+      "https://arxiv.org/abs/2307.09868v3",
+      "https://arxiv.org/pdf/2307.09868v3",
+      "https://doi.org/10.1002/mana.202300338"
+    ],
+    "request": 2172,
+    "request_kind": "formalization",
+    "source_digest": "55e0e3536c4b1617c387aadeee93d74303f846e4160dd7fb0fe5b4195c56082e",
+    "state": "preparing",
+    "statement": "For every prime q≥5, π={2,q}, finite π-group K and a∈K of order q, with t=(12), G=S₃×K and x=(t,a), one has Oπ(G)=1×K, x∈Gπ\\Oπ(G), o(x)=2q and fπ(G,x)=1/(2[K:C_K(a)]). For K=C_q and a a generator the fraction is 1/2>1/q, attaining the bound of Theorem A.",
+    "target": null,
+    "title": "[Formalization] For every prime q≥5, π={2,q}, finite π-group K and a∈K of order q, with t=(12), G=S₃×K and x=(t,a), one has Oπ(G)=1×K, x∈Gπ\\Oπ(G), o(x)=2q and fπ(… | DOI:10.1002/mana.202300338 | Theorem A, p. 2; §4 p. 16, final paragraph after Theorem 4.7.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1002/mana.202300338\n- arXiv: https://arxiv.org/abs/2307.09868v3\n- Public source: https://arxiv.org/pdf/2307.09868v3\n- Source location: Theorem B and question on removing its generalized-Fitting hypothesis, p. 2; largest-prime question, §4 p. 16. The asymptotic and centerless restrictions are not posed in the source.\n- Note location: Corollary 3 and its proof, p. 2; note.tex:119",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3 and its proof, p. 2; note.tex:119, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every prime q≥5 and π={2,q}, both S₃×C_q and S₃×D₂q contain an element of order 2q outside Oπ(G) with r… | DOI:10.1002/mana.202300338 | Theorem B and question on removing its generalized-Fitting hypothesis, p. 2; largest-prime question,” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the Fitting containment, solvability and center calculation, and the quantified obstruction for bounds tending to zero. The underlying dihedral fraction and core exclusion already have exact pinned declarations.",
+    "references": [
+      "https://arxiv.org/abs/2307.09868v3",
+      "https://arxiv.org/pdf/2307.09868v3",
+      "https://doi.org/10.1002/mana.202300338"
+    ],
+    "request": 2173,
+    "request_kind": "formalization",
+    "source_digest": "16aa0146a661332a7fa4b25ef102f8ae2a496063781f831467d45eab14d4c23e",
+    "state": "preparing",
+    "statement": "For every prime q≥5 and π={2,q}, both S₃×C_q and S₃×D₂q contain an element of order 2q outside Oπ(G) with respective fractions 1/2 and 1/4; their normal cyclic subgroup 1×C_q is contained in F(G)≤F*(G), so F*(G) is not a π′-group. The groups S₃×D₂q are solvable with trivial center. Consequently there is no function b on primes with b(q)→0 such that fπ(G,x)≤b(P(o(x))) for all finite solvable centerless G, nonempty prime sets π and x∈Gπ\\Oπ(G).",
+    "target": null,
+    "title": "[Formalization] For every prime q≥5 and π={2,q}, both S₃×C_q and S₃×D₂q contain an element of order 2q outside Oπ(G) with r… | DOI:10.1002/mana.202300338 | Theorem B and question on removing its generalized-Fitting hypothesis, p. 2; largest-prime question,",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1002/mana.202300338\n- arXiv: https://arxiv.org/abs/2307.09868v3\n- Public source: https://arxiv.org/pdf/2307.09868v3\n- Source location: Companion smallest-order-prime question and Theorem B, p. 2; Lemma 2.1(i), p. 3; proof of Theorem 3.3, p. 7.\n- Note location: Proposition 4 and equation (1), p. 3; note.tex:148",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 4 and equation (1), p. 3; note.tex:148, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite G, nonempty prime set π, N=Oπ(G), H=G/N and x∈Gπ\\N, put u=xN. Then Oπ(H)=1, |Gπ|=|N||Hπ| and fπ(… | DOI:10.1002/mana.202300338 | Companion smallest-order-prime question and Theorem B, p. 2; Lemma 2.1(i), p. 3; proof of Theorem 3.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the quotient comparison, power reduction and precise equivalence, with the solvable consequence of the cited Theorem B; none is covered by the pinned dihedral counterexample.",
+    "references": [
+      "https://arxiv.org/abs/2307.09868v3",
+      "https://arxiv.org/pdf/2307.09868v3",
+      "https://doi.org/10.1002/mana.202300338"
+    ],
+    "request": 2174,
+    "request_kind": "formalization",
+    "source_digest": "30278e50c1c89117d3fc50cdaafe94277f94a6e273827ab96f4e9aba8a379c84",
+    "state": "preparing",
+    "statement": "For finite G, nonempty prime set π, N=Oπ(G), H=G/N and x∈Gπ\\N, put u=xN. Then Oπ(H)=1, |Gπ|=|N||Hπ| and fπ(G,x)≤fπ(H,u). Universally over finite groups and π, the bound fπ(G,x)≤1/ℓ(o(x)) is equivalent to fπ(G,x)≤1/P(o(xN)), and to the prime-order assertion: if Oπ(H)=1 and v has prime order r∈π, then fπ(H,v)≤1/r. The quotient bound holds whenever F*(H) is a π′-group; in particular all three assertions hold for solvable groups.",
+    "target": null,
+    "title": "[Formalization] For finite G, nonempty prime set π, N=Oπ(G), H=G/N and x∈Gπ\\N, put u=xN. Then Oπ(H)=1, |Gπ|=|N||Hπ| and fπ(… | DOI:10.1002/mana.202300338 | Companion smallest-order-prime question and Theorem B, p. 2; Lemma 2.1(i), p. 3; proof of Theorem 3.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.16746v1\n- Public source: https://arxiv.org/pdf/2611.16746v1\n- Source location: §2, p. 5; §3, pp. 7–9, especially Proposition 3\n- Note location: §1, Windows and entropy, equation (1)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §1, Windows and entropy, equation (1), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every D≥1, finite nonempty alphabet A, cellular automaton F:A^(Z^D)→A^(Z^D), and finite observation window W, let T_F(W,n) count full-shift traces at times 0,...,n−1. Then H(F)… | No DOI | §2, p. 5; §3, pp. 7–9, especially Proposition 3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides the exact general bridge from the source's metric entropy to all the written trace estimates. The pinned Lean file contains a generic private trace-count lemma and a Boolean metric bridge, rather than an exported declaration of this complete source-matching statement.",
+    "references": [
+      "https://arxiv.org/abs/2611.16746v1",
+      "https://arxiv.org/pdf/2611.16746v1"
+    ],
+    "request": 2175,
+    "request_kind": "formalization",
+    "source_digest": "69a75a5af0a4a7c44443d7db1b4f18275c7c7c118b3045257a22e8aa9e2529e9",
+    "state": "preparing",
+    "statement": "For every D≥1, finite nonempty alphabet A, cellular automaton F:A^(Z^D)→A^(Z^D), and finite observation window W, let T_F(W,n) count full-shift traces at times 0,...,n−1. Then H(F)=sup_W limsup_(n→∞) log(T_F(W,n))/n, and the source's equicontinuity and sensitivity predicates agree with the corresponding centered-box agreement predicates.",
+    "target": null,
+    "title": "[Formalization] For every D≥1, finite nonempty alphabet A, cellular automaton F:A^(Z^D)→A^(Z^D), and finite observation window W, let T_F(W,n) count full-shift traces at times 0,...,n−1. Then H(F)… | No DOI | §2, p. 5; §3, pp. 7–9, especially Proposition 3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "the exact pin, candidate statements and remaining scope difference are listed above.",
+    "motivation": "Chapter 7 Question 2 and H.3, testing common sources and physical light factors in the exact wall.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e2071dfda16867e2b8144b8112eb06adf9de6c0a/books/omega-unification/en/appendix-h-h16-common-sources.md#L269",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e2071dfda16867e2b8144b8112eb06adf9de6c0a/books/omega-unification/zh/appendix-h-h16-common-sources.md",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/199",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2154",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2155",
+      "https://github.com/the-omega-institute/trureturing/blob/7729f97f57643fcaf126ecad4f9b48da8f407de3/D5/S3/Quantum/Fermionic/AffineDeterminantAntisymmetricForms.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/7729f97f57643fcaf126ecad4f9b48da8f407de3/D5/S3/Quantum/Fermionic/FockMajoranaCarrier.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/7729f97f57643fcaf126ecad4f9b48da8f407de3/D5/S3/Quantum/Fermionic/GaussianHighDegreeSharpness.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/7729f97f57643fcaf126ecad4f9b48da8f407de3/D5/S3/Quantum/Fermionic/PhysicalSiteProducts.lean"
+    ],
+    "request": 2176,
+    "request_kind": "formalization",
+    "source_digest": "e70b87ffd1bb68ff99a2b3944b8e141b89b90d970a0c5fb573db95fafb3e8dbe",
+    "state": "preparing",
+    "statement": "the complete statement above with all source definitions and proof.",
+    "target": null,
+    "title": "[Formalization] Linear products for all independent site-gate sources | No DOI | Omega Unification, Appendix H.4.3, site-gate source products",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "the exact pin, candidate statements and remaining scope difference are listed above.",
+    "motivation": "Chapter 7 Question 2 and H.3, testing common sources and physical light factors in the exact wall.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e2071dfda16867e2b8144b8112eb06adf9de6c0a/books/omega-unification/en/appendix-h-h16-common-sources.md#L344",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e2071dfda16867e2b8144b8112eb06adf9de6c0a/books/omega-unification/zh/appendix-h-h16-common-sources.md",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/199",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2154",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2155",
+      "https://github.com/the-omega-institute/trureturing/blob/7729f97f57643fcaf126ecad4f9b48da8f407de3/D5/S3/Quantum/Fermionic/AffineDeterminantAntisymmetricForms.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/7729f97f57643fcaf126ecad4f9b48da8f407de3/D5/S3/Quantum/Fermionic/FockMajoranaCarrier.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/7729f97f57643fcaf126ecad4f9b48da8f407de3/D5/S3/Quantum/Fermionic/GaussianHighDegreeSharpness.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/7729f97f57643fcaf126ecad4f9b48da8f407de3/D5/S3/Quantum/Fermionic/PhysicalSiteProducts.lean"
+    ],
+    "request": 2177,
+    "request_kind": "formalization",
+    "source_digest": "038f59d1fc8e4452fbd3a6ddf91f3c5d5ee6d8e358109b3e7554393d05c27c61",
+    "state": "preparing",
+    "statement": "the complete statement above with all source definitions and proof.",
+    "target": null,
+    "title": "[Formalization] All-layer product classification and the free Weyl factor | No DOI | Omega Unification, Appendix H.4.4, all-layer auxiliary products",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "the exact pin, candidate statements and remaining scope difference are listed above.",
+    "motivation": "Chapter 7 Question 2 and H.3, testing common sources and physical light factors in the exact wall.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e2071dfda16867e2b8144b8112eb06adf9de6c0a/books/omega-unification/en/appendix-h-h16-common-sources.md#L451",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e2071dfda16867e2b8144b8112eb06adf9de6c0a/books/omega-unification/zh/appendix-h-h16-common-sources.md",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/199",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2154",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2155",
+      "https://github.com/the-omega-institute/trureturing/blob/7729f97f57643fcaf126ecad4f9b48da8f407de3/D5/S3/Quantum/Fermionic/AffineDeterminantAntisymmetricForms.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/7729f97f57643fcaf126ecad4f9b48da8f407de3/D5/S3/Quantum/Fermionic/FockMajoranaCarrier.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/7729f97f57643fcaf126ecad4f9b48da8f407de3/D5/S3/Quantum/Fermionic/GaussianHighDegreeSharpness.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/7729f97f57643fcaf126ecad4f9b48da8f407de3/D5/S3/Quantum/Fermionic/PhysicalSiteProducts.lean"
+    ],
+    "request": 2178,
+    "request_kind": "formalization",
+    "source_digest": "5f5b7a75ecd7407f826fb3d75fd8907713e5d461c6e88f26b8b1a9943e0b5ee4",
+    "state": "preparing",
+    "statement": "the complete statement above with all source definitions and proof.",
+    "target": null,
+    "title": "[Formalization] Species selection for light insertions and the compensation bound | No DOI | Omega Unification, Appendix H.4.6, species Ward obstruction and sharp compensation",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "the exact pin, candidate statements and remaining scope difference are listed above.",
+    "motivation": "Chapter 7 Question 2 and H.3, testing common sources and physical light factors in the exact wall.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e2071dfda16867e2b8144b8112eb06adf9de6c0a/books/omega-unification/en/appendix-h-h16-common-sources.md#L605",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e2071dfda16867e2b8144b8112eb06adf9de6c0a/books/omega-unification/zh/appendix-h-h16-common-sources.md",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/199",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2154",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2155",
+      "https://github.com/the-omega-institute/trureturing/blob/7729f97f57643fcaf126ecad4f9b48da8f407de3/D5/S3/Quantum/Fermionic/AffineDeterminantAntisymmetricForms.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/7729f97f57643fcaf126ecad4f9b48da8f407de3/D5/S3/Quantum/Fermionic/FockMajoranaCarrier.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/7729f97f57643fcaf126ecad4f9b48da8f407de3/D5/S3/Quantum/Fermionic/GaussianHighDegreeSharpness.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/7729f97f57643fcaf126ecad4f9b48da8f407de3/D5/S3/Quantum/Fermionic/PhysicalSiteProducts.lean"
+    ],
+    "request": 2179,
+    "request_kind": "formalization",
+    "source_digest": "d8cd156b3cb29b2006d0179111b180a324a075ccbad09094b591ef99af83632a",
+    "state": "preparing",
+    "statement": "the complete statement above with all source definitions and proof.",
+    "target": null,
+    "title": "[Formalization] A degree-sixteen obstruction for the physical generator | No DOI | Omega Unification, Appendix H.4.8, canonical generator obstruction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.16746v1\n- Public source: https://arxiv.org/pdf/2611.16746v1\n- Source location: Table 2, p. 31, H=0 monoid entry; §9, p. 32, finite-monoid question\n- Note location: §2, equation (2) and the three paragraphs following it",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, equation (2) and the three paragraphs following it, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every D≥2, the Boolean monoid cellular automaton (Px)_z=x_z∨x_(z+e1)∨x_(z+e2) has zero topological entropy, is not equicontinuous and is not sensitive; for … | No DOI | Table 2, p. 31, H=0 monoid entry; §9, p. 32, finite-monoid question” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the pinned two-dimensional formal witness to every stated dimension and adds exact nonsensitivity coverage. The final pinned result exports a negated universal claim, with nonequicontinuity and zero entropy proved privately only for D=2.",
+    "references": [
+      "https://arxiv.org/abs/2611.16746v1",
+      "https://arxiv.org/pdf/2611.16746v1"
+    ],
+    "request": 2180,
+    "request_kind": "formalization",
+    "source_digest": "05d040cbab36f4000fbb47e56908ffd6b04d7f8b7e78a5c35c7501bb0f95fe5f",
+    "state": "preparing",
+    "statement": "For every D≥2, the Boolean monoid cellular automaton (Px)_z=x_z∨x_(z+e1)∨x_(z+e2) has zero topological entropy, is not equicontinuous and is not sensitive; for every finite W and n≥1 its trace count is at most (n+1)^|W|.",
+    "target": null,
+    "title": "[Formalization] For every D≥2, the Boolean monoid cellular automaton (Px)_z=x_z∨x_(z+e1)∨x_(z+e2) has zero topological entropy, is not equicontinuous and is not sensitive; for … | No DOI | Table 2, p. 31, H=0 monoid entry; §9, p. 32, finite-monoid question",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://math.stackexchange.com/a/1564535\n- Source location: Pin's answer, 7 December 2015, proof, first displayed endomorphism; verified in revision 1\n- Note location: Proof of Theorem 1, first two algebraic paragraphs in §2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proof of Theorem 1, first two algebraic paragraphs in §2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every finite monoid M which is not a group admits unital monoid homomorphisms q:M→({0,1},∨,0) and j:({0,1},∨,0)→M with q∘j=id. Explicitly… | No DOI | Pin's answer, 7 December 2015, proof, first displayed endomorphism; verified in revision 1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the known retraction ingredient used to lift the Boolean dynamics to each finite nongroup alphabet, including noncommutative monoids; the construction is credited to Pin.",
+    "references": [
+      "https://math.stackexchange.com/a/1564535"
+    ],
+    "request": 2181,
+    "request_kind": "formalization",
+    "source_digest": "e153487e0062af61086a27054c6fc96dd8e75c7cd65ef77daba2e6b95a560b29",
+    "state": "preparing",
+    "statement": "Every finite monoid M which is not a group admits unital monoid homomorphisms q:M→({0,1},∨,0) and j:({0,1},∨,0)→M with q∘j=id. Explicitly, q is 0 on units and 1 on nonunits, and j(0)=1_M while j(1) is an idempotent nonunit.",
+    "target": null,
+    "title": "[Formalization] Every finite monoid M which is not a group admits unital monoid homomorphisms q:M→({0,1},∨,0) and j:({0,1},∨,0)→M with q∘j=id. Explicitly… | No DOI | Pin's answer, 7 December 2015, proof, first displayed endomorphism; verified in revision 1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.16746v1\n- Public source: https://arxiv.org/pdf/2611.16746v1\n- Source location: Theorem 6, p. 21, group implication; §9, p. 32, finite-monoid and algebraic-constraints question\n- Note location: Theorem 1 and its proof, §§1–2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and its proof, §§1–2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every fixed D≥2 and finite monoid M, the following are equivalent: M is a group; every unital monoid cellular automaton on M^(Z… | No DOI | Theorem 6, p. 21, group implication; §9, p. 32, finite-monoid and algebraic-constraints question” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Closes the main written classification, including the cited group direction and the exact lifting and entropy argument. The Boolean negation alone does not prove a statement about each fixed monoid.",
+    "references": [
+      "https://arxiv.org/abs/2611.16746v1",
+      "https://arxiv.org/pdf/2611.16746v1"
+    ],
+    "request": 2182,
+    "request_kind": "formalization",
+    "source_digest": "9b8229882e4afd6040317aa4ec68b20e94b198f83295b1ff1e1e273a71a06337",
+    "state": "preparing",
+    "statement": "For every fixed D≥2 and finite monoid M, the following are equivalent: M is a group; every unital monoid cellular automaton on M^(Z^D) is either equicontinuous with entropy 0 or sensitive with entropy ∞; every such zero-entropy automaton is equicontinuous. For a nongroup, the lift F=jPq is a unital cellular automaton with F^t=jP^tq for t≥1, T_F(W,n)≤|M|^|W|(n+1)^|W|, zero entropy, nonequicontinuity and nonsensitivity.",
+    "target": null,
+    "title": "[Formalization] For every fixed D≥2 and finite monoid M, the following are equivalent: M is a group; every unital monoid cellular automaton on M^(Z… | No DOI | Theorem 6, p. 21, group implication; §9, p. 32, finite-monoid and algebraic-constraints question",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.16746v1\n- Public source: https://arxiv.org/pdf/2611.16746v1\n- Source location: Appendix A, Lemma 17, pp. 32–33, group direction; §9, p. 32, motivating monoid question\n- Note location: Corollary 2 and its proof, §2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2 and its proof, §2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every fixed D≥1 and finite monoid M, every zero-entropy unital monoid cellular automaton on M^(Z^D) is equicontinuous if and only if M i… | No DOI | Appendix A, Lemma 17, pp. 32–33, group direction; §9, p. 32, motivating monoid question” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Covers the dimensional boundary omitted by the D≥2 pinned formal claim and gives the complete zero-entropy criterion in dimension one.",
+    "references": [
+      "https://arxiv.org/abs/2611.16746v1",
+      "https://arxiv.org/pdf/2611.16746v1"
+    ],
+    "request": 2183,
+    "request_kind": "formalization",
+    "source_digest": "6e8d4d7720e57cc7031cbbca0f24b1aed02b53c2504af8e93ebeedc1a48177d5",
+    "state": "preparing",
+    "statement": "For every fixed D≥1 and finite monoid M, every zero-entropy unital monoid cellular automaton on M^(Z^D) is equicontinuous if and only if M is a group. For D=1 and a nongroup the witness is the lift of (Px)_z=x_z∨x_(z+1).",
+    "target": null,
+    "title": "[Formalization] For every fixed D≥1 and finite monoid M, every zero-entropy unital monoid cellular automaton on M^(Z^D) is equicontinuous if and only if M i… | No DOI | Appendix A, Lemma 17, pp. 32–33, group direction; §9, p. 32, motivating monoid question",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.16746v1\n- Public source: https://arxiv.org/pdf/2611.16746v1\n- Source location: §9, p. 32, motivating algebraic-constraints question; the Boolean support criterion is not posed in the source\n- Note location: §3, opening paragraph, support formula, Proposition 3 and proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, opening paragraph, support formula, Proposition 3 and proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For D≥1, every Boolean unital monoid cellular automaton is OR over a finite support S⊂Z^D. Its t-th iterate reads tS, with 0S={… | No DOI | §9, p. 32, motivating algebraic-constraints question; the Boolean support criterion is not posed in ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the support obstruction, its converse, the finite-dimensional subsequence argument and the trace bound underlying both the structural uplift and the sharp alphabet result.",
+    "references": [
+      "https://arxiv.org/abs/2611.16746v1",
+      "https://arxiv.org/pdf/2611.16746v1"
+    ],
+    "request": 2184,
+    "request_kind": "formalization",
+    "source_digest": "6a4d4d0d780eb492e7a85ab652cff63b714e7e3c8f7bb5bd215da1d7ac83a0b0",
+    "state": "preparing",
+    "statement": "For D≥1, every Boolean unital monoid cellular automaton is OR over a finite support S⊂Z^D. Its t-th iterate reads tS, with 0S={0}. It is nonsensitive if and only if S is empty or 0∈kS for some integer k≥1. If 0∈kS, then T_F(W,n)≤(n+1)^(k|W|) and H(F)=0; empty support also gives zero entropy.",
+    "target": null,
+    "title": "[Formalization] For D≥1, every Boolean unital monoid cellular automaton is OR over a finite support S⊂Z^D. Its t-th iterate reads tS, with 0S={… | No DOI | §9, p. 32, motivating algebraic-constraints question; the Boolean support criterion is not posed in ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://www.cts.cuni.cz/~kurka/cantor.pdf\n- Source location: §12, Example 6, p. 19; exchange the two Boolean symbols for D=1, and use independent parallel lines for D>1\n- Note location: Corollary 4, equation (3), and its proof, §3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, equation (3), and its proof, §3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every D≥1, the Boolean unital monoid cellular automaton (Qx)_z=x_(z+e1)∨x_(z+2e1) is sensitive and has zero topological ent… | No DOI | §12, Example 6, p. 19; exchange the two Boolean symbols for D=1, and use independent parallel lines ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes Kůrka's known sensitive zero-entropy example and the explicit all-dimensional trace bound. This is a reproof and extension, not a newly posed conjecture or a novelty claim.",
+    "references": [
+      "https://www.cts.cuni.cz/~kurka/cantor.pdf"
+    ],
+    "request": 2185,
+    "request_kind": "formalization",
+    "source_digest": "e5ad64062701f62890031655861b79b34a3449478d37bf98a16cd5ca1c14f70b",
+    "state": "preparing",
+    "statement": "For every D≥1, the Boolean unital monoid cellular automaton (Qx)_z=x_(z+e1)∨x_(z+2e1) is sensitive and has zero topological entropy. For n≥1 and finite W, with L_n=1+ceil(log_2(n+1)), T_Q(W,n)≤[2(n+1)^(2L_n+1)]^|W|. Its iterates satisfy (Q^t x)_z=∨_(k=t)^(2t)x_(z+ke1).",
+    "target": null,
+    "title": "[Formalization] For every D≥1, the Boolean unital monoid cellular automaton (Qx)_z=x_(z+e1)∨x_(z+2e1) is sensitive and has zero topological ent… | No DOI | §12, Example 6, p. 19; exchange the two Boolean symbols for D=1, and use independent parallel lines ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.16746v1\n- Public source: https://arxiv.org/pdf/2611.16746v1\n- Source location: Table 2, p. 31, H=∞ monoid conjecture; Theorem 6, p. 21, group boundary case\n- Note location: Proposition 5, equation (4), and its proof, §4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 5, equation (4), and its proof, §4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every D≥2, give C={0<1<2} the max monoid law and identity 0, and define h(0)=h(1)=0, h(2)=2. Then (Gx)_z=max(h(x_z),x_(z+e1)) is a unital monoid ce… | No DOI | Table 2, p. 31, H=∞ monoid conjecture; Theorem 6, p. 21, group boundary case” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the second conjecture's counterexample, its invariant binary shift and transverse trace lower bound, and the optimality over all smaller monoid alphabets.",
+    "references": [
+      "https://arxiv.org/abs/2611.16746v1",
+      "https://arxiv.org/pdf/2611.16746v1"
+    ],
+    "request": 2186,
+    "request_kind": "formalization",
+    "source_digest": "9820d64011c4bbd8cdb39d87d32a4b703deba4edd43c5cc706f9af6ec63b7b86",
+    "state": "preparing",
+    "statement": "For every D≥2, give C={0<1<2} the max monoid law and identity 0, and define h(0)=h(1)=0, h(2)=2. Then (Gx)_z=max(h(x_z),x_(z+e1)) is a unital monoid cellular automaton with H(G)=∞ and no sensitivity. No finite monoid with fewer than three elements admits a nonsensitive unital cellular automaton of infinite entropy in dimension D≥2.",
+    "target": null,
+    "title": "[Formalization] For every D≥2, give C={0<1<2} the max monoid law and identity 0, and define h(0)=h(1)=0, h(2)=2. Then (Gx)_z=max(h(x_z),x_(z+e1)) is a unital monoid ce… | No DOI | Table 2, p. 31, H=∞ monoid conjecture; Theorem 6, p. 21, group boundary case",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://www.fq.math.ca/Scanned/37-1/shonhiwa.pdf\n- Source location: Shonhiwa, Fibonacci Quarterly 37 (1999), equation (5), p.69 and specialization p.70; Tóth (2010), §6 Case E equation (42), for the primitive formula. The strengthened variable-length inequality is not posed there.\n- Note location: Section 2, equation (3), Lemma 2 and proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, equation (3), Lemma 2 and proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For positive integers d,q, C_d(q)=binomial(d+q-2,d-1) counts weakly increasing positive d-tuples ending in q; if P_d(r) counts … | No DOI | Shonhiwa, Fibonacci Quarterly 37 (1999), equation (5), p.69 and specialization p.70; Tóth (2010), §6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the primitive-tuple counting interpretation, its bridge to the arithmetic Möbius expression already present as g in the earlier source, and the quantitative disjoint injections across different lengths.",
+    "references": [
+      "https://www.fq.math.ca/Scanned/37-1/shonhiwa.pdf"
+    ],
+    "request": 2187,
+    "request_kind": "formalization",
+    "source_digest": "3ebe1e5b5434efe33936ede6973d1484d625c9c5cdf3a286afd24be0e2173369",
+    "state": "preparing",
+    "statement": "For positive integers d,q, C_d(q)=binomial(d+q-2,d-1) counts weakly increasing positive d-tuples ending in q; if P_d(r) counts those of gcd one, then C_d(q)=sum_{gr=q}P_d(r) and P_d(r)=sum_{mq=r}mu(m)C_d(q). For d>=1 and g,r>1, P_(dg)(r)>=P_d(r)+P_g(r)+(d-1)(g-1), with equality in this stronger bound when r=2, and equality in P_(dg)(r)>=P_d(r)+P_g(r) exactly when d=1.",
+    "target": null,
+    "title": "[Formalization] For positive integers d,q, C_d(q)=binomial(d+q-2,d-1) counts weakly increasing positive d-tuples ending in q; if P_d(r) counts … | No DOI | Shonhiwa, Fibonacci Quarterly 37 (1999), equation (5), p.69 and specialization p.70; Tóth (2010), §6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A156/A156833.seq\n- Source location: Revision 11, Comments line 6 and product in Name/Formula; comparison and equality classification are not posed there.\n- Note location: Theorem 1 and Section 2, equations (4)–(5)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and Section 2, equations (4)–(5), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every positive integer n, with a=Tphi, b=MTI, S=T1 and tau the positive divisor count, b(n)-a(n)>=S(n)-tau(n)>=0. The first… | No DOI | Revision 11, Comments line 6 and product in Name/Formula; comparison and equality classification are” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds the universal inter-sequence comparison, its exact decompositions and sharp equality cases. The two individual prime criteria and strict excess over n already have pinned Lean declarations and are excluded as new gaps.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A156/A156833.seq"
+    ],
+    "request": 2188,
+    "request_kind": "formalization",
+    "source_digest": "b47360c039f55d0253452bfa7aeb7f54d2a7f68871ce61a2a5d264977eeef972",
+    "state": "preparing",
+    "statement": "For every positive integer n, with a=Tphi, b=MTI, S=T1 and tau the positive divisor count, b(n)-a(n)>=S(n)-tau(n)>=0. The first equality holds iff Omega(n)<=2 and the second iff n=1 or n is prime. The exact comparison identities are b-a=sum_{dgr=n,g,r>1}phi(d)(P_(dg)(r)-P_d(r)) and S-tau=sum_{dgr=n,g,r>1}P_g(r), where P counts primitive weakly increasing tuples. In particular b(n)>a(n) at every composite n. Omega counts prime factors with multiplicity and Omega(1)=0.",
+    "target": null,
+    "title": "[Formalization] For every positive integer n, with a=Tphi, b=MTI, S=T1 and tau the positive divisor count, b(n)-a(n)>=S(n)-tau(n)>=0. The first… | No DOI | Revision 11, Comments line 6 and product in Name/Formula; comparison and equality classification are",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A156/A156834.seq\n- Source location: Revision 20, product and totient divisor-sum Formula lines 8–9; this real-weight generalization is not posed.\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let h be any real function on the positive integers with h(d)>=h(1)=c>0 for every d, and F(n)=sum_{d|n}h(d). For every n>=1, (M… | No DOI | Revision 20, product and totient divisor-sum Formula lines 8–9; this real-weight generalization is n” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the general structural result without imposing multiplicativity or monotonicity on the weights.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A156/A156834.seq"
+    ],
+    "request": 2189,
+    "request_kind": "formalization",
+    "source_digest": "147397a810deede2c0eeb88ee36deb78073a9c7257020211327ccbda703a619a",
+    "state": "preparing",
+    "statement": "Let h be any real function on the positive integers with h(d)>=h(1)=c>0 for every d, and F(n)=sum_{d|n}h(d). For every n>=1, (MTF)(n)-(Th)(n)>=c(S(n)-tau(n)), with equality iff Omega(n)<=2. At one and primes both transforms equal F; at composites F(n)<(Th)(n)<(MTF)(n). Here (Mf)(n)=sum_{d|n}mu(n/d)f(d), (Tf)(n)=sum_{dq=n}C_d(q)f(d).",
+    "target": null,
+    "title": "[Formalization] Let h be any real function on the positive integers with h(d)>=h(1)=c>0 for every d, and F(n)=sum_{d|n}h(d). For every n>=1, (M… | No DOI | Revision 20, product and totient divisor-sum Formula lines 8–9; this real-weight generalization is n",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A156/A156834.seq\n- Source location: Revision 20, Comments line 6 and Formula line 9 (s=1); the positive integral-power family is not posed.\n- Note location: Corollary 4 and proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4 and proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer s>=1, let J_s(d)=#{(x_1,...,x_s) in {1,...,d}^s:gcd(x_1,...,x_s,d)=1}. Then sum_{d|n}J_s(d)=n^s, J_s(1)=1 and… | No DOI | Revision 20, Comments line 6 and Formula line 9 (s=1); the positive integral-power family is not pos” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the all-exponent consequence and its Jordan-count hypotheses, rather than testing finitely many powers.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A156/A156834.seq"
+    ],
+    "request": 2190,
+    "request_kind": "formalization",
+    "source_digest": "768a9d26cf4334e1acc360dcce129b8fa8bdbd6f2173534b669034551681b027",
+    "state": "preparing",
+    "statement": "For every integer s>=1, let J_s(d)=#{(x_1,...,x_s) in {1,...,d}^s:gcd(x_1,...,x_s,d)=1}. Then sum_{d|n}J_s(d)=n^s, J_s(1)=1 and J_s(d)>=phi(d)d^(s-1)>=1 for d>=1. With a_s=TJ_s and b_s=MT(n maps to n^s), for n>1 each equality a_s(n)=n^s and b_s(n)=n^s holds iff n is prime; b_s(n)-a_s(n)>=S(n)-tau(n), with equality iff Omega(n)<=2.",
+    "target": null,
+    "title": "[Formalization] For every integer s>=1, let J_s(d)=#{(x_1,...,x_s) in {1,...,d}^s:gcd(x_1,...,x_s,d)=1}. Then sum_{d|n}J_s(d)=n^s, J_s(1)=1 and… | No DOI | Revision 20, Comments line 6 and Formula line 9 (s=1); the positive integral-power family is not pos",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A157/A157019.seq\n- Source location: Revision 33, Name, Comments and Formulas, including Hanna generating series and Ollerton 19 May 2021 identities; A157030 rev.14 Name/Formula and A157497 rev.5 Name/Formula.\n- Note location: Section 3, opening paragraphs and Ollerton gcd-sum display",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, opening paragraphs and Ollerton gcd-sum display, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every scalar sequence f, as formal power series sum_{n>=1}(Tf)(n)x^n=sum_{d>=1}f(d)(x/(1-x^d))^d. With K(d,k)=1 when gcd(d,… | No DOI | Revision 33, Name, Comments and Formulas, including Hanna generating series and Ollerton 19 May 2021” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the formal sums to the recorded matrix identities, coefficient identities and gcd representation with exact conventions.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A157/A157019.seq"
+    ],
+    "request": 2191,
+    "request_kind": "formalization",
+    "source_digest": "f3c9badd0b5791c7772f33b7c0bb3e3512c3cb211eeb2f74744e1330571562fd",
+    "state": "preparing",
+    "statement": "For every scalar sequence f, as formal power series sum_{n>=1}(Tf)(n)x^n=sum_{d>=1}f(d)(x/(1-x^d))^d. With K(d,k)=1 when gcd(d,k)=1 and zero otherwise, the row sums of TK (A157030) equal Tphi=a and its first column is S. The matrix T times diag(1,2,...) (A157497) has row sums TI (A157020). For n>=1, sum_{k=1}^n C_(gcd(n,k))(n/gcd(n,k))/phi(n/gcd(n,k))=S(n), and C_d(q)=C_q(d) gives the symmetric form.",
+    "target": null,
+    "title": "[Formalization] For every scalar sequence f, as formal power series sum_{n>=1}(Tf)(n)x^n=sum_{d>=1}f(d)(x/(1-x^d))^d. With K(d,k)=1 when gcd(d,… | No DOI | Revision 33, Name, Comments and Formulas, including Hanna generating series and Ollerton 19 May 2021",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A156/A156838.seq\n- Source location: Revision 11, Name and Comments line 6; A156837 rev.7 Name/Formula; A157019 rev.33 Crossrefs line 18 labels A156838 “Mobius transform”.\n- Note location: Corollary 5 and following transform correction",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5 and following transform correction, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n>=1, S(n)=2 iff n is prime. Put R(n)=sum_{d|n}S(d). Then R(n)=A156838(n), R(n)=3 iff n is prime, and MR=S. The first colum… | No DOI | Revision 11, Name and Comments line 6; A156837 rev.7 Name/Formula; A157019 rev.33 Crossrefs line 18 ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Covers both recorded unweighted prime criteria and the corrected transform direction, including the explicit example.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A156/A156838.seq"
+    ],
+    "request": 2192,
+    "request_kind": "formalization",
+    "source_digest": "9dc8794415de30e6f3f9e5874d49419c8b86c152ccbf6e830dc8becbced6eb72",
+    "state": "preparing",
+    "statement": "For n>=1, S(n)=2 iff n is prime. Put R(n)=sum_{d|n}S(d). Then R(n)=A156838(n), R(n)=3 iff n is prime, and MR=S. The first column of A156837 is tau. The assertion that A156838=MS fails at n=2: R(2)=3 and (MS)(2)=1; the corrected relation is MR=S.",
+    "target": null,
+    "title": "[Formalization] For n>=1, S(n)=2 iff n is prime. Put R(n)=sum_{d|n}S(d). Then R(n)=A156838(n), R(n)=3 iff n is prime, and MR=S. The first colum… | No DOI | Revision 11, Name and Comments line 6; A156837 rev.7 Name/Formula; A157019 rev.33 Crossrefs line 18 ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1515/integ.2010.035\n- Public source: https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A343/A343516.seq\n- Source location: Tóth, Integers 10 (2010), A35, §6 Case E equation (43), pp.417–418; later OEIS A343516 revision 25 and A343553 revision 21 formulas.\n- Note location: Section 3, Manyama divisor-sum and generating-function displays",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, Manyama divisor-sum and generating-function displays, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For positive integers n,l, H_l(n)=sum_{1<=x_1<=...<=x_l<=n}gcd(x_1,...,x_l,n)=sum_{k|n}phi(k)binomial(n/k+l… | DOI:10.1515/integ.2010.035 | Tóth, Integers 10 (2010), A35, §6 Case E equation (43), pp.417–418; later OEIS A343516 revision 25 a” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the general gcd-weighted multiset identity and its generating series, including the length/index distinction.",
+    "references": [
+      "https://doi.org/10.1515/integ.2010.035",
+      "https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A343/A343516.seq"
+    ],
+    "request": 2193,
+    "request_kind": "formalization",
+    "source_digest": "def8b88c970f79fc8c688b1abf560ebcd4ea58fbf5feed5e5bcf90a83318e4df",
+    "state": "preparing",
+    "statement": "For positive integers n,l, H_l(n)=sum_{1<=x_1<=...<=x_l<=n}gcd(x_1,...,x_l,n)=sum_{k|n}phi(k)binomial(n/k+l-1,l), and sum_{n>=1}H_l(n)x^n=sum_{k>=1}phi(k)x^k(1-x^k)^(-l-1). For G=A343553, G(n)=sum_{k|n}phi(k)C_n(n/k)=[x^n]sum_{k>=1}phi(k)x^k(1-x^k)^(-n); G(n)=H_(n-1)(n) for n>=2 and G(1)=1.",
+    "target": null,
+    "title": "[Formalization] For positive integers n,l, H_l(n)=sum_{1<=x_1<=...<=x_l<=n}gcd(x_1,...,x_l,n)=sum_{k|n}phi(k)binomial(n/k+l… | DOI:10.1515/integ.2010.035 | Tóth, Integers 10 (2010), A35, §6 Case E equation (43), pp.417–418; later OEIS A343516 revision 25 a",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A343/A343553.seq\n- Source location: Revision 21, Formula line 10: asymptotic credited to Vaclav Kotesovec, 23 May 2021; the explicit error bound is an extension.\n- Note location: Corollary 8 and proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 8 and proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every n>=2, writing G=A343553, 0<=G(n)-binomial(2n-2,n-1)<=(n-1)2^(n+floor(n/2)-2). As n tends to infinity, G(n)~4^(n-1)/sq… | No DOI | Revision 21, Formula line 10: asymptotic credited to Vaclav Kotesovec, 23 May 2021; the explicit err” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds an exact uniform error estimate and the justified asymptotic limiting passage.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A343/A343553.seq"
+    ],
+    "request": 2194,
+    "request_kind": "formalization",
+    "source_digest": "0d429757ca8c7a16fad728b2e206940f87787a6a69939c8bc881494ba53ac56a",
+    "state": "preparing",
+    "statement": "For every n>=2, writing G=A343553, 0<=G(n)-binomial(2n-2,n-1)<=(n-1)2^(n+floor(n/2)-2). As n tends to infinity, G(n)~4^(n-1)/sqrt(pi*n), because the relative error is O(n^(3/2)2^(-n/2)).",
+    "target": null,
+    "title": "[Formalization] For every n>=2, writing G=A343553, 0<=G(n)-binomial(2n-2,n-1)<=(n-1)2^(n+floor(n/2)-2). As n tends to infinity, G(n)~4^(n-1)/sq… | No DOI | Revision 21, Formula line 10: asymptotic credited to Vaclav Kotesovec, 23 May 2021; the explicit err",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A156/A156839.seq\n- Source location: Revision 6, Name, Comments lines 6–7 and Formula; A145352 revision 5 Name/Comment; A332470 revision 20 Name and Formula lines 7–8.\n- Note location: Corollary 6 and proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6 and proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n>=1 and 1<=j<=n, the (n,j) entry of A156839=MTU is sum_{k|n,k>=j}P_k(n/k), where U is the all-ones lower triangular matrix… | No DOI | Revision 6, Name, Comments lines 6–7 and Formula; A145352 revision 5 Name/Comment; A332470 revision ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the comparison to the actual related matrix rows, proves the exact all-ones criterion and identifies the diagonal primitive count.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A156/A156839.seq"
+    ],
+    "request": 2195,
+    "request_kind": "formalization",
+    "source_digest": "2cc48f7188aa438c9906f5a3bbda215cbcb1955eec6682215b855dd8f24128cc",
+    "state": "preparing",
+    "statement": "For n>=1 and 1<=j<=n, the (n,j) entry of A156839=MTU is sum_{k|n,k>=j}P_k(n/k), where U is the all-ones lower triangular matrix. Its row sum is b(n), and for n>1 its entire row consists of ones iff n is prime. The row sums of A145352=MT diag(I) also equal b(n), its (n,k) entry being kP_k(n/k) for k|n and zero otherwise. P_n(n)=A332470(n), including the recorded coefficient formula [x^n]sum_{k>=1}mu(k)x^k(1-x^k)^(-n).",
+    "target": null,
+    "title": "[Formalization] For n>=1 and 1<=j<=n, the (n,j) entry of A156839=MTU is sum_{k|n,k>=j}P_k(n/k), where U is the all-ones lower triangular matrix… | No DOI | Revision 6, Name, Comments lines 6–7 and Formula; A145352 revision 5 Name/Comment; A332470 revision ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A157/A157019.seq\n- Source location: Revision 33, Mathar Comment line 8 (3 March 2013), Rousseau Comment line 9 (27 June 2017), and generating-function Formula line 11.\n- Note location: Corollary 7 and proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 7 and proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n>=1, S(n) counts unit-right/up monotone lattice paths from (1,1) to integer points on xy=n. Set S(0)=0 and B(n)=sum_{k=0}^… | No DOI | Revision 33, Mathar Comment line 8 (3 March 2013), Rousseau Comment line 9 (27 June 2017), and gener” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the exact source’s path interpretation and transform identity, with finite prefix distinguished from the power-series theorem.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A157/A157019.seq"
+    ],
+    "request": 2196,
+    "request_kind": "formalization",
+    "source_digest": "c942d9b98ea7ed2584b2932d4e6965700d3f73cb9f39f501ed19d2411844533a",
+    "state": "preparing",
+    "statement": "For n>=1, S(n) counts unit-right/up monotone lattice paths from (1,1) to integer points on xy=n. Set S(0)=0 and B(n)=sum_{k=0}^n binomial(n,k)S(k). As formal power series, sum_{n>=0}B(n)x^n=(1-x)^(-1)sum_{d>=1}((x/(1-x))/(1-(x/(1-x))^d))^d. The prefix B(0),...,B(11) is 0,1,4,11,28,67,156,359,818,1847,4146,9275.",
+    "target": null,
+    "title": "[Formalization] For n>=1, S(n) counts unit-right/up monotone lattice paths from (1,1) to integer points on xy=n. Set S(0)=0 and B(n)=sum_{k=0}^… | No DOI | Revision 33, Mathar Comment line 8 (3 March 2013), Rousseau Comment line 9 (27 June 2017), and gener",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.7153/mia-2024-27-15\n- Public source: https://files.ele-math.com/articles/mia-27-15.pdf\n- Source location: Freewan and Hayajneh, §1, Conjecture 3, p. 195\n- Note location: Theorem 1, pp. 1–3, construction (4)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, pp. 1–3, construction (4), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m pairs of positive definite complex n by n matrices A_i,B_i with sums A,B, set q=sr, L=Σ(A_i^s #_t B_i^s)^r and R=(A^((1−t)qp/2) B^(tqp) A^((1−t)qp/2))^(1/p… | DOI:10.7153/mia-2024-27-15 | Freewan and Hayajneh, §1, Conjecture 3, p. 195” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the fixed witness to every interior weight and every proper Ky Fan norm, including Conjecture 3 and its s=2 specialization.",
+    "references": [
+      "https://doi.org/10.7153/mia-2024-27-15",
+      "https://files.ele-math.com/articles/mia-27-15.pdf"
+    ],
+    "request": 2197,
+    "request_kind": "formalization",
+    "source_digest": "4130e33d9015f3f2ecf86f8b5a907df2085c728b272fba28e0eebfcf0346f9aa",
+    "state": "preparing",
+    "statement": "For m pairs of positive definite complex n by n matrices A_i,B_i with sums A,B, set q=sr, L=Σ(A_i^s #_t B_i^s)^r and R=(A^((1−t)qp/2) B^(tqp) A^((1−t)qp/2))^(1/p), where #_t is the weighted geometric mean. For every s>0 other than 1, r=1/s, m,n≥2 and ε>0, some real symmetric inputs within ε of I in operator norm have A=B=R=mI and sum of the k largest eigenvalues of L greater than km simultaneously for every 1≤k<n, 0<t<1 and p>0.",
+    "target": null,
+    "title": "[Formalization] For m pairs of positive definite complex n by n matrices A_i,B_i with sums A,B, set q=sr, L=Σ(A_i^s #_t B_i^s)^r and R=(A^((1−t)qp/2) B^(tqp) A^((1−t)qp/2))^(1/p… | DOI:10.7153/mia-2024-27-15 | Freewan and Hayajneh, §1, Conjecture 3, p. 195",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.7153/mia-19-56\n- Public source: https://files.ele-math.com/articles/mia-19-56.pdf\n- Source location: Dinh, Theorem 2.2, first inequality in (2.3), p. 767\n- Note location: Theorem 1, positive cases, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, positive cases, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m pairs of positive definite complex n by n matrices A_i,B_i with sums A,B, set q=sr, L=Σ(A_i^s #_t B_i^s)^r and R=(A^((1−t)qp/2) B^(tqp) A^((1−t)qp/2))^(1/… | DOI:10.7153/mia-19-56 | Dinh, Theorem 2.2, first inequality in (2.3), p. 767” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Completes the boundary classification.",
+    "references": [
+      "https://doi.org/10.7153/mia-19-56",
+      "https://files.ele-math.com/articles/mia-19-56.pdf"
+    ],
+    "request": 2198,
+    "request_kind": "formalization",
+    "source_digest": "81fe3fb2dcbfdb9b867027e11fdda3ad87d8baea214c037788f5cc37c3b78165",
+    "state": "preparing",
+    "statement": "For m pairs of positive definite complex n by n matrices A_i,B_i with sums A,B, set q=sr, L=Σ(A_i^s #_t B_i^s)^r and R=(A^((1−t)qp/2) B^(tqp) A^((1−t)qp/2))^(1/p), where #_t is the weighted geometric mean. For m,n≥1, p,r,s>0, sr=1 and 0≤t≤1, every unitarily invariant norm satisfies N(L)≤N(R) when s=1 or t∈{0,1}. At t=0,1 both matrices equal A,B respectively.",
+    "target": null,
+    "title": "[Formalization] For m pairs of positive definite complex n by n matrices A_i,B_i with sums A,B, set q=sr, L=Σ(A_i^s #_t B_i^s)^r and R=(A^((1−t)qp/2) B^(tqp) A^((1−t)qp/2))^(1/… | DOI:10.7153/mia-19-56 | Dinh, Theorem 2.2, first inequality in (2.3), p. 767",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.7153/mia-2024-27-15\n- Public source: https://files.ele-math.com/articles/mia-27-15.pdf\n- Source location: Freewan and Hayajneh, §1, Conjecture 3, p. 195\n- Note location: Section 2, (2)–(3), Lemma 3, pp. 2–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, (2)–(3), Lemma 3, pp. 2–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let s>0, f(X)=(X^s−I)/s near I in real symmetric order two and G_X(H)=(Df_X)⁻¹(D²f_X[H,H]−s Df_X[H] X^(−s) Df_X[H]). For P,Q near I, Y(t)=(P^s #_t Q^s)^(1/s) sat… | DOI:10.7153/mia-2024-27-15 | Freewan and Hayajneh, §1, Conjecture 3, p. 195” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides the curvature identity and the sign needed for the simultaneous counterexamples.",
+    "references": [
+      "https://doi.org/10.7153/mia-2024-27-15",
+      "https://files.ele-math.com/articles/mia-27-15.pdf"
+    ],
+    "request": 2199,
+    "request_kind": "formalization",
+    "source_digest": "870cc0f304434842729399331f16024f10c3b2a672664ba4a68b9233a6611127",
+    "state": "preparing",
+    "statement": "Let s>0, f(X)=(X^s−I)/s near I in real symmetric order two and G_X(H)=(Df_X)⁻¹(D²f_X[H,H]−s Df_X[H] X^(−s) Df_X[H]). For P,Q near I, Y(t)=(P^s #_t Q^s)^(1/s) satisfies Y″=−G_Y(Y′). For F exchanging coordinates, E=diag(0,1), real a and u=(s²−1)/6, the (1,1) entry of G_(I+xF)(E+axF) is (u²−(a+u)²)x²+O(x³) as x→0.",
+    "target": null,
+    "title": "[Formalization] Let s>0, f(X)=(X^s−I)/s near I in real symmetric order two and G_X(H)=(Df_X)⁻¹(D²f_X[H,H]−s Df_X[H] X^(−s) Df_X[H]). For P,Q near I, Y(t)=(P^s #_t Q^s)^(1/s) sat… | DOI:10.7153/mia-2024-27-15 | Freewan and Hayajneh, §1, Conjecture 3, p. 195",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.7153/mia-2024-27-15\n- Public source: https://files.ele-math.com/articles/mia-27-15.pdf\n- Source location: Freewan and Hayajneh, §1, Conjecture 3, p. 195\n- Note location: Corollary 4, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m pairs of positive definite complex n by n matrices A_i,B_i with sums A,B, set q=sr, L=Σ(A_i^s #_t B_i^s)^r and R=(A^((1−t)qp/2) B^(tqp) A^((1−t)qp/2))^(1/p… | DOI:10.7153/mia-2024-27-15 | Freewan and Hayajneh, §1, Conjecture 3, p. 195” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Quantifies persistence into the interior independently of p and uniformly on compact weight intervals.",
+    "references": [
+      "https://doi.org/10.7153/mia-2024-27-15",
+      "https://files.ele-math.com/articles/mia-27-15.pdf"
+    ],
+    "request": 2200,
+    "request_kind": "formalization",
+    "source_digest": "0d40402a3880a5b9dff73fbeecd5a6c566b0807b2961c5f027c9294806fef736",
+    "state": "preparing",
+    "statement": "For m pairs of positive definite complex n by n matrices A_i,B_i with sums A,B, set q=sr, L=Σ(A_i^s #_t B_i^s)^r and R=(A^((1−t)qp/2) B^(tqp) A^((1−t)qp/2))^(1/p), where #_t is the weighted geometric mean. For fixed s>0, s≠1 and the inputs of Theorem 1 with m,n≥2 and A=B=mI, on each compact interval J⊂(0,1) there is η>0 such that for every t∈J, 1<sr<1+η and p>0 the k largest eigenvalues of L sum to more than k m^(sr) for all 1≤k<n.",
+    "target": null,
+    "title": "[Formalization] For m pairs of positive definite complex n by n matrices A_i,B_i with sums A,B, set q=sr, L=Σ(A_i^s #_t B_i^s)^r and R=(A^((1−t)qp/2) B^(tqp) A^((1−t)qp/2))^(1/p… | DOI:10.7153/mia-2024-27-15 | Freewan and Hayajneh, §1, Conjecture 3, p. 195",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24810640\n- Public source: https://doi.org/10.5281/zenodo.24810640\n- Source location: Kang, Proposition 3.1 and first question in the closing paragraph, p. 5\n- Note location: Theorem 2, statement p. 2 and proof, (5) and sharpness paragraph p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, statement p. 2 and proof, (5) and sharpness paragraph p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m pairs of positive definite complex n by n matrices A_i,B_i with sums A,B, set q=sr, L=Σ(A_i^s #_t B_i^s)^r and R=(A^((1−t)qp/2) B… | DOI:10.5281/zenodo.24810640 | Kang, Proposition 3.1 and first question in the closing paragraph, p. 5” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Settles Kang’s trace question for 0<s<1 and identifies the sharp cutoff.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24810640"
+    ],
+    "request": 2201,
+    "request_kind": "formalization",
+    "source_digest": "231bd8f22cb8543440491381a45f5f7527816603ebe2ec2f9dbd7137b680a732",
+    "state": "preparing",
+    "statement": "For m pairs of positive definite complex n by n matrices A_i,B_i with sums A,B, set q=sr, L=Σ(A_i^s #_t B_i^s)^r and R=(A^((1−t)qp/2) B^(tqp) A^((1−t)qp/2))^(1/p), where #_t is the weighted geometric mean. For all m,n≥1, s,r,p>0, q≥1 and 0≤t≤1 put H_i=(1−t)log A_i+t log B_i and H=(1−t)log A+t log B. Then tr L≤Σtr exp(qH_i)≤tr exp(qH)≤tr R. The middle step is strict if m>1 and q>1. At q=1 equality holds for A_i=B_i. For 0<q<1 and m>1 scalar unit pairs give m>m^q.",
+    "target": null,
+    "title": "[Formalization] For m pairs of positive definite complex n by n matrices A_i,B_i with sums A,B, set q=sr, L=Σ(A_i^s #_t B_i^s)^r and R=(A^((1−t)qp/2) B… | DOI:10.5281/zenodo.24810640 | Kang, Proposition 3.1 and first question in the closing paragraph, p. 5",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.15352/afa/06-4-301\n- arXiv: https://arxiv.org/abs/1406.5686v2\n- Public source: https://arxiv.org/abs/1406.5686v2\n- Source location: Hansen, Corollary 3.3 and Remark 3.4, p. 8\n- Note location: Section 3, (6), p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, (6), p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any finite nonempty family of positive definite pairs A_i,B_i with sums A,B, 0≤t≤1 and a fixed Hermitian K of the same size, Σ tr exp(K+(1−t)log A_i+t log B_i) ≤ … | DOI:10.15352/afa/06-4-301 | Hansen, Corollary 3.3 and Remark 3.4, p. 8” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The common shift permits summation for every sr≥1.",
+    "references": [
+      "https://arxiv.org/abs/1406.5686v2",
+      "https://doi.org/10.15352/afa/06-4-301"
+    ],
+    "request": 2202,
+    "request_kind": "formalization",
+    "source_digest": "6da94d7ee5222ebf92b7724af5a4ea13b33e64327dd5d26c5370a071e5f35fc3",
+    "state": "preparing",
+    "statement": "For any finite nonempty family of positive definite pairs A_i,B_i with sums A,B, 0≤t≤1 and a fixed Hermitian K of the same size, Σ tr exp(K+(1−t)log A_i+t log B_i) ≤ tr exp(K+(1−t)log A+t log B).",
+    "target": null,
+    "title": "[Formalization] For any finite nonempty family of positive definite pairs A_i,B_i with sums A,B, 0≤t≤1 and a fixed Hermitian K of the same size, Σ tr exp(K+(1−t)log A_i+t log B_i) ≤ … | DOI:10.15352/afa/06-4-301 | Hansen, Corollary 3.3 and Remark 3.4, p. 8",
+    "translations": {}
   }
 ]

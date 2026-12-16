@@ -7120,7 +7120,7 @@
     "request": 2144,
     "request_kind": "formalization",
     "source_digest": "f9ef6dcc90ac40b77c94e915c3393cf5533c0029bd2e8dae5dddfb732813dea7",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Linear packings: uniqueness of completion on k(k-1)+2 points",
