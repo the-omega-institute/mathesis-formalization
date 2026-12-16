@@ -7067,7 +7067,7 @@
     "request": 2143,
     "request_kind": "formalization",
     "source_digest": "a5260d22a3040a2018aa4690f48b757696c8eddb9ee8000007f42a3539271672",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Cooling codes: count replication-ten points by the second moment",
@@ -7165,6 +7165,259 @@
     "statement": "For a,b>=0, set s=a+b and h=floor(s/2), and define M_{a,b}(n)=2^(-4n) sum_{i,j=-n}^n binom(2n,n+i)binom(2n,n+j)(i+j)^(2a)(i-j)^(2b), with 0^0=1. There is a unique P_{a,b} in Z[X] satisfying P_{a,b}(n)=2^h M_{a,b}(n) for all n>=0; it has degree s and leading coefficient 2^h product_{j=1}^a(2j-1) product_{j=1}^b(2j-1). Its reduction in F_2[X] is (X)_h for s=2h and X(X)_h for s=2h+1. The least positive integer D with D M_{a,b} in Z[X] is exactly 2^h. Empty products are 1.",
     "target": null,
     "title": "[Formalization] For a,b>=0, set s=a+b and h=floor(s/2), and define M_{a,b}(n)=2^(-4n) sum_{i,j=-n}^n binom(2n,n+i)binom(2n,n+j)(i+j)^(2a)(i-j)^… | No DOI | Section 3.3, p.10, conjecture after Theorem 9 gives the diagonal existence case; the unequal-exponen",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1012.6008v1\n- Public source: https://arxiv.org/abs/1012.6008v1\n- Source location: Proposition 2.2, equation (9), provides the general multivariate moment expansion; the four-axis specialization and integral basis are derived in the note.\n- Note location: Equations (2)-(3), proof of Theorem 1, p.2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Equations (2)-(3), proof of Theorem 1, p.2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a,b,n>=0 and s=a+b, let c_m count set partitions of 2a labeled U-positions and 2b labeled V-positions into m nonempty monoc… | No DOI | Proposition 2.2, equation (9), provides the general multivariate moment expansion; the four-axis spe” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Generalizes the exact partition-count representation from the pinned diagonal proof and provides the constructive coefficient formula for all mixed moments.",
+    "references": [
+      "https://arxiv.org/abs/1012.6008v1"
+    ],
+    "request": 2146,
+    "request_kind": "formalization",
+    "source_digest": "b94e8c285fc4150a191e657bfdfeb764ecb110c1da3fd07383e5245187de64e1",
+    "state": "preparing",
+    "statement": "For a,b,n>=0 and s=a+b, let c_m count set partitions of 2a labeled U-positions and 2b labeled V-positions into m nonempty monochromatic blocks of positive even size. Then M_{a,b}(n)=sum_{m=0}^s c_m 2^(-m)(2n)_m. With K_m(X)=(X)_{ceil(m/2)} product_{j=0}^{floor(m/2)-1}(2X-2j-1), the polynomial P_{a,b}(X)=sum_{m=0}^s c_m 2^(floor(s/2)-floor(m/2))K_m(X) has those normalized moments as its values, including the empty case.",
+    "target": null,
+    "title": "[Formalization] For a,b,n>=0 and s=a+b, let c_m count set partitions of 2a labeled U-positions and 2b labeled V-positions into m nonempty monoc… | No DOI | Proposition 2.2, equation (9), provides the general multivariate moment expansion; the four-axis spe",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1411.1477v2\n- Public source: https://cs.uwaterloo.ca/journals/JIS/VOL19/Brent/brent9.pdf\n- Source location: Section 3.3 displayed even moments motivate this value-versus-coefficient distinction; the general parity statement is not asserted in the source.\n- Note location: Paragraph after Theorem 1, p.3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Paragraph after Theorem 1, p.3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every a,b>=0 and every integer n, the normalized integer polynomial P_{a,b}(n) is even if a+b>=4; for a+b=1,2,3 it is congr… | No DOI | Section 3.3 displayed even moments motivate this value-versus-coefficient distinction; the general p” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the exact integer-value parity consequence without confusing integer-valued polynomials with ordinary coefficient integrality.",
+    "references": [
+      "https://arxiv.org/abs/1411.1477v2",
+      "https://cs.uwaterloo.ca/journals/JIS/VOL19/Brent/brent9.pdf"
+    ],
+    "request": 2147,
+    "request_kind": "formalization",
+    "source_digest": "8de7cdf9946e1824c3ef08c44f6c0bfcf6e248ff41dbd3a345dadb16a1435669",
+    "state": "preparing",
+    "statement": "For every a,b>=0 and every integer n, the normalized integer polynomial P_{a,b}(n) is even if a+b>=4; for a+b=1,2,3 it is congruent to n modulo 2; P_{0,0}(n)=1.",
+    "target": null,
+    "title": "[Formalization] For every a,b>=0 and every integer n, the normalized integer polynomial P_{a,b}(n) is even if a+b>=4; for a+b=1,2,3 it is congr… | No DOI | Section 3.3 displayed even moments motivate this value-versus-coefficient distinction; the general p",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1411.1477v2\n- Public source: https://cs.uwaterloo.ca/journals/JIS/VOL19/Brent/brent9.pdf\n- Source location: Theorem 9 and the following coefficient conjecture, section 3.3; exact content is a refinement proved in the note.\n- Note location: Corollary 2, p.3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, p.3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a,b>0, the greatest common divisor of all coefficients of P_{a,b} is 1. For r>=0, the greatest common divisor of the coeffi… | No DOI | Theorem 9 and the following coefficient conjecture, section 3.3; exact content is a refinement prove” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Strengthens integrality to a sharp coefficient gcd and formalizes the short evaluation-at-one primitivity argument.",
+    "references": [
+      "https://arxiv.org/abs/1411.1477v2",
+      "https://cs.uwaterloo.ca/journals/JIS/VOL19/Brent/brent9.pdf"
+    ],
+    "request": 2148,
+    "request_kind": "formalization",
+    "source_digest": "f6b49189a90453078e75cc6195d7428045e0ecc9ce01512ece15ea60e81ee1b4",
+    "state": "preparing",
+    "statement": "For a,b>0, the greatest common divisor of all coefficients of P_{a,b} is 1. For r>=0, the greatest common divisor of the coefficients of sum_{k=0}^{2r}(-1)^k binom(2r,k)Q_k(X)Q_{2r-k}(X) is exactly 2^r, including r=0.",
+    "target": null,
+    "title": "[Formalization] For a,b>0, the greatest common divisor of all coefficients of P_{a,b} is 1. For r>=0, the greatest common divisor of the coeffi… | No DOI | Theorem 9 and the following coefficient conjecture, section 3.3; exact content is a refinement prove",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "The Books pin inspected is trureturing@782362281e5e99d8ee0ab85830d6c096fa481c85. Bounded D5, OmegaMath and Frozen searches used Kogut, Kirkwood, symmetric mass generation, mirror wall, odd parity threshold, twisted parity trace and fermionic threshold variants. The Kirkwood–Dirac information-theory hit is unrelated. H16 alone produced ordinary numeric-variable matches. No same-statement frozen declaration was demonstrated; this is not an exhaustive absence claim. The complete proof here supplies its own changing-history, graded support, gauge-semigroup and spectral/trace limit arguments rather than borrowing a general stability theorem with unmatched assumptions.\n\nOpen and closed trureturing-requests searches covered mirror parity, H16, odd-parity, Kogut, mirror/gap titles, symmetric mass, twisted trace and the 2640/odd terms. Inspected returned statement/topic candidates did not match this result. Reuse this request if a matching formalization is found rather than opening another request for its translation or proof.",
+    "motivation": "§7.3.4, uniform separation of every odd state and the sterile upper trial. The original Chapter 7 consumer is [English](https://github.com/the-omega-institute/trureturing-books/blob/fa51ed8138b1bb743a4e9ce9df2768e1472bf021/books/omega-unification/en/ch07-chiral-three-generations.md#L901) and its aligned Chinese edition.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/fa51ed8138b1bb743a4e9ce9df2768e1472bf021/books/omega-unification/en/appendix-a-h16-odd-threshold.md#L43",
+      "https://github.com/the-omega-institute/trureturing-books/blob/fa51ed8138b1bb743a4e9ce9df2768e1472bf021/books/omega-unification/en/appendix-a-h16-odd-threshold.md#L61",
+      "https://github.com/the-omega-institute/trureturing-books/blob/fa51ed8138b1bb743a4e9ce9df2768e1472bf021/books/omega-unification/en/ch07-chiral-three-generations.md#L901",
+      "https://github.com/the-omega-institute/trureturing-books/blob/fa51ed8138b1bb743a4e9ce9df2768e1472bf021/books/omega-unification/en/ch07-chiral-three-generations.md#sec-ou-ch07-smg-balanced-selection-and-leakage",
+      "https://github.com/the-omega-institute/trureturing-books/blob/fa51ed8138b1bb743a4e9ce9df2768e1472bf021/books/omega-unification/zh/appendix-a-h16-odd-threshold.md#L43"
+    ],
+    "request": 2149,
+    "request_kind": "formalization",
+    "source_digest": "3ebfb278c8119b681f7ff769883cde27c89dcc3e151e77c190b5f0228ff58b60",
+    "state": "preparing",
+    "statement": "the complete model and result stated above, with every displayed quantifier, domain, normalization, endpoint and limit retained.",
+    "target": null,
+    "title": "[Formalization] Odd-parity threshold at every positive gauge coupling | No DOI | Omega Unification, Appendix A, H16 odd-parity threshold (2)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "The Books pin inspected is trureturing@782362281e5e99d8ee0ab85830d6c096fa481c85. Bounded D5, OmegaMath and Frozen searches used Kogut, Kirkwood, symmetric mass generation, mirror wall, odd parity threshold, twisted parity trace and fermionic threshold variants. The Kirkwood–Dirac information-theory hit is unrelated. H16 alone produced ordinary numeric-variable matches. No same-statement frozen declaration was demonstrated; this is not an exhaustive absence claim. The complete proof here supplies its own changing-history, graded support, gauge-semigroup and spectral/trace limit arguments rather than borrowing a general stability theorem with unmatched assumptions.\n\nOpen and closed trureturing-requests searches covered mirror parity, H16, odd-parity, Kogut, mirror/gap titles, symmetric mass, twisted trace and the 2640/odd terms. Inspected returned statement/topic candidates did not match this result. Reuse this request if a matching formalization is found rather than opening another request for its translation or proof.",
+    "motivation": "§7.3.4, independent closed-time twist comparison and physical heat traces. The original Chapter 7 consumer is [English](https://github.com/the-omega-institute/trureturing-books/blob/fa51ed8138b1bb743a4e9ce9df2768e1472bf021/books/omega-unification/en/ch07-chiral-three-generations.md#L901) and its aligned Chinese edition.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/fa51ed8138b1bb743a4e9ce9df2768e1472bf021/books/omega-unification/en/appendix-a-h16-odd-threshold.md#L545",
+      "https://github.com/the-omega-institute/trureturing-books/blob/fa51ed8138b1bb743a4e9ce9df2768e1472bf021/books/omega-unification/en/appendix-a-h16-odd-threshold.md#L574",
+      "https://github.com/the-omega-institute/trureturing-books/blob/fa51ed8138b1bb743a4e9ce9df2768e1472bf021/books/omega-unification/en/ch07-chiral-three-generations.md#L901",
+      "https://github.com/the-omega-institute/trureturing-books/blob/fa51ed8138b1bb743a4e9ce9df2768e1472bf021/books/omega-unification/en/ch07-chiral-three-generations.md#sec-ou-ch07-smg-balanced-selection-and-leakage",
+      "https://github.com/the-omega-institute/trureturing-books/blob/fa51ed8138b1bb743a4e9ce9df2768e1472bf021/books/omega-unification/zh/appendix-a-h16-odd-threshold.md#L545"
+    ],
+    "request": 2150,
+    "request_kind": "formalization",
+    "source_digest": "34790390ccf9df72d308015a909d5a1c8ff4e0ca96961535e05bc32139b4be0d",
+    "state": "preparing",
+    "statement": "the complete model and result stated above, with every displayed quantifier, domain, normalization, endpoint and limit retained.",
+    "target": null,
+    "title": "[Formalization] Positivity and parity comparison for closed-time twisted traces | No DOI | Omega Unification, Appendix A, H16 twisted traces (12)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1407.3533\n- Public source: https://maths-people.anu.edu.au/~brent/pd/rpb259_JIS.pdf\n- Source location: Page 2, equations (4)-(6), defines Q; the doubled-argument exact valuation is proved in the note using BOOP Theorem 1.\n- Note location: Corollary 3, p.3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, p.3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every b>=0, define Q_b(X) by Q_b(n)=2^(b-2n) sum_{i=-n}^n binom(2n,n+i)i^(2b). Then Q_b(2X)=2^ceil(b/2) P_{0,b}(X), and 2^c… | No DOI | Page 2, equations (4)-(6), defines Q; the doubled-argument exact valuation is proved in the note usi” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the exact single-moment coefficient valuation supplied by the mixed boundary specialization.",
+    "references": [
+      "https://arxiv.org/abs/1407.3533",
+      "https://maths-people.anu.edu.au/~brent/pd/rpb259_JIS.pdf"
+    ],
+    "request": 2151,
+    "request_kind": "formalization",
+    "source_digest": "0366460ffdb10015ee9a24285008727534fb98cc6c044dd9d3145e4eeca6b393",
+    "state": "preparing",
+    "statement": "For every b>=0, define Q_b(X) by Q_b(n)=2^(b-2n) sum_{i=-n}^n binom(2n,n+i)i^(2b). Then Q_b(2X)=2^ceil(b/2) P_{0,b}(X), and 2^ceil(b/2) is the largest power of two dividing every coefficient of Q_b(2X).",
+    "target": null,
+    "title": "[Formalization] For every b>=0, define Q_b(X) by Q_b(n)=2^(b-2n) sum_{i=-n}^n binom(2n,n+i)i^(2b). Then Q_b(2X)=2^ceil(b/2) P_{0,b}(X), and 2^c… | No DOI | Page 2, equations (4)-(6), defines Q; the doubled-argument exact valuation is proved in the note usi",
     "translations": {}
   }
 ]

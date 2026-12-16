@@ -1,0 +1,43 @@
+[
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1411.1477v2\n- Public source: https://cs.uwaterloo.ca/journals/JIS/VOL19/Brent/brent9.pdf\n- Source location: Section 3.3, Theorem 9 gives polynomiality; the uniform minimal recurrence and reduced denominator are consequences proved in the note.\n- Note location: Corollary 4, p.3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, p.3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every r>=0, with E the forward shift, (E-16)^(2r+1) W_{2r}=0 for all n>=0. No nonzero constant-coefficient recurrence over … | No DOI | Section 3.3, Theorem 9 gives polynomiality; the uniform minimal recurrence and reduced denominator a” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds the exact annihilator and rational generating-function structure and explains the known OEIS recurrences in one theorem.",
+    "references": [
+      "https://arxiv.org/abs/1411.1477v2",
+      "https://cs.uwaterloo.ca/journals/JIS/VOL19/Brent/brent9.pdf"
+    ],
+    "request": 2152,
+    "request_kind": "formalization",
+    "source_digest": "1f78fb552398e98e73845533e4fe06446a7af08db3f65a00c6264ae15268c3b2",
+    "state": "preparing",
+    "statement": "For every r>=0, with E the forward shift, (E-16)^(2r+1) W_{2r}=0 for all n>=0. No nonzero constant-coefficient recurrence over Q of order below 2r+1 annihilates the sequence even eventually. Its ordinary generating function has reduced denominator exactly (1-16z)^(2r+1).",
+    "target": null,
+    "title": "[Formalization] For every r>=0, with E the forward shift, (E-16)^(2r+1) W_{2r}=0 for all n>=0. No nonzero constant-coefficient recurrence over … | No DOI | Section 3.3, Theorem 9 gives polynomiality; the uniform minimal recurrence and reduced denominator a",
+    "translations": {}
+  }
+]
