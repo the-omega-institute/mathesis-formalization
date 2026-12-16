@@ -2640,5 +2640,55 @@
     "target": null,
     "title": "Derive the 94-block bound from paired incidence containment",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Pinned trureturing commit: `930f5dc4be63717284eb751a511d44da4f301d39`. The actual [FiniteSpectralTripleSM source](https://github.com/the-omega-institute/trureturing/blob/930f5dc4be63717284eb751a511d44da4f301d39/D5/S3/Quantum/Gauge/FiniteSpectralTripleSM.lean), [frozen declaration state](https://github.com/the-omega-institute/trureturing/blob/930f5dc4be63717284eb751a511d44da4f301d39/Golden/Frozen/state/D5/S3/Quantum/Gauge/FiniteSpectralTripleSM.lean.json) and [Blueprint](https://github.com/the-omega-institute/trureturing/blob/930f5dc4be63717284eb751a511d44da4f301d39/Blueprint/D5/S3/Quantum/Gauge/FiniteSpectralTripleSM.md) were read. The reused declarations cover the quaternion special-unitary map, reduced cover and its kernel, lifted phases and hypercharges, Higgs fluctuation, quadratic Dirac moment, radial spectral action and its minimum criterion. They do not state the same-CAR two-endpoint log response, its ordered four-mode contraction or the $1+2/M^2$ correction. The positive-radius criterion is used only with $a>0$ and the positive fourth Yukawa moment.\n\nAll-state request searches used Higgs CAR, H16 Higgs, Higgs pairing, spectral Higgs, mixed/connected Higgs response, the environment ID and the exact source locator. The related bodies #758–760 concern graded or EOM–IBP lepton occupation, #2154–2155 the original thermal wall and Weyl obstruction, #2176–2179 independent-source products, Ward and generator obstructions, and #2209/#2212/#2213 quadratic-factor and Gauss boundaries. None of those checked statements is this new response theorem. Keyword hits #2081 (prime-driven Hopf/RH criterion) and #1063 (cyclic orbit codes) are unrelated. This records a bounded statement-level deduplication, not an exhaustive absence claim about every declaration or request.",
+    "motivation": "[Chapter 15, §15.2](https://github.com/the-omega-institute/trureturing-books/blob/baef5755322c37f6fd1a55958f58302a574f07a4/books/omega-unification/en/ch15-unified-verdict-and-open-roadmap.md#152-five-structural-tensions-across-the-replay-archive) needs a derived mixed amplitude response at fixed links in one finite trace. Its preceding Wilson/radius four-state example is a different observable and remains separate.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/baef5755322c37f6fd1a55958f58302a574f07a4/books/omega-unification/en/appendix-h-h16-spectral-higgs.md#thm-ou-apph-h16-spectral-higgs-response",
+      "https://github.com/the-omega-institute/trureturing-books/blob/baef5755322c37f6fd1a55958f58302a574f07a4/books/omega-unification/en/ch15-unified-verdict-and-open-roadmap.md#152-five-structural-tensions-across-the-replay-archive",
+      "https://github.com/the-omega-institute/trureturing-books/blob/baef5755322c37f6fd1a55958f58302a574f07a4/books/omega-unification/zh/appendix-h-h16-spectral-higgs.md#thm-ou-apph-h16-spectral-higgs-response",
+      "https://github.com/the-omega-institute/trureturing/blob/930f5dc4be63717284eb751a511d44da4f301d39/Blueprint/D5/S3/Quantum/Gauge/FiniteSpectralTripleSM.md",
+      "https://github.com/the-omega-institute/trureturing/blob/930f5dc4be63717284eb751a511d44da4f301d39/D5/S3/Quantum/Gauge/FiniteSpectralTripleSM.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/930f5dc4be63717284eb751a511d44da4f301d39/Golden/Frozen/state/D5/S3/Quantum/Gauge/FiniteSpectralTripleSM.lean.json"
+    ],
+    "request": 2215,
+    "request_kind": "formalization",
+    "source_digest": "3a8e324263139ccf851ccb0ce2de304371d32764547450ca39bfba6c68d901f4",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Connected response of the spectral Higgs pair on the H16 wall | No DOI | Omega Unification, Appendix H.6.6, connected response of the spectral Higgs pair on the H16 wall",
+    "translations": {}
   }
 ]
