@@ -2789,7 +2789,7 @@
     "request": 2217,
     "request_kind": "formalization",
     "source_digest": "2a47908bb8d41c154a46adb68c28ac7eb09be5bf9e9016f9b3db5f80ee5a37cb",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Reduce the 102-block bound under a free involution to a 48-row covering hypothesis",
@@ -2833,16 +2833,68 @@
     "motivation": "",
     "references": [
       "https://github.com/the-omega-institute/trureturing-books",
-      "https://github.com/the-omega-institute/trureturing-books/blob/8a8d5fc248672e722b41ad83c5886b1e036fa117/books/omega-unification/en/appendix-h-native-gauge-higgs-preparation.md",
-      "https://github.com/the-omega-institute/trureturing-books/blob/8a8d5fc248672e722b41ad83c5886b1e036fa117/books/omega-unification/zh/appendix-h-native-gauge-higgs-preparation.md"
+      "https://github.com/the-omega-institute/trureturing-books/blob/494cdc66a1f74f52f37c5b090b64eebf03c46363/books/omega-unification/en/appendix-h-native-gauge-higgs-preparation.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/494cdc66a1f74f52f37c5b090b64eebf03c46363/books/omega-unification/zh/appendix-h-native-gauge-higgs-preparation.md"
     ],
     "request": 2218,
     "request_kind": "formalization",
-    "source_digest": "554234e75576b87c98951f59451c654c4b80a4aba7660eea7e2f03d510cce6e4",
+    "source_digest": "4107bd7e7325fd9ff98583c439d4f95ed7a3c6f76266994f994213fd204c37fd",
     "state": "preparing",
     "statement": "Use precisely H.7.1–2: the signed rational unit-quaternion state space, all 64 separately counted ordered principal bilateral half-step addresses, the strict half-step overlap guard, the stated height-normalized reversible addressed flow, and its countable positive common-weight scaling. RH is an input for the critical-line coordinates. Keep the separate nonvanishing and zero-count premises. Index every signed nontrivial-zero occurrence, retaining analytic multiplicity slots, with every prior mass positive and total mass one. The gain is finite and strictly positive. The tilt is z_l=kappa*|gamma_l|. Draw a mark once and retain it in the stationary two-sided addressed path law.\n\nThe comparison is the exact memoryless law with initial distribution mu and transition L/mu. Equivalently, at each source state it mixes the marked transition kernels with the actual source posterior pi_q. It is not an unconditional independent redraw from the original mark prior. These laws agree on the complete unmarked signed addressed one-instruction law, including duration.\n\nPush both laws through the same H.7.2 map of one 22-instruction history to the open 3-by-2-by-1 box: six signed site labels, five two-step tree links and two extra links, with the two stated signed closure tests and their respective reverse-tree fallbacks. Discard no history. Keep the weak left lift and right product, chronological ordering and link orientations. For fixed rho>0, q_site is the unit label and h=rho*q_site is the total quaternion. Let X be the normalized real transported Higgs pairing on the first tree bond and A={X=1}. Then X takes the values 1/2,2/3,5/6,1.\n\nFor every strictly positive full occurrence prior and every finite positive gain, at instruction epochs,\n\n$$\n\\mathbb E X=\\mathbb E_0X=3/4,\\qquad\n\\Delta=\\mathbb P(A)-\\mathbb P_0(A)\n=\\sum_{q\\in Q}\\mu(q)\\sum_{b\\in\\{\\pm1\\}^3}\n\\operatorname{Var}_{\\pi_q}\\bigl(f_{z_l}(q,b)\\bigr)>0.\n$$\n\nHere f_z(q,b) sums the conditional transition over the left address. In increasing X order the probability differences are (Delta,-Delta,-Delta,Delta), so the scalar laws have total variation distance 2*Delta. Preserve the actual rational-state strictness witness, posterior-constancy equality criterion, stated unbounded-tilt histogram criterion, single-effective-tilt boundary and Delta<=2(1-p_l0). There is no positive lower bound uniform over all full priors. Equal absolute heights, signs and multiplicity labels alone are not distinguishable through this statistic.\n\nInstantiate the actual one-generation H.6 CAR trace on this box: unit spin-singlet pair strength, the stated ordered degree-sixteen interaction g>0, real hopping t, complex Yukawas and fixed sterile Majorana parameter, static prepared backgrounds, identity temporal links, ordinary normalized zero-source trace before Gauss projection. For F_M=log Z_M use either the [p_x p_y] Taylor coefficient at zero or one quarter of the signed four-point sum over p_x,p_y=+/-1. These amplitudes multiply the two total endpoint doublets while all links, other fields and the sterile term stay fixed. M ranges over all positive integers and infinity for exact evolution, with 1/infinity=0.\n\nPut\n\n$$\n\\begin{aligned}\nm_1&=|y_\\nu|^2+|y_e|^2+3|y_u|^2+3|y_d|^2,\\\\\nK&=t^2m_1\\rho^2/12,\\qquad K_M=K(1+2/M^2),\\\\\nC_*&=32|t||E|+2gN\\sum_s|w_{16}(s)|\n +2N\\left(|\\mu_{\\rm M}|+\\rho\\sqrt{\\binom{32}{2}\\,2m_1}\\right),\\\\\nR&=\\log(3/2)/C_*,\\qquad N=6,\\quad |E|=7.\n\\end{aligned}\n$$\n\nThe w_16 coefficients and slice conventions are exactly those defined in H.6 and reproduced in H.7. If K>0 and the independent inverse temperature satisfies\n\n$$\n0<\\beta\\le R/2,\\qquad24(\\log2)\\beta^2<KR^6,\n$$\n\nthen\n\n$$\n\\mathbf1_{\\{\\mathcal R F_M>(11/12)\\beta^4K_M\\}}=\\mathbf1_A\n$$\n\nfor every supported history, for either probe, simultaneously for all M including exact evolution. The epoch probability excess of this matter-response event is exactly Delta. Preserve the fixed-data generator bound, complex-linear continuation, sixth-order remainder, and justified passage through probes and expectations in the slice limit. There is no infinite-volume assertion.",
     "target": null,
     "title": "[Formalization] Persistent zero marks and the spectral Higgs response | No DOI | Omega Unification, Appendix H.7.3, persistent zero marks and the spectral Higgs response",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “A shared six-row obstruction to free involution lifts of biplanes” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7783181781"
+    ],
+    "request": 2219,
+    "request_kind": "formalization",
+    "source_digest": "7d279c8d37f8092b224e2d6c37397f60652432387a0c29219ec8088e7a06ecf9",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "A shared six-row obstruction to free involution lifts of biplanes",
     "translations": {}
   }
 ]
