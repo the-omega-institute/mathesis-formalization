@@ -2489,7 +2489,7 @@
     "request": 2211,
     "request_kind": "formalization",
     "source_digest": "c63893ebb5e2467baf4e26ef8b26e404f5e9e8d781d1afe92958d9d16827021c",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Biplane signing obstructions survive eight arbitrary row deletions",
@@ -2587,6 +2587,58 @@
     "statement": "the complete statement above, preserving all couplings, all real hopping, boundaries, gauge action, reducing subspace and domain equality.",
     "target": null,
     "title": "[Formalization] Fixed light occupation on H16 Gauss states | No DOI | Omega Unification, Appendix H.5.3, fixed light occupation on Gauss states",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Derive the 94-block bound from paired incidence containment” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7769598574"
+    ],
+    "request": 2214,
+    "request_kind": "formalization",
+    "source_digest": "55c316419ac8b7b5ae57be4a0ca4fba12cf4c9380c72a44c9b519decacc4d6b2",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Derive the 94-block bound from paired incidence containment",
     "translations": {}
   }
 ]
