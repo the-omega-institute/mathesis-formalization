@@ -595,7 +595,7 @@
     "request": 2165,
     "request_kind": "formalization",
     "source_digest": "fafd55360e9ab2cea27d307c173c2f151b6887b7fcc6cd7083485def7d3c6e9a",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Unique invariant completion of linear eleven-set packings under a free involution",
@@ -2139,6 +2139,308 @@
     "statement": "For any finite nonempty family of positive definite pairs A_i,B_i with sums A,B, 0≤t≤1 and a fixed Hermitian K of the same size, Σ tr exp(K+(1−t)log A_i+t log B_i) ≤ tr exp(K+(1−t)log A+t log B).",
     "target": null,
     "title": "[Formalization] For any finite nonempty family of positive definite pairs A_i,B_i with sums A,B, 0≤t≤1 and a fixed Hermitian K of the same size, Σ tr exp(K+(1−t)log A_i+t log B_i) ≤ … | DOI:10.15352/afa/06-4-301 | Hansen, Corollary 3.3 and Remark 3.4, p. 8",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.7153/mia-2024-27-15\n- Public source: https://files.ele-math.com/articles/mia-27-15.pdf\n- Source location: Freewan and Hayajneh, §1, Conjecture 2, p. 194\n- Note location: Section 4, rational construction and entry bound, pp. 4–5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 4, rational construction and entry bound, pp. 4–5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For P=[[1,3/20],[3/20,9/4]], Q=[[1,1/5],[1/5,4/9]], J=diag(1,−1) and M=(P² #_(1/2) Q²)^(1/2), M₁₁>1977/1976. At s=2, t=r=1/2, the pairs (P,Q),(JPJ,JQJ) give R=2I… | DOI:10.7153/mia-2024-27-15 | Freewan and Hayajneh, §1, Conjecture 2, p. 194” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Strengthens the formal entry bound and removes the fixed p=2 restriction.",
+    "references": [
+      "https://doi.org/10.7153/mia-2024-27-15",
+      "https://files.ele-math.com/articles/mia-27-15.pdf"
+    ],
+    "request": 2203,
+    "request_kind": "formalization",
+    "source_digest": "9b964d3773c9968afc278fc29b479705b91490e4c2bb5dcb6b358c1e9255ea1d",
+    "state": "preparing",
+    "statement": "For P=[[1,3/20],[3/20,9/4]], Q=[[1,1/5],[1/5,4/9]], J=diag(1,−1) and M=(P² #_(1/2) Q²)^(1/2), M₁₁>1977/1976. At s=2, t=r=1/2, the pairs (P,Q),(JPJ,JQJ) give R=2I and ‖M+JMJ‖op>2·1977/1976 for every p>0.",
+    "target": null,
+    "title": "[Formalization] For P=[[1,3/20],[3/20,9/4]], Q=[[1,1/5],[1/5,4/9]], J=diag(1,−1) and M=(P² #_(1/2) Q²)^(1/2), M₁₁>1977/1976. At s=2, t=r=1/2, the pairs (P,Q),(JPJ,JQJ) give R=2I… | DOI:10.7153/mia-2024-27-15 | Freewan and Hayajneh, §1, Conjecture 2, p. 194",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.laa.2025.12.006\n- arXiv: https://arxiv.org/abs/2508.20309v2\n- Public source: https://arxiv.org/abs/2508.20309v2\n- Source location: Hiai, §4.4, Theorem 4.16, p. 26, specialized to p=s and q=1\n- Note location: Section 1, prior-work comparison, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1, prior-work comparison, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fix s>0 and 0<t<1. The Loewner inequality (U^s #_t V^s)^(1/s) ≤ (1−t)U+tV holds for all positive definite complex matrices U,V of order two, equi… | DOI:10.1016/j.laa.2025.12.006 | Hiai, §4.4, Theorem 4.16, p. 26, specialized to p=s and q=1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the cited single-pair antecedent and separates it from the near-identity summed construction.",
+    "references": [
+      "https://arxiv.org/abs/2508.20309v2",
+      "https://doi.org/10.1016/j.laa.2025.12.006"
+    ],
+    "request": 2204,
+    "request_kind": "formalization",
+    "source_digest": "4b4f3e4d147b9c7d15b87b380235042199b0a48ff1b82001aa7906d57211c3d5",
+    "state": "preparing",
+    "statement": "Fix s>0 and 0<t<1. The Loewner inequality (U^s #_t V^s)^(1/s) ≤ (1−t)U+tV holds for all positive definite complex matrices U,V of order two, equivalently for all orders, if and only if s=1.",
+    "target": null,
+    "title": "[Formalization] Fix s>0 and 0<t<1. The Loewner inequality (U^s #_t V^s)^(1/s) ≤ (1−t)U+tV holds for all positive definite complex matrices U,V of order two, equi… | DOI:10.1016/j.laa.2025.12.006 | Hiai, §4.4, Theorem 4.16, p. 26, specialized to p=s and q=1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.laa.2026.01.003\n- arXiv: https://arxiv.org/abs/2510.04691v3\n- Public source: https://arxiv.org/abs/2510.04691v3\n- Source location: Hiai, §6(8), p. 35, question about joint concavity/convexity under weak majorization\n- Note location: Section 4, Weak-majorization concavity paragraph, p. 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 4, Weak-majorization concavity paragraph, p. 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For fixed n≥2, s>0 and 0<t<1, define F(U,V)=(U^s #_t V^s)^(1/s) on positive definite complex n by n pairs. The weak-majo… | DOI:10.1016/j.laa.2026.01.003 | Hiai, §6(8), p. 35, question about joint concavity/convexity under weak majorization” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Answers the cited ordering question for the power geometric means using the existing local family and a scalar convexity obstruction.",
+    "references": [
+      "https://arxiv.org/abs/2510.04691v3",
+      "https://doi.org/10.1016/j.laa.2026.01.003"
+    ],
+    "request": 2205,
+    "request_kind": "formalization",
+    "source_digest": "c6afa509671ec71912f234ea18b6e641d72efb216f0c25bd510a2896f469c4eb",
+    "state": "preparing",
+    "statement": "For fixed n≥2, s>0 and 0<t<1, define F(U,V)=(U^s #_t V^s)^(1/s) on positive definite complex n by n pairs. The weak-majorization inequality θF(U1,V1)+(1−θ)F(U2,V2) ≺_w F(θU1+(1−θ)U2,θV1+(1−θ)V2) holds for every positive definite input pair and θ∈[0,1] if and only if s=1. The reverse weak-majorization inequality fails for every s>0 and 0<t<1, already on scalar multiples of the identity in every dimension n≥1.",
+    "target": null,
+    "title": "[Formalization] For fixed n≥2, s>0 and 0<t<1, define F(U,V)=(U^s #_t V^s)^(1/s) on positive definite complex n by n pairs. The weak-majo… | DOI:10.1016/j.laa.2026.01.003 | Hiai, §6(8), p. 35, question about joint concavity/convexity under weak majorization",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- Robert H. Gilman · 1987-03 · §3, p. 111, Boolean alphabet example following Proposition 3.7. Gives the Boolean three-input AND rule and establishes failure of equicontinuity. Its persistent zero sites give a polynomial trace bound; applying the same rule independently on parallel lines yields a zero-entropy monoid counterexample to the D≥2 dichotomy. The entropy and dimensional deductions are stated explicitly as consequences here, not as literal assertions in Gilman.\n  https://doi.org/10.1017/S0143385700003837\n- Petr Kůrka · 2009 · §12, Examples 4–6, p. 19 of the author's text. Example 4 explicitly states that Boolean three-input AND has zero entropy and no equicontinuity directions. Independent parallel copies immediately give a D≥2 monoid counterexample. Example 6 explicitly states that x_i↦x_(i+1)x_(i+2) is sensitive with zero entropy; exchanging bits gives the note's Q in D=1, and independent lines give the dimensional extension.\n  https://www.cts.cuni.cz/~kurka/cantor.pdf\n- Henryk Fukś, Andrew Skelton · 2011-08-07 · arXiv:1108.1559v1, §4.2, Proposition 4 and its proof. Defines and studies two-dimensional self/east/north AND (Rule 128), exactly conjugate to the pinned Boolean OR witness. The all-ones triangular preimage formula gives its iterates. Polynomial trace growth and the dynamical counterexample follow by the elementary persistence and seed arguments in the note; this paper's stated result concerns densities.\n  https://arxiv.org/abs/1108.1559v1",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "Audit the cited earlier result and credit; this attribution request is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1108.1559v1",
+      "https://arxiv.org/pdf/2611.16746v1#page=32",
+      "https://doi.org/10.1017/S0143385700003837",
+      "https://github.com/the-omega-institute/trureturing/blob/65bef93a6a910e1b7f4b6a83fbde0e5dbc308406/D5/S1/Dynamics/Symbolic/MonoidCADichotomyRefutation.lean#L367",
+      "https://www.cts.cuni.cz/~kurka/cantor.pdf"
+    ],
+    "request": 2206,
+    "request_kind": "attribution_review",
+    "source_digest": "d8b439e2afee6d6cd7e477749a6e5a94f60bb0bc300fea775d175308fb1c1cd4",
+    "state": "preparing",
+    "statement": "It would be interesting to understand whether the dichotomy extends to cellular automata over finite monoids, and more generally which algebraic constraints force it.",
+    "target": null,
+    "title": "[Prior work] It would be interesting to understand whether the dichotomy extends to cellular automata over finite monoids, and more generally which algeb… | arXiv:2611.16746v1, §9, printed p. 32, second research direction; the dichotomy is Theorem 6, p. 21",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- thatnealpatel · 2026-10-23 · Proofs/NumberComplexity/A156833AdamsonSumAction.lean, a_eq_self_iff_prime lines 248–253; lt_a_of_not_prime lines 222–242; Jordan expansion lines 124–164.. For every n>1, the exact A156833 Möbius transform of T applied to the identity equals n iff n is prime; at composites it strictly exceeds n.\n  https://github.com/thatnealpatel/proofs/blob/e0c9810910fd2faa896326257d0a7b95216756cc/Proofs/NumberComplexity/A156833AdamsonSumAction.lean\n- thatnealpatel · 2026-10-23 · Proofs/NumberComplexity/A156834SumPhiPrime.lean, a_eq_self_iff_prime lines 117–122; lt_a_of_not_prime lines 88–108.. For every n>1, the exact A156834 totient-weighted divisor sum equals n iff n is prime; at composite n it strictly exceeds n.\n  https://github.com/thatnealpatel/proofs/blob/e0c9810910fd2faa896326257d0a7b95216756cc/Proofs/NumberComplexity/A156834SumPhiPrime.lean",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "Audit the cited earlier result and credit; this attribution request is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/4061f521d552fb414d05d1b7d3d77ef55902cbfb/seq/A156/A156834.seq#L6",
+      "https://github.com/thatnealpatel/proofs/blob/e0c9810910fd2faa896326257d0a7b95216756cc/Proofs/NumberComplexity/A156833AdamsonSumAction.lean",
+      "https://github.com/thatnealpatel/proofs/blob/e0c9810910fd2faa896326257d0a7b95216756cc/Proofs/NumberComplexity/A156834SumPhiPrime.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/b2b6c1913b78ef70fb72582e1f312c0c1fa7010d/D5/S3/Arith/Divisors/AdamsonA156834PrimeEquality.lean"
+    ],
+    "request": 2207,
+    "request_kind": "attribution_review",
+    "source_digest": "7e59b807e98d49fe3aa641bc9cf8e25908cb9e42605e7d71f57fad0651b47018",
+    "state": "preparing",
+    "statement": "Conjecture: for n>1, a(n) = n iff n is prime. Companion to A156833.",
+    "target": null,
+    "title": "[Prior work] Conjecture: for n>1, a(n) = n iff n is prime. Companion to A156833. | OEIS A156834 revision 20, Comments line 6; OEIS A156833 revision 11, Comments line 6; both conjectures in Gary W. Adams…",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- Sungwoo Kang · 2026-10-23 · Counterexamples to a conjecture on norms of sums of weighted geometric means, Theorem 2.2(I), (4), pp. 4–5. For m = n = 2, s = 2 and t = r = 1/2, the left operator norm exceeds 4.9543 and the right is √24 < 4.8990 for every p > 0. This refutes Conjecture 2.\n  https://doi.org/10.5281/zenodo.23591154",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "Audit the cited earlier result and credit; this attribution request is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://doi.org/10.5281/zenodo.23591154",
+      "https://files.ele-math.com/articles/mia-27-15.pdf",
+      "https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Quantum/Matrix/FreewanHayajnehConjectureRefutation.lean"
+    ],
+    "request": 2208,
+    "request_kind": "attribution_review",
+    "source_digest": "ccee3c3f1d28df7fa2bbab9575d19724c19d49ad0f60c464cd5c0f247f340770",
+    "state": "preparing",
+    "statement": "If A_i, B_i ∈ P_n for all i = 1, …, m, and t ∈ [0,1], then |||∑_{i=1}^m (A_i² #_t B_i²)^r||| ≤ |||((∑ A_i)^((1−t)pr) (∑ B_i)^(2tpr) (∑ A_i)^((1−t)pr))^(1/p)||| for all 2r ≥ 1 and for all p > 0 and for all unitarily invariant norms.",
+    "target": null,
+    "title": "[Prior work] If A_i, B_i ∈ P_n for all i = 1, …, m, and t ∈ [0,1], then  /  /  / ∑_{i=1}^m (A_i² #_t B_i²)^r /  /  /  ≤  /  /  / ((∑ A_i)^((… | S. Freewan and M. Hayajneh, Mathematical Inequalities & Applications 27 (2024), §1, Conjecture 2, printed p. 194",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "actual pin, compared declarations and remaining scope difference are given above.",
+    "motivation": "Chapter 7 Question 2 and H.4.8, distinguishing original physical CAR factors from auxiliary source Gaussians and extending the fixed-link test to arbitrary unitaries.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/f6cc096251f25990ba6c30b60ecd467097d85a8d/books/omega-unification/en/appendix-h-h16-quadratic-factor.md#L55",
+      "https://github.com/the-omega-institute/trureturing-books/blob/f6cc096251f25990ba6c30b60ecd467097d85a8d/books/omega-unification/zh/appendix-h-h16-quadratic-factor.md",
+      "https://github.com/the-omega-institute/trureturing/blob/237f3dfaa3e5dbe2e09a6620703f5d08ca77f8a7/D5/S3/Quantum/Fermionic/BravyiThreeModeCARBlocks.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/237f3dfaa3e5dbe2e09a6620703f5d08ca77f8a7/D5/S3/Quantum/Fermionic/CoordinateCliffordSpectrum.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/237f3dfaa3e5dbe2e09a6620703f5d08ca77f8a7/D5/S3/Quantum/Fermionic/FiniteSpectrumShiftedLogEntropy.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/237f3dfaa3e5dbe2e09a6620703f5d08ca77f8a7/D5/S3/Quantum/Fermionic/FockMajoranaCarrier.lean"
+    ],
+    "request": 2209,
+    "request_kind": "formalization",
+    "source_digest": "dc01d5afc15af6ce9a36ee1e8c1a2c4879257a9ae9c6394c2a4d2350c74a6a02",
+    "state": "preparing",
+    "statement": "the complete quantified statement above, with all source definitions, supporting proof and boundaries.",
+    "target": null,
+    "title": "[Formalization] No independent quadratic factor in the H16 wall | No DOI | Omega Unification, Appendix H.5, quadratic factor obstruction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Parity certificates against orthogonal signings of five biplanes” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7761928405"
+    ],
+    "request": 2210,
+    "request_kind": "formalization",
+    "source_digest": "0b80347891200289d7deb50fde646db699b851f4003b45e22d007426f4e8c5e9",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Parity certificates against orthogonal signings of five biplanes",
     "translations": {}
   }
 ]
