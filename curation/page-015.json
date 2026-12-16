@@ -2891,10 +2891,650 @@
     "request": 2219,
     "request_kind": "formalization",
     "source_digest": "7d279c8d37f8092b224e2d6c37397f60652432387a0c29219ec8088e7a06ecf9",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "A shared six-row obstruction to free involution lifts of biplanes",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.29405\n- arXiv: https://arxiv.org/abs/2611.29405v1\n- Public source: https://arxiv.org/html/2611.29405v1\n- Source location: Lemma 4.8(i) and Question 5.1(3)\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The rational algebra on an idempotent basis a,b,c with ab=2a+2b, ac=2a+2c and bc=2b+3c is simple and has R(A;X)=0 strictly contained in A^⊥=A. | DOI:10.48550/arxiv.2611.29405 | Lemma 4.8(i) and Question 5.1(3)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It certifies simplicity and strict radical inclusion for the pinned witness.",
+    "references": [
+      "https://arxiv.org/abs/2611.29405v1",
+      "https://arxiv.org/html/2611.29405v1",
+      "https://doi.org/10.48550/arxiv.2611.29405"
+    ],
+    "request": 2220,
+    "request_kind": "formalization",
+    "source_digest": "7d48ebf7725a91767adbc475898e958cfe685dc3eaf711179422864a31aaa9d4",
+    "state": "preparing",
+    "statement": "The rational algebra on an idempotent basis a,b,c with ab=2a+2b, ac=2a+2c and bc=2b+3c is simple and has R(A;X)=0 strictly contained in A^⊥=A.",
+    "target": null,
+    "title": "[Formalization] The rational algebra on an idempotent basis a,b,c with ab=2a+2b, ac=2a+2c and bc=2b+3c is simple and has R(A;X)=0 strictly contained in A^⊥=A. | DOI:10.48550/arxiv.2611.29405 | Lemma 4.8(i) and Question 5.1(3)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.29405\n- arXiv: https://arxiv.org/abs/2611.29405v1\n- Public source: https://arxiv.org/html/2611.29405v1#S5.I1.i3\n- Source location: Question 5.1(3)\n- Note location: Theorem 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a field K and distinct k,ℓ in K outside {0,1} with 2ℓ≠1, the idempotent-basis algebra with ab=k(a+b), ac=k(a+c), bc=ℓ(b+c) is simple primitive axial with basic fusion and total canonica… | DOI:10.48550/arxiv.2611.29405 | Question 5.1(3)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It extends the formal result from a single rational witness to a field-parametric family.",
+    "references": [
+      "https://arxiv.org/abs/2611.29405v1",
+      "https://arxiv.org/html/2611.29405v1#S5.I1.i3",
+      "https://doi.org/10.48550/arxiv.2611.29405"
+    ],
+    "request": 2221,
+    "request_kind": "formalization",
+    "source_digest": "f5b23b417e1353631891421a42286a874f5586839f62dce6f2d4c1079da3c9a5",
+    "state": "preparing",
+    "statement": "For a field K and distinct k,ℓ in K outside {0,1} with 2ℓ≠1, the idempotent-basis algebra with ab=k(a+b), ac=k(a+c), bc=ℓ(b+c) is simple primitive axial with basic fusion and total canonical orthogonality. Such parameters exist over every field with at least four elements.",
+    "target": null,
+    "title": "[Formalization] For a field K and distinct k,ℓ in K outside {0,1} with 2ℓ≠1, the idempotent-basis algebra with ab=k(a+b), ac=k(a+c), bc=ℓ(b+c) is simple primitive axial with basic fusion and total canonica… | DOI:10.48550/arxiv.2611.29405 | Question 5.1(3)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.29405\n- arXiv: https://arxiv.org/abs/2611.29405v1\n- Public source: https://arxiv.org/html/2611.29405v1#S5.I1.i3\n- Source location: Question 5.1(3) and Remark 3.11\n- Note location: Proposition 4 and its following paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 4 and its following paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every nonzero axial algebra of dimension at most two over a field admits a nonzero symmetric Frobenius form, so its canonical orthogonality is not total. Total canonical ort… | DOI:10.48550/arxiv.2611.29405 | Question 5.1(3) and Remark 3.11” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It certifies the obstruction underlying the sharp dimension bound.",
+    "references": [
+      "https://arxiv.org/abs/2611.29405v1",
+      "https://arxiv.org/html/2611.29405v1#S5.I1.i3",
+      "https://doi.org/10.48550/arxiv.2611.29405"
+    ],
+    "request": 2222,
+    "request_kind": "formalization",
+    "source_digest": "5b6692f7034bfba1c1ca62ac785c21ab24153995b76653a01d1c25f0c587e0b9",
+    "state": "preparing",
+    "statement": "Every nonzero axial algebra of dimension at most two over a field admits a nonzero symmetric Frobenius form, so its canonical orthogonality is not total. Total canonical orthogonality forces every Frobenius form to vanish in any dimension.",
+    "target": null,
+    "title": "[Formalization] Every nonzero axial algebra of dimension at most two over a field admits a nonzero symmetric Frobenius form, so its canonical orthogonality is not total. Total canonical ort… | DOI:10.48550/arxiv.2611.29405 | Question 5.1(3) and Remark 3.11",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.29405\n- arXiv: https://arxiv.org/abs/2611.29405v1\n- Public source: https://arxiv.org/html/2611.29405v1#S5.I1.i1\n- Source location: Question 5.1(1) and Definitions 4.5 and 4.10\n- Note location: Corollary 5 and the following paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5 and the following paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In the family of Theorem 3, put h=k/(k−1) and j=ℓ/(ℓ−1). Then Z(A;X) is zero if 1−j−2h²≠0, and otherwise is the line K(2ha+b+c). It is an ideal exactly in the z… | DOI:10.48550/arxiv.2611.29405 | Question 5.1(1) and Definitions 4.5 and 4.10” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It certifies the exact skeletal-ideal condition and corresponding Baer radical.",
+    "references": [
+      "https://arxiv.org/abs/2611.29405v1",
+      "https://arxiv.org/html/2611.29405v1#S5.I1.i1",
+      "https://doi.org/10.48550/arxiv.2611.29405"
+    ],
+    "request": 2223,
+    "request_kind": "formalization",
+    "source_digest": "fe4e6f31031d4a71a826d4060c41b902c560be4079fc37dbdf02aa58e5dd9ef1",
+    "state": "preparing",
+    "statement": "In the family of Theorem 3, put h=k/(k−1) and j=ℓ/(ℓ−1). Then Z(A;X) is zero if 1−j−2h²≠0, and otherwise is the line K(2ha+b+c). It is an ideal exactly in the zero case. The Baer radical is zero in the zero case and all of A otherwise.",
+    "target": null,
+    "title": "[Formalization] In the family of Theorem 3, put h=k/(k−1) and j=ℓ/(ℓ−1). Then Z(A;X) is zero if 1−j−2h²≠0, and otherwise is the line K(2ha+b+c). It is an ideal exactly in the z… | DOI:10.48550/arxiv.2611.29405 | Question 5.1(1) and Definitions 4.5 and 4.10",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.29405\n- arXiv: https://arxiv.org/abs/2611.29405v1\n- Public source: https://arxiv.org/html/2611.29405v1#S5.I1.i5\n- Source location: Question 5.1(5) and Definition 3.22\n- Note location: Paragraph after Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Paragraph after Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the rational member k=2, ℓ=7/8, the skeletal line generated by s=4a+b+c is not a quadratic ideal, and the algebra has no nonzero skeletal quadratic ideal. | DOI:10.48550/arxiv.2611.29405 | Question 5.1(5) and Definition 3.22” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It certifies the scope of the quadratic-ideal test for the explicit skeletal line.",
+    "references": [
+      "https://arxiv.org/abs/2611.29405v1",
+      "https://arxiv.org/html/2611.29405v1#S5.I1.i5",
+      "https://doi.org/10.48550/arxiv.2611.29405"
+    ],
+    "request": 2224,
+    "request_kind": "formalization",
+    "source_digest": "3dba94a52cc57c9ba48a3d27e45fdcac62842b9eee939145b4652477cca71091",
+    "state": "preparing",
+    "statement": "For the rational member k=2, ℓ=7/8, the skeletal line generated by s=4a+b+c is not a quadratic ideal, and the algebra has no nonzero skeletal quadratic ideal.",
+    "target": null,
+    "title": "[Formalization] For the rational member k=2, ℓ=7/8, the skeletal line generated by s=4a+b+c is not a quadratic ideal, and the algebra has no nonzero skeletal quadratic ideal. | DOI:10.48550/arxiv.2611.29405 | Question 5.1(5) and Definition 3.22",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Transport six-row certificates via ten point labels” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7787264200"
+    ],
+    "request": 2225,
+    "request_kind": "formalization",
+    "source_digest": "9a061ad3a087ec3c07fdb506d32edf969d0de88c5f9a98f36c94ce32ec764723",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Transport six-row certificates via ten point labels",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "the actual pin, inspected source/frozen records, nearby request statements and remaining differences are specified above.",
+    "motivation": "Chapter 15 section 15.2, testing whether the joint native counting law remains observable after averaging the matter trace before taking its logarithm, alongside the existing H.6 generator and H.7 preparation.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b734808ef333f1da94f48e24f78694eef483b94a/books/omega-unification/en/appendix-h-h16-spectral-higgs.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b734808ef333f1da94f48e24f78694eef483b94a/books/omega-unification/en/appendix-h-h16-spectral-higgs.md#sec-ou-apph-h16-spectral-gates",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b734808ef333f1da94f48e24f78694eef483b94a/books/omega-unification/en/appendix-h-h16-spectral-higgs.md#sec-ou-apph-h16-spectral-slots",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b734808ef333f1da94f48e24f78694eef483b94a/books/omega-unification/en/appendix-h-native-annealed-response.md#L43",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b734808ef333f1da94f48e24f78694eef483b94a/books/omega-unification/en/appendix-h-native-annealed-response.md#L63",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b734808ef333f1da94f48e24f78694eef483b94a/books/omega-unification/en/appendix-h-native-gauge-higgs-preparation.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b734808ef333f1da94f48e24f78694eef483b94a/books/omega-unification/en/appendix-h-native-gauge-higgs-preparation.md#sec-ou-apph-native-box",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b734808ef333f1da94f48e24f78694eef483b94a/books/omega-unification/en/appendix-h-native-gauge-higgs-preparation.md#sec-ou-apph-native-epochs",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b734808ef333f1da94f48e24f78694eef483b94a/books/omega-unification/zh/appendix-h-native-annealed-response.md#L43"
+    ],
+    "request": 2226,
+    "request_kind": "formalization",
+    "source_digest": "d8c7837fb20995b933f27e2650cdacaec6a5d0bd96186662183d8d53cf14dc6c",
+    "state": "preparing",
+    "statement": "the full quantified statement above, with the complete linked definitions, proof, equality, cancellation and analytic common-interval controls.",
+    "target": null,
+    "title": "[Formalization] Mixed responses of the native average of the matter trace | No DOI | Omega Unification, Appendix H.8.1, native averaged matter response",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.29405\n- arXiv: https://arxiv.org/abs/2611.29405v1\n- Public source: https://arxiv.org/html/2611.29405v1#S5.Thmprop1\n- Source location: Question 5.1(2) and (4), Definitions 3.9 and 3.12, and Remark 4.3\n- Note location: Corollary 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In a simple primitive axial algebra over a field, some generating axis is isotropic if and only if the canonical relation is total. In the … | DOI:10.48550/arxiv.2611.29405 | Question 5.1(2) and (4), Definitions 3.9 and 3.12, and Remark 4.3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It captures the simple-algebra consequences with their precise hypotheses.",
+    "references": [
+      "https://arxiv.org/abs/2611.29405v1",
+      "https://arxiv.org/html/2611.29405v1#S5.Thmprop1",
+      "https://doi.org/10.48550/arxiv.2611.29405"
+    ],
+    "request": 2227,
+    "request_kind": "formalization",
+    "source_digest": "304e4240913a439114795543ba9af86406459786d3b91d88d18d12e5a101935d",
+    "state": "preparing",
+    "statement": "In a simple primitive axial algebra over a field, some generating axis is isotropic if and only if the canonical relation is total. In the simple examples of the note both R(A;X) and the full axial radical R(A) are zero.",
+    "target": null,
+    "title": "[Formalization] In a simple primitive axial algebra over a field, some generating axis is isotropic if and only if the canonical relation is total. In the … | DOI:10.48550/arxiv.2611.29405 | Question 5.1(2) and (4), Definitions 3.9 and 3.12, and Remark 4.3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.29405\n- arXiv: https://arxiv.org/abs/2611.29405v1\n- Public source: https://arxiv.org/html/2611.29405v1#S2.Thmprop5\n- Source location: Remark 2.5 and Remark 2.3\n- Note location: Corollary 7",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 7, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] If rule (3) is required only for eigenvalues outside {0,1}, the rational primitive-axis algebra with a²=a, b²=b and ab=2b satisfies rules (2) and (3) but fails rule (1). | DOI:10.48550/arxiv.2611.29405 | Remark 2.5 and Remark 2.3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It makes the dependence on the quantifier in the third fusion rule explicit and checkable.",
+    "references": [
+      "https://arxiv.org/abs/2611.29405v1",
+      "https://arxiv.org/html/2611.29405v1#S2.Thmprop5",
+      "https://doi.org/10.48550/arxiv.2611.29405"
+    ],
+    "request": 2228,
+    "request_kind": "formalization",
+    "source_digest": "2642a6ff0d3a41c45d0c3ed6a8b26e8fc1f6078a51873f4666c1b4d917699b13",
+    "state": "preparing",
+    "statement": "If rule (3) is required only for eigenvalues outside {0,1}, the rational primitive-axis algebra with a²=a, b²=b and ab=2b satisfies rules (2) and (3) but fails rule (1).",
+    "target": null,
+    "title": "[Formalization] If rule (3) is required only for eigenvalues outside {0,1}, the rational primitive-axis algebra with a²=a, b²=b and ab=2b satisfies rules (2) and (3) but fails rule (1). | DOI:10.48550/arxiv.2611.29405 | Remark 2.5 and Remark 2.3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.20344v2\n- Public source: https://arxiv.org/pdf/2611.20344v2#page=33\n- Source location: Question 7.14, printed page 33\n- Note location: Theorem 1, equation (1)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, equation (1), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let B be empty or a finite or infinite increasing sequence of omissions with first term at least 7 and each successor larger than twice its predecessor. In every time-dependent trajectory using U o… | No DOI | Question 7.14, printed page 33” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the fixed-witness nonperiodicity theorem to a class of omission sets with an explicit, all-time growth bound for time-dependent choices.",
+    "references": [
+      "https://arxiv.org/abs/2611.20344v2",
+      "https://arxiv.org/pdf/2611.20344v2#page=33"
+    ],
+    "request": 2229,
+    "request_kind": "formalization",
+    "source_digest": "2b709bd533248ea3aa5fee4b6f1af89714b5ed5f2eaead2871a6af28433b9d88",
+    "state": "preparing",
+    "statement": "Let B be empty or a finite or infinite increasing sequence of omissions with first term at least 7 and each successor larger than twice its predecessor. In every time-dependent trajectory using U outside B and either U or D on B, every down step is followed by two up steps and successive down sources strictly increase. For x=x_0≥1 and every integer t≥0, d_t≤min(⌈t/3⌉,N_B((x+1)(3/2)^t)) and x_t≥x(3/2)^t·3^{−d_t}≥(x/2)(9/8)^⌊t/3⌋.",
+    "target": null,
+    "title": "[Formalization] Let B be empty or a finite or infinite increasing sequence of omissions with first term at least 7 and each successor larger than twice its predecessor. In every time-dependent trajectory using U o… | No DOI | Question 7.14, printed page 33",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.20344v2\n- Public source: https://arxiv.org/html/2611.20344v2\n- Source location: Lemma 2.1(d) and Proposition 5.1(a)\n- Note location: Theorem 1, equation (2) and its consequence",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, equation (2) and its consequence, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Under Theorem 1’s spacing hypotheses, for each admissible trajectory from x≥1 there exists L∈[x,xe^{54/x}] such that 0≤log(L/(x_t·3^{d_t}·(3/2)^{−t}))≤(54/x)(9/8)^{−⌊t/3⌋} for every integer t≥… | No DOI | Lemma 2.1(d) and Proposition 5.1(a)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the mixed-step normalized limit and its explicit error, extending the pure-up case.",
+    "references": [
+      "https://arxiv.org/abs/2611.20344v2",
+      "https://arxiv.org/html/2611.20344v2"
+    ],
+    "request": 2230,
+    "request_kind": "formalization",
+    "source_digest": "d6d50ec30f1075428e3bf045c1e79567ac908edc7e908115a06e465f2d3dd115",
+    "state": "preparing",
+    "statement": "Under Theorem 1’s spacing hypotheses, for each admissible trajectory from x≥1 there exists L∈[x,xe^{54/x}] such that 0≤log(L/(x_t·3^{d_t}·(3/2)^{−t}))≤(54/x)(9/8)^{−⌊t/3⌋} for every integer t≥0. The uncorrected ratio x_t·(3/2)^{−t} tends to a positive limit for finitely many down steps and to zero for infinitely many.",
+    "target": null,
+    "title": "[Formalization] Under Theorem 1’s spacing hypotheses, for each admissible trajectory from x≥1 there exists L∈[x,xe^{54/x}] such that 0≤log(L/(x_t·3^{d_t}·(3/2)^{−t}))≤(54/x)(9/8)^{−⌊t/3⌋} for every integer t≥… | No DOI | Lemma 2.1(d) and Proposition 5.1(a)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://rstation.ai/problems/collatz/papers/351\n- Source location: Vael v1, Theorem 1(a),(c)\n- Note location: Paragraph following the proof of Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Paragraph following the proof of Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every admissible trajectory in Vael’s main logarithmic-band example from x≥52, the normalized limit and error bound in equation (2) hold, and the uncorrected limit obeys the same finite-versus-infin… | No DOI | Vael v1, Theorem 1(a),(c)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the quantitative difference between Vael’s bounded up-run witness and the sparse-complement witness.",
+    "references": [
+      "https://rstation.ai/problems/collatz/papers/351"
+    ],
+    "request": 2231,
+    "request_kind": "formalization",
+    "source_digest": "79a82c4f77b4fa3d8ed88c21558e0b8af975f1859a1b29ec4a50aafbf885ff77",
+    "state": "preparing",
+    "statement": "For every admissible trajectory in Vael’s main logarithmic-band example from x≥52, the normalized limit and error bound in equation (2) hold, and the uncorrected limit obeys the same finite-versus-infinite down-step dichotomy. For Vael’s fixed map T_{A*}, limsup x_t^{1/t}≤(3/2)·3^{−1/4} for every start x≥52.",
+    "target": null,
+    "title": "[Formalization] For every admissible trajectory in Vael’s main logarithmic-band example from x≥52, the normalized limit and error bound in equation (2) hold, and the uncorrected limit obeys the same finite-versus-infin… | No DOI | Vael v1, Theorem 1(a),(c)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.20344v2\n- Public source: https://arxiv.org/html/2611.20344v2#S7.Thmtheorem7\n- Source location: Question 7.7, printed page 33\n- Note location: Corollary 2, first paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, first paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Set b_0=3 and b_n=U^{k_n}(n) for any integers k_n≥2b_{n−1}. Then A=P∖{b_n:n≥1} is force-divergent and contains no all-up tail. From each positive start x, every admissible trajectory for these omiss… | No DOI | Question 7.7, printed page 33” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Generalizes the exact Lean witness to variable omission times and formalizes its uniform growth rate.",
+    "references": [
+      "https://arxiv.org/abs/2611.20344v2",
+      "https://arxiv.org/html/2611.20344v2#S7.Thmtheorem7"
+    ],
+    "request": 2232,
+    "request_kind": "formalization",
+    "source_digest": "d4ea9302f21700bcbf49ddfd33c05f042cdb8537c2dfa5adae5ed8463bc837a4",
+    "state": "preparing",
+    "statement": "Set b_0=3 and b_n=U^{k_n}(n) for any integers k_n≥2b_{n−1}. Then A=P∖{b_n:n≥1} is force-divergent and contains no all-up tail. From each positive start x, every admissible trajectory for these omissions has d_t=O_x(log(t+2)) and x_t^{1/t}→3/2 uniformly over the choices.",
+    "target": null,
+    "title": "[Formalization] Set b_0=3 and b_n=U^{k_n}(n) for any integers k_n≥2b_{n−1}. Then A=P∖{b_n:n≥1} is force-divergent and contains no all-up tail. From each positive start x, every admissible trajectory for these omiss… | No DOI | Question 7.7, printed page 33",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.20344v2\n- Public source: https://arxiv.org/html/2611.20344v2#S7.Thmtheorem7\n- Source location: Question 7.7, printed page 33\n- Note location: Corollary 2, first paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, first paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every witness in Corollary 2 and every positive start, the fixed map T_A takes infinitely many down steps and x_t·(3/2)^{−t} tends to zero. | No DOI | Question 7.7, printed page 33” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Distinguishes these trajectories from eventually all-up trajectories despite their common root growth rate.",
+    "references": [
+      "https://arxiv.org/abs/2611.20344v2",
+      "https://arxiv.org/html/2611.20344v2#S7.Thmtheorem7"
+    ],
+    "request": 2233,
+    "request_kind": "formalization",
+    "source_digest": "b39fb40e00bfd818c9dc3abc1b8b61323abb4075a2455c42a1bd5f435e4fb897",
+    "state": "preparing",
+    "statement": "For every witness in Corollary 2 and every positive start, the fixed map T_A takes infinitely many down steps and x_t·(3/2)^{−t} tends to zero.",
+    "target": null,
+    "title": "[Formalization] For every witness in Corollary 2 and every positive start, the fixed map T_A takes infinitely many down steps and x_t·(3/2)^{−t} tends to zero. | No DOI | Question 7.7, printed page 33",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.20344v2\n- Public source: https://arxiv.org/pdf/2611.20344v2#page=33\n- Source location: Questions 7.7 and 7.14, printed page 33\n- Note location: Corollary 2, second paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, second paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every nondecreasing unbounded h:P→[0,∞), there are omission times k_n≥2b_{n−1} in Corollary 2 for which N_B(N)≤h(N) for every positive integer N. | No DOI | Questions 7.7 and 7.14, printed page 33” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies that the omission count can grow arbitrarily slowly while still meeting every all-up tail.",
+    "references": [
+      "https://arxiv.org/abs/2611.20344v2",
+      "https://arxiv.org/pdf/2611.20344v2#page=33"
+    ],
+    "request": 2234,
+    "request_kind": "formalization",
+    "source_digest": "c787ef6b52f87ae2c18645330c7092cb4eff0e6b8ad164b1a21eec9977108570",
+    "state": "preparing",
+    "statement": "For every nondecreasing unbounded h:P→[0,∞), there are omission times k_n≥2b_{n−1} in Corollary 2 for which N_B(N)≤h(N) for every positive integer N.",
+    "target": null,
+    "title": "[Formalization] For every nondecreasing unbounded h:P→[0,∞), there are omission times k_n≥2b_{n−1} in Corollary 2 for which N_B(N)≤h(N) for every positive integer N. | No DOI | Questions 7.7 and 7.14, printed page 33",
     "translations": {}
   }
 ]
