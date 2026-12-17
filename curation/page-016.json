@@ -292,5 +292,533 @@
     "target": null,
     "title": "[Formalization] Let ρ>0 have descending eigenvalues λ_i and let 1<p,q<∞ satisfy 1/p+1/q=1. For arbitrary square complex matrices A,B of the same size and descending singular v… | DOI:10.48550/arxiv.2610.34388 | §5.6, Lemma 5.18, pp. 22–23, and Theorem 5.19",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.34388\n- arXiv: https://arxiv.org/abs/2610.34388v1\n- Public source: https://arxiv.org/pdf/2610.34388v1\n- Source location: §5.6, Theorem 5.19, Corollary 5.20, Remark 5.21 and Proposition 5.22, and §3.8 after Lemma 3.6\n- Note location: Corollary 8 and following paragraph, p. 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 8 and following paragraph, p. 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fix ρ>0 in M_n(C), n=2r+e≥2 with e∈{0,1}, and conjugate exponents 1<p,q<∞. For nonzero A,B such that |A|^p and… | DOI:10.48550/arxiv.2610.34388 | §5.6, Theorem 5.19, Corollary 5.20, Remark 5.21 and Proposition 5.22, and §3.8 after Lemma 3.6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It establishes exact orientation-dependent constants for matched powers, including the square-root relation at p=2.",
+    "references": [
+      "https://arxiv.org/abs/2610.34388v1",
+      "https://arxiv.org/pdf/2610.34388v1",
+      "https://doi.org/10.48550/arxiv.2610.34388"
+    ],
+    "request": 2334,
+    "request_kind": "formalization",
+    "source_digest": "2ae6552e2fb0a385ded97cde702ee39f19054189e72ce5f3a5c91d8acbf2b7b9",
+    "state": "preparing",
+    "statement": "Fix ρ>0 in M_n(C), n=2r+e≥2 with e∈{0,1}, and conjugate exponents 1<p,q<∞. For nonzero A,B such that |A|^p and |B|^q both have smallest-to-largest eigenvalue ratio t∈[0,1], set φ(X)=Tr(ρX), a=φ(|A|^p) and b=φ(|B|^q). Let Cρ(t) be the maximum over 1≤k≤r of (t Tr ρ+(1−t) times the top k eigenvalue sum)/(t Tr ρ+(1−t) times the bottom k sum). With either denominator a^(1/p)b^(1/q) or a/p+b/q, the sharp constants for φ(|AB|), φ(|A*B|) and φ(|AB*|) are Cρ(t)^(1/p), Cρ(t)^(1/p) and Cρ(t), respectively, attained with at most two singular values per input. If the density ranges over contrast δ<1, replace Cρ(t) by 1+r(κ−1)(1−t)/(r(1+κt)+et), where κ=(1+δ)/(1−δ).",
+    "target": null,
+    "title": "[Formalization] Fix ρ>0 in M_n(C), n=2r+e≥2 with e∈{0,1}, and conjugate exponents 1<p,q<∞. For nonzero A,B such that |A|^p and… | DOI:10.48550/arxiv.2610.34388 | §5.6, Theorem 5.19, Corollary 5.20, Remark 5.21 and Proposition 5.22, and §3.8 after Lemma 3.6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.07521v1\n- Public source: https://arxiv.org/pdf/2611.07521v1\n- Source location: Figure 1, p. 5, and Hypothesis 6.1, p. 8.\n- Note location: Theorem 1, paragraph The exception, pp. 1–2.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, paragraph The exception, pp. 1–2., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every vertex of the structure graph of F₄ under (a,b)↦(a+b,ab) eventually reaches a loop. Thus the existence condition in Theorem 1 is a biconditional. | No DOI | Figure 1, p. 5, and Hypothesis 6.1, p. 8.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the pinned existence declaration to the exact classification, including the exceptional field.",
+    "references": [
+      "https://arxiv.org/abs/2611.07521v1",
+      "https://arxiv.org/pdf/2611.07521v1"
+    ],
+    "request": 2335,
+    "request_kind": "formalization",
+    "source_digest": "bfd2af35af7d0561cd3bf78433faf1e6e7e44e359f7dc5457f74a175aefc46b3",
+    "state": "preparing",
+    "statement": "Every vertex of the structure graph of F₄ under (a,b)↦(a+b,ab) eventually reaches a loop. Thus the existence condition in Theorem 1 is a biconditional.",
+    "target": null,
+    "title": "[Formalization] Every vertex of the structure graph of F₄ under (a,b)↦(a+b,ab) eventually reaches a loop. Thus the existence condition in Theorem 1 is a biconditional. | No DOI | Figure 1, p. 5, and Hypothesis 6.1, p. 8.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.07521v1\n- Public source: https://arxiv.org/pdf/2611.07521v1\n- Source location: Lemma 5.1, p. 6.\n- Note location: Equation (1) and its least-period argument, p. 1.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Equation (1) and its least-period argument, p. 1., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any finite field K, if x≠0 has least period r under g(x)=x−x², then (−1,x) has least period exactly 2r under Φ(a,b)=(a+b,ab). | No DOI | Lemma 5.1, p. 6.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the exact transfer of quadratic-map periods to structure-graph cycle lengths in every characteristic.",
+    "references": [
+      "https://arxiv.org/abs/2611.07521v1",
+      "https://arxiv.org/pdf/2611.07521v1"
+    ],
+    "request": 2336,
+    "request_kind": "formalization",
+    "source_digest": "9cacac47fa23cd5ac5c453a37ab73f039071d84f98a681b3dc3274a83db92863",
+    "state": "preparing",
+    "statement": "For any finite field K, if x≠0 has least period r under g(x)=x−x², then (−1,x) has least period exactly 2r under Φ(a,b)=(a+b,ab).",
+    "target": null,
+    "title": "[Formalization] For any finite field K, if x≠0 has least period r under g(x)=x−x², then (−1,x) has least period exactly 2r under Φ(a,b)=(a+b,ab). | No DOI | Lemma 5.1, p. 6.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.07521v1\n- Public source: https://arxiv.org/pdf/2611.07521v1\n- Source location: Statements 6.2 and 6.3, and Hypothesis 6.1, p. 8.\n- Note location: Theorem 1, paragraph An odd factor of the degree.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, paragraph An odd factor of the degree., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] If K/E is a finite-field extension of odd degree and x∈K, then E(x)=E(x−x²). If [K:E]>1, there is a nontrivial lifted structure-graph cycle whose second coordinate at each even s… | No DOI | Statements 6.2 and 6.3, and Hypothesis 6.1, p. 8.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the stronger intermediate-field preservation and generator property beyond the pinned existential conclusion.",
+    "references": [
+      "https://arxiv.org/abs/2611.07521v1",
+      "https://arxiv.org/pdf/2611.07521v1"
+    ],
+    "request": 2337,
+    "request_kind": "formalization",
+    "source_digest": "82ead2e79ef1cd595879b7d676c9f2acd48efa90172f0ffb369ed3e2868b2bcf",
+    "state": "preparing",
+    "statement": "If K/E is a finite-field extension of odd degree and x∈K, then E(x)=E(x−x²). If [K:E]>1, there is a nontrivial lifted structure-graph cycle whose second coordinate at each even step generates K over E.",
+    "target": null,
+    "title": "[Formalization] If K/E is a finite-field extension of odd degree and x∈K, then E(x)=E(x−x²). If [K:E]>1, there is a nontrivial lifted structure-graph cycle whose second coordinate at each even s… | No DOI | Statements 6.2 and 6.3, and Hypothesis 6.1, p. 8.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.07521v1\n- Public source: https://arxiv.org/pdf/2611.07521v1\n- Source location: Hypotheses 4.2 and 5.5, pp. 5 and 8, and the reduction in §7.\n- Note location: Corollary 2, section The remaining prime-field question.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, section The remaining prime-field question., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite unital associative rings, Hypothesis 4.2, that the rings having exactly |R| weak components are precisely finite direct sums of F₂, F₃, F₇ and F₄, is equiv… | No DOI | Hypotheses 4.2 and 5.5, pp. 5 and 8, and the reduction in §7.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Reduces the complete ring classification to the remaining prime-field problem.",
+    "references": [
+      "https://arxiv.org/abs/2611.07521v1",
+      "https://arxiv.org/pdf/2611.07521v1"
+    ],
+    "request": 2338,
+    "request_kind": "formalization",
+    "source_digest": "52084bd50288cb4f025145afb8746b4e0c2d4f103479b224186cdd8afab10010",
+    "state": "preparing",
+    "statement": "For finite unital associative rings, Hypothesis 4.2, that the rings having exactly |R| weak components are precisely finite direct sums of F₂, F₃, F₇ and F₄, is equivalent to Hypothesis 5.5, that the structure graph of F_p has more than p weak components for every prime p outside {2,3,7}. The empty direct sum is permitted if the zero ring is included.",
+    "target": null,
+    "title": "[Formalization] For finite unital associative rings, Hypothesis 4.2, that the rings having exactly |R| weak components are precisely finite direct sums of F₂, F₃, F₇ and F₄, is equiv… | No DOI | Hypotheses 4.2 and 5.5, pp. 5 and 8, and the reduction in §7.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.07521v1\n- Public source: https://arxiv.org/pdf/2611.07521v1\n- Source location: §9, p. 10, direction concerning large cycle lengths.\n- Note location: Proposition 3, section Long cycles in characteristic two.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3, section Long cycles in characteristic two., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let n=dm≥1 with d a power of two and m odd, and put H=(X^n−1)/(X+1)^d in F₂[X]. Exactly 2^(n−d)−1 points (1,x) in the structure graph of F_(2^n) belong to nontrivial cycles. I… | No DOI | §9, p. 10, direction concerning large cycle lengths.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the exact periodic-point count and the maximum-length transfer from the earlier binary Ducci theory.",
+    "references": [
+      "https://arxiv.org/abs/2611.07521v1",
+      "https://arxiv.org/pdf/2611.07521v1"
+    ],
+    "request": 2339,
+    "request_kind": "formalization",
+    "source_digest": "053e64094e9eb4419f1b3a832a3071a2e72fe1e097fdf9db078621d81d208cea",
+    "state": "preparing",
+    "statement": "Let n=dm≥1 with d a power of two and m odd, and put H=(X^n−1)/(X+1)^d in F₂[X]. Exactly 2^(n−d)−1 points (1,x) in the structure graph of F_(2^n) belong to nontrivial cycles. If m>1, the maximum cycle length meeting a=1 is 2r, where r is the multiplicative order of 1+X modulo H, and n divides r. If m=1, the only periodic point on that line is (1,0).",
+    "target": null,
+    "title": "[Formalization] Let n=dm≥1 with d a power of two and m odd, and put H=(X^n−1)/(X+1)^d in F₂[X]. Exactly 2^(n−d)−1 points (1,x) in the structure graph of F_(2^n) belong to nontrivial cycles. I… | No DOI | §9, p. 10, direction concerning large cycle lengths.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.07521v1\n- Public source: https://arxiv.org/pdf/2611.07521v1\n- Source location: §9, p. 10, direction concerning large cycle lengths.\n- Note location: Corollary 4, section Long cycles in characteristic two.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, section Long cycles in characteristic two., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let n=dm with d a power of two and m odd, and put H=(X^n−1)/(X+1)^d in F₂[X]. For every k≥1, the number of nontrivial cycles of length 2k meeting a=1 in the structure graph of… | No DOI | §9, p. 10, direction concerning large cycle lengths.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides an exact formal cycle-distribution theorem for every binary extension degree, with a sharp maximum in the Mersenne case.",
+    "references": [
+      "https://arxiv.org/abs/2611.07521v1",
+      "https://arxiv.org/pdf/2611.07521v1"
+    ],
+    "request": 2340,
+    "request_kind": "formalization",
+    "source_digest": "93a29db7f14365a62f192a1496efc244dae940ca64f04c50cfb03d82af3072c6",
+    "state": "preparing",
+    "statement": "Let n=dm with d a power of two and m odd, and put H=(X^n−1)/(X+1)^d in F₂[X]. For every k≥1, the number of nontrivial cycles of length 2k meeting a=1 in the structure graph of F_(2^n) is (1/k) times the sum over j dividing k of μ(k/j)(2^deg gcd(H,(1+X)^j−1)−1). All these counts vanish when n is a power of two. If m=2^s−1>1, the longest cycle meeting the line has length exactly 2n.",
+    "target": null,
+    "title": "[Formalization] Let n=dm with d a power of two and m odd, and put H=(X^n−1)/(X+1)^d in F₂[X]. For every k≥1, the number of nontrivial cycles of length 2k meeting a=1 in the structure graph of… | No DOI | §9, p. 10, direction concerning large cycle lengths.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://www.fq.math.ca/Papers/57-1/wadsanthat12092018.pdf\n- Source location: Wadsanthat and Panraksa, Theorem 1.2, p. 36.\n- Note location: Corollary 4, final assertion and Chinese remainder theorem argument.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, final assertion and Chinese remainder theorem argument., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For odd n>1 and H=(X^n−1)/(X+1), all nontrivial structure-graph cycles meeting a=1 have equal length if and only if the multiplicative orders of 1+X modulo all irreducible factors of … | No DOI | Wadsanthat and Panraksa, Theorem 1.2, p. 36.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the precise corrected criterion for the published equal-period assertion.",
+    "references": [
+      "https://www.fq.math.ca/Papers/57-1/wadsanthat12092018.pdf"
+    ],
+    "request": 2341,
+    "request_kind": "formalization",
+    "source_digest": "c9ae18bb47b74c3909bfc6e37f8c96a59eab99dede15c164d1e082bb88ae78b5",
+    "state": "preparing",
+    "statement": "For odd n>1 and H=(X^n−1)/(X+1), all nontrivial structure-graph cycles meeting a=1 have equal length if and only if the multiplicative orders of 1+X modulo all irreducible factors of H are equal.",
+    "target": null,
+    "title": "[Formalization] For odd n>1 and H=(X^n−1)/(X+1), all nontrivial structure-graph cycles meeting a=1 have equal length if and only if the multiplicative orders of 1+X modulo all irreducible factors of … | No DOI | Wadsanthat and Panraksa, Theorem 1.2, p. 36.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://www.fq.math.ca/Papers1/43-1/paper43-1-7.pdf\n- Source location: Calkin, Stevens and Thomas, §3, p. 57.\n- Note location: Paragraph A correction to the prime-degree criterion, following Corollary 4.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Paragraph A correction to the prime-degree criterion, following Corollary 4., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] At n=17, exactly 255 nonzero elements have least period 85 and exactly 65280 nonzero elements have least period 255 under x↦x²+x. Consequently, exactly three structure-graph cycles of lengt… | No DOI | Calkin, Stevens and Thomas, §3, p. 57.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the exact counterexample counts and their transfer to structure graphs, with attribution to the earlier Ducci example.",
+    "references": [
+      "https://www.fq.math.ca/Papers1/43-1/paper43-1-7.pdf"
+    ],
+    "request": 2342,
+    "request_kind": "formalization",
+    "source_digest": "1aeaf6a8b2c37ae484e8b9a0301fadc4329bceb0a21e10e61f0f0f0cad45c925",
+    "state": "preparing",
+    "statement": "At n=17, exactly 255 nonzero elements have least period 85 and exactly 65280 nonzero elements have least period 255 under x↦x²+x. Consequently, exactly three structure-graph cycles of length 170 and 256 cycles of length 510 meet a=1 in F_(2^17)².",
+    "target": null,
+    "title": "[Formalization] At n=17, exactly 255 nonzero elements have least period 85 and exactly 65280 nonzero elements have least period 255 under x↦x²+x. Consequently, exactly three structure-graph cycles of lengt… | No DOI | Calkin, Stevens and Thomas, §3, p. 57.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.11151v1\n- Public source: https://arxiv.org/abs/2609.11151v1\n- Source location: Appendix G, p. 9, pure-state conjecture and reconstruction Eq. (3), p. 3.\n- Note location: Theorem 1, Eq. (4), and Eq. (6), p. 2.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, Eq. (4), and Eq. (6), p. 2., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each nonzero complex qubit–qutrit vector ψ=(u,v), with N=||ψ||² and Δ the sum of squared moduli of the three amplitude minors, the vector η=(U conjuga… | No DOI | Appendix G, p. 9, pure-state conjecture and reconstruction Eq. (3), p. 3.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds normalization, determinant identification and a Rayleigh bound to the negative-eigenpair result.",
+    "references": [
+      "https://arxiv.org/abs/2609.11151v1"
+    ],
+    "request": 2343,
+    "request_kind": "formalization",
+    "source_digest": "8ff24214f56685321acf19bbad349494c0fc6b638c51094b85a58d25151f7089",
+    "state": "preparing",
+    "statement": "For each nonzero complex qubit–qutrit vector ψ=(u,v), with N=||ψ||² and Δ the sum of squared moduli of the three amplitude minors, the vector η=(U conjugate(v),−U conjugate(u)) has squared norm N and λ_min(M(ψψ†))≤−Δ/N. For a normalized vector Δ=det ρ_A.",
+    "target": null,
+    "title": "[Formalization] For each nonzero complex qubit–qutrit vector ψ=(u,v), with N=||ψ||² and Δ the sum of squared moduli of the three amplitude minors, the vector η=(U conjuga… | No DOI | Appendix G, p. 9, pure-state conjecture and reconstruction Eq. (3), p. 3.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.11151v1\n- Public source: https://arxiv.org/abs/2609.11151v1\n- Source location: Appendix G, p. 9, pure-state conjecture and reconstruction Eq. (3), p. 3.\n- Note location: Theorem 1 and Eq. (5), p. 2.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and Eq. (5), p. 2., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a normalized pure qubit–qutrit vector, M(ψψ†) is positive semidefinite exactly when ψ is a product vector. For ψ=a⊗b the reconstruction is aa†⊗(bb†+U … | No DOI | Appendix G, p. 9, pure-state conjecture and reconstruction Eq. (3), p. 3.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds the product-boundary implication and exact product formula.",
+    "references": [
+      "https://arxiv.org/abs/2609.11151v1"
+    ],
+    "request": 2344,
+    "request_kind": "formalization",
+    "source_digest": "cec474e731c3e5cfdb6bd5479ab392b8cff8ddb2462bf980c978c81980fd71b9",
+    "state": "preparing",
+    "statement": "For a normalized pure qubit–qutrit vector, M(ψψ†) is positive semidefinite exactly when ψ is a product vector. For ψ=a⊗b the reconstruction is aa†⊗(bb†+U conjugate(b)bᵀU†)/2.",
+    "target": null,
+    "title": "[Formalization] For a normalized pure qubit–qutrit vector, M(ψψ†) is positive semidefinite exactly when ψ is a product vector. For ψ=a⊗b the reconstruction is aa†⊗(bb†+U … | No DOI | Appendix G, p. 9, pure-state conjecture and reconstruction Eq. (3), p. 3.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.11151v1\n- Public source: https://arxiv.org/abs/2609.11151v1\n- Source location: Appendix G, p. 9, equivalent data statement in the pure-state conjecture remark.\n- Note location: Corollary 2, p. 2.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, p. 2., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every separable qubit–qutrit density matrix σ and normalized entangled pure state ψ, M(σ) differs from M(ψψ†). In the specified tomography no s… | No DOI | Appendix G, p. 9, equivalent data statement in the pure-state conjecture remark.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects separability preservation and pure-state negativity to the measured data.",
+    "references": [
+      "https://arxiv.org/abs/2609.11151v1"
+    ],
+    "request": 2345,
+    "request_kind": "formalization",
+    "source_digest": "d96f7c8c09320c4907a728b0f6ee67d3aa43bb10eca20fa1ca05feca2c8bc2aa",
+    "state": "preparing",
+    "statement": "For every separable qubit–qutrit density matrix σ and normalized entangled pure state ψ, M(σ) differs from M(ψψ†). In the specified tomography no such σ shares all 23 accessible parameters with ψψ†.",
+    "target": null,
+    "title": "[Formalization] For every separable qubit–qutrit density matrix σ and normalized entangled pure state ψ, M(σ) differs from M(ψψ†). In the specified tomography no s… | No DOI | Appendix G, p. 9, equivalent data statement in the pure-state conjecture remark.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.11151v1\n- Public source: https://arxiv.org/abs/2609.11151v1\n- Source location: Proposition 1, p. 4, and Appendix G, p. 9, including the numerical-evidence remark.\n- Note location: Theorem 3, Eqs. (7)–(8), p. 3.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, Eqs. (7)–(8), p. 3., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For d≥2, U symmetric unitary, and ψ a normalized qubit–qudit pure vector with Schmidt weights λ,μ and second-factor Schmidt vectors a,b, put D=λ… | No DOI | Proposition 1, p. 4, and Appendix G, p. 9, including the numerical-evidence remark.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the sharp bounds, attaining orientations, unique negative eigenvalue and lower equality criterion.",
+    "references": [
+      "https://arxiv.org/abs/2609.11151v1"
+    ],
+    "request": 2346,
+    "request_kind": "formalization",
+    "source_digest": "27d317edefabcbb191e6821aa9363ae1414dc85fdd207b3400da9f41b7a47d98",
+    "state": "preparing",
+    "statement": "For d≥2, U symmetric unitary, and ψ a normalized qubit–qudit pure vector with Schmidt weights λ,μ and second-factor Schmidt vectors a,b, put D=λμ, Jb=U conjugate(b) and M(P)=(P+(I⊗U)P^{T_B}(I⊗U)†)/2. Then −√D/2≤λ_min(M(ψψ†))≤(1−√(1+12D))/4. Both endpoints occur for every fixed U and weights. If D>0 exactly one eigenvalue is negative, and the lower endpoint holds exactly when λ=μ or ⟨Jb,a⟩=0.",
+    "target": null,
+    "title": "[Formalization] For d≥2, U symmetric unitary, and ψ a normalized qubit–qudit pure vector with Schmidt weights λ,μ and second-factor Schmidt vectors a,b, put D=λ… | No DOI | Proposition 1, p. 4, and Appendix G, p. 9, including the numerical-evidence remark.",
+    "translations": {}
   }
 ]

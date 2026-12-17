@@ -7108,7 +7108,7 @@
     "request": 2320,
     "request_kind": "formalization",
     "source_digest": "8277c9b4ab2c1dcc36a42ebb41e365221921053748e17f9d6357f2d99057a557",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Recover odd-use subfamilies from unused points",
