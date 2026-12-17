@@ -3828,5 +3828,167 @@
     "target": null,
     "title": "Verify column parameters of the 56-point quotient by two degree counts",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "the pinned registry and related-interface scope described above; no full matching theorem identified.",
+    "motivation": "establish the actual all-state signed-return weak-transport limit while keeping finite-history matter correlations and physical selection separate.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/afd5c032ccbe13a836952fa6d13130c9d047736e/books/omega-unification/en/appendix-h-native-return-haar.md#L47",
+      "https://github.com/the-omega-institute/trureturing-books/blob/afd5c032ccbe13a836952fa6d13130c9d047736e/books/omega-unification/zh/appendix-h-native-return-haar.md#L47"
+    ],
+    "request": 2242,
+    "request_kind": "formalization",
+    "source_digest": "e656d4f7b2b2d29a247f05b83613a57a2c1a5a438c84872b111b0b3922c1f6e5",
+    "state": "preparing",
+    "statement": "the all-q/all-full-prior/all-finite-positive-gain theorem above, including both signed lifts and both actual laws.",
+    "target": null,
+    "title": "[Formalization] Native signed-return Haar convergence | No DOI | Native signed-return Haar theorem, §1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A395835\n- Source location: NAME and COMMENTS, revision 48\n- Note location: Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer n ≥ 2, the unique integral formal solution F_n = 1 + xF_n² − xⁿF_n²ⁿ has infinitely many strictly positive and infinitely many strictly negative coefficients. | No DOI | NAME and COMMENTS, revision 48” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes recurring signs at every parameter, strengthening the existing existence theorem.",
+    "references": [
+      "https://oeis.org/A395835"
+    ],
+    "request": 2243,
+    "request_kind": "formalization",
+    "source_digest": "19b84535db042a507747cb6c674451387041e760165dec2cecfcbcdd890d4b6a",
+    "state": "preparing",
+    "statement": "For every integer n ≥ 2, the unique integral formal solution F_n = 1 + xF_n² − xⁿF_n²ⁿ has infinitely many strictly positive and infinitely many strictly negative coefficients.",
+    "target": null,
+    "title": "[Formalization] For every integer n ≥ 2, the unique integral formal solution F_n = 1 + xF_n² − xⁿF_n²ⁿ has infinitely many strictly positive and infinitely many strictly negative coefficients. | No DOI | NAME and COMMENTS, revision 48",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A395835\n- Source location: FORMULA (4), revision 48\n- Note location: Section 2, equation (3)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, equation (3), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer n ≥ 2 and m ≥ 0, [x^m]F_n = [t^m](1+t−tⁿ)^(2m+1)/(2m+1). | No DOI | FORMULA (4), revision 48” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides exact coefficient extraction and the foundation for quantitative bounds.",
+    "references": [
+      "https://oeis.org/A395835"
+    ],
+    "request": 2244,
+    "request_kind": "formalization",
+    "source_digest": "32b79bb5f91410e26abb9d63de8743ea5df89119dfa141e3b65ab4a490785430",
+    "state": "preparing",
+    "statement": "For every integer n ≥ 2 and m ≥ 0, [x^m]F_n = [t^m](1+t−tⁿ)^(2m+1)/(2m+1).",
+    "target": null,
+    "title": "[Formalization] For every integer n ≥ 2 and m ≥ 0, [x^m]F_n = [t^m](1+t−tⁿ)^(2m+1)/(2m+1). | No DOI | FORMULA (4), revision 48",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A395835\n- Source location: FORMULA (5), revision 48\n- Note location: Section 2, Catalan comparison following equation (3)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, Catalan comparison following equation (3), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer n ≥ 2, [x^m]F_n = C_m for 0 ≤ m < n and [x^n]F_n = C_n−1, where C_m is the m-th Catalan number. Consequently M_n ≥ n+1 and F_n converges coefficientwise to the Catalan series as n tends… | No DOI | FORMULA (5), revision 48” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes the exact degree of first disagreement with the Catalan series.",
+    "references": [
+      "https://oeis.org/A395835"
+    ],
+    "request": 2245,
+    "request_kind": "formalization",
+    "source_digest": "a5a91b0be7a8f3c8a884e96ec45ee044bead51db8d6953896fa540c3d71022d9",
+    "state": "preparing",
+    "statement": "For every integer n ≥ 2, [x^m]F_n = C_m for 0 ≤ m < n and [x^n]F_n = C_n−1, where C_m is the m-th Catalan number. Consequently M_n ≥ n+1 and F_n converges coefficientwise to the Catalan series as n tends to infinity.",
+    "target": null,
+    "title": "[Formalization] For every integer n ≥ 2, [x^m]F_n = C_m for 0 ≤ m < n and [x^n]F_n = C_n−1, where C_m is the m-th Catalan number. Consequently M_n ≥ n+1 and F_n converges coefficientwise to the Catalan series as n tends… | No DOI | FORMULA (5), revision 48",
+    "translations": {}
   }
 ]
