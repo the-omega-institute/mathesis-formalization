@@ -5977,7 +5977,7 @@
     "request": 2294,
     "request_kind": "formalization",
     "source_digest": "60df1cfbeecaad2947c7f77e9fe7de1d72d650d0a1cea4ab62d08bc1de71a332",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Reduce the involution packing bound to at most five biplane classes",
@@ -6032,6 +6032,891 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Normal Gauss states and native preparation cost | No DOI | Native normal Gauss-state theorem, §1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Prove the odd point multiplicity obstruction for signed row families” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7804513059"
+    ],
+    "request": 2296,
+    "request_kind": "formalization",
+    "source_digest": "cd70d44f5499fbe1e2ae4e987fd6398d5cf2071d179d23815a68d88f3abfd2c6",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Prove the odd point multiplicity obstruction for signed row families",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1103/p966-lcgs\n- arXiv: https://arxiv.org/abs/2507.17871v3\n- Public source: https://arxiv.org/abs/2507.17871v3\n- Source location: Supplemental Material §4, pp. 17–18, model leading to the conjecture after Eq. (87)\n- Note location: Theorem 1, Eq. (2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, Eq. (2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fix c, β, a > 0. For integer t ≥ 2 set ℓ = log₂ t, m = ceil(ℓ), k = ceil(3(t^(1+c) + 2ℓ)) and α = ceil(β t^(2+c)). Let H consist … | DOI:10.1103/p966-lcgs | Supplemental Material §4, pp. 17–18, model leading to the conjecture after Eq. (87)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would formalize the matching tail bounds and the exact leading exponent across the full fixed-parameter range.",
+    "references": [
+      "https://arxiv.org/abs/2507.17871v3",
+      "https://doi.org/10.1103/p966-lcgs"
+    ],
+    "request": 2297,
+    "request_kind": "formalization",
+    "source_digest": "70ecc431273ee90687f6571343b8c66e9f6101f1d9c43c44723d32fbef8cb902",
+    "state": "preparing",
+    "statement": "Fix c, β, a > 0. For integer t ≥ 2 set ℓ = log₂ t, m = ceil(ℓ), k = ceil(3(t^(1+c) + 2ℓ)) and α = ceil(β t^(2+c)). Let H consist of α independent uniform m-subsets of [k] counted as distinct occurrences. Then −log₂ P[χ′(H) > a t^(1+c)/ℓ] / t^(1+c) → ac as t → ∞.",
+    "target": null,
+    "title": "[Formalization] Fix c, β, a > 0. For integer t ≥ 2 set ℓ = log₂ t, m = ceil(ℓ), k = ceil(3(t^(1+c) + 2ℓ)) and α = ceil(β t^(2+c)). Let H consist … | DOI:10.1103/p966-lcgs | Supplemental Material §4, pp. 17–18, model leading to the conjecture after Eq. (87)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1103/p966-lcgs\n- arXiv: https://arxiv.org/abs/2507.17871v3\n- Public source: https://arxiv.org/abs/2507.17871v3\n- Source location: Supplemental Material §4, p. 18, conjecture after Eq. (87)\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For fixed c, β > 0 in the independent uniform occurrence model of Eq. (1), let Q(t) be the least nonnegative integer q satisfying P[χ′(H) > q] < 2^(−t^(1+… | DOI:10.1103/p966-lcgs | Supplemental Material §4, p. 18, conjecture after Eq. (87)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would certify the sharp replacement for the conjectured threshold, including the strict failure inequality and the integer cutoff.",
+    "references": [
+      "https://arxiv.org/abs/2507.17871v3",
+      "https://doi.org/10.1103/p966-lcgs"
+    ],
+    "request": 2298,
+    "request_kind": "formalization",
+    "source_digest": "70382f16592c64ca997d1de4cd3e20a0b3e09b48cb1f357deb0ed034af06bac6",
+    "state": "preparing",
+    "statement": "For fixed c, β > 0 in the independent uniform occurrence model of Eq. (1), let Q(t) be the least nonnegative integer q satisfying P[χ′(H) > q] < 2^(−t^(1+c)). Then Q(t) ~ t^(1+c)/(c log₂ t) as t → ∞ through the integers.",
+    "target": null,
+    "title": "[Formalization] For fixed c, β > 0 in the independent uniform occurrence model of Eq. (1), let Q(t) be the least nonnegative integer q satisfying P[χ′(H) > q] < 2^(−t^(1+… | DOI:10.1103/p966-lcgs | Supplemental Material §4, p. 18, conjecture after Eq. (87)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.41121v1\n- Public source: https://arxiv.org/pdf/2611.41121v1#page=19\n- Source location: §6, Problem 57, second clause, p. 19\n- Note location: Corollary 2, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer M≥0 there exists a finite connected, fully edge-repairable 4-regular graph with finite repair-cost spread greater than M. | No DOI | §6, Problem 57, second clause, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "An exported declaration would put the explicit degree-four conjunct and the unboundedness conclusion in the same statement. The conjunct follows from the pinned family theorem.",
+    "references": [
+      "https://arxiv.org/abs/2611.41121v1",
+      "https://arxiv.org/pdf/2611.41121v1#page=19"
+    ],
+    "request": 2299,
+    "request_kind": "formalization",
+    "source_digest": "3e08e9b86601773dd761e821a359771f75faf04fbfd918f8c9262ee0f194ae30",
+    "state": "preparing",
+    "statement": "For every integer M≥0 there exists a finite connected, fully edge-repairable 4-regular graph with finite repair-cost spread greater than M.",
+    "target": null,
+    "title": "[Formalization] For every integer M≥0 there exists a finite connected, fully edge-repairable 4-regular graph with finite repair-cost spread greater than M. | No DOI | §6, Problem 57, second clause, p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.41121v1\n- Public source: https://arxiv.org/pdf/2611.41121v1#page=16\n- Source location: Corollary 43, p. 16, and Problems 57 and 59, p. 19\n- Note location: Corollary 3 and its proof, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3 and its proof, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers d≥2 and k≥1, G(d,k) is connected, d-regular and fully edge-repairable on (d+1)k vertices. Its only perfect codes are the two connector codes and the clique transver… | No DOI | Corollary 43, p. 16, and Problems 57 and 59, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would certify simultaneous attainment of both bounds and the degree dependence of the construction.",
+    "references": [
+      "https://arxiv.org/abs/2611.41121v1",
+      "https://arxiv.org/pdf/2611.41121v1#page=16"
+    ],
+    "request": 2300,
+    "request_kind": "formalization",
+    "source_digest": "92e80a826a5c843886d36394ef182a3bb32159260ec9e52f7f506961e3ad557b",
+    "state": "preparing",
+    "statement": "For integers d≥2 and k≥1, G(d,k) is connected, d-regular and fully edge-repairable on (d+1)k vertices. Its only perfect codes are the two connector codes and the clique transversals. Both connector codes have worst cost 2k. Every transversal has worst cost 2 for d≥4 and 2k for d=2,3. For d≥4 and each such order, the maximum spread among all fully edge-repairable d-regular graphs admitting a perfect code is 2k−2.",
+    "target": null,
+    "title": "[Formalization] For integers d≥2 and k≥1, G(d,k) is connected, d-regular and fully edge-repairable on (d+1)k vertices. Its only perfect codes are the two connector codes and the clique transver… | No DOI | Corollary 43, p. 16, and Problems 57 and 59, p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.41121v1\n- Public source: https://arxiv.org/pdf/2611.41121v1#page=17\n- Source location: Corollary 52, p. 17, and Problem 57, first clause, p. 19\n- Note location: Paragraph following Corollary 3, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Paragraph following Corollary 3, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer k≥2, G(3,k) is a connected fully edge-repairable cubic graph with R_min=R_max=2k and at least two automorphism orbits of perfect codes. | No DOI | Corollary 52, p. 17, and Problem 57, first clause, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would certify equal-extrema examples outside the sufficient condition of code transitivity.",
+    "references": [
+      "https://arxiv.org/abs/2611.41121v1",
+      "https://arxiv.org/pdf/2611.41121v1#page=17"
+    ],
+    "request": 2301,
+    "request_kind": "formalization",
+    "source_digest": "65956aa685e1520909fd947f429172c13be4993deb7e7952731c3beae20ab7c4",
+    "state": "preparing",
+    "statement": "For every integer k≥2, G(3,k) is a connected fully edge-repairable cubic graph with R_min=R_max=2k and at least two automorphism orbits of perfect codes.",
+    "target": null,
+    "title": "[Formalization] For every integer k≥2, G(3,k) is a connected fully edge-repairable cubic graph with R_min=R_max=2k and at least two automorphism orbits of perfect codes. | No DOI | Corollary 52, p. 17, and Problem 57, first clause, p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.41121v1\n- Public source: https://arxiv.org/pdf/2611.41121v1#page=19\n- Source location: Theorem 24 and Corollary 25, pp. 11–12, Corollary 43, p. 16, and Problem 59, p. 19\n- Note location: Proposition 4, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 4, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In a finite d-regular graph with an edge and d≥2, a perfect code D has R(G,D)=2 exactly when each vertex of D has at least two other vertices wit… | No DOI | Theorem 24 and Corollary 25, pp. 11–12, Corollary 43, p. 16, and Problem 59, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would certify the local structural criterion for the lower extremum.",
+    "references": [
+      "https://arxiv.org/abs/2611.41121v1",
+      "https://arxiv.org/pdf/2611.41121v1#page=19"
+    ],
+    "request": 2302,
+    "request_kind": "formalization",
+    "source_digest": "01047f25dd9979732dacd1688bf6863ae3103bda093a00091cefefc9cf17a6e1",
+    "state": "preparing",
+    "statement": "In a finite d-regular graph with an edge and d≥2, a perfect code D has R(G,D)=2 exactly when each vertex of D has at least two other vertices with the same closed neighborhood. The finite extrema are both 2 exactly when every perfect code has that property.",
+    "target": null,
+    "title": "[Formalization] In a finite d-regular graph with an edge and d≥2, a perfect code D has R(G,D)=2 exactly when each vertex of D has at least two other vertices wit… | No DOI | Theorem 24 and Corollary 25, pp. 11–12, Corollary 43, p. 16, and Problem 59, p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.41121v1\n- Public source: https://arxiv.org/pdf/2611.41121v1#page=19\n- Source location: §6.1, simultaneous edge failures, p. 19\n- Note location: Corollary 5, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer k≥1, every deletion of exactly two edges of G(4,k) leaves a perfect code. For every initial code the maximum repair cost over those edge pairs is 2k. Some deletion of exa… | No DOI | §6.1, simultaneous edge failures, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would certify the exact failure threshold and the change from different to equal worst costs when moving from one deletion to two.",
+    "references": [
+      "https://arxiv.org/abs/2611.41121v1",
+      "https://arxiv.org/pdf/2611.41121v1#page=19"
+    ],
+    "request": 2303,
+    "request_kind": "formalization",
+    "source_digest": "dea96bcbdfa03b80d1afd41f007c8c532bd68b1174747d4aaa7525d0e5e758ee",
+    "state": "preparing",
+    "statement": "For every integer k≥1, every deletion of exactly two edges of G(4,k) leaves a perfect code. For every initial code the maximum repair cost over those edge pairs is 2k. Some deletion of exactly three edges leaves no perfect code.",
+    "target": null,
+    "title": "[Formalization] For every integer k≥1, every deletion of exactly two edges of G(4,k) leaves a perfect code. For every initial code the maximum repair cost over those edge pairs is 2k. Some deletion of exa… | No DOI | §6.1, simultaneous edge failures, p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.41121v1\n- Public source: https://arxiv.org/pdf/2611.41121v1#page=20\n- Source location: §6.1, single-edge insertion and single-vertex failure, p. 20\n- Note location: Corollary 6, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer k≥1, every single-edge insertion and single-vertex deletion in G(4,k) is repairable. For k≥2 the worst insertion cost is 4 for a transversal and 2k f… | No DOI | §6.1, single-edge insertion and single-vertex failure, p. 20” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would certify the two additional repair models with their distinct cost conventions.",
+    "references": [
+      "https://arxiv.org/abs/2611.41121v1",
+      "https://arxiv.org/pdf/2611.41121v1#page=20"
+    ],
+    "request": 2304,
+    "request_kind": "formalization",
+    "source_digest": "0219d8ffefdcef6e07356782b3eb78b367e5d8cac2e6e8f760aa6e15cb15dcb7",
+    "state": "preparing",
+    "statement": "For every integer k≥1, every single-edge insertion and single-vertex deletion in G(4,k) is repairable. For k≥2 the worst insertion cost is 4 for a transversal and 2k for a connector code. For k≥1 the worst vertex-deletion cost on surviving vertices is 1 for a transversal and 2k−1 for a connector code.",
+    "target": null,
+    "title": "[Formalization] For every integer k≥1, every single-edge insertion and single-vertex deletion in G(4,k) is repairable. For k≥2 the worst insertion cost is 4 for a transversal and 2k f… | No DOI | §6.1, single-edge insertion and single-vertex failure, p. 20",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1109/tcns.2019.2951665\n- arXiv: https://arxiv.org/abs/1911.06398v1\n- Public source: https://arxiv.org/pdf/1911.06398v1#page=4\n- Source location: Section III, pp. 4–5, Lemma III.1 and Definition III.1\n- Note location: Section 1 and Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1 and Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In every connected simple graph of order n ≥ 3 with simple real Laplacian spectrum, all unordered twin pairs are disjoint and their number is at most … | DOI:10.1109/tcns.2019.2951665 | Section III, pp. 4–5, Lemma III.1 and Definition III.1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the pinned disjoint-family theorem to the source’s literal unordered-pair count and proves the universal bound.",
+    "references": [
+      "https://arxiv.org/abs/1911.06398v1",
+      "https://arxiv.org/pdf/1911.06398v1#page=4",
+      "https://doi.org/10.1109/tcns.2019.2951665"
+    ],
+    "request": 2305,
+    "request_kind": "formalization",
+    "source_digest": "3a31f4f5a1a3ff1a11c1412059969d3232cb36ed640ca5b6e9ef30f6dc48dc57",
+    "state": "preparing",
+    "statement": "In every connected simple graph of order n ≥ 3 with simple real Laplacian spectrum, all unordered twin pairs are disjoint and their number is at most ⌊(n−1)/2⌋. The witness in Theorem 1 attains that count for every n ≥ 7.",
+    "target": null,
+    "title": "[Formalization] In every connected simple graph of order n ≥ 3 with simple real Laplacian spectrum, all unordered twin pairs are disjoint and their number is at most … | DOI:10.1109/tcns.2019.2951665 | Section III, pp. 4–5, Lemma III.1 and Definition III.1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1109/tcns.2019.2951665\n- arXiv: https://arxiv.org/abs/1911.06398v1\n- Public source: https://arxiv.org/pdf/1911.06398v1#page=5\n- Source location: Section III, p. 5, the numerical counts immediately after Definition III.1\n- Note location: Corollary 2 and the graph-and-spectrum table",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2 and the graph-and-spectrum table, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] A connected simple graph with simple Laplacian spectrum and exactly ⌊(n−1)/2⌋ unordered twin pairs exists at positive order n exac… | DOI:10.1109/tcns.2019.2951665 | Section III, p. 5, the numerical counts immediately after Definition III.1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the explicit boundary correction and the exact existence range.",
+    "references": [
+      "https://arxiv.org/abs/1911.06398v1",
+      "https://arxiv.org/pdf/1911.06398v1#page=5",
+      "https://doi.org/10.1109/tcns.2019.2951665"
+    ],
+    "request": 2306,
+    "request_kind": "formalization",
+    "source_digest": "15e4d2025bc708fe92828df9798fb967cec7d1dfe214efe717d56a0aa884b22e",
+    "state": "preparing",
+    "statement": "A connected simple graph with simple Laplacian spectrum and exactly ⌊(n−1)/2⌋ unordered twin pairs exists at positive order n exactly when n ≠ 2. The displayed order-3, 4, 5 and 6 examples have spectra {0,1,3}, {0,1,3,4}, {0,2,3,4,5} and {0,1,2,3,3−√5,3+√5}, respectively.",
+    "target": null,
+    "title": "[Formalization] A connected simple graph with simple Laplacian spectrum and exactly ⌊(n−1)/2⌋ unordered twin pairs exists at positive order n exac… | DOI:10.1109/tcns.2019.2951665 | Section III, p. 5, the numerical counts immediately after Definition III.1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1109/tcns.2019.2951665\n- arXiv: https://arxiv.org/abs/1911.06398v1\n- Public source: https://arxiv.org/pdf/1911.06398v1#page=5\n- Source location: Section IV, pp. 5–6, Theorems IV.1–IV.2\n- Note location: Proposition 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a connected twin graph of odd order n ≥ 3, strong uncontrollability is equivalent to existence of a positive Laplacian eigenmode constant on each pair and vanish… | DOI:10.1109/tcns.2019.2951665 | Section IV, pp. 5–6, Theorems IV.1–IV.2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives necessary as well as sufficient spectral conditions for the source’s controllability problem.",
+    "references": [
+      "https://arxiv.org/abs/1911.06398v1",
+      "https://arxiv.org/pdf/1911.06398v1#page=5",
+      "https://doi.org/10.1109/tcns.2019.2951665"
+    ],
+    "request": 2307,
+    "request_kind": "formalization",
+    "source_digest": "227b422445e3e7a25e124c7caf0ed3df52685c619ef4eea50ae5a9700fa24fce",
+    "state": "preparing",
+    "statement": "For a connected twin graph of odd order n ≥ 3, strong uncontrollability is equivalent to existence of a positive Laplacian eigenmode constant on each pair and vanishing at the singleton. For even order n ≥ 4, it is equivalent to existence of positive pair-constant modes with equal and with opposite singleton coordinates, respectively. A mode with both coordinates zero satisfies both conditions.",
+    "target": null,
+    "title": "[Formalization] For a connected twin graph of odd order n ≥ 3, strong uncontrollability is equivalent to existence of a positive Laplacian eigenmode constant on each pair and vanish… | DOI:10.1109/tcns.2019.2951665 | Section IV, pp. 5–6, Theorems IV.1–IV.2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1109/tcns.2019.2951665\n- arXiv: https://arxiv.org/abs/1911.06398v1\n- Public source: https://arxiv.org/pdf/1911.06398v1#page=7\n- Source location: Section V, p. 7, Theorem V.2\n- Note location: Corollary 4, first sentence",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, first sentence, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a connected simple graph of order m ≥ 2 with simple Laplacian spectrum and connected complement, the cone admits a controllable binary input if and only if the original gra… | DOI:10.1109/tcns.2019.2951665 | Section V, p. 7, Theorem V.2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the pinned cone spectrum result to the exact binary-control equivalence.",
+    "references": [
+      "https://arxiv.org/abs/1911.06398v1",
+      "https://arxiv.org/pdf/1911.06398v1#page=7",
+      "https://doi.org/10.1109/tcns.2019.2951665"
+    ],
+    "request": 2308,
+    "request_kind": "formalization",
+    "source_digest": "fad040ec694e13f0905a94c2eb2ba8941abbc1ec3a66362015c452a9219859c5",
+    "state": "preparing",
+    "statement": "For a connected simple graph of order m ≥ 2 with simple Laplacian spectrum and connected complement, the cone admits a controllable binary input if and only if the original graph admits one.",
+    "target": null,
+    "title": "[Formalization] For a connected simple graph of order m ≥ 2 with simple Laplacian spectrum and connected complement, the cone admits a controllable binary input if and only if the original gra… | DOI:10.1109/tcns.2019.2951665 | Section V, p. 7, Theorem V.2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1109/tcns.2019.2951665\n- arXiv: https://arxiv.org/abs/1911.06398v1\n- Public source: https://arxiv.org/pdf/1911.06398v1#page=5\n- Source location: Section III, p. 5, Theorem III.1\n- Note location: Section 6, paragraph after Proposition 3, and Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 6, paragraph after Proposition 3, and Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every n ≥ 7, the constructed twin graph admits a controllable binary input supported on one selected endpoint per pair. The minimum size of an independent vertex actuat… | DOI:10.1109/tcns.2019.2951665 | Section III, p. 5, Theorem III.1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Proves sharpness of the independent actuator bound on a witness of every conjectured order.",
+    "references": [
+      "https://arxiv.org/abs/1911.06398v1",
+      "https://arxiv.org/pdf/1911.06398v1#page=5",
+      "https://doi.org/10.1109/tcns.2019.2951665"
+    ],
+    "request": 2309,
+    "request_kind": "formalization",
+    "source_digest": "64ab8402e028c67964f56a06cdb0954a2032eccfe6bdd16b50f53dda33bad4a6",
+    "state": "preparing",
+    "statement": "For every n ≥ 7, the constructed twin graph admits a controllable binary input supported on one selected endpoint per pair. The minimum size of an independent vertex actuator set for that graph is exactly ⌊(n−1)/2⌋.",
+    "target": null,
+    "title": "[Formalization] For every n ≥ 7, the constructed twin graph admits a controllable binary input supported on one selected endpoint per pair. The minimum size of an independent vertex actuat… | DOI:10.1109/tcns.2019.2951665 | Section III, p. 5, Theorem III.1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.32417v2\n- Public source: https://arxiv.org/html/2611.32417v2#S8.Thmtheorem3\n- Source location: §8, Problem 8.3, PDF p. 18\n- Note location: Corollary 2, PDF p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, PDF p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Under the equivalent conditions of Theorem 1, a left K-Cauchy net converges symmetrically if and only if it has a Yoneda limit, if and only if it has a bounded tail, if and only if d(xᵢ,z) is bounded o… | No DOI | §8, Problem 8.3, PDF p. 18” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It gives the exact convergence test for nets that may have unbounded initial ranges.",
+    "references": [
+      "https://arxiv.org/abs/2611.32417v2",
+      "https://arxiv.org/html/2611.32417v2#S8.Thmtheorem3"
+    ],
+    "request": 2310,
+    "request_kind": "formalization",
+    "source_digest": "e7c18da76087d2a82a5d533cfd67141fcd6ab850f18f3ea8154b36dfefee733c",
+    "state": "preparing",
+    "statement": "Under the equivalent conditions of Theorem 1, a left K-Cauchy net converges symmetrically if and only if it has a Yoneda limit, if and only if it has a bounded tail, if and only if d(xᵢ,z) is bounded on a tail for some z. The symmetric and Yoneda limits agree.",
+    "target": null,
+    "title": "[Formalization] Under the equivalent conditions of Theorem 1, a left K-Cauchy net converges symmetrically if and only if it has a Yoneda limit, if and only if it has a bounded tail, if and only if d(xᵢ,z) is bounded o… | No DOI | §8, Problem 8.3, PDF p. 18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [Complete English proof](https://github.com/the-omega-institute/trureturing-books/blob/a2e643103909a0512126dd32113537779a311598/books/omega-unification/en/appendix-h-native-higgs-weyl-line.md).\n- [Complete Chinese proof](https://github.com/the-omega-institute/trureturing-books/blob/a2e643103909a0512126dd32113537779a311598/books/omega-unification/zh/appendix-h-native-higgs-weyl-line.md).\n\nBoth complete319-line scientific editions were approved by three whole-source/dependency reviewers and read back anonymously at this immutable revision with exact byte hashes. The eventual book environments share `thm-ou-apph-native-higgs-weyl-line` and `pf-ou-apph-native-higgs-weyl-line`. The proof includes the actual pair stabilizers, all-spin sign witnesses, the separate order-three positive-product-measure obstruction, the native five-shift gap estimate including8δ=g, combined matter-spin real structure, relative determinant orientation, Higgs phase/copy counts and limiting boundaries. Periodic inertia data retain the original numerical-input scope; no periodic index is assigned to a twisted kernel without its stated witness argument. RH is not used by these finite determinant arguments.",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/a2e643103909a0512126dd32113537779a311598/books/omega-unification/en/appendix-h-native-higgs-weyl-line.md",
+      "https://github.com/the-omega-institute/trureturing-books/blob/a2e643103909a0512126dd32113537779a311598/books/omega-unification/zh/appendix-h-native-higgs-weyl-line.md",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2155",
+      "https://github.com/the-omega-institute/trureturing/blob/68c73bbd5e1a614295e8d42e88e7bb1724e5776c/D5/S3/Quantum/Gauge/ElectroweakHiggsMechanism4D.lean#L70"
+    ],
+    "request": 2311,
+    "request_kind": "formalization",
+    "source_digest": "0e33231d9ad39fface2020b0e06af03ae49192ef6efd18a5006c1f25fd4d3c59",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Native Higgs-pair Weyl line and section domain | No DOI | Native Higgs–Weyl pair theorem, §1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.32417v2\n- Public source: https://arxiv.org/html/2611.32417v2#S8.Thmtheorem3\n- Source location: §8, Problem 8.3, PDF p. 18, extending the iteration conclusion from Theorem 6.5\n- Note location: Corollary 3, PDF p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, PDF p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Under the equivalent conditions of Theorem 1, for a nonexpansive T and a postfixed point a, the orbit of a is bounded if and only if some fixed poin… | No DOI | §8, Problem 8.3, PDF p. 18, extending the iteration conclusion from Theorem 6.5” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It gives the converse to bounded-orbit convergence, compares limits from different starts, and identifies the behavior of unbounded postfixed orbits.",
+    "references": [
+      "https://arxiv.org/abs/2611.32417v2",
+      "https://arxiv.org/html/2611.32417v2#S8.Thmtheorem3"
+    ],
+    "request": 2312,
+    "request_kind": "formalization",
+    "source_digest": "0c5a74c03dea0d5051a7c44a05e4bda17edb73246f9be4dd41064dd629ff7526",
+    "state": "preparing",
+    "statement": "Under the equivalent conditions of Theorem 1, for a nonexpansive T and a postfixed point a, the orbit of a is bounded if and only if some fixed point of T lies above a. Sending each postfixed point with bounded orbit to its symmetric orbit limit gives a nonexpansive retraction onto Fix(T). For every postfixed a with unbounded orbit, d(Tⁿa,a) increases to infinity.",
+    "target": null,
+    "title": "[Formalization] Under the equivalent conditions of Theorem 1, for a nonexpansive T and a postfixed point a, the orbit of a is bounded if and only if some fixed poin… | No DOI | §8, Problem 8.3, PDF p. 18, extending the iteration conclusion from Theorem 6.5",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.32417v2\n- Public source: https://arxiv.org/pdf/2611.32417v2\n- Source location: §8, Problem 8.7, PDF p. 18\n- Note location: An example for Problem 8.7, PDF pp. 3–4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For An example for Problem 8.7, PDF pp. 3–4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The real Banach space L∞([0,1], Lebesgue measure), with asymmetric norm p(f) = ess sup max(f,0) and directed distance d(f,g) = p(f−g), is q-hyperconvex. It is infinite-dimensional and admits no linear … | No DOI | §8, Problem 8.7, PDF p. 18” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would verify both the double-ball intersection property and the atomlessness obstruction distinguishing the example from coordinate products.",
+    "references": [
+      "https://arxiv.org/abs/2611.32417v2",
+      "https://arxiv.org/pdf/2611.32417v2"
+    ],
+    "request": 2313,
+    "request_kind": "formalization",
+    "source_digest": "2280891b8a94af00272d88b8065b75bc4505a243c9dab39d2439f4d443c7d3f2",
+    "state": "preparing",
+    "statement": "The real Banach space L∞([0,1], Lebesgue measure), with asymmetric norm p(f) = ess sup max(f,0) and directed distance d(f,g) = p(f−g), is q-hyperconvex. It is infinite-dimensional and admits no linear isometric isomorphism for this asymmetric norm with any ℓ∞(I) carrying the positive-part asymmetric norm.",
+    "target": null,
+    "title": "[Formalization] The real Banach space L∞([0,1], Lebesgue measure), with asymmetric norm p(f) = ess sup max(f,0) and directed distance d(f,g) = p(f−g), is q-hyperconvex. It is infinite-dimensional and admits no linear … | No DOI | §8, Problem 8.7, PDF p. 18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5802/alco.273\n- Public source: https://doi.org/10.5802/alco.273\n- Source location: Conjectures 1.1 and 1.2, p. 596\n- Note location: Proposition 3, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite nonempty trees T and T', let D be an outward orientation of T and E any orientation of T'. Equality of their highest ascent coefficients implies that D and E are isomorphi… | DOI:10.5802/alco.273 | Conjectures 1.1 and 1.2, p. 596” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The pinned matching_orientation declaration assumes equality of full coefficient tables. This statement establishes recognition using the leading coefficients alone.",
+    "references": [
+      "https://doi.org/10.5802/alco.273"
+    ],
+    "request": 2314,
+    "request_kind": "formalization",
+    "source_digest": "218a5522729d40142bcfe37cf9d98168afa48d69312614e2b9e47b2df46e56e1",
+    "state": "preparing",
+    "statement": "For finite nonempty trees T and T', let D be an outward orientation of T and E any orientation of T'. Equality of their highest ascent coefficients implies that D and E are isomorphic as directed trees.",
+    "target": null,
+    "title": "[Formalization] For finite nonempty trees T and T', let D be an outward orientation of T and E any orientation of T'. Equality of their highest ascent coefficients implies that D and E are isomorphi… | DOI:10.5802/alco.273 | Conjectures 1.1 and 1.2, p. 596",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5802/alco.273\n- Public source: https://doi.org/10.5802/alco.273\n- Source location: Conjectures 1.1 and 1.2, p. 596\n- Note location: Reversal argument following Corollary 4, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Reversal argument following Corollary 4, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite nonempty trees T and T', if D is inward toward a root of T and E is any orientation of T', equality of their highest ascent coefficients implies directed graph isomorphism. | DOI:10.5802/alco.273 | Conjectures 1.1 and 1.2, p. 596” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends recognition to the dual rooted-tree orientation and covers the symmetry induced by reversing finite color palettes.",
+    "references": [
+      "https://doi.org/10.5802/alco.273"
+    ],
+    "request": 2315,
+    "request_kind": "formalization",
+    "source_digest": "e71ab4b67c1aabbd0a9b1b197c3c6f735797a83c3021b15ec9c61503b4edd494",
+    "state": "preparing",
+    "statement": "For finite nonempty trees T and T', if D is inward toward a root of T and E is any orientation of T', equality of their highest ascent coefficients implies directed graph isomorphism.",
+    "target": null,
+    "title": "[Formalization] For finite nonempty trees T and T', if D is inward toward a root of T and E is any orientation of T', equality of their highest ascent coefficients implies directed graph isomorphism. | DOI:10.5802/alco.273 | Conjectures 1.1 and 1.2, p. 596",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5802/alco.273\n- Public source: https://doi.org/10.5802/alco.273\n- Source location: Section 5.4, Question 5.5, p. 613\n- Note location: Corollary 4, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite nonempty undirected trees T and T', equality of the sets of highest ascent coefficients over all orientations implies T is isomorphic to T'. | DOI:10.5802/alco.273 | Section 5.4, Question 5.5, p. 613” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes reconstruction with repetitions discarded and only the leading ascent coefficient retained.",
+    "references": [
+      "https://doi.org/10.5802/alco.273"
+    ],
+    "request": 2316,
+    "request_kind": "formalization",
+    "source_digest": "a6a0a48a0b6b886ba5817352ce3bba5d1b58dba99efb88437ec8aa7c4e9dbd08",
+    "state": "preparing",
+    "statement": "For finite nonempty undirected trees T and T', equality of the sets of highest ascent coefficients over all orientations implies T is isomorphic to T'.",
+    "target": null,
+    "title": "[Formalization] For finite nonempty undirected trees T and T', equality of the sets of highest ascent coefficients over all orientations implies T is isomorphic to T'. | DOI:10.5802/alco.273 | Section 5.4, Question 5.5, p. 613",
     "translations": {}
   }
 ]
