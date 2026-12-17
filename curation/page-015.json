@@ -3153,7 +3153,7 @@
     "request": 2225,
     "request_kind": "formalization",
     "source_digest": "9a061ad3a087ec3c07fdb506d32edf969d0de88c5f9a98f36c94ce32ec764723",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Transport six-row certificates via ten point labels",
@@ -3535,6 +3535,298 @@
     "statement": "For every nondecreasing unbounded h:P→[0,∞), there are omission times k_n≥2b_{n−1} in Corollary 2 for which N_B(N)≤h(N) for every positive integer N.",
     "target": null,
     "title": "[Formalization] For every nondecreasing unbounded h:P→[0,∞), there are omission times k_n≥2b_{n−1} in Corollary 2 for which N_B(N)≤h(N) for every positive integer N. | No DOI | Questions 7.7 and 7.14, printed page 33",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1155/2014/834268\n- Public source: https://doi.org/10.1155/2014/834268\n- Source location: Pei et al., sections 3–4, related Rule 58 shift subsystems. The finite-perturbation result is stated in Theorem 1 of the note.\n- Note location: Theorem 1, first paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, first paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For Rule 163 on the integer lattice initialized to one off a nonempty finite zero set S with extremes L and R,… | DOI:10.1155/2014/834268 | Pei et al., sections 3–4, related Rule 58 shift subsystems. The finite-perturbation result is stated” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would extend the formal dynamics from a single orbit to arbitrary finite zero sets and certify the edge and convergence claims.",
+    "references": [
+      "https://doi.org/10.1155/2014/834268"
+    ],
+    "request": 2235,
+    "request_kind": "formalization",
+    "source_digest": "a40d601fe92f7723a4f39e2846547347c0c8872c20261cdf9727b3e0533c0d47",
+    "state": "preparing",
+    "statement": "For Rule 163 on the integer lattice initialized to one off a nonempty finite zero set S with extremes L and R, let v_t(k)=u_t(k−t). Its extreme zeros are L and R+2t for all t≥0. For every k≥L+1, v_t(k) is constant for t≥k−L−1. Its pointwise limit is one on k<L and from L onward is uniquely parsed into blocks 01 and 001.",
+    "target": null,
+    "title": "[Formalization] For Rule 163 on the integer lattice initialized to one off a nonempty finite zero set S with extremes L and R,… | DOI:10.1155/2014/834268 | Pei et al., sections 3–4, related Rule 58 shift subsystems. The finite-perturbation result is stated",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1155/2014/834268\n- Public source: https://doi.org/10.1155/2014/834268\n- Source location: Pei et al., sections 3–4, related Rule 58 dynamics. The exact set identity is equation (2) of the note.\n- Note location: Theorem 1, equation (2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, equation (2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Under Theorem 1's hypotheses, if every s∈S has the same parity, the zero set of v_t at every t≥0 is {s+2j : s∈… | DOI:10.1155/2014/834268 | Pei et al., sections 3–4, related Rule 58 dynamics. The exact set identity is equation (2) of the no” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would certify the full evolution of a family of initial conditions with arbitrarily many defects.",
+    "references": [
+      "https://doi.org/10.1155/2014/834268"
+    ],
+    "request": 2236,
+    "request_kind": "formalization",
+    "source_digest": "e8ddd1a4a5d5fdd83600cc30314656cfad84ca1063e7727e26892a13093a7563",
+    "state": "preparing",
+    "statement": "Under Theorem 1's hypotheses, if every s∈S has the same parity, the zero set of v_t at every t≥0 is {s+2j : s∈S, 0≤j≤t}.",
+    "target": null,
+    "title": "[Formalization] Under Theorem 1's hypotheses, if every s∈S has the same parity, the zero set of v_t at every t≥0 is {s+2j : s∈… | DOI:10.1155/2014/834268 | Pei et al., sections 3–4, related Rule 58 dynamics. The exact set identity is equation (2) of the no",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A263919\n- Source location: A263919 rev. 12, Name and Example, the single-seed special case. Corollary 2 states the arbitrary-finite-seed result.\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For Rule 163 initialized to zero off a nonempty finite set of ones with extremes a and b, the extreme zeros of u_n are a−(n−1) … | No DOI | A263919 rev. 12, Name and Example, the single-seed special case. Corollary 2 states the arbitrary-fi” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would certify the transition between homogeneous backgrounds and the full range of finite seeds.",
+    "references": [
+      "https://oeis.org/A263919"
+    ],
+    "request": 2237,
+    "request_kind": "formalization",
+    "source_digest": "ab505ce85a239c74ad4a5fcbe61237c11c791c98051d0f890fcc082498b5a835",
+    "state": "preparing",
+    "statement": "For Rule 163 initialized to zero off a nonempty finite set of ones with extremes a and b, the extreme zeros of u_n are a−(n−1) and b+n for every n≥1. In the frame u_n(k−(n−1)), every k≥a+1 is constant for n≥k−a, with the limiting block description of Theorem 1 starting at a.",
+    "target": null,
+    "title": "[Formalization] For Rule 163 initialized to zero off a nonempty finite set of ones with extremes a and b, the extreme zeros of u_n are a−(n−1) … | No DOI | A263919 rev. 12, Name and Example, the single-seed special case. Corollary 2 states the arbitrary-fi",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A266753\n- Source location: A266753 rev. 49, Formula, lines 12–17 for base two. A266752 rev. 40, Formula, lines 12–14 for part of the base-ten specialization.\n- Note location: Theorem 3, equations (3)–(5) and proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, equations (3)–(5) and proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any integer b≥2, let C_b(n) be the base-b value of the Rule 163 single-seed row on [−n,n]. Then C_b(0)=1, C_b(1)=b², C_b(n+… | No DOI | A266753 rev. 49, Formula, lines 12–17 for base two. A266752 rev. 40, Formula, lines 12–14 for part o” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would formally unify the individual base-two and base-ten results and account for the exceptional time-zero coefficient.",
+    "references": [
+      "https://oeis.org/A266753"
+    ],
+    "request": 2238,
+    "request_kind": "formalization",
+    "source_digest": "a8c1bf012033fd31bf9201f08a1d72cf3e00d29c69b74cb608ab9f795d188db6",
+    "state": "preparing",
+    "statement": "For any integer b≥2, let C_b(n) be the base-b value of the Rule 163 single-seed row on [−n,n]. Then C_b(0)=1, C_b(1)=b², C_b(n+1)=b²C_b(n)+b and C_b(n)=b^(2n)+b(b^(2(n−1))−1)/(b²−1) for n≥1. The second-order recurrence C_b(n)=(1+b²)C_b(n−1)−b²C_b(n−2) holds for n≥3, and the ordinary generating function in Z[[x]] is (1−x+bx²)/((1−x)(1−b²x)).",
+    "target": null,
+    "title": "[Formalization] For any integer b≥2, let C_b(n) be the base-b value of the Rule 163 single-seed row on [−n,n]. Then C_b(0)=1, C_b(1)=b², C_b(n+… | No DOI | A266753 rev. 49, Formula, lines 12–17 for base two. A266752 rev. 40, Formula, lines 12–14 for part o",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A266753\n- Source location: Rev. 49, Formula, .seq lines 18–19\n- Note location: Section 3, A392003 and A266753, companion identities",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, A392003 and A266753, companion identities, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every n≥1, A266753(n)=2 A020988(n)−A020988(n−1)=A020988(n)+2^(2n−1)=A072197(n−1)+A002450(n). | No DOI | Rev. 49, Formula, .seq lines 18–19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would verify the three companion identities at the corrected lower endpoint and across the full integer range.",
+    "references": [
+      "https://oeis.org/A266753"
+    ],
+    "request": 2239,
+    "request_kind": "formalization",
+    "source_digest": "9e3fbe1c601fbf1f923e6c4abcb7b9efef3dff23441e7595e53d63cd04b763d1",
+    "state": "preparing",
+    "statement": "For every n≥1, A266753(n)=2 A020988(n)−A020988(n−1)=A020988(n)+2^(2n−1)=A072197(n−1)+A002450(n).",
+    "target": null,
+    "title": "[Formalization] For every n≥1, A266753(n)=2 A020988(n)−A020988(n−1)=A020988(n)+2^(2n−1)=A072197(n−1)+A002450(n). | No DOI | Rev. 49, Formula, .seq lines 18–19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A266752\n- Source location: Rev. 40, Formula, .seq line 15\n- Note location: Section 3, A266752, decimal exponential generating function",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, A266752, decimal exponential generating function, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In Q[[x]], if C_10(n) is the base-ten value of the Rule 163 single-seed row on [−n,n], then sum over n≥0 of C_10(n)x^n/n! equals (99−100 exp(x)+991 exp(100x))/990. | No DOI | Rev. 40, Formula, .seq line 15” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would formally cover Spezia’s exponential series, including the corrected constant coefficient.",
+    "references": [
+      "https://oeis.org/A266752"
+    ],
+    "request": 2240,
+    "request_kind": "formalization",
+    "source_digest": "64b8a166168188371ab8dd636cfd36fd0d94435bf379591b4b2a2881b771a2fb",
+    "state": "preparing",
+    "statement": "In Q[[x]], if C_10(n) is the base-ten value of the Rule 163 single-seed row on [−n,n], then sum over n≥0 of C_10(n)x^n/n! equals (99−100 exp(x)+991 exp(100x))/990.",
+    "target": null,
+    "title": "[Formalization] In Q[[x]], if C_10(n) is the base-ten value of the Rule 163 single-seed row on [−n,n], then sum over n≥0 of C_10(n)x^n/n! equals (99−100 exp(x)+991 exp(100x))/990. | No DOI | Rev. 40, Formula, .seq line 15",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Verify column parameters of the 56-point quotient by two degree counts” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7790786738"
+    ],
+    "request": 2241,
+    "request_kind": "formalization",
+    "source_digest": "716dd73737ed9a8167ff74d506d00caa1574086977deec9ad7583c81e38838ff",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Verify column parameters of the 56-point quotient by two degree counts",
     "translations": {}
   }
 ]
