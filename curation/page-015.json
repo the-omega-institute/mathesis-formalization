@@ -3823,7 +3823,7 @@
     "request": 2241,
     "request_kind": "formalization",
     "source_digest": "716dd73737ed9a8167ff74d506d00caa1574086977deec9ad7583c81e38838ff",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Verify column parameters of the 56-point quotient by two degree counts",
@@ -3989,6 +3989,774 @@
     "statement": "For every integer n ≥ 2, [x^m]F_n = C_m for 0 ≤ m < n and [x^n]F_n = C_n−1, where C_m is the m-th Catalan number. Consequently M_n ≥ n+1 and F_n converges coefficientwise to the Catalan series as n tends to infinity.",
     "target": null,
     "title": "[Formalization] For every integer n ≥ 2, [x^m]F_n = C_m for 0 ≤ m < n and [x^n]F_n = C_n−1, where C_m is the m-th Catalan number. Consequently M_n ≥ n+1 and F_n converges coefficientwise to the Catalan series as n tends… | No DOI | FORMULA (5), revision 48",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A395835\n- Source location: NAME and FORMULA (4), revision 48\n- Note location: Proposition 3, alternating multinomial proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3, alternating multinomial proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers m ≥ n ≥ 2, if m times the product of (m−i)/(m+i+1) over i = 1,…,n−1 is strictly less than 1, then [x^m]F_n > 0. | No DOI | NAME and FORMULA (4), revision 48” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides an exact finite-arithmetic positivity criterion that supports the quantitative lower bound.",
+    "references": [
+      "https://oeis.org/A395835"
+    ],
+    "request": 2246,
+    "request_kind": "formalization",
+    "source_digest": "b3a8f4b0f991b34cb5830db64c47410a34155b98b61d35d6325e4bf257c47e18",
+    "state": "preparing",
+    "statement": "For integers m ≥ n ≥ 2, if m times the product of (m−i)/(m+i+1) over i = 1,…,n−1 is strictly less than 1, then [x^m]F_n > 0.",
+    "target": null,
+    "title": "[Formalization] For integers m ≥ n ≥ 2, if m times the product of (m−i)/(m+i+1) over i = 1,…,n−1 is strictly less than 1, then [x^m]F_n > 0. | No DOI | NAME and FORMULA (4), revision 48",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A395835\n- Source location: NAME and COMMENTS, revision 48\n- Note location: Proposition 3, first two assertions",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3, first two assertions, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer n ≥ 2, M_n > (n²−1)/(2 log n)−n, where M_n is the least degree with a negative coefficient of F_n. Consequently liminf as n tends to infinity of M_n log(n)/n² is at least 1/2. | No DOI | NAME and COMMENTS, revision 48” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes a quantitative superlinear growth bound for the first negative index.",
+    "references": [
+      "https://oeis.org/A395835"
+    ],
+    "request": 2247,
+    "request_kind": "formalization",
+    "source_digest": "50ce3c9a8acd4b3af2d65e73b41190493ca9cda470d87e10a9184ccb9415129b",
+    "state": "preparing",
+    "statement": "For every integer n ≥ 2, M_n > (n²−1)/(2 log n)−n, where M_n is the least degree with a negative coefficient of F_n. Consequently liminf as n tends to infinity of M_n log(n)/n² is at least 1/2.",
+    "target": null,
+    "title": "[Formalization] For every integer n ≥ 2, M_n > (n²−1)/(2 log n)−n, where M_n is the least degree with a negative coefficient of F_n. Consequently liminf as n tends to infinity of M_n log(n)/n² is at least 1/2. | No DOI | NAME and COMMENTS, revision 48",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A395836\n- Source location: FORMULA (4), revision 23\n- Note location: Proposition 3, final assertion",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3, final assertion, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers n ≥ 2, let M_n be the first negative coefficient index of F_n and a_n = −[x^M_n]F_n. Then limsup as n tends to infinity of a_n^(1/M_n) is at most 4. | No DOI | FORMULA (4), revision 23” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes the upper half of Hanna's conjectured root-growth limit.",
+    "references": [
+      "https://oeis.org/A395836"
+    ],
+    "request": 2248,
+    "request_kind": "formalization",
+    "source_digest": "d22e2c8e40d8c15569580f613107e73bb0b9bf5c5a33f0ed6ef613aaed0f1432",
+    "state": "preparing",
+    "statement": "For integers n ≥ 2, let M_n be the first negative coefficient index of F_n and a_n = −[x^M_n]F_n. Then limsup as n tends to infinity of a_n^(1/M_n) is at most 4.",
+    "target": null,
+    "title": "[Formalization] For integers n ≥ 2, let M_n be the first negative coefficient index of F_n and a_n = −[x^M_n]F_n. Then limsup as n tends to infinity of a_n^(1/M_n) is at most 4. | No DOI | FORMULA (4), revision 23",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.dam.2018.10.043\n- arXiv: https://arxiv.org/abs/1712.05883v1\n- Public source: https://arxiv.org/abs/1712.05883v1\n- Source location: §7, p. 20, Conjecture 44, unit-conductance specialization\n- Note location: Theorem 1, weighted increment limit and exact path case",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, weighted increment limit and exact path case, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For fixed integer k ≥ 1 and fixed real conductances w_1 > 0, w_2,...,w_k ≥ 0, assign conductance w_ℓ to every edge of length ℓ in the finite graph … | DOI:10.1016/j.dam.2018.10.043 | §7, p. 20, Conjecture 44, unit-conductance specialization” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the formal resistance sequence and increment result to fixed weighted graphs.",
+    "references": [
+      "https://arxiv.org/abs/1712.05883v1",
+      "https://doi.org/10.1016/j.dam.2018.10.043"
+    ],
+    "request": 2249,
+    "request_kind": "formalization",
+    "source_digest": "6029b9b3f8dfd5e5953ad30f2bcc4ec9f16da2bd18838281dc07464d5af52693",
+    "state": "preparing",
+    "statement": "For fixed integer k ≥ 1 and fixed real conductances w_1 > 0, w_2,...,w_k ≥ 0, assign conductance w_ℓ to every edge of length ℓ in the finite graph on vertices 1,...,n. If R_n is its endpoint effective resistance and D = ∑ℓ²w_ℓ, then lim as n tends to infinity of (R_(n+1) − R_n) = 1/D. If D = w_1, then R_n = (n−1)/w_1.",
+    "target": null,
+    "title": "[Formalization] For fixed integer k ≥ 1 and fixed real conductances w_1 > 0, w_2,...,w_k ≥ 0, assign conductance w_ℓ to every edge of length ℓ in the finite graph … | DOI:10.1016/j.dam.2018.10.043 | §7, p. 20, Conjecture 44, unit-conductance specialization",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.dam.2018.10.043\n- arXiv: https://arxiv.org/abs/1712.05883v1\n- Public source: https://arxiv.org/abs/1712.05883v1\n- Source location: §7, p. 20, Conjecture 44, quantitative strengthening\n- Note location: Theorem 1, Equation (1), including Corollary 2's unit-conductance specialization",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, Equation (1), including Corollary 2's unit-conductance specialization, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Under the hypotheses of Theorem 1, let a=w_1 and suppose D>a. Set r=k−1, f_i=∑ℓw_ℓ max(ℓ−1−i,0), q=1−a/D and ρ=(√D−√a)/(√D+√a). There exists a real β de… | DOI:10.1016/j.dam.2018.10.043 | §7, p. 20, Conjecture 44, quantitative strengthening” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the explicit approximation constant, decay factors and size threshold.",
+    "references": [
+      "https://arxiv.org/abs/1712.05883v1",
+      "https://doi.org/10.1016/j.dam.2018.10.043"
+    ],
+    "request": 2250,
+    "request_kind": "formalization",
+    "source_digest": "da4f7614ef815ff750b195439188d7ad659725adfea8dae6ac5bffd2e6480f89",
+    "state": "preparing",
+    "statement": "Under the hypotheses of Theorem 1, let a=w_1 and suppose D>a. Set r=k−1, f_i=∑ℓw_ℓ max(ℓ−1−i,0), q=1−a/D and ρ=(√D−√a)/(√D+√a). There exists a real β depending only on the conductances such that for N=n−1≥2r+1 and m=⌊(N−1)/r⌋−1, |R_n−N/D−β|≤[4∑_{i=0}^{r−1}f_i²/(aD²)]min(q^m,2ρ^m).",
+    "target": null,
+    "title": "[Formalization] Under the hypotheses of Theorem 1, let a=w_1 and suppose D>a. Set r=k−1, f_i=∑ℓw_ℓ max(ℓ−1−i,0), q=1−a/D and ρ=(√D−√a)/(√D+√a). There exists a real β de… | DOI:10.1016/j.dam.2018.10.043 | §7, p. 20, Conjecture 44, quantitative strengthening",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.dam.2018.10.043\n- arXiv: https://arxiv.org/abs/1712.05883v1\n- Public source: https://arxiv.org/abs/1712.05883v1\n- Source location: §7, p. 20, Conjecture 44, affine-intercept strengthening\n- Note location: Theorem 1, Equation (2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, Equation (2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the affine intercept β in Theorem 1 with D>a, let B=2∑_{i=0}^{r−1}f_i and C=2∑_{i=0}^{r−1}f_i². Then (B+C/D)/D² ≤ β ≤ (B+C/a)/D². | DOI:10.1016/j.dam.2018.10.043 | §7, p. 20, Conjecture 44, affine-intercept strengthening” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides certified two-sided quantitative bounds on the boundary correction.",
+    "references": [
+      "https://arxiv.org/abs/1712.05883v1",
+      "https://doi.org/10.1016/j.dam.2018.10.043"
+    ],
+    "request": 2251,
+    "request_kind": "formalization",
+    "source_digest": "85397625a2859bd58e3bd1cc2ae946d920ad9ff666d80235d6be53077d739dbe",
+    "state": "preparing",
+    "statement": "For the affine intercept β in Theorem 1 with D>a, let B=2∑_{i=0}^{r−1}f_i and C=2∑_{i=0}^{r−1}f_i². Then (B+C/D)/D² ≤ β ≤ (B+C/a)/D².",
+    "target": null,
+    "title": "[Formalization] For the affine intercept β in Theorem 1 with D>a, let B=2∑_{i=0}^{r−1}f_i and C=2∑_{i=0}^{r−1}f_i². Then (B+C/D)/D² ≤ β ≤ (B+C/a)/D². | DOI:10.1016/j.dam.2018.10.043 | §7, p. 20, Conjecture 44, affine-intercept strengthening",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.dam.2018.10.043\n- arXiv: https://arxiv.org/abs/1712.05883v1\n- Public source: https://arxiv.org/abs/1712.05883v1\n- Source location: §7, p. 21, Conjecture 49, straight linear 2-tree special case\n- Note location: Corollary 2, final assertion",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, final assertion, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every fixed positive integer k, the maximum pairwise effective resistance of the unit-conductance straight linear k-tree on n vertices tend… | DOI:10.1016/j.dam.2018.10.043 | §7, p. 21, Conjecture 49, straight linear 2-tree special case” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Exports the resistance-diameter consequence of the increment theorem as an exact formal statement.",
+    "references": [
+      "https://arxiv.org/abs/1712.05883v1",
+      "https://doi.org/10.1016/j.dam.2018.10.043"
+    ],
+    "request": 2252,
+    "request_kind": "formalization",
+    "source_digest": "da6da75993570d43f65f38336df30a04b88bb8c72dfdb036b1a8bc80020d1772",
+    "state": "preparing",
+    "statement": "For every fixed positive integer k, the maximum pairwise effective resistance of the unit-conductance straight linear k-tree on n vertices tends to infinity as n tends to infinity.",
+    "target": null,
+    "title": "[Formalization] For every fixed positive integer k, the maximum pairwise effective resistance of the unit-conductance straight linear k-tree on n vertices tend… | DOI:10.1016/j.dam.2018.10.043 | §7, p. 21, Conjecture 49, straight linear 2-tree special case",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s11139-026-01408-3\n- arXiv: https://arxiv.org/abs/2511.02106v1\n- Public source: https://arxiv.org/abs/2511.02106v1\n- Source location: Definition 4.2, Lemma 4.12 and Remark 4.16\n- Note location: Section 2, equation (5) and Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, equation (5) and Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every real κ > 1, a > 1 and y > a^(1/a), Fκ(y,a) < Fκ(y^a/a,1), with Fκ defined by Definition 4.2. Consequently, if x,x′ > 1 satisfy Fκ(x′,a)=Fκ(x,1), then x… | DOI:10.1007/s11139-026-01408-3 | Definition 4.2, Lemma 4.12 and Remark 4.16” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the existing exact two-layer comparison to arbitrary real layer indices and supplies a sharp general upper bound.",
+    "references": [
+      "https://arxiv.org/abs/2511.02106v1",
+      "https://doi.org/10.1007/s11139-026-01408-3"
+    ],
+    "request": 2253,
+    "request_kind": "formalization",
+    "source_digest": "1c3f1f5ab2239e0cd8c6e7e2ebef8e6ea3d74d06700a4ec932d0a87e68025a1a",
+    "state": "preparing",
+    "statement": "For every real κ > 1, a > 1 and y > a^(1/a), Fκ(y,a) < Fκ(y^a/a,1), with Fκ defined by Definition 4.2. Consequently, if x,x′ > 1 satisfy Fκ(x′,a)=Fκ(x,1), then x′ < (ax)^(1/a).",
+    "target": null,
+    "title": "[Formalization] For every real κ > 1, a > 1 and y > a^(1/a), Fκ(y,a) < Fκ(y^a/a,1), with Fκ defined by Definition 4.2. Consequently, if x,x′ > 1 satisfy Fκ(x′,a)=Fκ(x,1), then x… | DOI:10.1007/s11139-026-01408-3 | Definition 4.2, Lemma 4.12 and Remark 4.16",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s11139-026-01408-3\n- arXiv: https://arxiv.org/abs/2511.02106v1\n- Public source: https://arxiv.org/abs/2511.02106v1\n- Source location: Remark 5.5, equation (60)\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fix κ > 1, set Y=max(4,4^(1/(κ−1))) and X=exp(1+κY/(κ−1)). For every x ≥ X and real a ≥ 2, Fκ(x^(1/a),a)>Fκ(x,1). For any x′>1 satisfying Fκ(x′,a)=Fκ(x,1), this implies x′>x^(1/a… | DOI:10.1007/s11139-026-01408-3 | Remark 5.5, equation (60)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the pinned integer-index uniform boundary theorem to all real indices using a distinct explicit threshold.",
+    "references": [
+      "https://arxiv.org/abs/2511.02106v1",
+      "https://doi.org/10.1007/s11139-026-01408-3"
+    ],
+    "request": 2254,
+    "request_kind": "formalization",
+    "source_digest": "b642c51b87162fc277bfa7710461a45aa4b6e784458b56538dd5cba4c6709919",
+    "state": "preparing",
+    "statement": "Fix κ > 1, set Y=max(4,4^(1/(κ−1))) and X=exp(1+κY/(κ−1)). For every x ≥ X and real a ≥ 2, Fκ(x^(1/a),a)>Fκ(x,1). For any x′>1 satisfying Fκ(x′,a)=Fκ(x,1), this implies x′>x^(1/a).",
+    "target": null,
+    "title": "[Formalization] Fix κ > 1, set Y=max(4,4^(1/(κ−1))) and X=exp(1+κY/(κ−1)). For every x ≥ X and real a ≥ 2, Fκ(x^(1/a),a)>Fκ(x,1). For any x′>1 satisfying Fκ(x′,a)=Fκ(x,1), this implies x′>x^(1/a… | DOI:10.1007/s11139-026-01408-3 | Remark 5.5, equation (60)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s11139-026-01408-3\n- arXiv: https://arxiv.org/abs/2511.02106v1\n- Public source: https://arxiv.org/abs/2511.02106v1\n- Source location: Remark 5.5, equation (60), unrestricted extension of the eventual statement\n- Note location: Remark 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Remark 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Define Bκ(t)=log((1+t)^κ−t^κ) and D(κ)=2[Bκ(3/4)−Bκ(1/2)]−Bκ(1/4). Then D(1)=0, 4D′(1)=log(7^14/(3^18·5^5))<0, and D(3/2)<0. Con… | DOI:10.1007/s11139-026-01408-3 | Remark 5.5, equation (60), unrestricted extension of the eventual statement” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides an exact obstruction to removing the sufficiently-large-x hypothesis and identifies the parameter behavior near κ=1.",
+    "references": [
+      "https://arxiv.org/abs/2511.02106v1",
+      "https://doi.org/10.1007/s11139-026-01408-3"
+    ],
+    "request": 2255,
+    "request_kind": "formalization",
+    "source_digest": "b6e6a54987e136b0b0cae1e09e3c9e628fd8b5d821323a5e41c2f54b456a415c",
+    "state": "preparing",
+    "statement": "Define Bκ(t)=log((1+t)^κ−t^κ) and D(κ)=2[Bκ(3/4)−Bκ(1/2)]−Bκ(1/4). Then D(1)=0, 4D′(1)=log(7^14/(3^18·5^5))<0, and D(3/2)<0. Consequently Fκ(2,2)<Fκ(4,1) at κ=3/2 and for all κ>1 sufficiently close to 1. The corresponding thresholds with ε=Fκ(4,1) satisfy x₂<√x₁.",
+    "target": null,
+    "title": "[Formalization] Define Bκ(t)=log((1+t)^κ−t^κ) and D(κ)=2[Bκ(3/4)−Bκ(1/2)]−Bκ(1/4). Then D(1)=0, 4D′(1)=log(7^14/(3^18·5^5))<0, and D(3/2)<0. Con… | DOI:10.1007/s11139-026-01408-3 | Remark 5.5, equation (60), unrestricted extension of the eventual statement",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Distinguish five biplane supports by four-row intersection counts” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7794270448"
+    ],
+    "request": 2256,
+    "request_kind": "formalization",
+    "source_digest": "c17d148f4d0ebe53663e57b415e1436565569ab347a7a3968cc0751694c01926",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Distinguish five biplane supports by four-row intersection counts",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "The cited H.7.1 height flow and common countable two-margin scaling are part of the definitions, with their complete source references and derivations in the pinned proof. The positive invariant measures and actual conditional return-excursion law are proved in the companion signed-return Haar source tracked by #2242. Keep z=kappa*abs(gamma), the source posterior Pi(q,l)/mu(q), and L/mu as the diagnostic. Do not replace them by squared ordinates, unconditional-prior redraws, original finite-orbit clocks, independent populations, or a globally irreducible chain.\n\nThe exact distribution of one complete excursion may identify class weights; one realized excursion does not recover them. One persistent infinite realization identifies its retained class. Signs and multiplicity copies at the same absolute ordinate remain indistinguishable, with their conditional masses preserved. Error bounds retain the fixed-calibration/source and excursion-versus-instruction/raw-time qualifications. Classical RH and the separate zero-count input have their stated source scopes. No new Lean build, kernel replay, physical instrument or first-principles selection is claimed.\n\nExisting-work search: request #2242 concerns Haar convergence, #2218/#2226 concern native matter readings, and #2018 fixes the original 288-state Hurwitz suspension and bounded observation/return costs. Those source scopes do not state this all-rational-state half-step observer theorem. At the book pin a4b8cf17f7ad6df86bb8f917ff3006f9564e6bca, bounded declaration/signature-record search covered native return/tilt/observer, excursion, persistent zero, and the relevant SharedPreparationReturns exports. The available native_return_formula and paired-ordinate finite/smoothed-return signatures concern other readouts; SharedPreparationReturns repeated_error_le and repeated_error_tends_to_zero explicitly take independent supplied readings. No matching full actual-H.7 single-history theorem was identified. This is not an exhaustive semantic source audit, and some lock signatures are truncated; it supplies no kernel-verification claim.\n\nAcceptance must formalize the complete statement above, including recurrence/measurability, calibrated all-state row identification, the strong first-excursion mixture assertion, infinite-history TV, finite stopping support, posterior filtering, and the exact scope of quantitative and waiting bounds. Freeze the matching declarations with actual library/axiom evidence and no admitted proof gaps. All four physical first-principles requirements remain open.\n\n\nNo DOI | Native signed-return observer theorem, §1\nSource repository: https://github.com/the-omega-institute/trureturing-books\nBook repository: https://github.com/the-omega-institute/trureturing-books\n\n- Book and chapter: Omega Unification, Appendix H; shared bilingual environment thm-ou-apph-native-return-observer.\n- Use: distinguish full one-history observation from its common Haar marginal limit and from physical measure selection.\n- Exact statement to formalize: the all-q/all-full-prior/all-finite-positive-gain theorem and definitions above.\n- Lean search: bounded current book-lock interfaces and request/source scopes described above; no full matching frozen theorem identified.\n\n\n**Agent** `codex/root` · **session** `917a43cb-00ae-4fcf-8c91-5330ff3ac3d6` · **model** `unknown` · **action** `issue` · **state** `started` · **target** `self` · **machine** `fog-hammer-corn-braid`",
+    "motivation": "distinguish full one-history observation from its common Haar marginal limit and from physical measure selection.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/8bbf63b089a513fe8d80913a1581bc54f1d073d3/books/omega-unification/en/appendix-h-native-return-observer.md#L7",
+      "https://github.com/the-omega-institute/trureturing-books/blob/8bbf63b089a513fe8d80913a1581bc54f1d073d3/books/omega-unification/zh/appendix-h-native-return-observer.md#L7",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b8d8683e9641cae19e7f604679b110afe044e3b1/books/omega-unification/en/appendix-h-native-gauge-higgs-preparation.md#L56-L57"
+    ],
+    "request": 2257,
+    "request_kind": "formalization",
+    "source_digest": "de757bbb451f303ce2d830946e7ea5a8fbafe15ceeff443d4fb65f335779a1d7",
+    "state": "preparing",
+    "statement": "the all-q/all-full-prior/all-finite-positive-gain theorem and definitions above.",
+    "target": null,
+    "title": "[Formalization] Native signed-return tilt identification | No DOI | Native signed-return observer theorem, §1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A102086\n- Source location: Revision 19, NAME and FORMULA line 10\n- Note location: Theorem 1, equation (3)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, equation (3), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any commutative unital ring A and sequence w in A, let T be lower triangular with T(n,n)=w_n and T(n,k)=Σ_{j=k}^{n−1}T(n−1,j)T(j,k) below the diagonal. Let P(a,a)=x^a, P(a,b)=0 for b<0 o… | No DOI | Revision 19, NAME and FORMULA line 10” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would cover arbitrary diagonal weights, including zero and nonunit weights, and connect the path representation to the full table.",
+    "references": [
+      "https://oeis.org/A102086"
+    ],
+    "request": 2258,
+    "request_kind": "formalization",
+    "source_digest": "925888392a4f63ffc776dfcfa05e88f3b5745fe97feb9073d14370479841e659",
+    "state": "preparing",
+    "statement": "For any commutative unital ring A and sequence w in A, let T be lower triangular with T(n,n)=w_n and T(n,k)=Σ_{j=k}^{n−1}T(n−1,j)T(j,k) below the diagonal. Let P(a,a)=x^a, P(a,b)=0 for b<0 or b>a, and P(a,b)=P(a,b−1)+w_bP(a−1,b) for 0≤b<a. Both tables exist uniquely. For 0≤k≤n, T(n,k)=[x^k]P(n+1,n)=w_k D_k(n−k), where D_k(m) sums length-2m Dyck paths with weight w_{k+d} on each up step preceded by d down steps and weight 1 on each down step.",
+    "target": null,
+    "title": "[Formalization] For any commutative unital ring A and sequence w in A, let T be lower triangular with T(n,n)=w_n and T(n,k)=Σ_{j=k}^{n−1}T(n−1,j)T(j,k) below the diagonal. Let P(a,a)=x^a, P(a,b)=0 for b<0 o… | No DOI | Revision 19, NAME and FORMULA line 10",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A102086\n- Source location: Revision 19, FORMULA line 9 and EXAMPLE lines 29–31\n- Note location: Corollary 2, equation (4)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, equation (4), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any commutative unital ring A, any sequence w in A and its matrix T defined by Theorem 1, every k≥0 satisfies Σ_{r≥0}T(k+r,k)z^r∏_{d=0}^r(1−w_{k+d}z)=w_k in A[[z]]. | No DOI | Revision 19, FORMULA line 9 and EXAMPLE lines 29–31” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would establish the connection between the matrix and formal-series definitions in every column.",
+    "references": [
+      "https://oeis.org/A102086"
+    ],
+    "request": 2259,
+    "request_kind": "formalization",
+    "source_digest": "58e07283f4a7eb28fd292d0221794e216e7bbba6e4b009711360a85506c6bc85",
+    "state": "preparing",
+    "statement": "For any commutative unital ring A, any sequence w in A and its matrix T defined by Theorem 1, every k≥0 satisfies Σ_{r≥0}T(k+r,k)z^r∏_{d=0}^r(1−w_{k+d}z)=w_k in A[[z]].",
+    "target": null,
+    "title": "[Formalization] For any commutative unital ring A, any sequence w in A and its matrix T defined by Theorem 1, every k≥0 satisfies Σ_{r≥0}T(k+r,k)z^r∏_{d=0}^r(1−w_{k+d}z)=w_k in A[[z]]. | No DOI | Revision 19, FORMULA line 9 and EXAMPLE lines 29–31",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A102086\n- Source location: Revision 19, PROG line 35\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the ring, weights and matrix of Theorem 1 and any k,M≥0, initialize v_0=w_k and v_r=0 for 1≤r≤M. For d=0,…,M−1 and then r=d+1,…,M in increasing order, replace v_r by v_r+w_{k+d}v_{r−1}. At terminati… | No DOI | Revision 19, PROG line 35” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would connect Kurkov’s in-place update rule and loop order to the exact matrix for every cutoff.",
+    "references": [
+      "https://oeis.org/A102086"
+    ],
+    "request": 2260,
+    "request_kind": "formalization",
+    "source_digest": "c2385bd381634ac81a470390bc8af70d1da2e72cc0989f7b0d716d7acb7502f1",
+    "state": "preparing",
+    "statement": "For the ring, weights and matrix of Theorem 1 and any k,M≥0, initialize v_0=w_k and v_r=0 for 1≤r≤M. For d=0,…,M−1 and then r=d+1,…,M in increasing order, replace v_r by v_r+w_{k+d}v_{r−1}. At termination v_r=T(k+r,k) for every 0≤r≤M.",
+    "target": null,
+    "title": "[Formalization] For the ring, weights and matrix of Theorem 1 and any k,M≥0, initialize v_0=w_k and v_r=0 for 1≤r≤M. For d=0,…,M−1 and then r=d+1,…,M in increasing order, replace v_r by v_r+w_{k+d}v_{r−1}. At terminati… | No DOI | Revision 19, PROG line 35",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A102086\n- Source location: Revision 19, COMMENTS line 6 and PROG line 32\n- Note location: Paragraph following Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Paragraph following Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the ring, weights and matrix of Theorem 1, T(n,n−1)=w_{n−1}² for n≥1. In the integer case w_i=i+1, the A102087 column from n=1 equals [x]P(n+1,n), and the A102088 row sums for n≥… | No DOI | Revision 19, COMMENTS line 6 and PROG line 32” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would give named declarations for the near-diagonal and the two linked sequence specializations.",
+    "references": [
+      "https://oeis.org/A102086"
+    ],
+    "request": 2261,
+    "request_kind": "formalization",
+    "source_digest": "b27d36962d5efaf674c73482f1f6216f392fef83e702dec4339bbd4df1a00cea",
+    "state": "preparing",
+    "statement": "For the ring, weights and matrix of Theorem 1, T(n,n−1)=w_{n−1}² for n≥1. In the integer case w_i=i+1, the A102087 column from n=1 equals [x]P(n+1,n), and the A102088 row sums for n≥0 equal P(n+1,n) evaluated at x=1.",
+    "target": null,
+    "title": "[Formalization] For the ring, weights and matrix of Theorem 1, T(n,n−1)=w_{n−1}² for n≥1. In the integer case w_i=i+1, the A102087 column from n=1 equals [x]P(n+1,n), and the A102088 row sums for n≥… | No DOI | Revision 19, COMMENTS line 6 and PROG line 32",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A102316\n- Source location: Revision 11, NAME and EXAMPLE, with the diagonal relation in A082161 FORMULA, January 7, 2005\n- Note location: Corollary 4 and following paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4 and following paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the integer tables of A102086, let Q(0,0)=1, Q(n,0)=1, Q(n,k)=Q(n,k−1)+(k+1)Q(n−1,k) for 0<k<n, and Q(n,n)=Q(n,n−1) for n>0. For e… | No DOI | Revision 11, NAME and EXAMPLE, with the diagonal relation in A082161 FORMULA, January 7, 2005” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would connect all companion entries to the polynomial table and decorated paths, including row zero.",
+    "references": [
+      "https://oeis.org/A102316"
+    ],
+    "request": 2262,
+    "request_kind": "formalization",
+    "source_digest": "dc305bf92f7d3a04db4e579abdf541feac32678052d60ee7c07ba6951ae1f48c",
+    "state": "preparing",
+    "statement": "For the integer tables of A102086, let Q(0,0)=1, Q(n,0)=1, Q(n,k)=Q(n,k−1)+(k+1)Q(n−1,k) for 0<k<n, and Q(n,n)=Q(n,n−1) for n>0. For every 0≤k≤n, Q(n,k)=P(n+1,k) evaluated at x=0 and counts paths from (0,0) to (n,k) below or on the diagonal whose horizontal step at height j is decorated in {1,…,j+1}. In particular Q(n,n)=T(n,0).",
+    "target": null,
+    "title": "[Formalization] For the integer tables of A102086, let Q(0,0)=1, Q(n,0)=1, Q(n,k)=Q(n,k−1)+(k+1)Q(n−1,k) for 0<k<n, and Q(n,n)=Q(n,n−1) for n>0. For e… | No DOI | Revision 11, NAME and EXAMPLE, with the diagonal relation in A082161 FORMULA, January 7, 2005",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1090/conm/592/11865\n- Public source: https://doi.org/10.1090/conm/592/11865\n- Source location: §11, pp. 11–13, equations (4) and (6) and the B–Q relation\n- Note location: Proposition 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the integer tables with w_i=i+1 and all 0≤k≤N, T(N,k)=(−1)^(N−k+1)B_(N−k)(−N−1)=[x^k]P(N+1,N), where B_0(t)=t and B_(m+1)(t)=Σ_{i=0}^m B_i(t+1)B_… | DOI:10.1090/conm/592/11865 | §11, pp. 11–13, equations (4) and (6) and the B–Q relation” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would formally connect both older polynomial families to each entry and the exact posed row identity, including row zero.",
+    "references": [
+      "https://doi.org/10.1090/conm/592/11865"
+    ],
+    "request": 2263,
+    "request_kind": "formalization",
+    "source_digest": "58a8eec670d5a156151e4a18decb828736735fa9a6234dac0d3590be0b3708a8",
+    "state": "preparing",
+    "statement": "For the integer tables with w_i=i+1 and all 0≤k≤N, T(N,k)=(−1)^(N−k+1)B_(N−k)(−N−1)=[x^k]P(N+1,N), where B_0(t)=t and B_(m+1)(t)=Σ_{i=0}^m B_i(t+1)B_(m−i)(t+i+1). Equivalently, with m=N−k, the entry equals (k+1)(−1)^m Q_(m+1,1)(−N−1) for the polynomials Q of Bacher and Reutenauer’s equation (6).",
+    "target": null,
+    "title": "[Formalization] For the integer tables with w_i=i+1 and all 0≤k≤N, T(N,k)=(−1)^(N−k+1)B_(N−k)(−N−1)=[x^k]P(N+1,N), where B_0(t)=t and B_(m+1)(t)=Σ_{i=0}^m B_i(t+1)B_… | DOI:10.1090/conm/592/11865 | §11, pp. 11–13, equations (4) and (6) and the B–Q relation",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- Roland Bacher, Christophe Reutenauer · 2013 · Contemporary Mathematics 592, pp. 11–13, §11, equations (4) and (6) and B_m(t)=(t+m)Q_(m+1,1)(t). The published recurrences imply the entire posed integer row identity. With m=N−k, the signed evaluation (−1)^(m+1)B_m(−N−1) gives T(N,k) by equation (4) and gives [x^k]P(N+1,N) by equation (6) and the B–Q relation. The note supplies the specialization.\n  https://doi.org/10.1090/conm/592/11865",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "Audit the cited earlier result and credit; this attribution request is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://doi.org/10.1090/conm/592/11865",
+      "https://github.com/the-omega-institute/trureturing/blob/0395ab13b1ade40d8fa0391cede20a842f3ad912/D5/S1/Recurrence/Algebraic/KurkovA102086RowPolynomial.lean",
+      "https://raw.githubusercontent.com/oeis/oeisdata/07c3ba2e0a0dab01600c762da7c11349d5de8548/seq/A102/A102086.seq#L10"
+    ],
+    "request": 2264,
+    "request_kind": "attribution_review",
+    "source_digest": "e2e9f9ab8872fb294e759935c9c0509416bf9d54aaae14e6222ebf988c4ebfb0",
+    "state": "preparing",
+    "statement": "The nth row polynomial of Hanna’s triangle is P(n+1,n) for every n ≥ 0, where P(n,k)=P(n,k−1)+(k+1)P(n−1,k) for 0<k<n, P(n,n)=x^n, P(n,0)=1, and P(n,k)=0 for k<0 or k>n.",
+    "target": null,
+    "title": "[Prior work] The nth row polynomial of Hanna’s triangle is P(n+1,n) for every n ≥ 0, where P(n,k)=P(n,k−1)+(k+1)P(n−1,k) for 0<k<n, P(n,n)=x^n, P(n,0)=1, and P(n,k)=0 for… | OEIS A102086 revision 19, FORMULA, line 10, signed Mikhail Kurkov on July 3, 2026",
     "translations": {}
   }
 ]
