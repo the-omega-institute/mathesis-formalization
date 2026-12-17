@@ -4444,7 +4444,7 @@
     "request": 2256,
     "request_kind": "formalization",
     "source_digest": "c17d148f4d0ebe53663e57b415e1436565569ab347a7a3968cc0751694c01926",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Distinguish five biplane supports by four-row intersection counts",
@@ -5284,6 +5284,703 @@
     "statement": "the all-full-prior/all-finite-positive-gain stationary comparison and three-part theorem quoted above, with necessary complete proof and stated dependencies.",
     "target": null,
     "title": "[Formalization] Path entropy selection for native half steps | No DOI | Native path entropy theorem, §1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1109/tit.2024.3466566\n- arXiv: https://arxiv.org/abs/2311.04831v2\n- Public source: https://arxiv.org/abs/2311.04831v2\n- Source location: Theorem 2.12 and Remarks 2.22 and 3.31\n- Note location: Theorem 1 and the discussion of the strict product condition in Section 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and the discussion of the strict product condition in Section 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every p in (1/100,1/20) satisfying 56700p⁴−56700p³+18165p²−1950p+41=0, the ternary law Xₚ with masses p/2, 1−p and p/2 at −1, 0 and 1 is symmetric and moment-deter… | DOI:10.1109/tit.2024.3466566 | Theorem 2.12 and Remarks 2.22 and 3.31” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The exact parameterized theorem would assemble the component lemmas into a statement for every root. The pinned witness is existential.",
+    "references": [
+      "https://arxiv.org/abs/2311.04831v2",
+      "https://doi.org/10.1109/tit.2024.3466566"
+    ],
+    "request": 2278,
+    "request_kind": "formalization",
+    "source_digest": "057c32a77cf6701e2f5d224423462f57c5fe0f43e81017134b881d6884997cd4",
+    "state": "preparing",
+    "statement": "For every p in (1/100,1/20) satisfying 56700p⁴−56700p³+18165p²−1950p+41=0, the ternary law Xₚ with masses p/2, 1−p and p/2 at −1, 0 and 1 is symmetric and moment-determinate. It has K₂,K₄,K₆>0, K₈<0, A₆,A₈<0 and A₁₀=0. In particular K₁₀A₁₀=0.",
+    "target": null,
+    "title": "[Formalization] For every p in (1/100,1/20) satisfying 56700p⁴−56700p³+18165p²−1950p+41=0, the ternary law Xₚ with masses p/2, 1−p and p/2 at −1, 0 and 1 is symmetric and moment-deter… | DOI:10.1109/tit.2024.3466566 | Theorem 2.12 and Remarks 2.22 and 3.31",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1109/tit.2024.3466566\n- arXiv: https://arxiv.org/abs/2311.04831v2\n- Public source: https://arxiv.org/abs/2311.04831v2\n- Source location: Definition 2.3 and Remark 1.5\n- Note location: Section 1 after equations (2)–(4)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1 after equations (2)–(4), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every real Gaussian law, including a degenerate Gaussian, has K₄=0 and hence A₆=−140K₄²=0. | DOI:10.1109/tit.2024.3466566 | Definition 2.3 and Remark 1.5” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This gives the elementary obstruction against which a later first zero can be distinguished.",
+    "references": [
+      "https://arxiv.org/abs/2311.04831v2",
+      "https://doi.org/10.1109/tit.2024.3466566"
+    ],
+    "request": 2279,
+    "request_kind": "formalization",
+    "source_digest": "e20ac3fbc01a599b4e2248fa420376c02d429e094ac0f5c37919c3faaded5657",
+    "state": "preparing",
+    "statement": "Every real Gaussian law, including a degenerate Gaussian, has K₄=0 and hence A₆=−140K₄²=0.",
+    "target": null,
+    "title": "[Formalization] Every real Gaussian law, including a degenerate Gaussian, has K₄=0 and hence A₆=−140K₄²=0. | DOI:10.1109/tit.2024.3466566 | Definition 2.3 and Remark 1.5",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1109/tit.2024.3466566\n- arXiv: https://arxiv.org/abs/2311.04831v2\n- Public source: https://arxiv.org/abs/2311.04831v2\n- Source location: Proposition 2.4 and Remark 3.31. Moment determinacy uses Lin, DOI 10.1186/s40488-017-0059-2, Theorem 1 (h2).\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every p as in Theorem 1, σ>0 and standard Gaussian Z independent of Xₚ, Y=(Xₚ+σZ)/√(p+σ²) is symmetri… | DOI:10.1109/tit.2024.3466566 | Proposition 2.4 and Remark 3.31. Moment determinacy uses Lin, DOI 10.1186/s40488-017-0059-2, Theorem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizing this extension would cover analytic densities as well as the existing finite-support witness.",
+    "references": [
+      "https://arxiv.org/abs/2311.04831v2",
+      "https://doi.org/10.1109/tit.2024.3466566"
+    ],
+    "request": 2280,
+    "request_kind": "formalization",
+    "source_digest": "e0379909622fee287fd951befb0752851e9ad01b54d3383a228aa77963582f89",
+    "state": "preparing",
+    "statement": "For every p as in Theorem 1, σ>0 and standard Gaussian Z independent of Xₚ, Y=(Xₚ+σZ)/√(p+σ²) is symmetric, moment-determinate and non-Gaussian, with variance one and a strictly positive real analytic density. It has A₆,A₈<0 and A₁₀=0.",
+    "target": null,
+    "title": "[Formalization] For every p as in Theorem 1, σ>0 and standard Gaussian Z independent of Xₚ, Y=(Xₚ+σZ)/√(p+σ²) is symmetri… | DOI:10.1109/tit.2024.3466566 | Proposition 2.4 and Remark 3.31. Moment determinacy uses Lin, DOI 10.1186/s40488-017-0059-2, Theorem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1214/25-ecp717\n- arXiv: https://arxiv.org/abs/2404.15205v2\n- Public source: https://arxiv.org/abs/2404.15205v2\n- Source location: Equation (11), the Gaussian convolution log-Hessian identity. See MPS Remark 3.31 for the cumulant application.\n- Note location: Theorem 3 and the distinctness paragraph following its proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3 and the distinctness paragraph following its proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For 0<p<1/20 and s>0, let f be the density of (Xₚ+√s Z)/√(p+s) with independent standard Gaussian Z and set r=p … | DOI:10.1214/25-ecp717 | Equation (11), the Gaussian convolution log-Hessian identity. See MPS Remark 3.31 for the cumulant a” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The attained maximum of the posterior variance determines the sharp transition for delayed coefficient cancellation in this explicit family.",
+    "references": [
+      "https://arxiv.org/abs/2404.15205v2",
+      "https://doi.org/10.1214/25-ecp717"
+    ],
+    "request": 2281,
+    "request_kind": "formalization",
+    "source_digest": "1b1ab6655e338c19663a2a15edcf1b0c153702f28327480cf1fb15ce77c9b317",
+    "state": "preparing",
+    "statement": "For 0<p<1/20 and s>0, let f be the density of (Xₚ+√s Z)/√(p+s) with independent standard Gaussian Z and set r=p exp(−1/(2s))/(1−p). Then infᵧ[−(log f)″(y)]=(p+s)[1/s−1/(4s²(1−r²))], and the infimum is attained. There is a unique s_*(p)∈(1/4,361/1440) satisfying 4s_*(p)(1−r(s_*(p))²)=1. Log-concavity holds exactly for s≥s_*(p) and strong log-concavity exactly for s>s_*(p). At a root from Theorem 1 the strongly log-concave laws are pairwise distinct as s varies.",
+    "target": null,
+    "title": "[Formalization] For 0<p<1/20 and s>0, let f be the density of (Xₚ+√s Z)/√(p+s) with independent standard Gaussian Z and set r=p … | DOI:10.1214/25-ecp717 | Equation (11), the Gaussian convolution log-Hessian identity. See MPS Remark 3.31 for the cumulant a",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1109/tit.2024.3466566\n- arXiv: https://arxiv.org/abs/2311.04831v2\n- Public source: https://arxiv.org/abs/2311.04831v2\n- Source location: Theorem 1.2, Remark 1.5, Example 2.14 and Remark 2.21\n- Note location: Section 2, final paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, final paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the ternary law Xₚ with masses p/2, 1−p and p/2 at −1, 0 and 1 and p∈(0,1), the set of parameters p for which some A_(2m)(Xₚ)=0 with m≥3 is countabl… | DOI:10.1109/tit.2024.3466566 | Theorem 1.2, Remark 1.5, Example 2.14 and Remark 2.21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The leading term of each restricted polynomial rules out identically vanishing coefficients on the ternary parameter slice.",
+    "references": [
+      "https://arxiv.org/abs/2311.04831v2",
+      "https://doi.org/10.1109/tit.2024.3466566"
+    ],
+    "request": 2282,
+    "request_kind": "formalization",
+    "source_digest": "52931635a730045220effa68405cdcc0217d61f2fb8e1b6e43c879981fe47bcd",
+    "state": "preparing",
+    "statement": "For the ternary law Xₚ with masses p/2, 1−p and p/2 at −1, 0 and 1 and p∈(0,1), the set of parameters p for which some A_(2m)(Xₚ)=0 with m≥3 is countable and consists of algebraic numbers.",
+    "target": null,
+    "title": "[Formalization] For the ternary law Xₚ with masses p/2, 1−p and p/2 at −1, 0 and 1 and p∈(0,1), the set of parameters p for which some A_(2m)(Xₚ)=0 with m≥3 is countabl… | DOI:10.1109/tit.2024.3466566 | Theorem 1.2, Remark 1.5, Example 2.14 and Remark 2.21",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.13904v1\n- Public source: https://arxiv.org/abs/2611.13904v1\n- Source location: Section 8, p. 36, Examples 45 and 64\n- Note location: Theorem 1, equation (4)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, equation (4), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the binary full shift with first-difference metric r(x,y)=2^(-min{k>=1:x_k!=y_k}), nu_0=(delta_(1,1,...)+delta_(2,1,...))/2 and the fair Bernoulli product law m satisfy W1(nu_0,m)=1/6. | No DOI | Section 8, p. 36, Examples 45 and 64” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Determines the exact transport distance beyond the formal lower bound.",
+    "references": [
+      "https://arxiv.org/abs/2611.13904v1"
+    ],
+    "request": 2283,
+    "request_kind": "formalization",
+    "source_digest": "fb65e0b7256217a59afee95b902b6bfe8d4ab7ef92c2de327a8d527feb4debb1",
+    "state": "preparing",
+    "statement": "For the binary full shift with first-difference metric r(x,y)=2^(-min{k>=1:x_k!=y_k}), nu_0=(delta_(1,1,...)+delta_(2,1,...))/2 and the fair Bernoulli product law m satisfy W1(nu_0,m)=1/6.",
+    "target": null,
+    "title": "[Formalization] For the binary full shift with first-difference metric r(x,y)=2^(-min{k>=1:x_k!=y_k}), nu_0=(delta_(1,1,...)+delta_(2,1,...))/2 and the fair Bernoulli product law m satisfy W1(nu_0,m)=1/6. | No DOI | Section 8, p. 36, Examples 45 and 64",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.13904v1\n- Public source: https://arxiv.org/abs/2611.13904v1\n- Source location: Definition 1, equations (1) and (10), Example 62\n- Note location: Theorem 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every d>=2 and constant potential c on the positive-index full shift, P_ni(c)=c+log d. Its maximizing laws are exactly R eta for arbitrary Borel future probability eta, with R… | No DOI | Definition 1, equations (1) and (10), Example 62” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Characterizes the complete constant-potential maximizing family.",
+    "references": [
+      "https://arxiv.org/abs/2611.13904v1"
+    ],
+    "request": 2284,
+    "request_kind": "formalization",
+    "source_digest": "fc0428770007f31becba09f898ba6b0e73b623a66c4bebf1c56ee4d14d4cb018",
+    "state": "preparing",
+    "statement": "For every d>=2 and constant potential c on the positive-index full shift, P_ni(c)=c+log d. Its maximizing laws are exactly R eta for arbitrary Borel future probability eta, with R independently prepending a uniform first symbol.",
+    "target": null,
+    "title": "[Formalization] For every d>=2 and constant potential c on the positive-index full shift, P_ni(c)=c+log d. Its maximizing laws are exactly R eta for arbitrary Borel future probability eta, with R… | No DOI | Definition 1, equations (1) and (10), Example 62",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.13904v1\n- Public source: https://arxiv.org/abs/2611.13904v1\n- Source location: Section 8, p. 36, Examples 45 and 62\n- Note location: Theorem 2, equations (5)–(7)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, equations (5)–(7), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every d>=2 and Borel probability nu, eta=sigma_*nu and Z_d={R eta_prime: eta_prime any Borel probability}, the first-difference Wasserstein metric satisfies W1(nu,Z_d)<=W1(nu,R eta)<=sqrt… | No DOI | Section 8, p. 36, Examples 45 and 62” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the sharp universal coefficient and limiting family.",
+    "references": [
+      "https://arxiv.org/abs/2611.13904v1"
+    ],
+    "request": 2285,
+    "request_kind": "formalization",
+    "source_digest": "093954ec381fa608e3a0f5cd6ec8d368b6f514a60f60472648d188f00cd26390",
+    "state": "preparing",
+    "statement": "For every d>=2 and Borel probability nu, eta=sigma_*nu and Z_d={R eta_prime: eta_prime any Borel probability}, the first-difference Wasserstein metric satisfies W1(nu,Z_d)<=W1(nu,R eta)<=sqrt(log d-h_ni(nu))/(2 sqrt(2)). For d=2 and nu_epsilon=(1/2+epsilon)delta_(1,1,...)+(1/2-epsilon)delta_(2,1,...) with 0<|epsilon|<1/2, W1(nu_epsilon,Z_2)=|epsilon|/2 and (log2-h_ni(nu_epsilon))/epsilon^2 tends to 2.",
+    "target": null,
+    "title": "[Formalization] For every d>=2 and Borel probability nu, eta=sigma_*nu and Z_d={R eta_prime: eta_prime any Borel probability}, the first-difference Wasserstein metric satisfies W1(nu,Z_d)<=W1(nu,R eta)<=sqrt… | No DOI | Section 8, p. 36, Examples 45 and 62",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.13904v1\n- Public source: https://arxiv.org/abs/2611.13904v1\n- Source location: Proposition 20, Theorem 26, Section 8, p. 36\n- Note location: Corollary 3, equation (8)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, equation (8), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every positive normalized Hölder J on Omega_d satisfying sum_j J(jt)=1, define R_J eta(dj,dt)=J(jt)eta(dt). Then P_ni(log J)=0, its maximizing set is Z_J={R_J eta: eta any Borel p… | No DOI | Proposition 20, Theorem 26, Section 8, p. 36” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides a quantitative replacement for all normalized potentials.",
+    "references": [
+      "https://arxiv.org/abs/2611.13904v1"
+    ],
+    "request": 2286,
+    "request_kind": "formalization",
+    "source_digest": "5e0909cefb3b21126b4d54bbc601f8d26f078ee9bb5a0390c1fa4cd0a19dbb44",
+    "state": "preparing",
+    "statement": "For every positive normalized Hölder J on Omega_d satisfying sum_j J(jt)=1, define R_J eta(dj,dt)=J(jt)eta(dt). Then P_ni(log J)=0, its maximizing set is Z_J={R_J eta: eta any Borel probability}, and W1(nu,Z_J)<=W1(nu,R_J sigma_*nu)<=sqrt(-h_ni(nu)-integral log J dnu)/(2 sqrt(2)) for every Borel probability nu. No fixed probability satisfies a vanishing-deficit bound for all nu.",
+    "target": null,
+    "title": "[Formalization] For every positive normalized Hölder J on Omega_d satisfying sum_j J(jt)=1, define R_J eta(dj,dt)=J(jt)eta(dt). Then P_ni(log J)=0, its maximizing set is Z_J={R_J eta: eta any Borel p… | No DOI | Proposition 20, Theorem 26, Section 8, p. 36",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.13904v1\n- Public source: https://arxiv.org/abs/2611.13904v1\n- Source location: Definition 1 and Section 5 pressure problem\n- Note location: Theorem 4, equation (11)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 4, equation (11), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every d>=2 and continuous phi on Omega_d let F(t)=log sum_j exp(phi(jt)), M=max F, S={F=M}, q_j(t)=exp(phi(jt)-F(t)), and g=M-F. For nu(dj,dt)=p_j(t)eta(dt), P_ni(phi)=M and M-h_ni… | No DOI | Definition 1 and Section 5 pressure problem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the general exact conditional pressure formula and maximizing set.",
+    "references": [
+      "https://arxiv.org/abs/2611.13904v1"
+    ],
+    "request": 2287,
+    "request_kind": "formalization",
+    "source_digest": "dbb039f1146e7fd57688785a6754ce1f23165a7217d3ddf07b2fc387872e78e5",
+    "state": "preparing",
+    "statement": "For every d>=2 and continuous phi on Omega_d let F(t)=log sum_j exp(phi(jt)), M=max F, S={F=M}, q_j(t)=exp(phi(jt)-F(t)), and g=M-F. For nu(dj,dt)=p_j(t)eta(dt), P_ni(phi)=M and M-h_ni(nu)-integral phi dnu=integral D(p||q)deta+integral g deta. The maximizing set is exactly {R_q eta: eta(S)=1}.",
+    "target": null,
+    "title": "[Formalization] For every d>=2 and continuous phi on Omega_d let F(t)=log sum_j exp(phi(jt)), M=max F, S={F=M}, q_j(t)=exp(phi(jt)-F(t)), and g=M-F. For nu(dj,dt)=p_j(t)eta(dt), P_ni(phi)=M and M-h_ni… | No DOI | Definition 1 and Section 5 pressure problem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.13904v1\n- Public source: https://arxiv.org/abs/2611.13904v1\n- Source location: Section 8, p. 36\n- Note location: Theorem 4, equations (9)–(11)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 4, equations (9)–(11), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every d>=2 and L-Lipschitz phi on the first-difference full shift, with F,M,S,g,q and Z_phi defined in Theorem 4, there exists C>0 satisfying W1(nu,Z_phi)<=C sqrt(P_ni(phi)-h_ni(nu)-integral phi dnu) for all… | No DOI | Section 8, p. 36” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes the necessary and sufficient criterion for the Lipschitz set-valued transport question.",
+    "references": [
+      "https://arxiv.org/abs/2611.13904v1"
+    ],
+    "request": 2288,
+    "request_kind": "formalization",
+    "source_digest": "4f82e79cf18893189b7d4f906230064f6fa76084e18f65f3408df98c043f21db",
+    "state": "preparing",
+    "statement": "For every d>=2 and L-Lipschitz phi on the first-difference full shift, with F,M,S,g,q and Z_phi defined in Theorem 4, there exists C>0 satisfying W1(nu,Z_phi)<=C sqrt(P_ni(phi)-h_ni(nu)-integral phi dnu) for all Borel nu if and only if g(t)>=kappa r(t,S)^2 for every tail and some kappa>0. Sufficiency holds with C=sqrt(1/8+(1/2+L/4)^2/kappa), and necessity holds with kappa=1/(4C^2).",
+    "target": null,
+    "title": "[Formalization] For every d>=2 and L-Lipschitz phi on the first-difference full shift, with F,M,S,g,q and Z_phi defined in Theorem 4, there exists C>0 satisfying W1(nu,Z_phi)<=C sqrt(P_ni(phi)-h_ni(nu)-integral phi dnu) for all… | No DOI | Section 8, p. 36",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.13904v1\n- Public source: https://arxiv.org/abs/2611.13904v1\n- Source location: Section 8, p. 36\n- Note location: Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every d>=2 and real p>2, phi(jt)=-log d-r(t,a)^p with a=(1,1,...) is Lipschitz and has unique ni-maximizer R delta_a with P_ni(phi)=0. For t_n differing from a only at coordinate n and nu_n=R delta_t_n, the … | No DOI | Section 8, p. 36” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Demonstrates failure of the square-root estimate even with a unique ni-maximizer.",
+    "references": [
+      "https://arxiv.org/abs/2611.13904v1"
+    ],
+    "request": 2289,
+    "request_kind": "formalization",
+    "source_digest": "0e3b5c7892f0359c9565daa0df8d59f3e16d61f9b0cb3a384d174bff7f62cd27",
+    "state": "preparing",
+    "statement": "For every d>=2 and real p>2, phi(jt)=-log d-r(t,a)^p with a=(1,1,...) is Lipschitz and has unique ni-maximizer R delta_a with P_ni(phi)=0. For t_n differing from a only at coordinate n and nu_n=R delta_t_n, the deficit is 2^(-np) and W1(nu_n,R delta_a)=2^(-n-1). Their ratio to the square root of the deficit diverges.",
+    "target": null,
+    "title": "[Formalization] For every d>=2 and real p>2, phi(jt)=-log d-r(t,a)^p with a=(1,1,...) is Lipschitz and has unique ni-maximizer R delta_a with P_ni(phi)=0. For t_n differing from a only at coordinate n and nu_n=R delta_t_n, the … | No DOI | Section 8, p. 36",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.13904v1\n- Public source: https://arxiv.org/abs/2611.13904v1\n- Source location: Examples 27 and 28\n- Note location: Section 4, paragraph after Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 4, paragraph after Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] On Omega_2 let C=[112] union [212] and phi=indicator_C. Then P_ni(phi)=1+log2 and maximizing laws are R eta with eta([12])=1. For invariant rho the sharp bound is rho(C)<=1/2, attained by the uniform law on th… | No DOI | Examples 27 and 28” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides exact sibling maximizing families and corrects the sharp invariant-cylinder bound.",
+    "references": [
+      "https://arxiv.org/abs/2611.13904v1"
+    ],
+    "request": 2290,
+    "request_kind": "formalization",
+    "source_digest": "cd95c0383eb1eefafd5e9a3fdfc8b6efb6ae9cf8e8498f8fed1ecfb5d5644a28",
+    "state": "preparing",
+    "statement": "On Omega_2 let C=[112] union [212] and phi=indicator_C. Then P_ni(phi)=1+log2 and maximizing laws are R eta with eta([12])=1. For invariant rho the sharp bound is rho(C)<=1/2, attained by the uniform law on the two alternating sequences. For phi(jt)=indicator_{j=1}-indicator_{t_1=1}, P_ni(phi)=log(1+e) and maximizing laws independently prepend with probabilities (e/(1+e),1/(1+e)) to futures supported on [2]. Both potentials satisfy the log-partition gap criterion with kappa=4.",
+    "target": null,
+    "title": "[Formalization] On Omega_2 let C=[112] union [212] and phi=indicator_C. Then P_ni(phi)=1+log2 and maximizing laws are R eta with eta([12])=1. For invariant rho the sharp bound is rho(C)<=1/2, attained by the uniform law on th… | No DOI | Examples 27 and 28",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2608.27171v1\n- Public source: https://arxiv.org/abs/2608.27171v1\n- Source location: Definition 2, equations (2.13)–(2.14), Remark 2 and §9, second bullet\n- Note location: Theorem 1 and equation (1)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and equation (1), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any finite-dimensional quantum channel M and any real p>0, D_p=T^p has η^c_{D_p}(M)=(η^c_T(M))^p. Put k=η^Δ_T(M). For p≥1, η^Δ_{D_p}(M)=k. For 0<p<1, k≤η^… | No DOI | Definition 2, equations (2.13)–(2.14), Remark 2 and §9, second bullet” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the exponent law and the lower-bound construction using two disjoint reference flags.",
+    "references": [
+      "https://arxiv.org/abs/2608.27171v1"
+    ],
+    "request": 2291,
+    "request_kind": "formalization",
+    "source_digest": "12713e7912048173751a3486bdcf24fb229de8545f0277e2f4e64fb27fa8d6e4",
+    "state": "preparing",
+    "statement": "For any finite-dimensional quantum channel M and any real p>0, D_p=T^p has η^c_{D_p}(M)=(η^c_T(M))^p. Put k=η^Δ_T(M). For p≥1, η^Δ_{D_p}(M)=k. For 0<p<1, k≤η^Δ_{D_p}(M)≤k^p. If p>1 and 0<k<1, every admissible conditional ratio is strictly below k. The suprema range over every finite quantum reference with strictly positive input denominators and take value zero on an empty domain.",
+    "target": null,
+    "title": "[Formalization] For any finite-dimensional quantum channel M and any real p>0, D_p=T^p has η^c_{D_p}(M)=(η^c_T(M))^p. Put k=η^Δ_T(M). For p≥1, η^Δ_{D_p}(M)=k. For 0<p<1, k≤η^… | No DOI | Definition 2, equations (2.13)–(2.14), Remark 2 and §9, second bullet",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2608.27171v1\n- Public source: https://arxiv.org/abs/2608.27171v1\n- Source location: Proposition 2 and §9, second bullet\n- Note location: Corollary 2 and equation (2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2 and equation (2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let M be a finite-dimensional quantum channel mapping two states to outputs with orthogonal supports, let ω be any output state, and set N_λ(X)=λM(X)+(1−λ)Tr(X)ω for 0≤λ≤1. For D_p=T^p with p>… | No DOI | Proposition 2 and §9, second bullet” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the pinned existential bounds to exact formulas for a channel family and all positive powers.",
+    "references": [
+      "https://arxiv.org/abs/2608.27171v1"
+    ],
+    "request": 2292,
+    "request_kind": "formalization",
+    "source_digest": "68c7988f37601533362cdfc00bf55cb09a839d6cf8bdd519ceb8d6a6e6cf85fa",
+    "state": "preparing",
+    "statement": "Let M be a finite-dimensional quantum channel mapping two states to outputs with orthogonal supports, let ω be any output state, and set N_λ(X)=λM(X)+(1−λ)Tr(X)ω for 0≤λ≤1. For D_p=T^p with p>0 the complete coefficient is λ^p and the conditional coefficient is λ if p≥1 and λ^p if 0<p<1. For p>1 and 0<λ<1 the conditional supremum is unattained over all finite quantum references with positive input denominators.",
+    "target": null,
+    "title": "[Formalization] Let M be a finite-dimensional quantum channel mapping two states to outputs with orthogonal supports, let ω be any output state, and set N_λ(X)=λM(X)+(1−λ)Tr(X)ω for 0≤λ≤1. For D_p=T^p with p>… | No DOI | Proposition 2 and §9, second bullet",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2608.27171v1\n- Public source: https://arxiv.org/abs/2608.27171v1\n- Source location: §9, fourth bullet, and equation (2.15)\n- Note location: Proposition 3 and equation (3)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3 and equation (3), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the replacement mixture N_λ of Corollary 2, let a, m and b be the input, reference-marginal and output trace distances. For every x∈[0,1], the maximum of b²−m² subject to a²−m²=x over a… | No DOI | §9, fourth bullet, and equation (2.15)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives a sharp nonlinear conditional inequality with equality witnesses at every input value, including both endpoints.",
+    "references": [
+      "https://arxiv.org/abs/2608.27171v1"
+    ],
+    "request": 2293,
+    "request_kind": "formalization",
+    "source_digest": "93aa3609dcfd3c07b52f4acc787de534e827bb2e92523f34203b22ea0c496c4d",
+    "state": "preparing",
+    "statement": "For the replacement mixture N_λ of Corollary 2, let a, m and b be the input, reference-marginal and output trace distances. For every x∈[0,1], the maximum of b²−m² subject to a²−m²=x over all finite quantum references is [λ+(1−λ)√(1−x)]²−(1−x). A three-dimensional classical reference attains the maximum at every x.",
+    "target": null,
+    "title": "[Formalization] For the replacement mixture N_λ of Corollary 2, let a, m and b be the input, reference-marginal and output trace distances. For every x∈[0,1], the maximum of b²−m² subject to a²−m²=x over a… | No DOI | §9, fourth bullet, and equation (2.15)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Reduce the involution packing bound to at most five biplane classes” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7800245763"
+    ],
+    "request": 2294,
+    "request_kind": "formalization",
+    "source_digest": "60df1cfbeecaad2947c7f77e9fe7de1d72d650d0a1cea4ab62d08bc1de71a332",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Reduce the involution packing bound to at most five biplane classes",
     "translations": {}
   }
 ]
