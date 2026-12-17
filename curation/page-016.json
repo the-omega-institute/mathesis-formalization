@@ -820,5 +820,472 @@
     "target": null,
     "title": "[Formalization] For d≥2, U symmetric unitary, and ψ a normalized qubit–qudit pure vector with Schmidt weights λ,μ and second-factor Schmidt vectors a,b, put D=λ… | No DOI | Proposition 1, p. 4, and Appendix G, p. 9, including the numerical-evidence remark.",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.11151v1\n- Public source: https://arxiv.org/abs/2609.11151v1\n- Source location: Proposition 2, p. 4, and Appendix G, pp. 9–10, dilution by noise.\n- Note location: Corollary 4, Eq. (9), pp. 3–4, and first application, p. 4.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, Eq. (9), pp. 3–4, and first application, p. 4., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Under the hypotheses of Theorem 3 and D>0, for p∈[0,1] the white-noise mixture pψψ†+(1−p)I/(2d) has negative reconstructed least eigenvalue in every orientation e… | No DOI | Proposition 2, p. 4, and Appendix G, pp. 9–10, dilution by noise.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the exact worst-orientation cutoff and its mixed-state implication.",
+    "references": [
+      "https://arxiv.org/abs/2609.11151v1"
+    ],
+    "request": 2347,
+    "request_kind": "formalization",
+    "source_digest": "19cc415543469f15f864c0e19d45da34c38e7d3bd6244e6a8f6b7e5217edd342",
+    "state": "preparing",
+    "statement": "Under the hypotheses of Theorem 3 and D>0, for p∈[0,1] the white-noise mixture pψψ†+(1−p)I/(2d) has negative reconstructed least eigenvalue in every orientation exactly when p>1/[1+(d/2)(√(1+12D)−1)]. If D=0, every mixture is positive semidefinite after reconstruction. For d=3 and D=1/4, the blind interval for entangled inputs is (1/4,2/5].",
+    "target": null,
+    "title": "[Formalization] Under the hypotheses of Theorem 3 and D>0, for p∈[0,1] the white-noise mixture pψψ†+(1−p)I/(2d) has negative reconstructed least eigenvalue in every orientation e… | No DOI | Proposition 2, p. 4, and Appendix G, pp. 9–10, dilution by noise.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.11151v1\n- Public source: https://arxiv.org/abs/2609.11151v1\n- Source location: Eq. (S3), p. 6, Proposition 2, p. 4, and Appendix G, pp. 9–10.\n- Note location: Section 3, second mixed-state application, p. 4.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, second mixed-state application, p. 4., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let P0,P1 project onto the two Eq. (S3) Bell-like vectors e0⁺,e1⁺. For p∈[0,1], pP0+(1−p)P1 is entangled, and its reconstruction is positive semidefinite exactly for… | No DOI | Eq. (S3), p. 6, Proposition 2, p. 4, and Appendix G, pp. 9–10.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the explicit two-state blind window and strict entanglement at its endpoints.",
+    "references": [
+      "https://arxiv.org/abs/2609.11151v1"
+    ],
+    "request": 2348,
+    "request_kind": "formalization",
+    "source_digest": "7eafc8ae830f65c3c63ee99a1e447a0d402b306b87c8a4990f5ed97e8c62b76a",
+    "state": "preparing",
+    "statement": "Let P0,P1 project onto the two Eq. (S3) Bell-like vectors e0⁺,e1⁺. For p∈[0,1], pP0+(1−p)P1 is entangled, and its reconstruction is positive semidefinite exactly for 1−1/√2≤p≤1/√2.",
+    "target": null,
+    "title": "[Formalization] Let P0,P1 project onto the two Eq. (S3) Bell-like vectors e0⁺,e1⁺. For p∈[0,1], pP0+(1−p)P1 is entangled, and its reconstruction is positive semidefinite exactly for… | No DOI | Eq. (S3), p. 6, Proposition 2, p. 4, and Appendix G, pp. 9–10.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Determine the multiplicity profile of six odd-use rows in a biplane” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7823506509"
+    ],
+    "request": 2349,
+    "request_kind": "formalization",
+    "source_digest": "e5e97ef4c7e5b3780d2d7922b8c36fd41104aa4db55cfef5920db3da8463319d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Determine the multiplicity profile of six odd-use rows in a biplane",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "At [trureturing 6c5b302f6e395a916d3c7247b8cac6692a4f570b](https://github.com/the-omega-institute/trureturing/tree/6c5b302f6e395a916d3c7247b8cac6692a4f570b/Golden/Frozen/state/D5), a bounded search of D5 sources and frozen declarations for Hurwitz transport, marked histories, zero counting, annealed traces, detours, mixed probes and Fock operators found related results listed below. None of the declarations inspected states this separation for the recalibrated family.",
+    "motivation": "The averaged response in H.8, the counting limit in Appendix H and Question 1 of Chapter 15 use the signed detour estimate to distinguish the two preparation laws after averaging the trace. The per-background threshold alone does not decide this question.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/9c96d603246682f3a0492ff3e78660c885d1456b/books/omega-unification/en/appendix-h-native-counting-annealed-law.md#L435-L476",
+      "https://github.com/the-omega-institute/trureturing-books/blob/9c96d603246682f3a0492ff3e78660c885d1456b/books/omega-unification/en/appendix-h-native-counting-annealed-law.md#L5-L57",
+      "https://github.com/the-omega-institute/trureturing-books/blob/9c96d603246682f3a0492ff3e78660c885d1456b/books/omega-unification/en/appendix-h-native-counting-annealed-law.md#L580-L586",
+      "https://github.com/the-omega-institute/trureturing-books/blob/9c96d603246682f3a0492ff3e78660c885d1456b/books/omega-unification/en/appendix-h-native-counting-annealed-law.md#L59-L655",
+      "https://github.com/the-omega-institute/trureturing-books/blob/9c96d603246682f3a0492ff3e78660c885d1456b/books/omega-unification/zh/appendix-h-native-counting-annealed-law.md#L5-L57",
+      "https://github.com/the-omega-institute/trureturing-books/blob/9c96d603246682f3a0492ff3e78660c885d1456b/books/omega-unification/zh/appendix-h-native-counting-annealed-law.md#L59-L655",
+      "https://github.com/the-omega-institute/trureturing/tree/6c5b302f6e395a916d3c7247b8cac6692a4f570b/Golden/Frozen/state/D5"
+    ],
+    "request": 2350,
+    "request_kind": "formalization",
+    "source_digest": "9183b8ada6fcc23f515f54a6989a80189a25f96b274477db2c014f42e21b867d",
+    "state": "preparing",
+    "statement": "Prove the strict bounds, regularity, mixed coefficients, exceptional cancellation and uniform separation below for the same two laws and the same matter data. The [English proof](https://github.com/the-omega-institute/trureturing-books/blob/9c96d603246682f3a0492ff3e78660c885d1456b/books/omega-unification/en/appendix-h-native-counting-annealed-law.md#L59-L655) and [Chinese proof](https://github.com/the-omega-institute/trureturing-books/blob/9c96d603246682f3a0492ff3e78660c885d1456b/books/omega-unification/zh/appendix-h-native-counting-annealed-law.md#L59-L655) include the [finite-product and cutoff estimate](https://github.com/the-omega-institute/trureturing-books/blob/9c96d603246682f3a0492ff3e78660c885d1456b/books/omega-unification/en/appendix-h-native-counting-annealed-law.md#L435-L476) and [common interval in the example](https://github.com/the-omega-institute/trureturing-books/blob/9c96d603246682f3a0492ff3e78660c885d1456b/books/omega-unification/en/appendix-h-native-counting-annealed-law.md#L580-L586).",
+    "target": null,
+    "title": "[Formalization] Separation of the zero-counting laws by the averaged matter trace | No DOI | §1, Question and theorem, lines 5–57",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2605.19530v2\n- Public source: https://arxiv.org/pdf/2605.19530v2#page=14\n- Source location: §3.3, Conjecture 24, p. 14\n- Note location: Theorem 1, Eq. (4) and attainment proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, Eq. (4) and attainment proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For odd n≥1, set B=E_nρᵀE_n* and P=Tr(ρ²) for any n-qubit density matrix ρ. Then 0≤Tr(ρB)≤min(P,1−P), and the upper bound is attained for every P∈[2⁻ⁿ,1]. | No DOI | §3.3, Conjecture 24, p. 14” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Refines the constant range bound by purity and establishes sharpness.",
+    "references": [
+      "https://arxiv.org/abs/2605.19530v2",
+      "https://arxiv.org/pdf/2605.19530v2#page=14"
+    ],
+    "request": 2351,
+    "request_kind": "formalization",
+    "source_digest": "3bc6cd0b12ed490fdeaeec284b8826f91547475c8f1c457195269e8766cfb0ee",
+    "state": "preparing",
+    "statement": "For odd n≥1, set B=E_nρᵀE_n* and P=Tr(ρ²) for any n-qubit density matrix ρ. Then 0≤Tr(ρB)≤min(P,1−P), and the upper bound is attained for every P∈[2⁻ⁿ,1].",
+    "target": null,
+    "title": "[Formalization] For odd n≥1, set B=E_nρᵀE_n* and P=Tr(ρ²) for any n-qubit density matrix ρ. Then 0≤Tr(ρB)≤min(P,1−P), and the upper bound is attained for every P∈[2⁻ⁿ,1]. | No DOI | §3.3, Conjecture 24, p. 14",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2605.19530v2\n- Public source: https://arxiv.org/pdf/2605.19530v2#page=14\n- Source location: §3.3, Eqs. (111)–(114) and Conjecture 24, p. 14\n- Note location: Theorem 1, Eq. (5)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, Eq. (5), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For odd n≥1, Iρ=−1/2 if and only if ρ=(vv*+(Θv)(Θv)*)/2 for some unit vector v, where Θv=E_n conjugate(v). | No DOI | §3.3, Eqs. (111)–(114) and Conjecture 24, p. 14” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Classifies all extremizers.",
+    "references": [
+      "https://arxiv.org/abs/2605.19530v2",
+      "https://arxiv.org/pdf/2605.19530v2#page=14"
+    ],
+    "request": 2352,
+    "request_kind": "formalization",
+    "source_digest": "24f6db3a1f0e7a907f504709fb87cafd5642442552806ec071b1d66d2d050732",
+    "state": "preparing",
+    "statement": "For odd n≥1, Iρ=−1/2 if and only if ρ=(vv*+(Θv)(Θv)*)/2 for some unit vector v, where Θv=E_n conjugate(v).",
+    "target": null,
+    "title": "[Formalization] For odd n≥1, Iρ=−1/2 if and only if ρ=(vv*+(Θv)(Θv)*)/2 for some unit vector v, where Θv=E_n conjugate(v). | No DOI | §3.3, Eqs. (111)–(114) and Conjecture 24, p. 14",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2605.19530v2\n- Public source: https://arxiv.org/pdf/2605.19530v2#page=12\n- Source location: §3.3, Lemma 21, pp. 12–13\n- Note location: Theorem 1, Eq. (6), Proposition 5, and Corollary 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, Eq. (6), Proposition 5, and Corollary 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any n≥1, Iρ=0 if and only if ran(ρ) is orthogonal to ran(E_nρᵀE_n*). For each rank 1≤r≤2ⁿ, such a state exists exactly when r≤2^(n−1). | No DOI | §3.3, Lemma 21, pp. 12–13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the support criterion and the sharp rank obstruction.",
+    "references": [
+      "https://arxiv.org/abs/2605.19530v2",
+      "https://arxiv.org/pdf/2605.19530v2#page=12"
+    ],
+    "request": 2353,
+    "request_kind": "formalization",
+    "source_digest": "7159a67f4b9c12d81a4de66249e52f2b0fac23297ff4052e9f3c3aa9ea2fc6b0",
+    "state": "preparing",
+    "statement": "For any n≥1, Iρ=0 if and only if ran(ρ) is orthogonal to ran(E_nρᵀE_n*). For each rank 1≤r≤2ⁿ, such a state exists exactly when r≤2^(n−1).",
+    "target": null,
+    "title": "[Formalization] For any n≥1, Iρ=0 if and only if ran(ρ) is orthogonal to ran(E_nρᵀE_n*). For each rank 1≤r≤2ⁿ, such a state exists exactly when r≤2^(n−1). | No DOI | §3.3, Lemma 21, pp. 12–13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1103/5672-djvn\n- arXiv: https://arxiv.org/abs/2605.19530v3\n- Public source: https://arxiv.org/pdf/2605.19530v3#page=15\n- Source location: §3.3, Theorem 25, p. 15, Eqs. (99)–(103)\n- Note location: Theorem 3, Eq. (12)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, Eq. (12), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For odd n≥1 and d=2ⁿ, on the density matrices of spectrum λ₁≥⋯≥λ_d≥0 with sum one, −Iρ fills [2∑_{k=1}^{d/2}λₖλ_{d+1−k},2∑_{k=1}^{d/2}λ_{2k−1}λ_{2k}]. | DOI:10.1103/5672-djvn | §3.3, Theorem 25, p. 15, Eqs. (99)–(103)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the spectral extrema and all intermediate values on the unitary orbit.",
+    "references": [
+      "https://arxiv.org/abs/2605.19530v3",
+      "https://arxiv.org/pdf/2605.19530v3#page=15",
+      "https://doi.org/10.1103/5672-djvn"
+    ],
+    "request": 2354,
+    "request_kind": "formalization",
+    "source_digest": "4c45e7bfe9653c5fd6e56d18a7a89bdca5596c57fe63f2995e447d396e18eebe",
+    "state": "preparing",
+    "statement": "For odd n≥1 and d=2ⁿ, on the density matrices of spectrum λ₁≥⋯≥λ_d≥0 with sum one, −Iρ fills [2∑_{k=1}^{d/2}λₖλ_{d+1−k},2∑_{k=1}^{d/2}λ_{2k−1}λ_{2k}].",
+    "target": null,
+    "title": "[Formalization] For odd n≥1 and d=2ⁿ, on the density matrices of spectrum λ₁≥⋯≥λ_d≥0 with sum one, −Iρ fills [2∑_{k=1}^{d/2}λₖλ_{d+1−k},2∑_{k=1}^{d/2}λ_{2k−1}λ_{2k}]. | DOI:10.1103/5672-djvn | §3.3, Theorem 25, p. 15, Eqs. (99)–(103)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2605.19530v2\n- Public source: https://arxiv.org/pdf/2605.19530v2#page=14\n- Source location: §3.3, Conjecture 24, p. 14\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For odd n≥1 and d=2ⁿ, the minimum of −Iρ at each purity P∈[1/d,1] is max(0,2/d−P). | No DOI | §3.3, Conjecture 24, p. 14” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Fixes the sharp lower envelope and the purity threshold for zero.",
+    "references": [
+      "https://arxiv.org/abs/2605.19530v2",
+      "https://arxiv.org/pdf/2605.19530v2#page=14"
+    ],
+    "request": 2355,
+    "request_kind": "formalization",
+    "source_digest": "6a80a516bd52b5aa5c506659e124f81ab367fcfc04d1454ad3a16bdf145ac7eb",
+    "state": "preparing",
+    "statement": "For odd n≥1 and d=2ⁿ, the minimum of −Iρ at each purity P∈[1/d,1] is max(0,2/d−P).",
+    "target": null,
+    "title": "[Formalization] For odd n≥1 and d=2ⁿ, the minimum of −Iρ at each purity P∈[1/d,1] is max(0,2/d−P). | No DOI | §3.3, Conjecture 24, p. 14",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2605.19530v2\n- Public source: https://arxiv.org/pdf/2605.19530v2#page=13\n- Source location: §3.3, Lemmas 22–23, p. 13, and v3 Theorem 25, p. 15\n- Note location: Proposition 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For even n≥2 the range of Iρ on all states and on pure states is [0,1]. For odd n≥1 all pure states have Iρ=0. At rank exactly two the range is [0,1) for even n≥2, [−1/2,0] for… | No DOI | §3.3, Lemmas 22–23, p. 13, and v3 Theorem 25, p. 15” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Covers the parity and rank restrictions and the one-qubit endpoint.",
+    "references": [
+      "https://arxiv.org/abs/2605.19530v2",
+      "https://arxiv.org/pdf/2605.19530v2#page=13"
+    ],
+    "request": 2356,
+    "request_kind": "formalization",
+    "source_digest": "c1306f866e79aa096b82bfa3a5a6d9dbeab1d312605e80477635c6807d15876e",
+    "state": "preparing",
+    "statement": "For even n≥2 the range of Iρ on all states and on pure states is [0,1]. For odd n≥1 all pure states have Iρ=0. At rank exactly two the range is [0,1) for even n≥2, [−1/2,0] for odd n≥3, and [−1/2,0) for n=1.",
+    "target": null,
+    "title": "[Formalization] For even n≥2 the range of Iρ on all states and on pure states is [0,1]. For odd n≥1 all pure states have Iρ=0. At rank exactly two the range is [0,1) for even n≥2, [−1/2,0] for… | No DOI | §3.3, Lemmas 22–23, p. 13, and v3 Theorem 25, p. 15",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2605.19530v2\n- Public source: https://arxiv.org/pdf/2605.19530v2#page=14\n- Source location: §4, final paragraph before Acknowledgments, p. 14\n- Note location: Corollary 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each n≥1 and 3≤r≤2ⁿ, the exact rank-r range of Iρ is (−1/2,0] for odd n with r≤2^(n−1) and (−1/2,0) for larger r. For even n, it is [0,1) when r≤2^(n−1) and (0,1) for larger … | No DOI | §4, final paragraph before Acknowledgments, p. 14” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes the full intervals at every higher rank, including exactly when endpoints occur.",
+    "references": [
+      "https://arxiv.org/abs/2605.19530v2",
+      "https://arxiv.org/pdf/2605.19530v2#page=14"
+    ],
+    "request": 2357,
+    "request_kind": "formalization",
+    "source_digest": "fdedf25c436fab50867e1383e2737e2eb3c46bcaec15ba1882e6080ceb0890f1",
+    "state": "preparing",
+    "statement": "For each n≥1 and 3≤r≤2ⁿ, the exact rank-r range of Iρ is (−1/2,0] for odd n with r≤2^(n−1) and (−1/2,0) for larger r. For even n, it is [0,1) when r≤2^(n−1) and (0,1) for larger r.",
+    "target": null,
+    "title": "[Formalization] For each n≥1 and 3≤r≤2ⁿ, the exact rank-r range of Iρ is (−1/2,0] for odd n with r≤2^(n−1) and (−1/2,0) for larger r. For even n, it is [0,1) when r≤2^(n−1) and (0,1) for larger … | No DOI | §4, final paragraph before Acknowledgments, p. 14",
+    "translations": {}
   }
 ]
