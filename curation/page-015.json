@@ -7009,7 +7009,7 @@
     "request": 2318,
     "request_kind": "formalization",
     "source_digest": "c9773007ca921ae1a5630a2a9f370362f85eed474b40f0de395ef39742dc82b3",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Construct the quotient signing and prove the subfamily parity restriction",
@@ -7060,6 +7060,58 @@
     "statement": "the complete experiment and theorem in §1 above, with the supporting definitions, limits and response bounds of §§2–9 in the pinned sources.",
     "target": null,
     "title": "[Formalization] Native zero-counting history and joint preparation limits | No DOI | Native counting-limit theorem, §1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Recover odd-use subfamilies from unused points” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7817716419"
+    ],
+    "request": 2320,
+    "request_kind": "formalization",
+    "source_digest": "8277c9b4ab2c1dcc36a42ebb41e365221921053748e17f9d6357f2d99057a557",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Recover odd-use subfamilies from unused points",
     "translations": {}
   }
 ]
