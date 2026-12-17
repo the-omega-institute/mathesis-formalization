@@ -7113,5 +7113,85 @@
     "target": null,
     "title": "Recover odd-use subfamilies from unused points",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24807792\n- Public source: https://doi.org/10.5281/zenodo.24807792\n- Source location: Version 1.0, reconstruction from leading coefficients in the DOI record abstract\n- Note location: Theorem 5, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 5, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let D be an orientation of a finite nonempty simple undirected forest in which each component is oriented away from a root. If… | DOI:10.5281/zenodo.24807792 | Version 1.0, reconstruction from leading coefficients in the DOI record abstract” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the new single-function reconstruction theorem across the wider candidate class of arbitrary finite simple graphs.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24807792"
+    ],
+    "request": 2321,
+    "request_kind": "formalization",
+    "source_digest": "c7edff7437b2610e657d8463970dd2d346f1be82fbd9b240f8922cf107be765d",
+    "state": "preparing",
+    "statement": "Let D be an orientation of a finite nonempty simple undirected forest in which each component is oriented away from a root. If E is any orientation of a finite simple graph and X_D equals X_E coefficientwise, then D and E are isomorphic as directed graphs.",
+    "target": null,
+    "title": "[Formalization] Let D be an orientation of a finite nonempty simple undirected forest in which each component is oriented away from a root. If… | DOI:10.5281/zenodo.24807792 | Version 1.0, reconstruction from leading coefficients in the DOI record abstract",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5802/alco.273\n- Public source: https://doi.org/10.5802/alco.273\n- Source location: Section 5.4, Question 5.5, p. 613\n- Note location: Corollary 6, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] If a finite nonempty undirected forest and a finite simple graph have equal sets of chromatic quasisymmetric functions across all orientations, the two underlying graphs are isomor… | DOI:10.5802/alco.273 | Section 5.4, Question 5.5, p. 613” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the tree multiset reconstruction theorem to sets for forests and establishes the necessary recognition of the graph class.",
+    "references": [
+      "https://doi.org/10.5802/alco.273"
+    ],
+    "request": 2322,
+    "request_kind": "formalization",
+    "source_digest": "6c9255e287c76c327c44f0eee9f16de01fc4b8fc6bfe0beae5540cd7e8873bb8",
+    "state": "preparing",
+    "statement": "If a finite nonempty undirected forest and a finite simple graph have equal sets of chromatic quasisymmetric functions across all orientations, the two underlying graphs are isomorphic.",
+    "target": null,
+    "title": "[Formalization] If a finite nonempty undirected forest and a finite simple graph have equal sets of chromatic quasisymmetric functions across all orientations, the two underlying graphs are isomor… | DOI:10.5802/alco.273 | Section 5.4, Question 5.5, p. 613",
+    "translations": {}
   }
 ]
