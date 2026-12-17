@@ -4758,5 +4758,532 @@
     "target": null,
     "title": "[Prior work] The nth row polynomial of Hanna’s triangle is P(n+1,n) for every n ≥ 0, where P(n,k)=P(n,k−1)+(k+1)P(n−1,k) for 0<k<n, P(n,n)=x^n, P(n,0)=1, and P(n,k)=0 for… | OEIS A102086 revision 19, FORMULA, line 10, signed Mikhail Kurkov on July 3, 2026",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2506.14523v6\n- Public source: https://arxiv.org/abs/2506.14523v6\n- Source location: Eqs. (12), (19), (83)\n- Note location: Section 1, Eq. (1) and its derivation and compactness argument",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1, Eq. (1) and its derivation and compactness argument, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For arbitrary finite-dimensional density matrices ρ and σ and Hermitian observable family H, the squared decomposition distance in Eq. (83) equals the attained minimum of Σ_k p_k ||m(u_k)−m(v_k)||²/2 over f… | No DOI | Eqs. (12), (19), (83)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the formal finite-ensemble infimum exactly to the published distance and establishes attainment.",
+    "references": [
+      "https://arxiv.org/abs/2506.14523v6"
+    ],
+    "request": 2265,
+    "request_kind": "formalization",
+    "source_digest": "4339ad87f95c48200b6c128c5a12f9e06dc07355f3116def205b1b41f0fa71aa",
+    "state": "preparing",
+    "statement": "For arbitrary finite-dimensional density matrices ρ and σ and Hermitian observable family H, the squared decomposition distance in Eq. (83) equals the attained minimum of Σ_k p_k ||m(u_k)−m(v_k)||²/2 over finite common-weight pure ensembles with marginals ρ and σ, where m(u)=(u*H_n u)_n.",
+    "target": null,
+    "title": "[Formalization] For arbitrary finite-dimensional density matrices ρ and σ and Hermitian observable family H, the squared decomposition distance in Eq. (83) equals the attained minimum of Σ_k p_k ||m(u_k)−m(v_k)||²/2 over f… | No DOI | Eqs. (12), (19), (83)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2506.14523v6\n- Public source: https://arxiv.org/abs/2506.14523v6\n- Source location: Eq. (83), general extension of Eq. (114)\n- Note location: Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the seven block observables and three block half-projections in Theorem 1, the two adjacent squared decomposition distances equal 1/2. | No DOI | Eq. (83), general extension of Eq. (114)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Strengthens the existing formal upper bounds to exact optimal costs.",
+    "references": [
+      "https://arxiv.org/abs/2506.14523v6"
+    ],
+    "request": 2266,
+    "request_kind": "formalization",
+    "source_digest": "8939c38bed1c6dda3082edbf28f7ab44175960e1cf21099d19ca32794fd1b751",
+    "state": "preparing",
+    "statement": "For the seven block observables and three block half-projections in Theorem 1, the two adjacent squared decomposition distances equal 1/2.",
+    "target": null,
+    "title": "[Formalization] For the seven block observables and three block half-projections in Theorem 1, the two adjacent squared decomposition distances equal 1/2. | No DOI | Eq. (83), general extension of Eq. (114)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2506.14523v6\n- Public source: https://arxiv.org/abs/2506.14523v6\n- Source location: Eqs. (23), (90)\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the seven-observable construction in Theorem 1, the squared separable cost in Eq. (23) equals the squared decomposition cost plus 2 for every pair of the three block half-projections, including identical pair… | No DOI | Eqs. (23), (90)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the formal result to the other modified separable distance through the constant-variance identity.",
+    "references": [
+      "https://arxiv.org/abs/2506.14523v6"
+    ],
+    "request": 2267,
+    "request_kind": "formalization",
+    "source_digest": "5c3e4feb47ac2de780942c234eeeb3f9d2410977101fce83d68348433888f897",
+    "state": "preparing",
+    "statement": "For the seven-observable construction in Theorem 1, the squared separable cost in Eq. (23) equals the squared decomposition cost plus 2 for every pair of the three block half-projections, including identical pairs. Consequently the squared modified separable distances in Eq. (90) are 1/2, 1/2 and 3.",
+    "target": null,
+    "title": "[Formalization] For the seven-observable construction in Theorem 1, the squared separable cost in Eq. (23) equals the squared decomposition cost plus 2 for every pair of the three block half-projections, including identical pair… | No DOI | Eqs. (23), (90)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2506.14523v6\n- Public source: https://arxiv.org/abs/2506.14523v6\n- Source location: Eqs. (83), (90), (99), (114)\n- Note location: Theorem 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every ε>0 there exists a complete Hilbert–Schmidt orthogonal basis of the traceless Hermitian matrices on ℂ⁶ and three rank-two density matrices with squared distances ε², ε² and 1+ε² for both th… | No DOI | Eqs. (83), (90), (99), (114)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes quantitative failure for state-separating complete orthogonal observable families and identifies the significance of the equal-normalization hypothesis.",
+    "references": [
+      "https://arxiv.org/abs/2506.14523v6"
+    ],
+    "request": 2268,
+    "request_kind": "formalization",
+    "source_digest": "b71cb177c246516785411eafb07d62c810502be2a00a9e68c77e89228ffbb90c",
+    "state": "preparing",
+    "statement": "For every ε>0 there exists a complete Hilbert–Schmidt orthogonal basis of the traceless Hermitian matrices on ℂ⁶ and three rank-two density matrices with squared distances ε², ε² and 1+ε² for both the decomposition and modified separable distances. Their triangle ratios are unbounded as ε decreases to zero.",
+    "target": null,
+    "title": "[Formalization] For every ε>0 there exists a complete Hilbert–Schmidt orthogonal basis of the traceless Hermitian matrices on ℂ⁶ and three rank-two density matrices with squared distances ε², ε² and 1+ε² for both th… | No DOI | Eqs. (83), (90), (99), (114)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s00023-025-01557-z\n- arXiv: https://arxiv.org/abs/2402.16477v2\n- Public source: https://arxiv.org/abs/2402.16477v2\n- Source location: Definitions 8–9 and the following general triangle question\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite p≥1, the one-step order-p pure-state coupling distance from an injective linear expectation map on density matrices can have ar… | DOI:10.1007/s00023-025-01557-z | Definitions 8–9 and the following general triangle question” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the precise measurement-based obstruction across all finite transport orders.",
+    "references": [
+      "https://arxiv.org/abs/2402.16477v2",
+      "https://doi.org/10.1007/s00023-025-01557-z"
+    ],
+    "request": 2269,
+    "request_kind": "formalization",
+    "source_digest": "914adf1ba251f16312f4debb32392c3fbf2037a19014c0ea237e0054a0eb6660",
+    "state": "preparing",
+    "statement": "For every finite p≥1, the one-step order-p pure-state coupling distance from an injective linear expectation map on density matrices can have arbitrarily large triangle ratio. The weighted basis of Theorem 3 gives optimal rooted costs ε, ε and √(1+ε²), including for countable admissible plans.",
+    "target": null,
+    "title": "[Formalization] For every finite p≥1, the one-step order-p pure-state coupling distance from an injective linear expectation map on density matrices can have ar… | DOI:10.1007/s00023-025-01557-z | Definitions 8–9 and the following general triangle question",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A166751/internal\n- Source location: Example field, August 28, 2025\n- Note location: Theorem 1, cardinality assertion",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, cardinality assertion, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer n≥1, the set of positive even integers of bit length 2n with matching consecutive maximal one and zero runs has cardinality 2^(n−1). | No DOI | Example field, August 28, 2025” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "An exact standalone declaration would connect the established composition image and injectivity directly to the cardinality of the literal integer set.",
+    "references": [
+      "https://oeis.org/A166751/internal"
+    ],
+    "request": 2270,
+    "request_kind": "formalization",
+    "source_digest": "b656a50fcb0b02f13b4f8a74f4a8b43f3db4b761cd46e6db8b8390df41e1c172",
+    "state": "preparing",
+    "statement": "For every integer n≥1, the set of positive even integers of bit length 2n with matching consecutive maximal one and zero runs has cardinality 2^(n−1).",
+    "target": null,
+    "title": "[Formalization] For every integer n≥1, the set of positive even integers of bit length 2n with matching consecutive maximal one and zero runs has cardinality 2^(n−1). | No DOI | Example field, August 28, 2025",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A386705/internal\n- Source location: Name and Formula fields\n- Note location: Theorem 1, equations (1) and (2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, equations (1) and (2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let a_n be the literal A386705 sum for n≥1 and a_0=0. Its formal generating function is 2z(1−z)/((1−2z)^2(1−8z)), and a_n=(7·8^n−(7+3n)2^n)/18 for every n≥0. | No DOI | Name and Formula fields” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It extends the exact formal coverage of the recurrence to an explicit coefficient formula and rational generating function.",
+    "references": [
+      "https://oeis.org/A386705/internal"
+    ],
+    "request": 2271,
+    "request_kind": "formalization",
+    "source_digest": "149f821eac1de7d4bff0b0741b32db1dad1d92e091180ee132d6559d3441ab09",
+    "state": "preparing",
+    "statement": "Let a_n be the literal A386705 sum for n≥1 and a_0=0. Its formal generating function is 2z(1−z)/((1−2z)^2(1−8z)), and a_n=(7·8^n−(7+3n)2^n)/18 for every n≥0.",
+    "target": null,
+    "title": "[Formalization] Let a_n be the literal A386705 sum for n≥1 and a_0=0. Its formal generating function is 2z(1−z)/((1−2z)^2(1−8z)), and a_n=(7·8^n−(7+3n)2^n)/18 for every n≥0. | No DOI | Name and Formula fields",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://sequencedb.net/s/A386705\n- Source location: Formula list, inhomogeneous recurrence and A206374 partial-sum conjecture\n- Note location: Equation (3) and following partial-sum identity",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Equation (3) and following partial-sum identity, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the literal A386705 sums, with a_0=0, a_n=8a_(n−1)+(n+1)2^(n−1) and a_n=2^(n−1) times the sum of (7·4^j−1)/3 over j=0,…,n−1 for every n≥1. | No DOI | Formula list, inhomogeneous recurrence and A206374 partial-sum conjecture” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It proves the two independently recorded conjectural representations directly for the literal integer sum.",
+    "references": [
+      "https://sequencedb.net/s/A386705"
+    ],
+    "request": 2272,
+    "request_kind": "formalization",
+    "source_digest": "c272ee29f435fcb8f155829185d1504b49c0643cdc2098fa61faf8a7d5b80830",
+    "state": "preparing",
+    "statement": "For the literal A386705 sums, with a_0=0, a_n=8a_(n−1)+(n+1)2^(n−1) and a_n=2^(n−1) times the sum of (7·4^j−1)/3 over j=0,…,n−1 for every n≥1.",
+    "target": null,
+    "title": "[Formalization] For the literal A386705 sums, with a_0=0, a_n=8a_(n−1)+(n+1)2^(n−1) and a_n=2^(n−1) times the sum of (7·4^j−1)/3 over j=0,…,n−1 for every n≥1. | No DOI | Formula list, inhomogeneous recurrence and A206374 partial-sum conjecture",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A386705/internal\n- Source location: Name field, generalized from the equal binary run condition\n- Note location: Theorem 2, equation (4) and cardinality assertion",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, equation (4) and cardinality assertion, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fix integers b≥2 and p,q≥0 and put d=p+q. Consider positive integers whose canonical base-b expansions consist of blocks (b−1) repeated k+p times followed by zero repea… | No DOI | Name field, generalized from the equal binary run condition” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This is the principal generalization. Formalizing it would cover exact counts and sums across bases, offsets, lengths and numbers of run pairs.",
+    "references": [
+      "https://oeis.org/A386705/internal"
+    ],
+    "request": 2273,
+    "request_kind": "formalization",
+    "source_digest": "f15cd0dc4ececf1c6ab36b6afa2b5ecd98aa16194a1a45f187ed9efe3a0d870b",
+    "state": "preparing",
+    "statement": "Fix integers b≥2 and p,q≥0 and put d=p+q. Consider positive integers whose canonical base-b expansions consist of blocks (b−1) repeated k+p times followed by zero repeated k+q times, with k≥1. Include the empty word with length, pair count and value zero. If c_(L,j) and s_(L,j) are the count and sum for length L and j blocks, their bivariate formal series are C(x,u)=1/(1−uB(x)) and S(x,u)=uV(x)/((1−uB(x))(1−uB(bx))), where B(x)=x^(2+d)/(1−x²) and V(x)=b^(2+d)x^(2+d)/(1−b²x²)−b^(1+q)x^(2+d)/(1−bx²). For j≥1, c_(L,j)=binom(m−1,j−1) when m=(L−dj)/2 is an integer at least j, and zero otherwise.",
+    "target": null,
+    "title": "[Formalization] Fix integers b≥2 and p,q≥0 and put d=p+q. Consider positive integers whose canonical base-b expansions consist of blocks (b−1) repeated k+p times followed by zero repea… | No DOI | Name field, generalized from the equal binary run condition",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A386705/internal\n- Source location: Name and Formula fields\n- Note location: Equation (5)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Equation (5), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer base b≥2, when p=q=0 and z records half the digit length, the sum series refined by the number of matched run pairs is ub(b−1)z(1−z)/((1−bz)(1−(1+u)z)(1−(1+u)b²z)). | No DOI | Name and Formula fields” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It supplies a compact base-parametric refinement whose binary specialization recovers the original generating function.",
+    "references": [
+      "https://oeis.org/A386705/internal"
+    ],
+    "request": 2274,
+    "request_kind": "formalization",
+    "source_digest": "e22950957aa0c9964f38a4db9de2f5e59ed02424819402276613673b495fba3d",
+    "state": "preparing",
+    "statement": "For every integer base b≥2, when p=q=0 and z records half the digit length, the sum series refined by the number of matched run pairs is ub(b−1)z(1−z)/((1−bz)(1−(1+u)z)(1−(1+u)b²z)).",
+    "target": null,
+    "title": "[Formalization] For every integer base b≥2, when p=q=0 and z records half the digit length, the sum series refined by the number of matched run pairs is ub(b−1)z(1−z)/((1−bz)(1−(1+u)z)(1−(1+u)b²z)). | No DOI | Name and Formula fields",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A387269/internal\n- Source location: A387269 Name field, with the complementary definition in A387270 Name and Comments fields at https://oeis.org/A387270/internal\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Writing D(x)=(1−2x²)(1−x²−x³)(1−4x²−8x³), the sums of the length-L rows of A387269 have generating function 4x³(1−x²)/D(x), and… | No DOI | A387269 Name field, with the complementary definition in A387270 Name and Comments fields at https:/” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would formally connect two neighboring literal integer sequences to their exact row counts and sums.",
+    "references": [
+      "https://oeis.org/A387269/internal",
+      "https://oeis.org/A387270/internal"
+    ],
+    "request": 2275,
+    "request_kind": "formalization",
+    "source_digest": "70d561b4babe44452a32ef53e37a551b65ae720f2dcc5d47376cb3c92929610e",
+    "state": "preparing",
+    "statement": "Writing D(x)=(1−2x²)(1−x²−x³)(1−4x²−8x³), the sums of the length-L rows of A387269 have generating function 4x³(1−x²)/D(x), and those of A387270 have generating function 2x³(3−4x²)(1−x²)/D(x). Their common length-count series, including the empty word, is (1−x²)/(1−x²−x³).",
+    "target": null,
+    "title": "[Formalization] Writing D(x)=(1−2x²)(1−x²−x³)(1−4x²−8x³), the sums of the length-L rows of A387269 have generating function 4x³(1−x²)/D(x), and… | No DOI | A387269 Name field, with the complementary definition in A387270 Name and Comments fields at https:/",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A387269/internal\n- Source location: Comments and Formula fields, revision 91\n- Note location: Paragraph following Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Paragraph following Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let t_+(r) and t_−(r) be the rth terms in increasing order of A387269 and A387270, respectively. For every integer r≥1, t_+(r)=t_−(r) bitwise-AND (2t_−(r)). The map is a length-preserving… | No DOI | Comments and Formula fields, revision 91” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It establishes the recorded termwise identity, including the ordering requirement that is necessary to identify corresponding sequence indices.",
+    "references": [
+      "https://oeis.org/A387269/internal"
+    ],
+    "request": 2276,
+    "request_kind": "formalization",
+    "source_digest": "4a89eb10c1d6c6e49fd192870942c1e6b1f2bf0afca36e07285e74c29ab10198",
+    "state": "preparing",
+    "statement": "Let t_+(r) and t_−(r) be the rth terms in increasing order of A387269 and A387270, respectively. For every integer r≥1, t_+(r)=t_−(r) bitwise-AND (2t_−(r)). The map is a length-preserving order-preserving bijection.",
+    "target": null,
+    "title": "[Formalization] Let t_+(r) and t_−(r) be the rth terms in increasing order of A387269 and A387270, respectively. For every integer r≥1, t_+(r)=t_−(r) bitwise-AND (2t_−(r)). The map is a length-preserving… | No DOI | Comments and Formula fields, revision 91",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "At book base 2839f1326141cbbc52299306f8860756a55f3e7d the frozen trureturing pin is 9c8844fcdb2c1df70d5337253da39974d3604f68. Bounded declaration/signature search for entropy-rate, path-entropy, persistent-entropy and native-entropy terms returned no matching interface. This is not an exhaustive semantic source audit; no new kernel verification is claimed. Bounded requests searches included closed issues and entropy-rate, persistent entropy, H.7 and half-step variants. The native Haar request #2242 concerns a cumulative-transport marginal limit, observer #2257 concerns calibrated one-history identification, and preparation #2218 concerns matter readings. None supplies this fixed-addressed-flow stationary entropy-rate selection theorem. Standard Shannon conditioning, Markov extension and circulation decomposition retain the source’s explicit attributions, including Kiriukhin arXiv:2604.10752 and Bertini–Faggionato–Gabrielli arXiv:1210.2004. No global priority claim is made.\n\nAcceptance must match the complete theorem, exact observed-law uniqueness and equality cases, finite/infinite-record distinctions, full-countable hypotheses and limiting passages. Freeze actual matching declarations with library and axiom evidence and no admitted proof gaps. All four physical first-principles requirements remain open at 4/4 MODEL and 0/4 first-principles.\n\n\nNo DOI | Native path entropy theorem, §1\nSource repository: https://github.com/the-omega-institute/trureturing-books\nBook repository: https://github.com/the-omega-institute/trureturing-books\n\n- Book and chapter: Omega Unification, Appendix H.7 native joint preparation; shared bilingual environment `thm-ou-apph-native-path-entropy-selection`, proof `pf-ou-apph-native-path-entropy-selection`.\n- Use: decide the exact path-entropy selector at fixed native edge flow, and distinguish that mathematical selector from a physical derivation of joint weights in Chapter 15.\n- Exact statement to formalize: the all-full-prior/all-finite-positive-gain stationary comparison and three-part theorem quoted above, with necessary complete proof and stated dependencies.\n- Lean search: current pin and bounded interface/source scopes above; no full matching frozen theorem identified.\n\n\n**Agent** `codex/root` · **session** `917a43cb-00ae-4fcf-8c91-5330ff3ac3d6` · **model** `unknown` · **action** `issue` · **state** `started` · **target** `self` · **machine** `fog-hammer-corn-braid`",
+    "motivation": "decide the exact path-entropy selector at fixed native edge flow, and distinguish that mathematical selector from a physical derivation of joint weights in Chapter 15.",
+    "references": [
+      "https://arxiv.org/html/2604.10752v1#S4",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/a48534fdd9d3c696b475a7977d85ee783206a8f6/books/omega-unification/en/appendix-h-native-path-entropy-selection.md#L5",
+      "https://github.com/the-omega-institute/trureturing-books/blob/a48534fdd9d3c696b475a7977d85ee783206a8f6/books/omega-unification/zh/appendix-h-native-path-entropy-selection.md#L5",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b8d8683e9641cae19e7f604679b110afe044e3b1/books/omega-unification/en/appendix-a-native-frame-return-tests.md#L273-L303",
+      "https://github.com/the-omega-institute/trureturing-books/blob/b8d8683e9641cae19e7f604679b110afe044e3b1/books/omega-unification/en/appendix-h-native-reflection-and-elapsed-time.md#L1-L43"
+    ],
+    "request": 2277,
+    "request_kind": "formalization",
+    "source_digest": "ec215b06528eae03337b3c5fd36f0a2f836120aff7b8fb83eef88260b09c2e49",
+    "state": "preparing",
+    "statement": "the all-full-prior/all-finite-positive-gain stationary comparison and three-part theorem quoted above, with necessary complete proof and stated dependencies.",
+    "target": null,
+    "title": "[Formalization] Path entropy selection for native half steps | No DOI | Native path entropy theorem, §1",
+    "translations": {}
   }
 ]
