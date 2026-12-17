@@ -7193,5 +7193,171 @@
     "target": null,
     "title": "[Formalization] If a finite nonempty undirected forest and a finite simple graph have equal sets of chromatic quasisymmetric functions across all orientations, the two underlying graphs are isomor… | DOI:10.5802/alco.273 | Section 5.4, Question 5.5, p. 613",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24807792\n- Public source: https://doi.org/10.5281/zenodo.24807792\n- Source location: Version 1.0, reconstruction argument in the DOI record abstract\n- Note location: Forest reconstruction argument following Corollary 6, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Forest reconstruction argument following Corollary 6, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite nonempty forest with c connected components, the minimum over its orientations of the maximum first-color exponent in the leading … | DOI:10.5281/zenodo.24807792 | Version 1.0, reconstruction argument in the DOI record abstract” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes He's distinct-leading-coefficient forest theorem and its component-count recognition mechanism.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24807792"
+    ],
+    "request": 2323,
+    "request_kind": "formalization",
+    "source_digest": "2ef2f1e7d3882daa3836ebbc90dc644dab5d042bff0eb3f00c0b04307217a713",
+    "state": "preparing",
+    "statement": "For a finite nonempty forest with c connected components, the minimum over its orientations of the maximum first-color exponent in the leading ascent coefficient equals c, attained exactly by orientations outward from one root per component. The set of leading coefficients determines the forest up to isomorphism, with the empty forest distinguished by its sole coefficient 1.",
+    "target": null,
+    "title": "[Formalization] For a finite nonempty forest with c connected components, the minimum over its orientations of the maximum first-color exponent in the leading … | DOI:10.5281/zenodo.24807792 | Version 1.0, reconstruction argument in the DOI record abstract",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s11117-015-0342-8\n- arXiv: https://arxiv.org/abs/1311.7094v2\n- Public source: https://arxiv.org/pdf/1311.7094v2\n- Source location: Equation (1), p. 1, and §4.4, p. 13. Strengthening of the positivity range.\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every real 0 < a ≤ 1 and every nonzero f in complex Lebesgue L²(R), the normalized quartic integral operator Tₐ satisfies ⟨f,… | DOI:10.1007/s11117-015-0342-8 | Equation (1), p. 1, and §4.4, p. 13. Strengthening of the positivity range.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes strict quadratic-form positivity and excludes a zero eigenspace throughout the positive parameter range.",
+    "references": [
+      "https://arxiv.org/abs/1311.7094v2",
+      "https://arxiv.org/pdf/1311.7094v2",
+      "https://doi.org/10.1007/s11117-015-0342-8"
+    ],
+    "request": 2324,
+    "request_kind": "formalization",
+    "source_digest": "0c36973e473f0796f75d99450effd708319d0ddebd91cb701db244ef7fa9d564",
+    "state": "preparing",
+    "statement": "For every real 0 < a ≤ 1 and every nonzero f in complex Lebesgue L²(R), the normalized quartic integral operator Tₐ satisfies ⟨f,Tₐf⟩ > 0. Consequently Tₐ is injective.",
+    "target": null,
+    "title": "[Formalization] For every real 0 < a ≤ 1 and every nonzero f in complex Lebesgue L²(R), the normalized quartic integral operator Tₐ satisfies ⟨f,… | DOI:10.1007/s11117-015-0342-8 | Equation (1), p. 1, and §4.4, p. 13. Strengthening of the positivity range.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s11117-015-0342-8\n- arXiv: https://arxiv.org/abs/1311.7094v2\n- Public source: https://arxiv.org/pdf/1311.7094v2\n- Source location: §4.4, p. 13. Strengthening of the negative-eigenvalue conclusion.\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every real a > 1, each of the even and odd invariant subspaces of the normalized quartic integral operator Tₐ on complex Lebesgue L²(R)… | DOI:10.1007/s11117-015-0342-8 | §4.4, p. 13. Strengthening of the negative-eigenvalue conclusion.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes the distribution of negative eigenvalues across both reflection-parity sectors and a multiplicity lower bound.",
+    "references": [
+      "https://arxiv.org/abs/1311.7094v2",
+      "https://arxiv.org/pdf/1311.7094v2",
+      "https://doi.org/10.1007/s11117-015-0342-8"
+    ],
+    "request": 2325,
+    "request_kind": "formalization",
+    "source_digest": "1caee1c961495801ddb359a5ea2ade8094debd0cce1d8246e9ad4cdfc6c2b711",
+    "state": "preparing",
+    "statement": "For every real a > 1, each of the even and odd invariant subspaces of the normalized quartic integral operator Tₐ on complex Lebesgue L²(R) contains a nonzero eigenvector with a strictly negative eigenvalue. Consequently Tₐ has at least two negative eigenvalues counting multiplicities.",
+    "target": null,
+    "title": "[Formalization] For every real a > 1, each of the even and odd invariant subspaces of the normalized quartic integral operator Tₐ on complex Lebesgue L²(R)… | DOI:10.1007/s11117-015-0342-8 | §4.4, p. 13. Strengthening of the negative-eigenvalue conclusion.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.34388\n- arXiv: https://arxiv.org/abs/2610.34388v1\n- Public source: https://arxiv.org/pdf/2610.34388v1\n- Source location: §3.8, Lemma 3.6 and following question, p. 12, and Theorem 5.7, item 26\n- Note location: Lemma 2, equation (3), p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, equation (3), p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n≥2, let ρ>0 have descending eigenvalues λ_i and trace S. For 0≤t≤1 define Cρ(t)=max_{1≤k≤⌊n/2⌋}(tS+(1−t)∑_{i=1}^k λ_i)/(tS+(1−t)… | DOI:10.48550/arxiv.2610.34388 | §3.8, Lemma 3.6 and following question, p. 12, and Theorem 5.7, item 26” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It gives the exact dependence on the density spectrum and identifies a maximizing rank.",
+    "references": [
+      "https://arxiv.org/abs/2610.34388v1",
+      "https://arxiv.org/pdf/2610.34388v1",
+      "https://doi.org/10.48550/arxiv.2610.34388"
+    ],
+    "request": 2326,
+    "request_kind": "formalization",
+    "source_digest": "3c27fc69e3ca9b10fb0b0ff2df3e1c53f100015d071c136f69e7ab2f6e592d60",
+    "state": "preparing",
+    "statement": "For n≥2, let ρ>0 have descending eigenvalues λ_i and trace S. For 0≤t≤1 define Cρ(t)=max_{1≤k≤⌊n/2⌋}(tS+(1−t)∑_{i=1}^k λ_i)/(tS+(1−t)∑_{i=n−k+1}^n λ_i). Among H≥0 with extreme eigenvalues 1,t and unitary W, the maximum of Tr(ρWHW*)/Tr(ρH) is Cρ(t). It is attained by H=tI+(1−t)P with P projecting onto the bottom k eigenvectors and W reversing an eigenbasis at a maximizing k.",
+    "target": null,
+    "title": "[Formalization] For n≥2, let ρ>0 have descending eigenvalues λ_i and trace S. For 0≤t≤1 define Cρ(t)=max_{1≤k≤⌊n/2⌋}(tS+(1−t)∑_{i=1}^k λ_i)/(tS+(1−t)… | DOI:10.48550/arxiv.2610.34388 | §3.8, Lemma 3.6 and following question, p. 12, and Theorem 5.7, item 26",
+    "translations": {}
   }
 ]

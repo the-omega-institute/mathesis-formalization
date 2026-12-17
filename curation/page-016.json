@@ -1,0 +1,296 @@
+[
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.34388\n- arXiv: https://arxiv.org/abs/2610.34388v1\n- Public source: https://arxiv.org/pdf/2610.34388v1\n- Source location: Table 3, item 8, §3.8 after Lemma 3.6, and Proposition 5.22\n- Note location: Proposition 3 and following paragraph, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3 and following paragraph, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For fixed ρ>0 in M_n(C), n≥2, write φ(X)=Tr(ρX), |X|=(X*X)^(1/2), and define contrast of a nonzero positive matrix as (λmax−λmin)/(λmax+λmin). Fo… | DOI:10.48550/arxiv.2610.34388 | Table 3, item 8, §3.8 after Lemma 3.6, and Proposition 5.22” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It answers the two-level question at fixed density and supplies a necessary equality condition.",
+    "references": [
+      "https://arxiv.org/abs/2610.34388v1",
+      "https://arxiv.org/pdf/2610.34388v1",
+      "https://doi.org/10.48550/arxiv.2610.34388"
+    ],
+    "request": 2327,
+    "request_kind": "formalization",
+    "source_digest": "42d891d983815529b8dc10e76d49c4df4a65dd24a617482ace13bbcf512b1de3",
+    "state": "preparing",
+    "statement": "For fixed ρ>0 in M_n(C), n≥2, write φ(X)=Tr(ρX), |X|=(X*X)^(1/2), and define contrast of a nonzero positive matrix as (λmax−λmin)/(λmax+λmin). For nonzero A,B with common modulus contrast δ′, put t=((1−δ′)/(1+δ′))², L=φ(|AB*|) and R=(φ(A*A)+φ(B*B))/2. The maximum of L/R is Cρ(t), the maximum over 1≤k≤⌊n/2⌋ of (t Tr ρ+(1−t) times the top k eigenvalue sum of ρ)/(t Tr ρ+(1−t) times the bottom k sum). It is attained with A=B and at most two singular values. For every maximizing pair and any unitary polar factor U of AB*, A=UB, A*A=B*B and |AB*|=BB*.",
+    "target": null,
+    "title": "[Formalization] For fixed ρ>0 in M_n(C), n≥2, write φ(X)=Tr(ρX), |X|=(X*X)^(1/2), and define contrast of a nonzero positive matrix as (λmax−λmin)/(λmax+λmin). Fo… | DOI:10.48550/arxiv.2610.34388 | Table 3, item 8, §3.8 after Lemma 3.6, and Proposition 5.22",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.34388\n- arXiv: https://arxiv.org/abs/2610.34388v1\n- Public source: https://arxiv.org/pdf/2610.34388v1\n- Source location: §11.1, Conjecture 11.1, final clause, p. 57, and Proposition 5.22, p. 23\n- Note location: Theorem 1, equation (1), p. 1 and proof on p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, equation (1), p. 1 and proof on p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For odd n=2r+1≥3, ρ>0 of Michelson contrast δ∈[0,1), and nonzero A,B whose moduli have common contrast δ′∈[0,1], set κ=(1+δ)/(1−δ), … | DOI:10.48550/arxiv.2610.34388 | §11.1, Conjecture 11.1, final clause, p. 57, and Proposition 5.22, p. 23” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It quantifies the exact loss from the unpaired dimension.",
+    "references": [
+      "https://arxiv.org/abs/2610.34388v1",
+      "https://arxiv.org/pdf/2610.34388v1",
+      "https://doi.org/10.48550/arxiv.2610.34388"
+    ],
+    "request": 2328,
+    "request_kind": "formalization",
+    "source_digest": "c8dc7f538dd1d70c2a2a4d37b24de8b8a29d9cebcfdb1b6afccee7e29a346692",
+    "state": "preparing",
+    "statement": "For odd n=2r+1≥3, ρ>0 of Michelson contrast δ∈[0,1), and nonzero A,B whose moduli have common contrast δ′∈[0,1], set κ=(1+δ)/(1−δ), t=((1−δ′)/(1+δ′))² and φ(X)=Tr(ρX). The attained maximum of 2φ(|AB*|)/(φ(A*A)+φ(B*B))−1 is r(κ−1)(1−t)/(r(1+κt)+t). This is strictly below 4δδ′/(1+δ′²−2δδ′) exactly when δ>0 and 0<δ′<1.",
+    "target": null,
+    "title": "[Formalization] For odd n=2r+1≥3, ρ>0 of Michelson contrast δ∈[0,1), and nonzero A,B whose moduli have common contrast δ′∈[0,1], set κ=(1+δ)/(1−δ), … | DOI:10.48550/arxiv.2610.34388 | §11.1, Conjecture 11.1, final clause, p. 57, and Proposition 5.22, p. 23",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.34388\n- arXiv: https://arxiv.org/abs/2610.34388v1\n- Public source: https://arxiv.org/pdf/2610.34388v1\n- Source location: §5.6, paragraph after Proposition 5.22, p. 23\n- Note location: §3, paragraph following the proof of Theorem 1, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, paragraph following the proof of Theorem 1, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fix n≥2. Write V_n(δ,δ′) for the maximum of 2Tr(ρ|AB*|)/(Tr(ρA*A)+Tr(ρB*B))−1 over ρ>0 of contrast δ<1 and nonzero A,B whose moduli have contrast δ′. As δ and … | DOI:10.48550/arxiv.2610.34388 | §5.6, paragraph after Proposition 5.22, p. 23” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It determines the parity dependence of the leading small-contrast coefficient.",
+    "references": [
+      "https://arxiv.org/abs/2610.34388v1",
+      "https://arxiv.org/pdf/2610.34388v1",
+      "https://doi.org/10.48550/arxiv.2610.34388"
+    ],
+    "request": 2329,
+    "request_kind": "formalization",
+    "source_digest": "538580b1507705019aedd7ac3cf275d9e484ff997fccba3689f1b1e0fe8d004c",
+    "state": "preparing",
+    "statement": "Fix n≥2. Write V_n(δ,δ′) for the maximum of 2Tr(ρ|AB*|)/(Tr(ρA*A)+Tr(ρB*B))−1 over ρ>0 of contrast δ<1 and nonzero A,B whose moduli have contrast δ′. As δ and δ′ tend to zero through positive values, V_n(δ,δ′)/(δδ′) tends to 8⌊n/2⌋/n.",
+    "target": null,
+    "title": "[Formalization] Fix n≥2. Write V_n(δ,δ′) for the maximum of 2Tr(ρ|AB*|)/(Tr(ρA*A)+Tr(ρB*B))−1 over ρ>0 of contrast δ<1 and nonzero A,B whose moduli have contrast δ′. As δ and … | DOI:10.48550/arxiv.2610.34388 | §5.6, paragraph after Proposition 5.22, p. 23",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.34388\n- arXiv: https://arxiv.org/abs/2610.34388v1\n- Public source: https://arxiv.org/pdf/2610.34388v1\n- Source location: §5.6, Proposition 5.22, p. 23, and §11.1, Conjecture 11.1, p. 57\n- Note location: Corollary 4, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In M_n(C), n=2r+e≥2 with e∈{0,1}, take ρ>0 of contrast 0<δ<1 and nonzero A,B of common modulus contrast 0<δ′<1. Put κ=(1+δ)/(1−δ) and t=((1−… | DOI:10.48550/arxiv.2610.34388 | §5.6, Proposition 5.22, p. 23, and §11.1, Conjecture 11.1, p. 57” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It classifies all interior maximizers and their relative orientations.",
+    "references": [
+      "https://arxiv.org/abs/2610.34388v1",
+      "https://arxiv.org/pdf/2610.34388v1",
+      "https://doi.org/10.48550/arxiv.2610.34388"
+    ],
+    "request": 2330,
+    "request_kind": "formalization",
+    "source_digest": "f13d49c6b12d66f057b906f422f08b7740a240cf93d84ac8ddc9d9bbaa4edc48",
+    "state": "preparing",
+    "statement": "In M_n(C), n=2r+e≥2 with e∈{0,1}, take ρ>0 of contrast 0<δ<1 and nonzero A,B of common modulus contrast 0<δ′<1. Put κ=(1+δ)/(1−δ) and t=((1−δ′)/(1+δ′))². Normalize λmin(ρ)=1 and scale A,B together so that ‖B‖=1. The triple maximizes 2Tr(ρ|AB*|)/(Tr(ρA*A)+Tr(ρB*B)) at these contrasts exactly when there are orthogonal rank-r projections P,Q with PQ=0, ρ=I+(κ−1)P, A*A=B*B=tI+(1−t)Q and BB*=tI+(1−t)P.",
+    "target": null,
+    "title": "[Formalization] In M_n(C), n=2r+e≥2 with e∈{0,1}, take ρ>0 of contrast 0<δ<1 and nonzero A,B of common modulus contrast 0<δ′<1. Put κ=(1+δ)/(1−δ) and t=((1−… | DOI:10.48550/arxiv.2610.34388 | §5.6, Proposition 5.22, p. 23, and §11.1, Conjecture 11.1, p. 57",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.34388\n- arXiv: https://arxiv.org/abs/2610.34388v1\n- Public source: https://arxiv.org/pdf/2610.34388v1\n- Source location: §3.8 and §5.6, Proposition 5.22, extension to singular density\n- Note location: Corollary 5, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fix nonzero singular ρ≥0 in M_n(C), n≥2, and φ(X)=Tr(ρX). For nonzero A,B of common modulus contrast δ′ let t=((1−δ′)/(1+δ′))² and require R=(… | DOI:10.48550/arxiv.2610.34388 | §3.8 and §5.6, Proposition 5.22, extension to singular density” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It characterizes the finite and unbounded regimes at density contrast one.",
+    "references": [
+      "https://arxiv.org/abs/2610.34388v1",
+      "https://arxiv.org/pdf/2610.34388v1",
+      "https://doi.org/10.48550/arxiv.2610.34388"
+    ],
+    "request": 2331,
+    "request_kind": "formalization",
+    "source_digest": "f5865f84da1e9a6c48b03bb437276fb749525e27867c0c7b727f53e33a98a416",
+    "state": "preparing",
+    "statement": "Fix nonzero singular ρ≥0 in M_n(C), n≥2, and φ(X)=Tr(ρX). For nonzero A,B of common modulus contrast δ′ let t=((1−δ′)/(1+δ′))² and require R=(φ(A*A)+φ(B*B))/2>0. For t>0, the maximum of φ(|AB*|)/R is the maximum over 1≤k≤⌊n/2⌋ of (t Tr ρ+(1−t) times the top k eigenvalue sum of ρ)/(t Tr ρ+(1−t) times the bottom k sum). Its maximum over all nonzero singular densities is 1/t. For t=0 the ratio is unbounded above for each such ρ.",
+    "target": null,
+    "title": "[Formalization] Fix nonzero singular ρ≥0 in M_n(C), n≥2, and φ(X)=Tr(ρX). For nonzero A,B of common modulus contrast δ′ let t=((1−δ′)/(1+δ′))² and require R=(… | DOI:10.48550/arxiv.2610.34388 | §3.8 and §5.6, Proposition 5.22, extension to singular density",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.34388\n- arXiv: https://arxiv.org/abs/2610.34388v1\n- Public source: https://arxiv.org/pdf/2610.34388v1\n- Source location: Table 3, item 26, Theorem 5.7 and §3.8\n- Note location: Corollary 6, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fix ρ>0 in M_n(C), n=2r+e≥2 with e∈{0,1}, q>0 and a modulus contrast δ′ for nonzero X. Put t=((1−δ′)/(1+δ′))^q and φ(X)=Tr(ρX). Let Cρ(t) be the maximum over 1≤k≤r of… | DOI:10.48550/arxiv.2610.34388 | Table 3, item 26, Theorem 5.7 and §3.8” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It gives the sharp adjoint power comparison and its reciprocal at prescribed contrast.",
+    "references": [
+      "https://arxiv.org/abs/2610.34388v1",
+      "https://arxiv.org/pdf/2610.34388v1",
+      "https://doi.org/10.48550/arxiv.2610.34388"
+    ],
+    "request": 2332,
+    "request_kind": "formalization",
+    "source_digest": "f56fcabfe2fb1e04892b929ec98a1035f7debee9fb37c6d466b4bb6186508bb6",
+    "state": "preparing",
+    "statement": "Fix ρ>0 in M_n(C), n=2r+e≥2 with e∈{0,1}, q>0 and a modulus contrast δ′ for nonzero X. Put t=((1−δ′)/(1+δ′))^q and φ(X)=Tr(ρX). Let Cρ(t) be the maximum over 1≤k≤r of (t Tr ρ+(1−t) times the top k eigenvalue sum)/(t Tr ρ+(1−t) times the bottom k sum). The maximum and minimum of φ(|X*|^q)/φ(|X|^q) are Cρ(t) and its reciprocal. If the density ranges over contrast δ<1 and κ=(1+δ)/(1−δ), the maximum is 1+r(κ−1)(1−t)/(r(1+κt)+et).",
+    "target": null,
+    "title": "[Formalization] Fix ρ>0 in M_n(C), n=2r+e≥2 with e∈{0,1}, q>0 and a modulus contrast δ′ for nonzero X. Put t=((1−δ′)/(1+δ′))^q and φ(X)=Tr(ρX). Let Cρ(t) be the maximum over 1≤k≤r of… | DOI:10.48550/arxiv.2610.34388 | Table 3, item 26, Theorem 5.7 and §3.8",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.34388\n- arXiv: https://arxiv.org/abs/2610.34388v1\n- Public source: https://arxiv.org/pdf/2610.34388v1\n- Source location: §5.6, Lemma 5.18, pp. 22–23, and Theorem 5.19\n- Note location: Lemma 7, equation (4), p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 7, equation (4), p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let ρ>0 have descending eigenvalues λ_i and let 1<p,q<∞ satisfy 1/p+1/q=1. For arbitrary square complex matrices A,B of the same size and descending singular v… | DOI:10.48550/arxiv.2610.34388 | §5.6, Lemma 5.18, pp. 22–23, and Theorem 5.19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The full density spectrum in the estimate enables sharp optimization at prescribed contrast.",
+    "references": [
+      "https://arxiv.org/abs/2610.34388v1",
+      "https://arxiv.org/pdf/2610.34388v1",
+      "https://doi.org/10.48550/arxiv.2610.34388"
+    ],
+    "request": 2333,
+    "request_kind": "formalization",
+    "source_digest": "2f71043f9c9b0d4c08d2eedc1cc023549ef59f523e63f295cf898c4d3fd56387",
+    "state": "preparing",
+    "statement": "Let ρ>0 have descending eigenvalues λ_i and let 1<p,q<∞ satisfy 1/p+1/q=1. For arbitrary square complex matrices A,B of the same size and descending singular values s_i(A), Tr(ρ|AB|)≤(∑_i λ_i s_i(A)^p)^(1/p)Tr(ρ|B|^q)^(1/q). In particular, for b≥0 with μ_i the descending eigenvalues of ρ^(1/2)bρ^(1/2), one has ∑_i λ_i(μ_i/λ_i)^q≤Tr(ρb^q).",
+    "target": null,
+    "title": "[Formalization] Let ρ>0 have descending eigenvalues λ_i and let 1<p,q<∞ satisfy 1/p+1/q=1. For arbitrary square complex matrices A,B of the same size and descending singular v… | DOI:10.48550/arxiv.2610.34388 | §5.6, Lemma 5.18, pp. 22–23, and Theorem 5.19",
+    "translations": {}
+  }
+]
