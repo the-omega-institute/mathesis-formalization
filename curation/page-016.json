@@ -1874,7 +1874,7 @@
     "request": 2370,
     "request_kind": "formalization",
     "source_digest": "a39215dfb963a494389819d8aa3881dcd98e480a9d995aa3380408d2872dc512",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Characterize and prove uniqueness of single-row odd-use completion",
