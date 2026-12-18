@@ -1,0 +1,175 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Topology/QuasiMetric/AgyingiGaba83.lean#L619"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:agyingi-gaba-2026-problem-8-3:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Topology/QuasiMetric/AgyingiGaba83.lean#L619"
+        },
+        "lineage": "collected:agyingi-gaba-2026-problem-8-3:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "agyingi-gaba-2026-problem-8-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "In a $q$-hyperconvex $T_0$-quasi-metric space $X$, the following are equivalent:\n\\begin{enumerate}\n\\renewcommand{\\labelenumi}{(\\roman{enumi})}\n\\item Every bounded increasing sequence converges in $d^s$ to its supremum.\n\\item Every bounded left $K$-Cauchy net converges in $d^s$.\n\\item Every bounded directed subset converges in $d^s$ to its supremum.\n\\item Every nonexpansive self-map preserves the supremum of each directed subset whose supremum exists.\n\\item Every nonexpansive self-map preserves the supremum of each increasing sequence whose supremum exists.\n\\item Every nonexpansive self-map preserves Yoneda limits of left $K$-Cauchy nets.\n\\end{enumerate}\nIn (vi) it is equivalent to test only nets with bounded range. Under these\nconditions, if $T$ is nonexpansive, $a\\le Ta$, and the orbit $(T^na)_{n\\ge0}$\nis bounded, it converges in $d^s$ to its supremum, which is the least fixed\npoint of $T$ above $a$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Smyth completeness and iteration on unbounded spaces: Agyingi and Gaba's problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "agyingi-gaba-2026-problem-8-3"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:agyingi-gaba-2026-problem-8-3:2:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Topology/QuasiMetric/AgyingiGaba83.lean#L619"
+        },
+        "lineage": "collected:agyingi-gaba-2026-problem-8-3:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "agyingi-gaba-2026-problem-8-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Assume the equivalent conditions of Theorem~\\ref{thm:main}.\nFor a left $K$-Cauchy net $(x_i)$, the following are equivalent:\nit converges in $d^s$, it has a Yoneda limit, it has a bounded tail,\nand there are $z\\in X$ and a tail on which $d(x_i,z)$ is bounded.\nThe symmetric and Yoneda limits agree.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Smyth completeness and iteration on unbounded spaces: Agyingi and Gaba's problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "agyingi-gaba-2026-problem-8-3"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:agyingi-gaba-2026-problem-8-3:2:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Topology/QuasiMetric/AgyingiGaba83.lean#L619"
+        },
+        "lineage": "collected:agyingi-gaba-2026-problem-8-3:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "agyingi-gaba-2026-problem-8-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Assume the equivalent conditions of Theorem~\\ref{thm:main} and let\n$T:X\\to X$ be nonexpansive. For $a\\le Ta$ the orbit is bounded exactly\nwhen there is a fixed point above $a$. On the set $P$ of such $a$ with\nbounded orbits, the map $a\\mapsto\\lim_n T^n a$ is a nonexpansive\nretraction onto the fixed points of $T$. For any other $a\\le Ta$,\n$d(T^n a,a)$ increases to infinity.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Smyth completeness and iteration on unbounded spaces: Agyingi and Gaba's problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "agyingi-gaba-2026-problem-8-3"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Smyth completeness and iteration on unbounded spaces: Agyingi and Gaba's problem",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "agyingi-gaba-2026-problem-8-3"
+}

@@ -1,0 +1,442 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "cedbf9f88ac8027bb48b3512c36429ab5e8dd063",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/cedbf9f88ac8027bb48b3512c36429ab5e8dd063/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovTwoContrastYoung.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ann2610i8:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "cedbf9f88ac8027bb48b3512c36429ab5e8dd063",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cedbf9f88ac8027bb48b3512c36429ab5e8dd063/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovTwoContrastYoung.lean"
+        },
+        "lineage": "collected:ann2610i8:s1",
+        "macros": {
+          "\\OMC": "\\operatorname{OMC}",
+          "\\Tr": "\\operatorname{Tr}",
+          "\\ph": "\\varphi_\\rho"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ann2610i8",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $n=2r+e$ with $r$ a positive integer and $e\\in\\{0,1\\}$. For\n$0\\le\\delta<1$ and $0\\le\\delta'\\le1$, set\n$\\kappa=(1+\\delta)/(1-\\delta)$ and $\\ell'=(1-\\delta')/(1+\\delta')$.\nThe maximum is\n\\begin{equation}\n V_n(\\delta,\\delta')=\n \\frac{r(\\kappa-1)(1-\\ell'^2)}{r(1+\\kappa\\ell'^2)+e\\ell'^2}.\n\\end{equation}\nIn particular,\n\\begin{equation}\n V_{2r}(\\delta,\\delta')=\\frac{4\\delta\\delta'}{1+\\delta'^2-2\\delta\\delta'}.\n\\end{equation}",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the two-contrast Young conjecture of Abed, Nikolaeva and Novikov",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "ann2610i8"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ann2610i8:1:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "cedbf9f88ac8027bb48b3512c36429ab5e8dd063",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cedbf9f88ac8027bb48b3512c36429ab5e8dd063/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovTwoContrastYoung.lean"
+        },
+        "lineage": "collected:ann2610i8:s2",
+        "macros": {
+          "\\OMC": "\\operatorname{OMC}",
+          "\\Tr": "\\operatorname{Tr}",
+          "\\ph": "\\varphi_\\rho"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ann2610i8",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $0\\le t\\le1$, among $H\\ge0$ with extreme eigenvalues $1,t$ and unitaries $W$,\nthe maximum of $\\ph(WHW^*)/\\ph(H)$ is $C_\\rho(t)$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the two-contrast Young conjecture of Abed, Nikolaeva and Novikov",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "ann2610i8"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ann2610i8:1:s3",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "cedbf9f88ac8027bb48b3512c36429ab5e8dd063",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cedbf9f88ac8027bb48b3512c36429ab5e8dd063/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovTwoContrastYoung.lean"
+        },
+        "lineage": "collected:ann2610i8:s3",
+        "macros": {
+          "\\OMC": "\\operatorname{OMC}",
+          "\\Tr": "\\operatorname{Tr}",
+          "\\ph": "\\varphi_\\rho"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ann2610i8",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "At fixed $\\rho$ and common modulus contrast $\\delta'$, the maximum of\n$\\mathcal L/\\mathcal R$ equals $C_\\rho(\\ell'^2)$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the two-contrast Young conjecture of Abed, Nikolaeva and Novikov",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "ann2610i8"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ann2610i8:1:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "cedbf9f88ac8027bb48b3512c36429ab5e8dd063",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cedbf9f88ac8027bb48b3512c36429ab5e8dd063/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovTwoContrastYoung.lean"
+        },
+        "lineage": "collected:ann2610i8:s4",
+        "macros": {
+          "\\OMC": "\\operatorname{OMC}",
+          "\\Tr": "\\operatorname{Tr}",
+          "\\ph": "\\varphi_\\rho"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ann2610i8",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Suppose $\\delta>0$ and $0<\\delta'<1$. Scale $\\rho$ as above and\nscale $A,B$ together so that $\\|B\\|=1$ in operator norm. Equality in\n\\eqref{eq:all} holds precisely when, for orthogonal projections $P,Q$\nof rank $r$ with $PQ=0$,\n\\[\n \\rho=I+(\\kappa-1)P,\\qquad\n A^*A=B^*B=tI+(1-t)Q,\\qquad BB^*=tI+(1-t)P,\n \\qquad t=\\ell'^2 .\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the two-contrast Young conjecture of Abed, Nikolaeva and Novikov",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "ann2610i8"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ann2610i8:1:s5",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "cedbf9f88ac8027bb48b3512c36429ab5e8dd063",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cedbf9f88ac8027bb48b3512c36429ab5e8dd063/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovTwoContrastYoung.lean"
+        },
+        "lineage": "collected:ann2610i8:s5",
+        "macros": {
+          "\\OMC": "\\operatorname{OMC}",
+          "\\Tr": "\\operatorname{Tr}",
+          "\\ph": "\\varphi_\\rho"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ann2610i8",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For any fixed nonzero singular $\\rho\\ge0$, restrict to $\\mathcal R>0$.\nThen $\\max\\mathcal L/\\mathcal R=C_\\rho(t)$ for $t=\\ell'^2>0$.\nOver all such densities this maximum is $1/t$. At $t=0$ the ratio\nis unbounded even at fixed $\\rho$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the two-contrast Young conjecture of Abed, Nikolaeva and Novikov",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "ann2610i8"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s6",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ann2610i8:1:s6",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "cedbf9f88ac8027bb48b3512c36429ab5e8dd063",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cedbf9f88ac8027bb48b3512c36429ab5e8dd063/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovTwoContrastYoung.lean"
+        },
+        "lineage": "collected:ann2610i8:s6",
+        "macros": {
+          "\\OMC": "\\operatorname{OMC}",
+          "\\Tr": "\\operatorname{Tr}",
+          "\\ph": "\\varphi_\\rho"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ann2610i8",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Fix $\\rho>0$, $q>0$ and $\\OMC(|X|)=\\delta'$ for $X\\ne0$.\nThe maximum and minimum of $\\ph(|X^*|^q)/\\ph(|X|^q)$ are\n$C_\\rho(\\ell'^q)$ and its reciprocal. Over densities of contrast $\\delta$,\nthe maximum is one plus the right side of \\eqref{eq:all} with\n$\\ell'^2$ replaced throughout by $\\ell'^q$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the two-contrast Young conjecture of Abed, Nikolaeva and Novikov",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "ann2610i8"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s7",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ann2610i8:1:s7",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "cedbf9f88ac8027bb48b3512c36429ab5e8dd063",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cedbf9f88ac8027bb48b3512c36429ab5e8dd063/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovTwoContrastYoung.lean"
+        },
+        "lineage": "collected:ann2610i8:s7",
+        "macros": {
+          "\\OMC": "\\operatorname{OMC}",
+          "\\Tr": "\\operatorname{Tr}",
+          "\\ph": "\\varphi_\\rho"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ann2610i8",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For arbitrary complex $n\\times n$ matrices,\n\\begin{equation}\n \\ph(|AB|)\\le\n \\Big(\\sum_i\\lambda_i s_i(A)^p\\Big)^{1/p}\\ph(|B|^q)^{1/q}.\n\\end{equation}",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the two-contrast Young conjecture of Abed, Nikolaeva and Novikov",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "ann2610i8"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s8",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ann2610i8:1:s8",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "cedbf9f88ac8027bb48b3512c36429ab5e8dd063",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cedbf9f88ac8027bb48b3512c36429ab5e8dd063/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovTwoContrastYoung.lean"
+        },
+        "lineage": "collected:ann2610i8:s8",
+        "macros": {
+          "\\OMC": "\\operatorname{OMC}",
+          "\\Tr": "\\operatorname{Tr}",
+          "\\ph": "\\varphi_\\rho"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ann2610i8",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "At fixed $\\rho>0$ the sharp constants are\n\\[\n \\max\\frac{\\ph(|AB|)}{a^{1/p} b^{1/q}}=C_\\rho(t)^{1/p},\n \\qquad\n \\max\\frac{\\ph(|AB^*|)}{a^{1/p} b^{1/q}}=C_\\rho(t).\n\\]\nBoth remain sharp with denominator $a/p+b/q$. The first constant also\nholds for $|A^*B|$. At prescribed density contrast $\\delta$, replace\n$C_\\rho(t)$ by $1+r(\\kappa-1)(1-t)/(r(1+\\kappa t)+et)$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the two-contrast Young conjecture of Abed, Nikolaeva and Novikov",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "ann2610i8"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Proof of the two-contrast Young conjecture of Abed, Nikolaeva and Novikov",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "ann2610i8"
+}
