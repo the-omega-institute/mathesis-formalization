@@ -993,7 +993,7 @@
     ],
     "request": 2350,
     "request_kind": "formalization",
-    "source_digest": "9183b8ada6fcc23f515f54a6989a80189a25f96b274477db2c014f42e21b867d",
+    "source_digest": "4cd20115415f4af0257d39eb30561a590c19fab9a53da1d76606d0d95ee7161d",
     "state": "preparing",
     "statement": "Prove the strict bounds, regularity, mixed coefficients, exceptional cancellation and uniform separation below for the same two laws and the same matter data. The [English proof](https://github.com/the-omega-institute/trureturing-books/blob/9c96d603246682f3a0492ff3e78660c885d1456b/books/omega-unification/en/appendix-h-native-counting-annealed-law.md#L59-L655) and [Chinese proof](https://github.com/the-omega-institute/trureturing-books/blob/9c96d603246682f3a0492ff3e78660c885d1456b/books/omega-unification/zh/appendix-h-native-counting-annealed-law.md#L59-L655) include the [finite-product and cutoff estimate](https://github.com/the-omega-institute/trureturing-books/blob/9c96d603246682f3a0492ff3e78660c885d1456b/books/omega-unification/en/appendix-h-native-counting-annealed-law.md#L435-L476) and [common interval in the example](https://github.com/the-omega-institute/trureturing-books/blob/9c96d603246682f3a0492ff3e78660c885d1456b/books/omega-unification/en/appendix-h-native-counting-annealed-law.md#L580-L586).",
     "target": null,
