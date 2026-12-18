@@ -1822,7 +1822,7 @@
     "request": 2369,
     "request_kind": "formalization",
     "source_digest": "d3c48cc56dcb155dd2a371c45ca2accc9324d0b5cf5858fdadba00f0f09534e6",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Prove the converse from TenWitness to six odd-use rows",
