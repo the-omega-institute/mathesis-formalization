@@ -1879,5 +1879,164 @@
     "target": null,
     "title": "Characterize and prove uniqueness of single-row odd-use completion",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Scope: the upstream source tree `D5/` and `src/`, and the frozen state `Golden/Frozen/state/`, of [the-omega-institute/trureturing](https://github.com/the-omega-institute/trureturing) at `dev` commit `03c07a48d736451a2474a1ae0331e975c8845ea9`. The book currently pins `dcd2267cca5730fd01fdff4feda9b224eedb89fd`; the declarations named below appear in the book's lock file at that pin. Search terms included marginal, zero partner, tensor reading, joint reading, product reading, exchangeable, de Finetti, Hewitt, fair bit, two-cell, `Fin n → unitary ℍ[ℝ]`, `unitary ℍ[ℝ] × unitary ℍ[ℝ]`, `1 + 4 ^`, and character or class function within the 365 source files that mention quaternions. This is a bounded keyword and file search, not a global claim of novelty.\n\nNo declaration states this classification, the fair-bit description, or the rank formula for a general marginally consistent reading. Related declarations and what they do not cover:\n\n- [`Products/QuaternionProductFeatureRank.least_feature_rank`](``````` https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/Products/QuaternionProductFeatureRank.lean#L77) ``````` (frozen) proves that the product reading `productReading n` has least feature rank $`5^n`$. It covers only the uniform law, the product rule.\n- [`TernaryComparisonProduct.prod_hasFeatureRank`](```````` https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/TernaryComparisonProduct.lean#L104 ````````) (frozen) bounds the rank of the product structure `prod C D` by $`rs`$. It concerns the product rule only.\n- [`QuaternionProductRank.prod_quaternionModel_not_hasFeatureRank_five`](````````` https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/QuaternionProductRank.lean#L61 `````````) (frozen) shows that the product of two quaternion models has no rank-five realization. Product rule only.\n- [`PositiveDefiniteClassFunction.exists_sum_character_of_finiteDimensional`](`````````` https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/FiniteGroups/GroupAlgebra/PositiveDefiniteClassFunction.lean#L408) `````````` (frozen) is the abstract character expansion used in step 3. It is stated for an arbitrary group and says nothing about $`\\mathrm{Sp}(1)^N`$, product groups or marginals.\n- [`CharacterKernelRank.finrank_span_sum_character_kernel`](``````````` https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/FiniteGroups/GroupAlgebra/CharacterKernelRank.lean#L173) ``````````` (frozen) is the abstract rank formula used in step 4.\n- [`UnitaryCharacterKernel.posSemidef_sum_character_kernel_iff`](```````````` https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/FiniteGroups/GroupAlgebra/UnitaryCharacterKernel.lean#L124) ```````````` (frozen) characterizes positive semidefinite character kernels abstractly. It may serve the converse direction.\n- Missing pieces include the classification of the finite-dimensional irreducible representations of $`\\mathrm{Sp}(1)^N`$ that can occur, the identification of the normalized characters with $`\\prod_{a\\in S}n_a`$, the marginal coefficient comparison, and the finite-rank bound of step 2 for this carrier.",
+    "motivation": "The classification shows that marginal consistency alone leaves a simplex of composite readings, of which the product rule $`K_N`$ is one point. The two-cell family, the zero-partner counts and the selection by zero inheritance, unique zero partner and minimal rank in the same remark are derived from it, and the remark on two-rotor energy scales refers to it.",
+    "references": [
+      "https://claude.ai/code",
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e5ef404b7cf99eeeaa6dffa82a5f3da5d0994492/books/quantum-geometry/en/ch39-s24-axiom-omega-origin-free-ternary-comparison-closure.md#L287-L298",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e5ef404b7cf99eeeaa6dffa82a5f3da5d0994492/books/quantum-geometry/en/ch39-s24-axiom-omega-origin-free-ternary-comparison-closure.md#L287-L333",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e5ef404b7cf99eeeaa6dffa82a5f3da5d0994492/books/quantum-geometry/zh/ch39-s24-axiom-omega-origin-free-ternary-comparison-closure.md#L287-L333",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10778#issuecomment-7841621799",
+      "https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/FiniteGroups/GroupAlgebra/CharacterKernelRank.lean#L173)",
+      "https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/FiniteGroups/GroupAlgebra/PositiveDefiniteClassFunction.lean#L408)",
+      "https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/FiniteGroups/GroupAlgebra/UnitaryCharacterKernel.lean#L124)",
+      "https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/Products/QuaternionProductFeatureRank.lean#L77)",
+      "https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/QuaternionProductRank.lean#L61",
+      "https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/TernaryComparisonProduct.lean#L104"
+    ],
+    "request": 2371,
+    "request_kind": "formalization",
+    "source_digest": "8af1122d3cbf198a16e95e1c2ece26569bb4af0baf0cc8777f5c1f1cc239f9b1",
+    "state": "preparing",
+    "statement": "Fix an integer $`N\\ge1`$ and let $`G=\\mathrm{Sp}(1)^N`$ be the group of $`N`$-tuples of unit quaternions with componentwise multiplication. For $`x,y\\in G`$ and $`1\\le a\\le N`$ put\n\n```math\nn_a(x,y)=\\langle x_a,y_a\\rangle=\\operatorname{Re}(x_a^{-1}y_a),\\qquad k_a(x,y)=K_1(x_a,y_a)=\\frac{1+n_a(x,y)}{2}.\n```\n\nA **reading** is a function $`\\kappa:G\\times G\\to\\mathbb R`$ with the following properties. No continuity, no nonnegativity and no separation hypothesis is assumed.\n\n1. Symmetry and normalization: $`\\kappa(x,y)=\\kappa(y,x)`$ and $`\\kappa(x,x)=1`$.\n2. Two-sided transport invariance (Law (II) with the componentwise transport $`[x,y,z]=xy^{-1}z`$): $`\\kappa(gxh,gyh)=\\kappa(x,y)`$ for all $`g,h,x,y\\in G`$.\n3. Gram positive semidefiniteness: $`\\sum_{i,j=1}^m c_ic_j\\,\\kappa(x_i,x_j)\\ge0`$ for all $`m\\ge1`$, $`x_1,\\dots,x_m\\in G`$ and $`c_1,\\dots,c_m\\in\\mathbb R`$.\n4. Marginal consistency: if $`x_b=y_b`$ for every $`b\\ne a`$, then $`\\kappa(x,y)=k_a(x,y)`$.\n\nThe **feature rank** of $`\\kappa`$ is the least $`r\\in\\mathbb N`$ such that $`\\kappa(x,y)=\\langle\\varphi(x),\\varphi(y)\\rangle`$ for some map $`\\varphi:G\\to\\mathbb R^r`$, and $`\\infty`$ if there is none.\n\n**Claim (classification).** A function $`\\kappa:G\\times G\\to\\mathbb R`$ is a reading if and only if\n\n```math\n\\kappa(x,y)=\\sum_{S\\subseteq\\{1,\\dots,N\\}}c_S\\prod_{a\\in S}n_a(x,y),\\qquad c_S\\ge0,\\qquad \\sum_S c_S=1,\\qquad \\sum_{S\\ni a}c_S=\\frac12\\quad(1\\le a\\le N).\n```\n\nThe family $`(c_S)`$ is a probability law on subsets of $`\\{1,\\dots,N\\}`$ under which each $`a`$ belongs to the random subset with probability $`\\frac12`$, that is, a joint law of $`N`$ fair bits. The coefficients are determined by $`\\kappa`$, so the correspondence between readings and such laws is one to one.\n\n**Claim (feature rank).** The feature rank of the reading with law $`c`$ is\n\n```math\n\\operatorname{rk}\\kappa=\\sum_{S:\\,c_S>0}4^{\\lvert S\\rvert}\\le5^N.\n```\n\n**Claim (flip readings and nonnegativity).** For $`A\\subseteq\\{1,\\dots,N\\}`$ let $`y_a=-x_a`$ for $`a\\in A`$ and $`y_a=x_a`$ otherwise. Then $`\\kappa(x,y)=\\hat c(A):=\\sum_S c_S(-1)^{\\lvert S\\cap A\\rvert}`$. The reading is nonnegative on all of $`G\\times G`$ if and only if $`\\hat c(A)\\ge0`$ for every $`A\\subseteq\\{1,\\dots,N\\}`$. (The expression is affine in each $`n_a\\in[-1,1]`$, so its minimum is attained at a vertex of the cube.)\n\nExamples recorded in the book: the product kernel $`K_N(x,y)=\\prod_a k_a`$ of [`least_feature_rank`](`````` https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/Products/QuaternionProductFeatureRank.lean#L77) `````` is the uniform law $`c_S=2^{-N}`$, of rank $`5^N`$. The weighted sum $`\\sum_j p_j k_j`$ of the remark on independent central flips is not marginally consistent, since flipping factor $`j`$ alone gives the reading $`1-p_j`$. In the book, distinct configurations with reading one are afterwards identified (bridge `H1`). That identification does not change the readings or the feature rank, and it is not part of this claim.",
+    "target": null,
+    "title": "[Formalization] Marginally consistent bi-invariant Gram readings on Sp(1)^N are joint laws of N fair bits | No DOI | §39.1, Remark \"Must the readings of two cells be multiplied?\"",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Scope: the upstream source tree `D5/` and `src/`, and the frozen state `Golden/Frozen/state/`, of [the-omega-institute/trureturing](https://github.com/the-omega-institute/trureturing) at `dev` commit `03c07a48d736451a2474a1ae0331e975c8845ea9`; the book pins `dcd2267cca5730fd01fdff4feda9b224eedb89fd`. Terms: marginal, zero partner, tensor reading, joint reading, two-cell, `unitary ℍ[ℝ] × unitary ℍ[ℝ]`, `Fin 2 → unitary ℍ[ℝ]`, `17`, `SO(4)`, `specialOrthogonalGroup`. This is a bounded search, not a global claim of novelty.\n\nNo declaration states the family $`\\kappa_\\varepsilon`$, its nonnegativity range, the rank $`17`$, or the zero-partner counts. Related declarations:\n\n- [`Products/QuaternionProductFeatureRank.least_feature_rank`](`````` https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/Products/QuaternionProductFeatureRank.lean#L77) `````` (frozen) gives rank $`5^n`$ for the product reading, so its case $`n=2`$ already covers the rank $`25`$ at $`\\varepsilon=0`$. It does not cover $`0<\\varepsilon\\le1`$ or $`\\varepsilon<0`$.\n- [`QuaternionModelAutomorphism.mul_mul_eq_mul_mul_iff`](``````` https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/QuaternionModelAutomorphism.lean#L419) ``````` (frozen) proves that $`x\\mapsto pxq`$ and $`x\\mapsto p'xq'`$ agree exactly when $`(p',q')=\\pm(p,q)`$. It supplies the translation step of Claim 5 but not the reading statements.\n- [`SpinCovers/SU2xSU2SO4Cover.so4CoverHom`](```````` https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Geometry/Orthogonality/SpinCovers/SU2xSU2SO4Cover.lean#L241) ```````` (a definition), with `so4OfSU2xSU2_kernel` and `so4CoverHom_surjective`, constructs the cover $`\\mathrm{SU}(2)\\times\\mathrm{SU}(2)\\to\\mathrm{SO}(4)`$ on $`2\\times2`$ complex matrices. This module has no frozen state at `03c07a4` and is not in the book's lock, so it cannot yet be cited as a frozen declaration for the isomorphism in Claim 4.\n- [`Products/QuaternionProductFeatureRank`](````````` https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/Products/QuaternionProductFeatureRank.lean) ````````` and [`TernaryComparisonProduct.prod_hasFeatureRank`](`````````` https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/TernaryComparisonProduct.lean#L104 ``````````) treat the product rule only.",
+    "motivation": "",
+    "references": [
+      "https://claude.ai/code",
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e5ef404b7cf99eeeaa6dffa82a5f3da5d0994492/books/quantum-geometry/en/ch39-s24-axiom-omega-origin-free-ternary-comparison-closure.md#L287-L333",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e5ef404b7cf99eeeaa6dffa82a5f3da5d0994492/books/quantum-geometry/en/ch39-s24-axiom-omega-origin-free-ternary-comparison-closure.md#L300-L314",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e5ef404b7cf99eeeaa6dffa82a5f3da5d0994492/books/quantum-geometry/zh/ch39-s24-axiom-omega-origin-free-ternary-comparison-closure.md#L287-L333",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10778#issuecomment-7841621799",
+      "https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Geometry/Orthogonality/SpinCovers/SU2xSU2SO4Cover.lean#L241)",
+      "https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/Products/QuaternionProductFeatureRank.lean#L77)",
+      "https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/Products/QuaternionProductFeatureRank.lean)",
+      "https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/QuaternionModelAutomorphism.lean#L419)",
+      "https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/TernaryComparisonProduct.lean#L104"
+    ],
+    "request": 2372,
+    "request_kind": "formalization",
+    "source_digest": "34b046e312d2b3f3cda0426dc10b7afc811dd06d900847bce4c9fa8ad054f1dd",
+    "state": "preparing",
+    "statement": "Let $`G=\\mathrm{Sp}(1)^2`$ with componentwise multiplication. For $`x=(x_1,x_2)`$ and $`y=(y_1,y_2)`$ in $`G`$ put $`n_a=\\langle x_a,y_a\\rangle=\\operatorname{Re}(x_a^{-1}y_a)`$ and $`k_a=\\frac{1+n_a}{2}`$ for $`a=1,2`$. Readings, marginal consistency and feature rank are defined as in #2371: a reading is symmetric, satisfies $`\\kappa(x,x)=1`$, is invariant under $`(x,y)\\mapsto(gxh,gyh)`$ for all $`g,h\\in G`$ and is Gram positive semidefinite; it is marginally consistent if $`\\kappa(x,y)=k_a`$ whenever $`x`$ and $`y`$ agree outside factor $`a`$. A **zero partner** of $`x`$ is a configuration $`y`$ with $`\\kappa(x,y)=0`$, counted after configurations at reading one are identified (bridge `H1`: $`y\\sim y'`$ when $`y\\ne y'`$ and $`\\kappa(y,y')=1`$).\n\n**Claim 1 (the family).** The marginally consistent readings on $`G`$ are exactly\n\n```math\n\\kappa_\\varepsilon(x,y)=k_1k_2+\\varepsilon\\,(1-k_1)(1-k_2),\\qquad -1\\le\\varepsilon\\le1.\n```\n\nIn terms of the fair-bit law of #2371, $`\\varepsilon=\\hat c(\\{1,2\\})=4c_{\\{1,2\\}}-1`$.\n\n**Claim 2 (flip readings and nonnegativity).** With $`x=(1,1)`$, $`\\kappa_\\varepsilon(x,(-1,-1))=\\varepsilon`$ and $`\\kappa_\\varepsilon(x,(-1,1))=0`$. Hence $`\\kappa_\\varepsilon\\ge0`$ on $`G\\times G`$ if and only if $`0\\le\\varepsilon\\le1`$. Law (II) of the book requires nonnegative readings, so the admissible range there is $`0\\le\\varepsilon\\le1`$.\n\n**Claim 3 (feature ranks).** The feature rank of $`\\kappa_\\varepsilon`$ is $`25`$ for $`0\\le\\varepsilon<1`$ and $`17`$ for $`\\varepsilon=1`$. For the readings outside Law (II), the rank formula of #2371 gives $`25`$ for $`-1<\\varepsilon<0`$ and $`8`$ for $`\\varepsilon=-1`$. (The remark's table lists only $`0\\le\\varepsilon\\le1`$; the values for $`\\varepsilon<0`$ follow from the formula $`\\sum_{c_S>0}4^{\\lvert S\\rvert}`$ in the same remark and are listed in the research comment.)\n\n**Claim 4 (reading one and carrier).** For $`0\\le\\varepsilon<1`$, $`\\kappa_\\varepsilon(x,y)=1`$ only for $`y=x`$, so the carrier after identification is $`S^3\\times S^3`$. For $`\\varepsilon=1`$, $`\\kappa_1(x,y)=1`$ exactly for $`y=\\pm x`$, so $`(x_1,x_2)`$ and $`(-x_1,-x_2)`$ are identified and the carrier is $`(S^3\\times S^3)/\\{\\pm(1,1)\\}\\cong\\mathrm{SO}(4)`$.\n\n**Claim 5 (tensor form at $`\\varepsilon=1`$).** \n\n```math\n\\kappa_1(x,y)=\\frac{1+n_1n_2}{2}=\\frac{1+\\langle x_1\\otimes x_2,\\,y_1\\otimes y_2\\rangle}{2},\n```\n\nthe reading of the real tensor-product configuration in $`\\mathbb R^4\\otimes\\mathbb R^4`$. A configuration $`(x_1,x_2)`$ determines the two-sided translation $`v\\mapsto x_1vx_2^{-1}`$ of $`\\mathrm{Sp}(1)`$, and two coefficient pairs give the same translation exactly when they are equal or differ by a common sign. The carrier after identification is therefore the set of all two-sided translations of a single cell.\n\n**Claim 6 (zero partners).** For $`0<\\varepsilon\\le1`$ both terms of $`\\kappa_\\varepsilon`$ are nonnegative, so $`\\kappa_\\varepsilon(x,y)=0`$ exactly when $`(k_1,k_2)=(0,1)`$ or $`(1,0)`$, that is, $`y=(-x_1,x_2)`$ or $`y=(x_1,-x_2)`$. Consequently:\n\n- $`\\varepsilon=0`$ ($`\\kappa_0=k_1k_2=K_2`$): the zero partners of $`x`$ form a family: flip either factor, the other factor is arbitrary.\n- $`0<\\varepsilon<1`$: $`x`$ has exactly two zero partners, $`(-x_1,x_2)`$ and $`(x_1,-x_2)`$.\n- $`\\varepsilon=1`$: these two configurations have reading one with each other and are identified, so $`x`$ has exactly one zero partner.",
+    "target": null,
+    "title": "[Formalization] Two-cell reading family k1k2 + ε(1−k1)(1−k2): ranks 25 and 17, zero partners and the SO(4) carrier | No DOI | §39.1, Remark \"Must the readings of two cells be multiplied?\", Two cells",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Scope: the upstream source tree `D5/` and `src/`, and the frozen state `Golden/Frozen/state/`, of [the-omega-institute/trureturing](https://github.com/the-omega-institute/trureturing) at `dev` commit `03c07a48d736451a2474a1ae0331e975c8845ea9`; the book pins `dcd2267cca5730fd01fdff4feda9b224eedb89fd`. Terms: zero partner, zero inheritance, tensor reading, exchangeable, de Finetti, Hewitt, fair bit, Walsh, `1 + 4 ^`, `49`, `productReading`. The Mathlib checkout used by that commit (`56a005855ea17e0b0958f73ec801ae140b0a1679`) has no file matching `Exchangeable`, `deFinetti` or `de Finetti`. This is a bounded search, not a global claim of novelty.\n\nNo declaration states any of Parts 1 to 4. Related declarations:\n\n- [`Products/QuaternionProductFeatureRank.least_feature_rank`](`````` https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/Products/QuaternionProductFeatureRank.lean#L77) `````` (frozen) gives the rank $`5^n`$ of $`K_n`$, the reading selected in Part 1. It does not characterize $`K_n`$ by zero inheritance.\n- [`CentralSignDimensionCost.central_sign_dimension_cost`](``````` https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Fourier/CharacterSelection/CentralSignDimensionCost.lean#L23) ``````` (frozen) gives the cost $`4k+1`$ of separating $`k`$ independent central flips by binary readings. It concerns a different class (the weighted sums of the remark on independent central flips, which are not marginally consistent) and gives no statement about zero partners or fair-bit laws.\n- `D5/S3/Quantum/Dynamics/SymmetricHypercubeWalk/ExchangeableLaws` (frozen) concerns sampling without replacement, not a de Finetti or Hewitt–Savage representation.",
+    "motivation": "",
+    "references": [
+      "https://claude.ai/code",
+      "https://github.com/the-omega-institute/trureturing",
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e5ef404b7cf99eeeaa6dffa82a5f3da5d0994492/books/quantum-geometry/en/ch39-s24-axiom-omega-origin-free-ternary-comparison-closure.md#L287-L333",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e5ef404b7cf99eeeaa6dffa82a5f3da5d0994492/books/quantum-geometry/en/ch39-s24-axiom-omega-origin-free-ternary-comparison-closure.md#L316-L330",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e5ef404b7cf99eeeaa6dffa82a5f3da5d0994492/books/quantum-geometry/zh/ch39-s24-axiom-omega-origin-free-ternary-comparison-closure.md#L287-L333",
+      "https://github.com/the-omega-institute/trureturing-books/issues/10778#issuecomment-7841621799",
+      "https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Fourier/CharacterSelection/CentralSignDimensionCost.lean#L23)",
+      "https://github.com/the-omega-institute/trureturing/blob/03c07a48d736451a2474a1ae0331e975c8845ea9/D5/S3/Quantum/AURICOmega/Products/QuaternionProductFeatureRank.lean#L77)"
+    ],
+    "request": 2373,
+    "request_kind": "formalization",
+    "source_digest": "8c30b098a14da21235e2fe9b773abce3975ce0221fe337cb72725193418eb625",
+    "state": "preparing",
+    "statement": "Notation as in #2371: $`G=\\mathrm{Sp}(1)^N`$, $`n_a=\\operatorname{Re}(x_a^{-1}y_a)`$, $`k_a=\\frac{1+n_a}{2}`$. A reading is symmetric, satisfies $`\\kappa(x,x)=1`$, is invariant under $`(x,y)\\mapsto(gxh,gyh)`$ for $`g,h\\in G`$, is Gram positive semidefinite and is marginally consistent. By #2371 every reading has the form $`\\kappa=\\sum_S c_S\\prod_{a\\in S}n_a`$ for a joint law $`c`$ of $`N`$ fair bits, with feature rank $`\\sum_{c_S>0}4^{\\lvert S\\rvert}`$ and flip readings $`\\hat c(A)=\\sum_S c_S(-1)^{\\lvert S\\cap A\\rvert}`$. Configurations $`y\\ne y'`$ with $`\\kappa(y,y')=1`$ are identified (bridge `H1`), and a zero partner of $`x`$ is a configuration $`y`$, up to this identification, with $`\\kappa(x,y)=0`$. Let $`N\\ge1`$ unless stated otherwise.\n\n**Part 1 (zero inheritance).** Say $`\\kappa`$ has zero inheritance if, for every factor $`a`$, $`k_a(x,y)=0`$ implies $`\\kappa(x,y)=0`$. A reading has zero inheritance if and only if $`c`$ is uniform ($`c_S=2^{-N}`$ for all $`S`$), that is, $`\\kappa=K_N=\\prod_a k_a`$; its feature rank is $`5^N`$. (Setting $`n_a=-1`$ and comparing coefficients gives $`c_{S\\cup\\{a\\}}=c_S`$ for $`S\\not\\ni a`$.)\n\n**Part 2 (unique zero partner).** Every configuration has exactly one zero partner if and only if\n\n```math\n\\kappa(x,y)=\\frac{1+\\prod_{a=1}^N n_a}{2},\n```\n\ni.e. $`c_\\emptyset=c_{\\{1,\\dots,N\\}}=\\frac12`$; its feature rank is $`1+4^N`$. This reading vanishes exactly when $`y`$ arises from $`x`$ by flipping ($`y_a=-x_a`$) an odd number of factors, and all such configurations are identified with one another. (Each single flip gives the reading $`\\hat c(\\{a\\})=0`$; the $`N`$ single flips are identified exactly when every double flip reads one, i.e. every $`S`$ in the support meets every two-element set in an even number of elements.)\n\n**Part 3 (minimal rank at fixed $`N`$, nonnegative readings).** Restrict to readings with $`\\kappa\\ge0`$, i.e. $`\\hat c(A)\\ge0`$ for all $`A`$.\n\n- For every $`N`$: $`c_S\\le c_\\emptyset`$ for all $`S`$, $`c_\\emptyset\\ge2^{-N}`$, and $`\\sum_S c_S\\lvert S\\rvert=\\frac N2`$. (From $`\\hat c\\ge0`$, the inversion formula $`c_S=2^{-N}\\sum_A\\hat c(A)(-1)^{\\lvert S\\cap A\\rvert}`$ and fairness.)\n- $`N=2`$: the support is either $`\\{\\emptyset,\\{1,2\\}\\}`$ or all four subsets. The least feature rank is $`17`$, attained only at $`\\varepsilon=1`$, i.e. by $`\\frac{1+n_1n_2}{2}`$.\n- $`N=3`$: the least feature rank is $`49`$, attained only by\n\n```math\n\\kappa=\\frac{1+n_1n_2+n_1n_3+n_2n_3}{4}.\n```\n\nThis is below the rank $`65`$ of the triple tensor reading $`\\frac{1+n_1n_2n_3}{2}`$. Holding the third factor equal ($`y_3=x_3`$) turns this minimizer into $`k_1k_2`$, of rank $`25`$, which is not the two-cell minimizer. So minimizing the rank at each fixed $`N`$ does not yield a rule that is consistent across $`N`$.\n\n**Part 4 (rules valid for every $`N`$).** Suppose that for each $`N\\ge1`$ a reading $`f_N`$ on $`\\mathrm{Sp}(1)^N`$ is given such that $`f_N`$ is invariant under permutations of the factors and holding the last factor equal ($`y_N=x_N`$) turns $`f_N`$ into $`f_{N-1}`$. Then there is a probability measure $`\\mu`$ on $`[-1,1]`$ with $`\\int q\\,d\\mu(q)=0`$ such that for every $`N`$\n\n```math\nf_N=\\int_{[-1,1]}\\prod_{a=1}^{N}\\bigl(k_a+q\\,(1-k_a)\\bigr)\\,d\\mu(q).\n```\n\nMoreover:\n\n- the reading obtained by flipping $`m`$ factors at once is the $`m`$-th moment $`\\int q^m\\,d\\mu`$; in particular the two-cell parameter $`\\varepsilon`$ is the second moment;\n- all $`f_N`$ are nonnegative if and only if all moments of $`\\mu`$ are nonnegative;\n- $`\\mu=\\delta_0`$ gives $`K_N`$, and $`\\mu=\\frac12(\\delta_{-1}+\\delta_1)`$ gives $`\\frac{1+\\prod_a n_a}{2}`$;\n- if $`\\mu`$ gives positive mass to $`(-1,1)`$, every $`c_S`$ is positive and the rank of $`f_N`$ is $`5^N`$.\n\nHence, for every $`N\\ge2`$, the rank of $`f_N`$ is either $`1+4^N`$ or $`5^N`$, and the value $`1+4^N`$ is attained only by the real tensor reading. Among such rules, minimal rank and the unique zero partner select the same reading, while zero inheritance selects $`K_N`$.\n\nThe step from the hypotheses to the integral representation is a literature result: the corresponding laws are consistent, so by the Kolmogorov extension theorem they define an exchangeable sequence of fair bits, which is a mixture of independent identically distributed bits (E. Hewitt and L. J. Savage, \"Symmetric measures on Cartesian products\", *Trans. Amer. Math. Soc.* **80** (1955), 470–501). The bit parameter is $`p=\\frac{1-q}{2}`$.",
+    "target": null,
+    "title": "[Formalization] Zero inheritance, unique zero partner and minimal feature rank select different Sp(1)^N readings | No DOI | §39.1, Remark \"Must the readings of two cells be multiplied?\", selection of readings",
+    "translations": {}
   }
 ]
