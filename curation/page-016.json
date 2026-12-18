@@ -1980,7 +1980,7 @@
     ],
     "request": 2372,
     "request_kind": "formalization",
-    "source_digest": "34b046e312d2b3f3cda0426dc10b7afc811dd06d900847bce4c9fa8ad054f1dd",
+    "source_digest": "9cdd5e5e55cf95748876112e95e4a913230651ce377e0a88572eb93860475c30",
     "state": "preparing",
     "statement": "Let $`G=\\mathrm{Sp}(1)^2`$ with componentwise multiplication. For $`x=(x_1,x_2)`$ and $`y=(y_1,y_2)`$ in $`G`$ put $`n_a=\\langle x_a,y_a\\rangle=\\operatorname{Re}(x_a^{-1}y_a)`$ and $`k_a=\\frac{1+n_a}{2}`$ for $`a=1,2`$. Readings, marginal consistency and feature rank are defined as in #2371: a reading is symmetric, satisfies $`\\kappa(x,x)=1`$, is invariant under $`(x,y)\\mapsto(gxh,gyh)`$ for all $`g,h\\in G`$ and is Gram positive semidefinite; it is marginally consistent if $`\\kappa(x,y)=k_a`$ whenever $`x`$ and $`y`$ agree outside factor $`a`$. A **zero partner** of $`x`$ is a configuration $`y`$ with $`\\kappa(x,y)=0`$, counted after configurations at reading one are identified (bridge `H1`: $`y\\sim y'`$ when $`y\\ne y'`$ and $`\\kappa(y,y')=1`$).\n\n**Claim 1 (the family).** The marginally consistent readings on $`G`$ are exactly\n\n```math\n\\kappa_\\varepsilon(x,y)=k_1k_2+\\varepsilon\\,(1-k_1)(1-k_2),\\qquad -1\\le\\varepsilon\\le1.\n```\n\nIn terms of the fair-bit law of #2371, $`\\varepsilon=\\hat c(\\{1,2\\})=4c_{\\{1,2\\}}-1`$.\n\n**Claim 2 (flip readings and nonnegativity).** With $`x=(1,1)`$, $`\\kappa_\\varepsilon(x,(-1,-1))=\\varepsilon`$ and $`\\kappa_\\varepsilon(x,(-1,1))=0`$. Hence $`\\kappa_\\varepsilon\\ge0`$ on $`G\\times G`$ if and only if $`0\\le\\varepsilon\\le1`$. Law (II) of the book requires nonnegative readings, so the admissible range there is $`0\\le\\varepsilon\\le1`$.\n\n**Claim 3 (feature ranks).** The feature rank of $`\\kappa_\\varepsilon`$ is $`25`$ for $`0\\le\\varepsilon<1`$ and $`17`$ for $`\\varepsilon=1`$. For the readings outside Law (II), the rank formula of #2371 gives $`25`$ for $`-1<\\varepsilon<0`$ and $`8`$ for $`\\varepsilon=-1`$. (The remark's table lists only $`0\\le\\varepsilon\\le1`$; the values for $`\\varepsilon<0`$ follow from the formula $`\\sum_{c_S>0}4^{\\lvert S\\rvert}`$ in the same remark and are listed in the research comment.)\n\n**Claim 4 (reading one and carrier).** For $`0\\le\\varepsilon<1`$, $`\\kappa_\\varepsilon(x,y)=1`$ only for $`y=x`$, so the carrier after identification is $`S^3\\times S^3`$. For $`\\varepsilon=1`$, $`\\kappa_1(x,y)=1`$ exactly for $`y=\\pm x`$, so $`(x_1,x_2)`$ and $`(-x_1,-x_2)`$ are identified and the carrier is $`(S^3\\times S^3)/\\{\\pm(1,1)\\}\\cong\\mathrm{SO}(4)`$.\n\n**Claim 5 (tensor form at $`\\varepsilon=1`$).** \n\n```math\n\\kappa_1(x,y)=\\frac{1+n_1n_2}{2}=\\frac{1+\\langle x_1\\otimes x_2,\\,y_1\\otimes y_2\\rangle}{2},\n```\n\nthe reading of the real tensor-product configuration in $`\\mathbb R^4\\otimes\\mathbb R^4`$. A configuration $`(x_1,x_2)`$ determines the two-sided translation $`v\\mapsto x_1vx_2^{-1}`$ of $`\\mathrm{Sp}(1)`$, and two coefficient pairs give the same translation exactly when they are equal or differ by a common sign. The carrier after identification is therefore the set of all two-sided translations of a single cell.\n\n**Claim 6 (zero partners).** For $`0<\\varepsilon\\le1`$ both terms of $`\\kappa_\\varepsilon`$ are nonnegative, so $`\\kappa_\\varepsilon(x,y)=0`$ exactly when $`(k_1,k_2)=(0,1)`$ or $`(1,0)`$, that is, $`y=(-x_1,x_2)`$ or $`y=(x_1,-x_2)`$. Consequently:\n\n- $`\\varepsilon=0`$ ($`\\kappa_0=k_1k_2=K_2`$): the zero partners of $`x`$ form a family: flip either factor, the other factor is arbitrary.\n- $`0<\\varepsilon<1`$: $`x`$ has exactly two zero partners, $`(-x_1,x_2)`$ and $`(x_1,-x_2)`$.\n- $`\\varepsilon=1`$: these two configurations have reading one with each other and are identified, so $`x`$ has exactly one zero partner.",
     "target": null,
@@ -2089,6 +2089,58 @@
     "statement": "",
     "target": null,
     "title": "Bound unordered two-row odd-use completions of four rows by two",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Exhibit a nonempty biplane completion family on support A” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7851221698"
+    ],
+    "request": 2375,
+    "request_kind": "formalization",
+    "source_digest": "54068918a034621014555959ccb74e8ee9917baca2807ab18fe1b532004f30e8",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Exhibit a nonempty biplane completion family on support A",
     "translations": {}
   }
 ]
