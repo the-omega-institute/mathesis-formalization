@@ -2085,7 +2085,7 @@
     "request": 2374,
     "request_kind": "formalization",
     "source_digest": "d62924714bd6438111d4ea3389394edc51966b098b5c5967ecac5e71aef68500",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Bound unordered two-row odd-use completions of four rows by two",
