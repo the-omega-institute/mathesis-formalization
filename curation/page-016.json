@@ -947,7 +947,7 @@
     "request": 2349,
     "request_kind": "formalization",
     "source_digest": "e5e97ef4c7e5b3780d2d7922b8c36fd41104aa4db55cfef5920db3da8463319d",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Determine the multiplicity profile of six odd-use rows in a biplane",
@@ -1286,6 +1286,299 @@
     "statement": "For each n≥1 and 3≤r≤2ⁿ, the exact rank-r range of Iρ is (−1/2,0] for odd n with r≤2^(n−1) and (−1/2,0) for larger r. For even n, it is [0,1) when r≤2^(n−1) and (0,1) for larger r.",
     "target": null,
     "title": "[Formalization] For each n≥1 and 3≤r≤2ⁿ, the exact rank-r range of Iρ is (−1/2,0] for odd n with r≤2^(n−1) and (−1/2,0) for larger r. For even n, it is [0,1) when r≤2^(n−1) and (0,1) for larger … | No DOI | §4, final paragraph before Acknowledgments, p. 14",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1311.6551v1\n- Public source: https://arxiv.org/abs/1311.6551v1\n- Source location: Proposition 2 proof, pp. 8–9, finite summand comparison\n- Note location: Section 1, (1)–(5)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1, (1)–(5), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For real c>0, k≥0 integral and 0≤2r≤k integral, the magnitude at degree k−2r of H_k(cx) is W=k!(2c)^(k−2r)/(r!(k−2r)!), with other degrees zero. For k≥1 it equals (2k)^(k/2… | No DOI | Proposition 2 proof, pp. 8–9, finite summand comparison” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the unscaled selector to arbitrary real activities with endpoint and equality conventions.",
+    "references": [
+      "https://arxiv.org/abs/1311.6551v1"
+    ],
+    "request": 2358,
+    "request_kind": "formalization",
+    "source_digest": "55c541286a38a3927f3245016f90ca5e033c681852b55afa8b1ffb7bd6414872",
+    "state": "preparing",
+    "statement": "For real c>0, k≥0 integral and 0≤2r≤k integral, the magnitude at degree k−2r of H_k(cx) is W=k!(2c)^(k−2r)/(r!(k−2r)!), with other degrees zero. For k≥1 it equals (2k)^(k/2) times the monomer–dimer summand at activity c√(2/k). With s=c² the largest maximizing r is floor((2k+3+2s−√(8sk+12s+4s²+1))/4), and at most two adjacent indices maximize.",
+    "target": null,
+    "title": "[Formalization] For real c>0, k≥0 integral and 0≤2r≤k integral, the magnitude at degree k−2r of H_k(cx) is W=k!(2c)^(k−2r)/(r!(k−2r)!), with other degrees zero. For k≥1 it equals (2k)^(k/2… | No DOI | Proposition 2 proof, pp. 8–9, finite summand comparison",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A381737/internal?rev=28\n- Source location: A381737, revision 28, Name and Formula, Conjecture 1 (unscaled case)\n- Note location: Theorem 1, (7) and proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, (7) and proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For c>0 and integral k≥0, H_k(cx) has exactly two maximal absolute coefficients iff k=j+2r and (j+1)(j+2)=4c²r for integers j≥0,r≥1. Their degrees are j,j+2. S… | No DOI | A381737, revision 28, Name and Formula, Conjecture 1 (unscaled case)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the integer equality case and the unbounded rational family.",
+    "references": [
+      "https://oeis.org/A381737/internal?rev=28"
+    ],
+    "request": 2359,
+    "request_kind": "formalization",
+    "source_digest": "0356d89ecc946e8f6176d6e5d9828e88dca6d003b42f99dc5f49db342d93a15d",
+    "state": "preparing",
+    "statement": "For c>0 and integral k≥0, H_k(cx) has exactly two maximal absolute coefficients iff k=j+2r and (j+1)(j+2)=4c²r for integers j≥0,r≥1. Their degrees are j,j+2. Such orders exist iff c² is rational and then form an infinite set.",
+    "target": null,
+    "title": "[Formalization] For c>0 and integral k≥0, H_k(cx) has exactly two maximal absolute coefficients iff k=j+2r and (j+1)(j+2)=4c²r for integers j≥0,r≥1. Their degrees are j,j+2. S… | No DOI | A381737, revision 28, Name and Formula, Conjecture 1 (unscaled case)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A381524/internal?rev=18\n- Source location: A381524, revision 18, Comment on differences (c=1)\n- Note location: Theorem 1, (8)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, (8), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every fixed real c>0 and natural k, the least degree b_k attaining maximum absolute coefficient of H_k(cx) satisfies b_(k+1)−b_k ∈ {−1,1}. | No DOI | A381524, revision 18, Comment on differences (c=1)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the least-exponent convention across ties for all positive scales.",
+    "references": [
+      "https://oeis.org/A381524/internal?rev=18"
+    ],
+    "request": 2360,
+    "request_kind": "formalization",
+    "source_digest": "bb220b0aa31aba198db6e3d7ba106cbfac9f2543df83fad06ef9236ae59a067e",
+    "state": "preparing",
+    "statement": "For every fixed real c>0 and natural k, the least degree b_k attaining maximum absolute coefficient of H_k(cx) satisfies b_(k+1)−b_k ∈ {−1,1}.",
+    "target": null,
+    "title": "[Formalization] For every fixed real c>0 and natural k, the least degree b_k attaining maximum absolute coefficient of H_k(cx) satisfies b_(k+1)−b_k ∈ {−1,1}. | No DOI | A381524, revision 18, Comment on differences (c=1)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/s0012-365x(02)00549-6\n- Public source: https://jdhsmith.math.iastate.edu/math/UCBN.pdf\n- Source location: Choi and Smith, p. 46 and Theorem 3.1, p. 49\n- Note location: Section 1 and paragraph after Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1 and paragraph after Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For k≥0, He_k(x)=2^(−k/2)H_k(x/√2) is the signed matching polynomial of K_k. For 0≤2r≤k its degree k−2r coefficient is (−1)^r k!/(2^r r!(k−2r)!), of magnitu… | DOI:10.1016/s0012-365x(02)00549-6 | Choi and Smith, p. 46 and Theorem 3.1, p. 49” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the rescaled coefficients to the combinatorial counts.",
+    "references": [
+      "https://doi.org/10.1016/s0012-365x(02)00549-6",
+      "https://jdhsmith.math.iastate.edu/math/UCBN.pdf"
+    ],
+    "request": 2361,
+    "request_kind": "formalization",
+    "source_digest": "31cb45a73b9c8ef66786c46ff38bd07620da9dd216c02e14fa39869f8756fcc4",
+    "state": "preparing",
+    "statement": "For k≥0, He_k(x)=2^(−k/2)H_k(x/√2) is the signed matching polynomial of K_k. For 0≤2r≤k its degree k−2r coefficient is (−1)^r k!/(2^r r!(k−2r)!), of magnitude B(k,k−r), counting r-edge matchings or involutions with r transpositions. Their sum over r counts all involutions. For c>0 the corresponding H_k(cx) magnitude equals 2^(k/2)(√2 c)^(k−2r) B(k,k−r).",
+    "target": null,
+    "title": "[Formalization] For k≥0, He_k(x)=2^(−k/2)H_k(x/√2) is the signed matching polynomial of K_k. For 0≤2r≤k its degree k−2r coefficient is (−1)^r k!/(2^r r!(k−2r)!), of magnitu… | DOI:10.1016/s0012-365x(02)00549-6 | Choi and Smith, p. 46 and Theorem 3.1, p. 49",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A008865\n- Source location: A008865, revision 146, Name and Formula (numerical sequence and series)\n- Note location: Corollary 2, (9)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, (9), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For k≥0 the probabilists’ He_k has two maximal absolute coefficients exactly at orders m²−2 for integers m≥2, at degrees m−2 and m. Their increasing enumera… | No DOI | A008865, revision 146, Name and Formula (numerical sequence and series)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Relates the shifted sequence to exhaustive probabilists’ ties.",
+    "references": [
+      "https://oeis.org/A008865"
+    ],
+    "request": 2362,
+    "request_kind": "formalization",
+    "source_digest": "ebd93faf9780fc2b870e87813f8e1cf60661c2426a888650c8f7f0ae1034f5d1",
+    "state": "preparing",
+    "statement": "For k≥0 the probabilists’ He_k has two maximal absolute coefficients exactly at orders m²−2 for integers m≥2, at degrees m−2 and m. Their increasing enumeration d_n=n²+2n−1 for n≥1 satisfies Σ d_n z^n=(2z+z²−z³)/(1−z)³ in Q[[z]].",
+    "target": null,
+    "title": "[Formalization] For k≥0 the probabilists’ He_k has two maximal absolute coefficients exactly at orders m²−2 for integers m≥2, at degrees m−2 and m. Their increasing enumera… | No DOI | A008865, revision 146, Name and Formula (numerical sequence and series)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://math.mit.edu/~rstan/ec/ec1.pdf\n- Source location: Stanley, Enumerative Combinatorics 1, 2nd ed., Corollary 4.2.1 and Proposition 4.2.2\n- Note location: Corollary 3 and proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3 and proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over Q the least eventual homogeneous constant-coefficient recurrence orders for a_n=2n(n+2)+(n+1)(−1)^(n+1) and d_n=n²+2n−1, n≥1, are 5 and 3 … | No DOI | Stanley, Enumerative Combinatorics 1, 2nd ed., Corollary 4.2.1 and Proposition 4.2.2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Rules out lower orders even with arbitrary finite initial exceptions.",
+    "references": [
+      "https://math.mit.edu/~rstan/ec/ec1.pdf"
+    ],
+    "request": 2363,
+    "request_kind": "formalization",
+    "source_digest": "4c0f10a861a00a49b915e62ba8db542eef23cd394ed52ac9c949cac9a722a2e6",
+    "state": "preparing",
+    "statement": "Over Q the least eventual homogeneous constant-coefficient recurrence orders for a_n=2n(n+2)+(n+1)(−1)^(n+1) and d_n=n²+2n−1, n≥1, are 5 and 3 respectively. For n≥4, d_n=3d_(n−1)−3d_(n−2)+d_(n−3).",
+    "target": null,
+    "title": "[Formalization] Over Q the least eventual homogeneous constant-coefficient recurrence orders for a_n=2n(n+2)+(n+1)(−1)^(n+1) and d_n=n²+2n−1, n≥1, are 5 and 3 … | No DOI | Stanley, Enumerative Combinatorics 1, 2nd ed., Corollary 4.2.1 and Proposition 4.2.2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Classify the ten triple multiplicities on six labels” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7828031837"
+    ],
+    "request": 2364,
+    "request_kind": "formalization",
+    "source_digest": "a4995eab3f38b15937df0dfeeb32b7541c41b2315819f524d8e79e9d4836b0e3",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Classify the ten triple multiplicities on six labels",
     "translations": {}
   }
 ]
