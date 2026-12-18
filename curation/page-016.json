@@ -1689,5 +1689,143 @@
     "target": null,
     "title": "Construct TenWitness from six odd-use rows",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "At published trureturing dev `ba327141465a3db8f12ec7e9944faec6ad6da864`, source and frozen-interface keyword searches for native Weyl reflection,closed halves,continuous Weyl lifts,Chern/reflection and anti-isomorphism identified no matching native declaration. The two related Wilson reflection sources are byte-identical to their fixed `9668c5ab67d4573b00aeaec64219059732fc1f81` versions and concern other bosonic laws. This is a bounded search,not a global semantic-absence or novelty claim. Requests searches include closed issues and the latest100 updated issue metadata. Existing #2155,#2311,#2317,#2365 concern determinant lines,sections,currents and the bosonic law;they do not supply this theorem. The anti-isomorphism candidate #1669 concerns Leech–Monster VOA interfaces,not this native field bundle.",
+    "motivation": "The exact sourced functional under the unchanged C334 law and shared closed-half algebra,including all quantifiers and boundary/rank/phase conventions. The proof is §§3–4 of the immutable source.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/18687b24c77c4d6e488fd5c4dca66540c4964687/books/omega-unification/en/appendix-h-native-weyl-reflection-obstruction.md#L199",
+      "https://github.com/the-omega-institute/trureturing-books/blob/18687b24c77c4d6e488fd5c4dca66540c4964687/books/omega-unification/en/appendix-h-native-weyl-reflection-obstruction.md#L28",
+      "https://github.com/the-omega-institute/trureturing-books/blob/18687b24c77c4d6e488fd5c4dca66540c4964687/books/omega-unification/zh/appendix-h-native-weyl-reflection-obstruction.md"
+    ],
+    "request": 2367,
+    "request_kind": "formalization",
+    "source_digest": "adf44bfd6319167a9df67b48429b10729fb297fcc3f7777d8fc809ed971947d1",
+    "state": "preparing",
+    "statement": "Theorem 1 and its copied definitions above,at the immutable source revision.",
+    "target": null,
+    "title": "[Formalization] Integrated reflection-positivity obstruction for closed native Weyl halves | No DOI | Theorem 1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "At published trureturing dev `ba327141465a3db8f12ec7e9944faec6ad6da864`, source and frozen-interface keyword searches for native Weyl reflection,closed halves,continuous Weyl lifts,Chern/reflection and anti-isomorphism identified no matching native declaration. The two related Wilson reflection sources are byte-identical to their fixed `9668c5ab67d4573b00aeaec64219059732fc1f81` versions and concern other bosonic laws. This is a bounded search,not a global semantic-absence or novelty claim. Requests searches include closed issues and the latest100 updated issue metadata. Existing #2155,#2311,#2317,#2365 concern determinant lines,sections,currents and the bosonic law;they do not supply this theorem. The anti-isomorphism candidate #1669 concerns Leech–Monster VOA interfaces,not this native field bundle.",
+    "motivation": "The separate continuous full-field lift obstruction on the positive-density open set,with its exact continuous four-torus,finite-mode calculation and higher-degree mixing scope. No bare measurable nonexistence is asserted.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books",
+      "https://github.com/the-omega-institute/trureturing-books/blob/18687b24c77c4d6e488fd5c4dca66540c4964687/books/omega-unification/en/appendix-h-native-weyl-reflection-obstruction.md#L40",
+      "https://github.com/the-omega-institute/trureturing-books/blob/18687b24c77c4d6e488fd5c4dca66540c4964687/books/omega-unification/en/appendix-h-native-weyl-reflection-obstruction.md#L417",
+      "https://github.com/the-omega-institute/trureturing-books/blob/18687b24c77c4d6e488fd5c4dca66540c4964687/books/omega-unification/zh/appendix-h-native-weyl-reflection-obstruction.md"
+    ],
+    "request": 2368,
+    "request_kind": "formalization",
+    "source_digest": "5ea7e437af86af70a8f9a30994173e1d298191d38207c233d62b22c2087d4bbe",
+    "state": "preparing",
+    "statement": "Theorem 2 and its copied definitions above,at the immutable source revision.",
+    "target": null,
+    "title": "[Formalization] Continuous full-field reflection obstruction for native Weyl fields | No DOI | Theorem 2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Prove the converse from TenWitness to six odd-use rows” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7836579473"
+    ],
+    "request": 2369,
+    "request_kind": "formalization",
+    "source_digest": "d3c48cc56dcb155dd2a371c45ca2accc9324d0b5cf5858fdadba00f0f09534e6",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Prove the converse from TenWitness to six odd-use rows",
+    "translations": {}
   }
 ]
