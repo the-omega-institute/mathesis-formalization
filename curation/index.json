@@ -91,10 +91,10 @@
       "sha256": "034306869b253dd8d8db493d90d0e383a0b4a50952ce5b4f6e4504387fecadcc"
     },
     {
-      "bytes": 117155,
+      "bytes": 117156,
       "path": "curation/page-016.json",
       "records": 40,
-      "sha256": "0360b4bb1930e70649082c1210f5a210438bd0507d2af0c2aa3251948af4da04"
+      "sha256": "0e25271a072b8f4ceb0f27ab96ebc530c161cf0f45919bdafe5a83213d9367fc"
     }
   ],
   "queue": "the-omega-institute/trureturing-requests",

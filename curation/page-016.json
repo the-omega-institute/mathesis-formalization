@@ -1684,7 +1684,7 @@
     "request": 2366,
     "request_kind": "formalization",
     "source_digest": "f2d0aacb193a92945f8e9f1c5024b15fdbf4cada3770b8b862cd28370d177ac9",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Construct TenWitness from six odd-use rows",
