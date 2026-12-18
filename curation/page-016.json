@@ -2137,7 +2137,7 @@
     "request": 2375,
     "request_kind": "formalization",
     "source_digest": "54068918a034621014555959ccb74e8ee9917baca2807ab18fe1b532004f30e8",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Exhibit a nonempty biplane completion family on support A",
