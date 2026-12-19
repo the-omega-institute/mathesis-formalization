@@ -1,0 +1,269 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "f0f35bdf288d6ba2519d865c4335cea07e4537ef",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/f0f35bdf288d6ba2519d865c4335cea07e4537ef/D5/S3/Arith/PrimeIdeals/EstajiZeroSetCriterion.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:estaji-problems-6-2-6-3:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "f0f35bdf288d6ba2519d865c4335cea07e4537ef",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f0f35bdf288d6ba2519d865c4335cea07e4537ef/D5/S3/Arith/PrimeIdeals/EstajiZeroSetCriterion.lean"
+        },
+        "lineage": "collected:estaji-problems-6-2-6-3:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "estaji-problems-6-2-6-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For any sequence \\(J_1,J_2,\\ldots\\) of ideals of \\(C(X)\\),\n\\[\n \\left(\\bigcap_{j\\ge1} J_j\\right)_z=\\bigcap_{j\\ge1}(J_j)_z .\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A countable extension of Mason's intersection law and Estaji's problems on z-closure",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "estaji-problems-6-2-6-3"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:estaji-problems-6-2-6-3:2:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "f0f35bdf288d6ba2519d865c4335cea07e4537ef",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f0f35bdf288d6ba2519d865c4335cea07e4537ef/D5/S3/Arith/PrimeIdeals/EstajiZeroSetCriterion.lean"
+        },
+        "lineage": "collected:estaji-problems-6-2-6-3:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "estaji-problems-6-2-6-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let \\(Q\\) be a \\(z\\)-ideal and let \\((f_i)_{i\\in A}\\) be a finite or\ncountably infinite family in \\(C(X)\\). Put\n\\(I=Q\\cap\\bigcap_{i\\in A}(f_i)\\) and \\(F=\\bigcup_{i\\in A} Z(f_i)\\).\nThen\n\\[\n I_z=\\{h\\in Q:F\\subseteq Z(h)\\},\\qquad\n I_z=Q\\quad\\Longleftrightarrow\\quad F\\subseteq K(Q).\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A countable extension of Mason's intersection law and Estaji's problems on z-closure",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "estaji-problems-6-2-6-3"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:estaji-problems-6-2-6-3:2:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "f0f35bdf288d6ba2519d865c4335cea07e4537ef",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f0f35bdf288d6ba2519d865c4335cea07e4537ef/D5/S3/Arith/PrimeIdeals/EstajiZeroSetCriterion.lean"
+        },
+        "lineage": "collected:estaji-problems-6-2-6-3:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "estaji-problems-6-2-6-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "The identity \\((\\bigcap_i J_i)_z=\\bigcap_i(J_i)_z\\) holds for\narbitrary families of ideals precisely when every zero set in \\(X\\)\nis open. It suffices to test families of principal ideals with a\nsingle common choice of zero set.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A countable extension of Mason's intersection law and Estaji's problems on z-closure",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "estaji-problems-6-2-6-3"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:estaji-problems-6-2-6-3:2:s4",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "f0f35bdf288d6ba2519d865c4335cea07e4537ef",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f0f35bdf288d6ba2519d865c4335cea07e4537ef/D5/S3/Arith/PrimeIdeals/EstajiZeroSetCriterion.lean"
+        },
+        "lineage": "collected:estaji-problems-6-2-6-3:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "estaji-problems-6-2-6-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "If \\(Q\\) is a \\(z\\)-ideal and\n\\(I=Q\\cap(f_1)\\cap\\cdots\\cap(f_k)\\) is radical, then \\(I=I_z\\).",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A countable extension of Mason's intersection law and Estaji's problems on z-closure",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "estaji-problems-6-2-6-3"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:estaji-problems-6-2-6-3:2:s5",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "f0f35bdf288d6ba2519d865c4335cea07e4537ef",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f0f35bdf288d6ba2519d865c4335cea07e4537ef/D5/S3/Arith/PrimeIdeals/EstajiZeroSetCriterion.lean"
+        },
+        "lineage": "collected:estaji-problems-6-2-6-3:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "estaji-problems-6-2-6-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "No non-\\(z\\), \\(n\\)-absorbing ideal of \\(C(X)\\) has the finite\nrepresentation of Theorem~\\ref{radical}, even with no absorption\nhypothesis on \\(Q\\). A single prime ideal of \\(C(\\mathbb R)\\)\ngives a counterexample for every \\(n\\ge1\\).",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A countable extension of Mason's intersection law and Estaji's problems on z-closure",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "estaji-problems-6-2-6-3"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "A countable extension of Mason's intersection law and Estaji's problems on z-closure",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "estaji-problems-6-2-6-3"
+}

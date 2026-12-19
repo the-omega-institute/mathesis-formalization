@@ -1,0 +1,363 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "e342bb0e3b7e9eb9d397c53ef81bee2f479c4b05",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/e342bb0e3b7e9eb9d397c53ef81bee2f479c4b05/D5/S3/Combinatorics/SpectralGraph/TreeMidrangeCrossing.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:barturen-oliveira-trevisan-2026-conjecture-7-3:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "e342bb0e3b7e9eb9d397c53ef81bee2f479c4b05",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/e342bb0e3b7e9eb9d397c53ef81bee2f479c4b05/D5/S3/Combinatorics/SpectralGraph/TreeMidrangeCrossing.lean"
+        },
+        "lineage": "collected:barturen-oliveira-trevisan-2026-conjecture-7-3:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "barturen-oliveira-trevisan-2026-conjecture-7-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Put $\\kappa=-\\theta$. If $\\kappa>0$, $n\\kappa\\ge9$ and $n\\kappa^2\\ge54$, then\n\\begin{equation}\n \\left|1-\\alpha_0(T)-\\frac{2}{2-n\\theta}\\right|\n \\le\\frac{54}{n^2\\kappa^3}.\n\\end{equation}\nHence for each $\\delta>0$, uniformly over trees with $p<k_n$ and\n$\\theta\\le-\\delta$, we have $1-\\alpha_0(T)=2/(2-n\\theta)+o(1/n)$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The last midrange crossing of a tree. A proof of the conjecture of Barturén, Oliveira and Trevisan",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "barturen-oliveira-trevisan-2026-conjecture-7-3"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:barturen-oliveira-trevisan-2026-conjecture-7-3:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "e342bb0e3b7e9eb9d397c53ef81bee2f479c4b05",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/e342bb0e3b7e9eb9d397c53ef81bee2f479c4b05/D5/S3/Combinatorics/SpectralGraph/TreeMidrangeCrossing.lean"
+        },
+        "lineage": "collected:barturen-oliveira-trevisan-2026-conjecture-7-3:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "barturen-oliveira-trevisan-2026-conjecture-7-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $\\kappa>0$ and $n\\kappa^2\\to\\infty$, the relative error tends to zero.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The last midrange crossing of a tree. A proof of the conjecture of Barturén, Oliveira and Trevisan",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "barturen-oliveira-trevisan-2026-conjecture-7-3"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:barturen-oliveira-trevisan-2026-conjecture-7-3:1:s3",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "e342bb0e3b7e9eb9d397c53ef81bee2f479c4b05",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/e342bb0e3b7e9eb9d397c53ef81bee2f479c4b05/D5/S3/Combinatorics/SpectralGraph/TreeMidrangeCrossing.lean"
+        },
+        "lineage": "collected:barturen-oliveira-trevisan-2026-conjecture-7-3:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "barturen-oliveira-trevisan-2026-conjecture-7-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For the spider with $r\\ge3$ legs of length three, $n=3r+1$, $\\theta=-1$ and\n\\[\n n^2\\left(1-\\alpha_0-\\frac{2}{n+2}\\right)\\longrightarrow 2 .\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The last midrange crossing of a tree. A proof of the conjecture of Barturén, Oliveira and Trevisan",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "barturen-oliveira-trevisan-2026-conjecture-7-3"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:barturen-oliveira-trevisan-2026-conjecture-7-3:1:s4",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "e342bb0e3b7e9eb9d397c53ef81bee2f479c4b05",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/e342bb0e3b7e9eb9d397c53ef81bee2f479c4b05/D5/S3/Combinatorics/SpectralGraph/TreeMidrangeCrossing.lean"
+        },
+        "lineage": "collected:barturen-oliveira-trevisan-2026-conjecture-7-3:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "barturen-oliveira-trevisan-2026-conjecture-7-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $S_n^*$ put $t_0=\\alpha_0/(1-\\alpha_0)$. Then\n\\[\n n\\cos\\frac{\\pi}{\\ell}\\le t_0\\le n\\cos\\frac{\\pi}{\\ell+2}.\n \\qquad\\text{Hence}\\qquad\n \\frac{1}{1-\\alpha_0}=n+1-\\frac{2\\pi^2}{n}+O(n^{-2}).\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The last midrange crossing of a tree. A proof of the conjecture of Barturén, Oliveira and Trevisan",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "barturen-oliveira-trevisan-2026-conjecture-7-3"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:barturen-oliveira-trevisan-2026-conjecture-7-3:1:s5",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "e342bb0e3b7e9eb9d397c53ef81bee2f479c4b05",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/e342bb0e3b7e9eb9d397c53ef81bee2f479c4b05/D5/S3/Combinatorics/SpectralGraph/TreeMidrangeCrossing.lean"
+        },
+        "lineage": "collected:barturen-oliveira-trevisan-2026-conjecture-7-3:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "barturen-oliveira-trevisan-2026-conjecture-7-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $E_m$ count the ends of $P_m$ on the diagonal, counting both\nat its sole vertex if $m=1$. For $|b|\\le1/2$ and $0\\le x<\\pi$, the\nnumber of eigenvalues of $A(P_m)+bE_m$ at least $2\\cos x$ is\n\\[\n \\left\\lfloor\\frac{(m+1)x+2\\arg(1-be^{-ix})}{\\pi}\\right\\rfloor ,\n\\]\nwhere the argument lies in $(-\\pi/2,\\pi/2)$ and has modulus at most $2|b|$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The last midrange crossing of a tree. A proof of the conjecture of Barturén, Oliveira and Trevisan",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "barturen-oliveira-trevisan-2026-conjecture-7-3"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s6",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:barturen-oliveira-trevisan-2026-conjecture-7-3:1:s6",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "e342bb0e3b7e9eb9d397c53ef81bee2f479c4b05",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/e342bb0e3b7e9eb9d397c53ef81bee2f479c4b05/D5/S3/Combinatorics/SpectralGraph/TreeMidrangeCrossing.lean"
+        },
+        "lineage": "collected:barturen-oliveira-trevisan-2026-conjecture-7-3:s6",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "barturen-oliveira-trevisan-2026-conjecture-7-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "As $p\\to\\infty$ with $p=o(n)$,\n\\[\n 1-\\alpha_{\\max}(n,p)\\sim\\frac{1}{\\pi p}.\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The last midrange crossing of a tree. A proof of the conjecture of Barturén, Oliveira and Trevisan",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "barturen-oliveira-trevisan-2026-conjecture-7-3"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s7",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:barturen-oliveira-trevisan-2026-conjecture-7-3:1:s7",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "e342bb0e3b7e9eb9d397c53ef81bee2f479c4b05",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/e342bb0e3b7e9eb9d397c53ef81bee2f479c4b05/D5/S3/Combinatorics/SpectralGraph/TreeMidrangeCrossing.lean"
+        },
+        "lineage": "collected:barturen-oliveira-trevisan-2026-conjecture-7-3:s7",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "barturen-oliveira-trevisan-2026-conjecture-7-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Join a central vertex to $r\\ge3$ neighbours, each carrying two\nlegs of length two. Then $n=5r+1$, $\\theta=0$ and\n\\[\n s_0=\\sqrt{\\frac{a(1-a)(1+a)}{1-3a}},\\qquad\n 1-\\alpha_0\\sim\\sqrt{2/n}.\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The last midrange crossing of a tree. A proof of the conjecture of Barturén, Oliveira and Trevisan",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "barturen-oliveira-trevisan-2026-conjecture-7-3"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "The last midrange crossing of a tree. A proof of the conjecture of Barturén, Oliveira and Trevisan",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "barturen-oliveira-trevisan-2026-conjecture-7-3"
+}

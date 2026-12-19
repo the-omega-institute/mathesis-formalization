@@ -1,0 +1,363 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/Quantum/Dynamics/CafaroSchneelochTriangleRefutation.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cafaro-schneeloch-2026-volume-complexity-triangle:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/Quantum/Dynamics/CafaroSchneelochTriangleRefutation.lean"
+        },
+        "lineage": "collected:cafaro-schneeloch-2026-volume-complexity-triangle:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cafaro-schneeloch-2026-volume-complexity-triangle",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "There is a normalized $C^1$ qubit state on $\\mathbb R$ evolving under\none continuous Hermitian Hamiltonian for which the rays at $0,1,2$\nare pairwise distinct and\n\\[\n C(0,2)-C(0,1)-C(1,2)=\\frac{27}{280}.\n\\]\nBoth angles vary on each of the three intervals.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Failure of the triangle inequality for Cafaro and Schneeloch's qubit volume complexity",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "cafaro-schneeloch-2026-volume-complexity-triangle"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cafaro-schneeloch-2026-volume-complexity-triangle:2:s2",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/Quantum/Dynamics/CafaroSchneelochTriangleRefutation.lean"
+        },
+        "lineage": "collected:cafaro-schneeloch-2026-volume-complexity-triangle:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cafaro-schneeloch-2026-volume-complexity-triangle",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For any five such data the possible values of $C(a,c)$ form exactly\nthe open interval $(L,R)$. Every interior value occurs for a normalized\n$C^1$ state with a continuous Hermitian Hamiltonian and distinct rays\nat $a,b,c$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Failure of the triangle inequality for Cafaro and Schneeloch's qubit volume complexity",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "cafaro-schneeloch-2026-volume-complexity-triangle"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cafaro-schneeloch-2026-volume-complexity-triangle:2:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/Quantum/Dynamics/CafaroSchneelochTriangleRefutation.lean"
+        },
+        "lineage": "collected:cafaro-schneeloch-2026-volume-complexity-triangle:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cafaro-schneeloch-2026-volume-complexity-triangle",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For the data of Theorem~\\ref{sharp}, put $T=C_1+C_2$.\nIf $T\\ge R$, all paths satisfy \\eqref{triangle} strictly.\nIf $T\\le L$, all violate it. For $L<T<R$ all three signs of\n$C(a,c)-T$ occur.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Failure of the triangle inequality for Cafaro and Schneeloch's qubit volume complexity",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "cafaro-schneeloch-2026-volume-complexity-triangle"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cafaro-schneeloch-2026-volume-complexity-triangle:2:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/Quantum/Dynamics/CafaroSchneelochTriangleRefutation.lean"
+        },
+        "lineage": "collected:cafaro-schneeloch-2026-volume-complexity-triangle:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cafaro-schneeloch-2026-volume-complexity-triangle",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Fix $0<w,r<1$. Among the monotone paths of Theorem~\\ref{sharp},\nthe excess $C(a,c)-T$ has unattained supremum $w(1-r)$, and\n$C(a,c)/T$ is unbounded.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Failure of the triangle inequality for Cafaro and Schneeloch's qubit volume complexity",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "cafaro-schneeloch-2026-volume-complexity-triangle"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cafaro-schneeloch-2026-volume-complexity-triangle:2:s5",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/Quantum/Dynamics/CafaroSchneelochTriangleRefutation.lean"
+        },
+        "lineage": "collected:cafaro-schneeloch-2026-volume-complexity-triangle:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cafaro-schneeloch-2026-volume-complexity-triangle",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Without monotonicity, at fixed $0<w=(b-a)/(c-a)<1$ and\n$0<r=M_{[a,b]}/M_{[a,c]}\\le1$, the sharp supremum of the excess\nis $1-wr$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Failure of the triangle inequality for Cafaro and Schneeloch's qubit volume complexity",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "cafaro-schneeloch-2026-volume-complexity-triangle"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s6",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cafaro-schneeloch-2026-volume-complexity-triangle:2:s6",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/Quantum/Dynamics/CafaroSchneelochTriangleRefutation.lean"
+        },
+        "lineage": "collected:cafaro-schneeloch-2026-volume-complexity-triangle:s6",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cafaro-schneeloch-2026-volume-complexity-triangle",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "In Theorem~1 replace $4t$ by $t/\\alpha$ and $4(t-1)$ by\n$(t-1)/\\beta$, where $0<\\alpha,\\beta\\le1$. Then\n\\[\n C(0,2)-C(0,1)-C(1,2)=\\tfrac38-\\tfrac{11}{35}\\alpha-\\tfrac45\\beta .\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Failure of the triangle inequality for Cafaro and Schneeloch's qubit volume complexity",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "cafaro-schneeloch-2026-volume-complexity-triangle"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s7",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cafaro-schneeloch-2026-volume-complexity-triangle:2:s7",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "f9d30933d1729f7a3a17ab1fce630b1080bdde28",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f9d30933d1729f7a3a17ab1fce630b1080bdde28/D5/S3/Quantum/Dynamics/CafaroSchneelochTriangleRefutation.lean"
+        },
+        "lineage": "collected:cafaro-schneeloch-2026-volume-complexity-triangle:s7",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cafaro-schneeloch-2026-volume-complexity-triangle",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "If one of $x,y$ is nonconstant affine and the other varies on\neach part, \\eqref{triangle} holds strictly.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Failure of the triangle inequality for Cafaro and Schneeloch's qubit volume complexity",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "cafaro-schneeloch-2026-volume-complexity-triangle"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Failure of the triangle inequality for Cafaro and Schneeloch's qubit volume complexity",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "cafaro-schneeloch-2026-volume-complexity-triangle"
+}
