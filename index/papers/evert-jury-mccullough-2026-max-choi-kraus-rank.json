@@ -1,0 +1,434 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Quantum/Foundation/EvertJuryMcCulloughMaxChoiKrausRank.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:evert-jury-mccullough-2026-max-choi-kraus-rank:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Quantum/Foundation/EvertJuryMcCulloughMaxChoiKrausRank.lean"
+        },
+        "lineage": "collected:evert-jury-mccullough-2026-max-choi-kraus-rank:s1",
+        "macros": {
+          "\\rk": "\\operatorname{rank}",
+          "\\tr": "\\operatorname{tr}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "evert-jury-mccullough-2026-max-choi-kraus-rank",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "A jcp product with the prescribed left units exists exactly when\n$\\mathcal H_1$ is nonempty. In that case its maximum Choi--Kraus rank is\n\\[\n                         h_1+(n^2-1)h_0 .\n\\]\nThe same formula holds for prescribed right units.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Maximum Choi–Kraus rank with prescribed units: Extending the answer of Evert, Jury and McCullough",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "evert-jury-mccullough-2026-max-choi-kraus-rank"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:evert-jury-mccullough-2026-max-choi-kraus-rank:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Quantum/Foundation/EvertJuryMcCulloughMaxChoiKrausRank.lean"
+        },
+        "lineage": "collected:evert-jury-mccullough-2026-max-choi-kraus-rank:s2",
+        "macros": {
+          "\\rk": "\\operatorname{rank}",
+          "\\tr": "\\operatorname{tr}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "evert-jury-mccullough-2026-max-choi-kraus-rank",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $n>1$ the family permits rank $n^3$ exactly when\n$\\mathcal H_1\\ne\\varnothing$ and $\\mathcal H_0$ contains a positive\ndefinite matrix. In this case a maximizer can have a fully separable\nChoi matrix, a sum of tensor products of three positive semidefinite\nmatrices.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Maximum Choi–Kraus rank with prescribed units: Extending the answer of Evert, Jury and McCullough",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "evert-jury-mccullough-2026-max-choi-kraus-rank"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:evert-jury-mccullough-2026-max-choi-kraus-rank:1:s3",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Quantum/Foundation/EvertJuryMcCulloughMaxChoiKrausRank.lean"
+        },
+        "lineage": "collected:evert-jury-mccullough-2026-max-choi-kraus-rank:s3",
+        "macros": {
+          "\\rk": "\\operatorname{rank}",
+          "\\tr": "\\operatorname{tr}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "evert-jury-mccullough-2026-max-choi-kraus-rank",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "If $D$ is a tensor product of three positive definite matrices and\n$K$ is Hermitian of the same size, then $K+tD$ is positive definite\nand fully separable for all sufficiently large $t$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Maximum Choi–Kraus rank with prescribed units: Extending the answer of Evert, Jury and McCullough",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "evert-jury-mccullough-2026-max-choi-kraus-rank"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:evert-jury-mccullough-2026-max-choi-kraus-rank:1:s4",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Quantum/Foundation/EvertJuryMcCulloughMaxChoiKrausRank.lean"
+        },
+        "lineage": "collected:evert-jury-mccullough-2026-max-choi-kraus-rank:s4",
+        "macros": {
+          "\\rk": "\\operatorname{rank}",
+          "\\tr": "\\operatorname{tr}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "evert-jury-mccullough-2026-max-choi-kraus-rank",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For fixed Hermitian $T\\in M_n$, the maximum Choi--Kraus ranks of jcp\nproducts with the indicated unit are as follows. A dash means that no\nsuch product exists.\n\\begin{center}\n\\begin{tabular}{lcc}\n\\toprule\nCondition on $T$ & Left unit & Two-sided unit\\\\\n\\midrule\nIndefinite & $n^3$ & $n^3$\\\\\nPositive semidefinite, rank one & $1+(n-1)n^2$ & $1+n(n-1)^2$\\\\\nPositive semidefinite, rank $r>1$ & $r+(n-r)n^2$ & ---\\\\\nNegative semidefinite & --- & ---\\\\\n\\bottomrule\n\\end{tabular}\n\\end{center}\nEvery two-sided unit is Hermitian. Right units give the same bounds\nas left units. In the indefinite case a commutative maximizer exists\nwhose Choi matrix is a sum of tensor products of three positive\nsemidefinite matrices.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Maximum Choi–Kraus rank with prescribed units: Extending the answer of Evert, Jury and McCullough",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "evert-jury-mccullough-2026-max-choi-kraus-rank"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:evert-jury-mccullough-2026-max-choi-kraus-rank:1:s5",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Quantum/Foundation/EvertJuryMcCulloughMaxChoiKrausRank.lean"
+        },
+        "lineage": "collected:evert-jury-mccullough-2026-max-choi-kraus-rank:s5",
+        "macros": {
+          "\\rk": "\\operatorname{rank}",
+          "\\tr": "\\operatorname{tr}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "evert-jury-mccullough-2026-max-choi-kraus-rank",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For a fixed positive semidefinite unit in any feasible column of the\ntable, every integer from one to the maximum occurs.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Maximum Choi–Kraus rank with prescribed units: Extending the answer of Evert, Jury and McCullough",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "evert-jury-mccullough-2026-max-choi-kraus-rank"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s6",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:evert-jury-mccullough-2026-max-choi-kraus-rank:1:s6",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Quantum/Foundation/EvertJuryMcCulloughMaxChoiKrausRank.lean"
+        },
+        "lineage": "collected:evert-jury-mccullough-2026-max-choi-kraus-rank:s6",
+        "macros": {
+          "\\rk": "\\operatorname{rank}",
+          "\\tr": "\\operatorname{tr}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "evert-jury-mccullough-2026-max-choi-kraus-rank",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "The maximum in each part of \\cite[Question~1]{v1} is $n^3$.\nFor $n>1$ a two-sided unit permits this rank exactly when it is\nHermitian and indefinite.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Maximum Choi–Kraus rank with prescribed units: Extending the answer of Evert, Jury and McCullough",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "evert-jury-mccullough-2026-max-choi-kraus-rank"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s7",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:evert-jury-mccullough-2026-max-choi-kraus-rank:1:s7",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Quantum/Foundation/EvertJuryMcCulloughMaxChoiKrausRank.lean"
+        },
+        "lineage": "collected:evert-jury-mccullough-2026-max-choi-kraus-rank:s7",
+        "macros": {
+          "\\rk": "\\operatorname{rank}",
+          "\\tr": "\\operatorname{tr}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "evert-jury-mccullough-2026-max-choi-kraus-rank",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $n>1$ a jcp product of rank $n^3$ with a two-sided unit has\nno positive semidefinite right unit.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Maximum Choi–Kraus rank with prescribed units: Extending the answer of Evert, Jury and McCullough",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "evert-jury-mccullough-2026-max-choi-kraus-rank"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s8",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:evert-jury-mccullough-2026-max-choi-kraus-rank:1:s8",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Quantum/Foundation/EvertJuryMcCulloughMaxChoiKrausRank.lean"
+        },
+        "lineage": "collected:evert-jury-mccullough-2026-max-choi-kraus-rank:s8",
+        "macros": {
+          "\\rk": "\\operatorname{rank}",
+          "\\tr": "\\operatorname{tr}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "evert-jury-mccullough-2026-max-choi-kraus-rank",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "A greatest pair exists exactly when each admissible $(L,R)$ makes\nboth $(L,I)$ and $(I,R)$ admissible. If the collection contains a\nproduct of rank $n^3$, this is equivalent to $(I,I)$ being the sole\nadmissible pair of projections.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Maximum Choi–Kraus rank with prescribed units: Extending the answer of Evert, Jury and McCullough",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "evert-jury-mccullough-2026-max-choi-kraus-rank"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Maximum Choi–Kraus rank with prescribed units: Extending the answer of Evert, Jury and McCullough",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "evert-jury-mccullough-2026-max-choi-kraus-rank"
+}

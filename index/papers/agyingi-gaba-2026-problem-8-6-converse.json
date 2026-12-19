@@ -1,0 +1,316 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Topology/QuasiMetric/AgyingiGaba86.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:agyingi-gaba-2026-problem-8-6-converse:2:s1",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Topology/QuasiMetric/AgyingiGaba86.lean"
+        },
+        "lineage": "collected:agyingi-gaba-2026-problem-8-6-converse:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "agyingi-gaba-2026-problem-8-6-converse",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $\\varnothing\\ne S\\subseteq X$, the intersection of all double balls\ncontaining $S$ is $[a,b]$, where $a=\\bigwedge_X S$ and $b=\\bigvee_X S$.\nThus the nonempty $q$-admissible sets are exactly the order intervals\nwith both endpoints included.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Agyingi and Gaba's fixed sublattices need not be q-admissible",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "agyingi-gaba-2026-problem-8-6-converse"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:agyingi-gaba-2026-problem-8-6-converse:2:s2",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Topology/QuasiMetric/AgyingiGaba86.lean"
+        },
+        "lineage": "collected:agyingi-gaba-2026-problem-8-6-converse:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "agyingi-gaba-2026-problem-8-6-converse",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "A nonexpansive self-map can have a fixed set closed under arbitrary\nambient joins and meets, including the empty ones, that fails to be\n$q$-admissible. This occurs even for an involutive isometry.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Agyingi and Gaba's fixed sublattices need not be q-admissible",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "agyingi-gaba-2026-problem-8-6-converse"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:agyingi-gaba-2026-problem-8-6-converse:2:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Topology/QuasiMetric/AgyingiGaba86.lean"
+        },
+        "lineage": "collected:agyingi-gaba-2026-problem-8-6-converse:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "agyingi-gaba-2026-problem-8-6-converse",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Every nonidentity surjective isometry of $X$ has a fixed set closed\nunder all ambient joins and meets which fails to be $q$-admissible.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Agyingi and Gaba's fixed sublattices need not be q-admissible",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "agyingi-gaba-2026-problem-8-6-converse"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:agyingi-gaba-2026-problem-8-6-converse:2:s4",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Topology/QuasiMetric/AgyingiGaba86.lean"
+        },
+        "lineage": "collected:agyingi-gaba-2026-problem-8-6-converse:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "agyingi-gaba-2026-problem-8-6-converse",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For each $x\\in X$ put $L_x=\\{f\\in F:f\\le_d x\\}$ and\n$U_x=\\{f\\in F:x\\le_d f\\}$. Then $F$ is closed under all nonempty\nambient joins and meets if and only if every nonempty $L_x$ has a\ngreatest element and every nonempty $U_x$ has a least element.\nFor closure including empty operations, require in addition that\nall these sets be nonempty.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Agyingi and Gaba's fixed sublattices need not be q-admissible",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "agyingi-gaba-2026-problem-8-6-converse"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:agyingi-gaba-2026-problem-8-6-converse:2:s5",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Topology/QuasiMetric/AgyingiGaba86.lean"
+        },
+        "lineage": "collected:agyingi-gaba-2026-problem-8-6-converse:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "agyingi-gaba-2026-problem-8-6-converse",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "If a binary sublattice of a complete lattice misses the ambient join\nof a nonempty subset, the least cardinality of such a subset is infinite\nand regular. Every infinite regular $\\kappa$ occurs for the fixed set\nof a nonexpansive retraction on a directed cube, even with both ambient\nextrema and closure under all meets.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Agyingi and Gaba's fixed sublattices need not be q-admissible",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "agyingi-gaba-2026-problem-8-6-converse"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s6",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:agyingi-gaba-2026-problem-8-6-converse:2:s6",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Topology/QuasiMetric/AgyingiGaba86.lean"
+        },
+        "lineage": "collected:agyingi-gaba-2026-problem-8-6-converse:s6",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "agyingi-gaba-2026-problem-8-6-converse",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "As conjectured in \\cite[Problem~8.4, p.~18]{AG}, $Y$ is modular.\nThe pentagon $N_5$ cannot occur in $Y$ but occurs in another bounded\n$q$-hyperconvex space.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Agyingi and Gaba's fixed sublattices need not be q-admissible",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "agyingi-gaba-2026-problem-8-6-converse"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Agyingi and Gaba's fixed sublattices need not be q-admissible",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "agyingi-gaba-2026-problem-8-6-converse"
+}
