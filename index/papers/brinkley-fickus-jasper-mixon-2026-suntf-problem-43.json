@@ -1,0 +1,269 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "3d55d2eb10c7ff177e7a29097b907652bea3b710",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/3d55d2eb10c7ff177e7a29097b907652bea3b710/D5/S3/QuantumBounds/Designs/StratifiedTightFrames/Problem43.lean#L92"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:brinkley-fickus-jasper-mixon-2026-suntf-problem-43:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "3d55d2eb10c7ff177e7a29097b907652bea3b710",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/3d55d2eb10c7ff177e7a29097b907652bea3b710/D5/S3/QuantumBounds/Designs/StratifiedTightFrames/Problem43.lean#L92"
+        },
+        "lineage": "collected:brinkley-fickus-jasper-mixon-2026-suntf-problem-43:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "brinkley-fickus-jasper-mixon-2026-suntf-problem-43",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $N\\ge D>1$ be integers. There is a positive integer $R_0(D,N)$ such\nthat for every integer $R\\ge R_0(D,N)$ there are $R$ real unit norm tight\nframes $(a_{r,i})_{i=1}^{N}$ in dimension $D$ satisfying\n\\[\n  \\frac{1}{R}\\sum_{r=1}^R |\\langle a_{r,i},a_{r,j}\\rangle|^2\n       =\\frac{N-D}{D(N-1)}\\qquad(i\\ne j).\n\\]\nThe same threshold works over $\\mathbb C$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Stratified unit norm tight frames with prescribed layers: Answering the layer-count problem of Brinkley, Fickus, Jasper, and Mixon",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "brinkley-fickus-jasper-mixon-2026-suntf-problem-43"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:brinkley-fickus-jasper-mixon-2026-suntf-problem-43:1:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "3d55d2eb10c7ff177e7a29097b907652bea3b710",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/3d55d2eb10c7ff177e7a29097b907652bea3b710/D5/S3/QuantumBounds/Designs/StratifiedTightFrames/Problem43.lean#L92"
+        },
+        "lineage": "collected:brinkley-fickus-jasper-mixon-2026-suntf-problem-43:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "brinkley-fickus-jasper-mixon-2026-suntf-problem-43",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $N\\ge4$, the permutations of any nonzero $w\\in W$ span $W$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Stratified unit norm tight frames with prescribed layers: Answering the layer-count problem of Brinkley, Fickus, Jasper, and Mixon",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "brinkley-fickus-jasper-mixon-2026-suntf-problem-43"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:brinkley-fickus-jasper-mixon-2026-suntf-problem-43:1:s3",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "3d55d2eb10c7ff177e7a29097b907652bea3b710",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/3d55d2eb10c7ff177e7a29097b907652bea3b710/D5/S3/QuantumBounds/Designs/StratifiedTightFrames/Problem43.lean#L92"
+        },
+        "lineage": "collected:brinkley-fickus-jasper-mixon-2026-suntf-problem-43:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "brinkley-fickus-jasper-mixon-2026-suntf-problem-43",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Suppose $2\\le D\\le N-2$ and set $m=N(N-3)/2$. Over either field, any\n$s\\ge0$ prescribed unit norm tight frames extend to a stratified stack\nof every integer size $R\\ge m^2+(m+1)s$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Stratified unit norm tight frames with prescribed layers: Answering the layer-count problem of Brinkley, Fickus, Jasper, and Mixon",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "brinkley-fickus-jasper-mixon-2026-suntf-problem-43"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:brinkley-fickus-jasper-mixon-2026-suntf-problem-43:1:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "3d55d2eb10c7ff177e7a29097b907652bea3b710",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/3d55d2eb10c7ff177e7a29097b907652bea3b710/D5/S3/QuantumBounds/Designs/StratifiedTightFrames/Problem43.lean#L92"
+        },
+        "lineage": "collected:brinkley-fickus-jasper-mixon-2026-suntf-problem-43:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "brinkley-fickus-jasper-mixon-2026-suntf-problem-43",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $2\\le D\\le N-2$ and $R\\ge m^2$ with $m=N(N-3)/2$, there are $N$\nequichordal tight fusion frame subspaces of dimension $R$ in\n$\\mathbb F^{DR}$ with diagonal cross-Gram matrices in suitable bases.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Stratified unit norm tight frames with prescribed layers: Answering the layer-count problem of Brinkley, Fickus, Jasper, and Mixon",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "brinkley-fickus-jasper-mixon-2026-suntf-problem-43"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:brinkley-fickus-jasper-mixon-2026-suntf-problem-43:1:s5",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "3d55d2eb10c7ff177e7a29097b907652bea3b710",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/3d55d2eb10c7ff177e7a29097b907652bea3b710/D5/S3/QuantumBounds/Designs/StratifiedTightFrames/Problem43.lean#L92"
+        },
+        "lineage": "collected:brinkley-fickus-jasper-mixon-2026-suntf-problem-43:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "brinkley-fickus-jasper-mixon-2026-suntf-problem-43",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $N=5$ and $D=2$ or $3$, the possible counts over either field\nare exactly the integers $R\\ge2$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Stratified unit norm tight frames with prescribed layers: Answering the layer-count problem of Brinkley, Fickus, Jasper, and Mixon",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "brinkley-fickus-jasper-mixon-2026-suntf-problem-43"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Stratified unit norm tight frames with prescribed layers: Answering the layer-count problem of Brinkley, Fickus, Jasper, and Mixon",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "brinkley-fickus-jasper-mixon-2026-suntf-problem-43"
+}
