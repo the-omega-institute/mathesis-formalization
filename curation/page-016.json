@@ -4358,7 +4358,7 @@
     "request": 2429,
     "request_kind": "formalization",
     "source_digest": "bff22cfcd42fd79a26020db30a3bae65ee54245ced154a3a94368939cadd1c02",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Show the four-row uniqueness threshold is sharp on support A",
@@ -4876,6 +4876,308 @@
     "statement": "For either ℝ or ℂ, D in {2,3} and any positive integer R, a stratified unit norm tight frame stack with five columns in dimension D exists if and only if R ≥ 2.",
     "target": null,
     "title": "[Formalization] For either ℝ or ℂ, D in {2,3} and any positive integer R, a stratified unit norm tight frame stack with five columns in dimension D exists if and only… | DOI:10.48550/arxiv.2610.05302 | Example 4.4, pp. 24–25 and Theorem 4.1(b–d), pp. 21–22",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.22082106\n- Public source: https://math.colgate.edu/~integers/aa108/aa108.pdf\n- Source location: A108, §5, pp. 15–16 poses the coefficient question. The threshold for the adjacent family is derived in §6 of the note.\n- Note location: Proposition 5, §6, pp. 4–5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 5, §6, pp. 4–5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For real t≥0, let g=1+q+tq². The coefficient sequence of g⁴ up to its actual degree is unimodal iff t≤4. F… | DOI:10.5281/zenodo.22082106 | A108, §5, pp. 15–16 poses the coefficient question. The threshold for the adjacent family is derived” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Distinguishes the unimodality threshold from the determinant cutoff.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.22082106",
+      "https://math.colgate.edu/~integers/aa108/aa108.pdf"
+    ],
+    "request": 2443,
+    "request_kind": "formalization",
+    "source_digest": "6f4db914a85345e899ed300b5d79529c626c3aa544f93b1fb62aa9404d1a868d",
+    "state": "preparing",
+    "statement": "For real t≥0, let g=1+q+tq². The coefficient sequence of g⁴ up to its actual degree is unimodal iff t≤4. For t>4, writing a_r=[q^r]g⁴, a_6−a_7=6t²>0 and a_8−a_7=t³(t−4)>0.",
+    "target": null,
+    "title": "[Formalization] For real t≥0, let g=1+q+tq². The coefficient sequence of g⁴ up to its actual degree is unimodal iff t≤4. F… | DOI:10.5281/zenodo.22082106 | A108, §5, pp. 15–16 poses the coefficient question. The threshold for the adjacent family is derived",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.22082106\n- Public source: https://math.colgate.edu/~integers/aa108/aa108.pdf\n- Source location: A108, §5, p. 16, coefficient question. The shifted-factor conclusion is in the note.\n- Note location: Proposition 5, §6, p. 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 5, §6, p. 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For real t>4 and A,B,b,c>0, set g=1+q+tq² and f_r=[q^r]g²(Ag+b)(Bg+c). Then f_6−f_7=6ABt²+(Ac+Bb)t³>0 and f_8−f_7=ABt³(t−4… | DOI:10.5281/zenodo.22082106 | A108, §5, p. 16, coefficient question. The shifted-factor conclusion is in the note.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the strict valley to the shifted factors in (8).",
+    "references": [
+      "https://doi.org/10.5281/zenodo.22082106",
+      "https://math.colgate.edu/~integers/aa108/aa108.pdf"
+    ],
+    "request": 2444,
+    "request_kind": "formalization",
+    "source_digest": "83b99f4384809ba3bbc76a87f74ddf55dd4de212a8510d1b25b1fbfc5a7bf199",
+    "state": "preparing",
+    "statement": "For real t>4 and A,B,b,c>0, set g=1+q+tq² and f_r=[q^r]g²(Ag+b)(Bg+c). Then f_6−f_7=6ABt²+(Ac+Bb)t³>0 and f_8−f_7=ABt³(t−4)>0.",
+    "target": null,
+    "title": "[Formalization] For real t>4 and A,B,b,c>0, set g=1+q+tq² and f_r=[q^r]g²(Ag+b)(Bg+c). Then f_6−f_7=6ABt²+(Ac+Bb)t³>0 and f_8−f_7=ABt³(t−4… | DOI:10.5281/zenodo.22082106 | A108, §5, p. 16, coefficient question. The shifted-factor conclusion is in the note.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.ejc.2023.103899\n- arXiv: https://arxiv.org/abs/2205.14078v1\n- Public source: https://arxiv.org/pdf/2205.14078v1\n- Source location: Sagan and Swanson v1, p. 8, ordinary symmetric function and generating series formulas preceding Theorem 2.1.\n- Note location: §7, (9), p. 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §7, (9), p. 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers k≥1, d≥0 and [i]_q=1+⋯+q^(i−1), let S(0,0)=1, S(n,0)=0 for n>0, S(n,k)=0 outside 0≤k≤n and … | DOI:10.1016/j.ejc.2023.103899 | Sagan and Swanson v1, p. 8, ordinary symmetric function and generating series formulas preceding The” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Fixes the recurrence and normalization linking the coefficient calculation to the ordinary second kind.",
+    "references": [
+      "https://arxiv.org/abs/2205.14078v1",
+      "https://arxiv.org/pdf/2205.14078v1",
+      "https://doi.org/10.1016/j.ejc.2023.103899"
+    ],
+    "request": 2445,
+    "request_kind": "formalization",
+    "source_digest": "7ab5986850ab21b3261b599b6ea8f66922b8b01a9750a52b4b36e168c16ad1e0",
+    "state": "preparing",
+    "statement": "For integers k≥1, d≥0 and [i]_q=1+⋯+q^(i−1), let S(0,0)=1, S(n,0)=0 for n>0, S(n,k)=0 outside 0≤k≤n and S(n,k)=S(n−1,k−1)+[k]_q S(n−1,k) for 1≤k≤n. Then P_{k,d}=S(k+d,k)=h_d([1]_q,…,[k]_q) and Σ_{d≥0}P_{k,d} z^d=∏_{i=1}^k(1−z[i]_q)⁻¹ as formal series.",
+    "target": null,
+    "title": "[Formalization] For integers k≥1, d≥0 and [i]_q=1+⋯+q^(i−1), let S(0,0)=1, S(n,0)=0 for n>0, S(n,k)=0 outside 0≤k≤n and … | DOI:10.1016/j.ejc.2023.103899 | Sagan and Swanson v1, p. 8, ordinary symmetric function and generating series formulas preceding The",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.ejc.2023.103899\n- arXiv: https://arxiv.org/abs/2205.14078v1\n- Public source: https://arxiv.org/pdf/2205.14078v1\n- Source location: Sagan and Swanson v1, §7.5, Conjecture 7.4, p. 39. The edge formulas are partial results in the note.\n- Note location: Theorem 6, (10)–(12), p. 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 6, (10)–(12), p. 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers k≥2,d≥1 let c_r=[q^r]h_d([1]_q,…,[k]_q), D=d(k−1), N=k+d−1. Then c_0=binom(N,k−1), c_1=(k−1… | DOI:10.1016/j.ejc.2023.103899 | Sagan and Swanson v1, §7.5, Conjecture 7.4, p. 39. The edge formulas are partial results in the note” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Covers every low edge, independently of a bound on n.",
+    "references": [
+      "https://arxiv.org/abs/2205.14078v1",
+      "https://arxiv.org/pdf/2205.14078v1",
+      "https://doi.org/10.1016/j.ejc.2023.103899"
+    ],
+    "request": 2446,
+    "request_kind": "formalization",
+    "source_digest": "fec9989365b6f038192bbc6375634ac93e195ad3b09dee088357be5d176070da",
+    "state": "preparing",
+    "statement": "For integers k≥2,d≥1 let c_r=[q^r]h_d([1]_q,…,[k]_q), D=d(k−1), N=k+d−1. Then c_0=binom(N,k−1), c_1=(k−1)binom(N,k), c_2=(k−2)binom(N,k)+binom(k,2)binom(N,k+1). If D≥2 then c_1²−c_0c_2=c_0² d((k−1)(k²−2)(d−1)+2(k+1))/(2k²(k+1))>0.",
+    "target": null,
+    "title": "[Formalization] For integers k≥2,d≥1 let c_r=[q^r]h_d([1]_q,…,[k]_q), D=d(k−1), N=k+d−1. Then c_0=binom(N,k−1), c_1=(k−1… | DOI:10.1016/j.ejc.2023.103899 | Sagan and Swanson v1, §7.5, Conjecture 7.4, p. 39. The edge formulas are partial results in the note",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.ejc.2023.103899\n- arXiv: https://arxiv.org/abs/2205.14078v1\n- Public source: https://arxiv.org/pdf/2205.14078v1\n- Source location: Sagan and Swanson v1, §7.5, Conjecture 7.4, p. 39. The edge formulas are partial results in the note.\n- Note location: Theorem 6, (13), pp. 5–6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 6, (13), pp. 5–6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers k≥3,d≥2 let c_r=[q^r]h_d([1]_q,…,[k]_q). Its degree is D=d(k−1), c_D=1, c_{D−1}=d+1, c_{D−2… | DOI:10.1016/j.ejc.2023.103899 | Sagan and Swanson v1, §7.5, Conjecture 7.4, p. 39. The edge formulas are partial results in the note” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the opposite edge by reversing the symmetric polynomial.",
+    "references": [
+      "https://arxiv.org/abs/2205.14078v1",
+      "https://arxiv.org/pdf/2205.14078v1",
+      "https://doi.org/10.1016/j.ejc.2023.103899"
+    ],
+    "request": 2447,
+    "request_kind": "formalization",
+    "source_digest": "948483bcc17a4009747af2f4fc7180ed12a847b53f3f6362d83c2ea9f7999bbb",
+    "state": "preparing",
+    "statement": "For integers k≥3,d≥2 let c_r=[q^r]h_d([1]_q,…,[k]_q). Its degree is D=d(k−1), c_D=1, c_{D−1}=d+1, c_{D−2}=binom(d,2)+2d+2, and c_{D−1}²−c_D c_{D−2}=(d+2)(d−1)/2>0.",
+    "target": null,
+    "title": "[Formalization] For integers k≥3,d≥2 let c_r=[q^r]h_d([1]_q,…,[k]_q). Its degree is D=d(k−1), c_D=1, c_{D−1}=d+1, c_{D−2… | DOI:10.1016/j.ejc.2023.103899 | Sagan and Swanson v1, §7.5, Conjecture 7.4, p. 39. The edge formulas are partial results in the note",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.ejc.2023.103899\n- arXiv: https://arxiv.org/abs/2205.14078v1\n- Public source: https://arxiv.org/pdf/2205.14078v1\n- Source location: Sagan and Swanson v1, §7.5, Conjecture 7.4, p. 39. The edge formulas are partial results in the note.\n- Note location: Theorem 6, final proof paragraph, p. 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 6, final proof paragraph, p. 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let P=h_d([1]_q,…,[k]_q), k≥1,d≥0 integers. If d=1 then [q^r]P=k−r for 0≤r≤k−1 and every interior determ… | DOI:10.1016/j.ejc.2023.103899 | Sagan and Swanson v1, §7.5, Conjecture 7.4, p. 39. The edge formulas are partial results in the note” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Includes the small families excluded by the reversed expansion.",
+    "references": [
+      "https://arxiv.org/abs/2205.14078v1",
+      "https://arxiv.org/pdf/2205.14078v1",
+      "https://doi.org/10.1016/j.ejc.2023.103899"
+    ],
+    "request": 2448,
+    "request_kind": "formalization",
+    "source_digest": "51605bbaf41226ba6ec6a0cf4dff36591ab8677ab0808b5751caa6b03797ffba",
+    "state": "preparing",
+    "statement": "Let P=h_d([1]_q,…,[k]_q), k≥1,d≥0 integers. If d=1 then [q^r]P=k−r for 0≤r≤k−1 and every interior determinant is 1. For k=2, [q^r]P=binom(d+1,r+1) for 0≤r≤d, every interior determinant is positive, and the last equals (d+1)(d+2)/2 for d≥2. For k=1 or d=0, P=1.",
+    "target": null,
+    "title": "[Formalization] Let P=h_d([1]_q,…,[k]_q), k≥1,d≥0 integers. If d=1 then [q^r]P=k−r for 0≤r≤k−1 and every interior determ… | DOI:10.1016/j.ejc.2023.103899 | Sagan and Swanson v1, §7.5, Conjecture 7.4, p. 39. The edge formulas are partial results in the note",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Bound nonconcurrent triple extensions by four” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7870937896"
+    ],
+    "request": 2449,
+    "request_kind": "formalization",
+    "source_digest": "d6cf6c36c2cb9c4911a9fd48099113bcfd7273aeac44fe3558dc15d67d75494d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Bound nonconcurrent triple extensions by four",
     "translations": {}
   }
 ]
