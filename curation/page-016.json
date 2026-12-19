@@ -2854,7 +2854,7 @@
     "request": 2392,
     "request_kind": "formalization",
     "source_digest": "5cfbb4152b2aa862ca3bf64c29a86e40a4ad9b864659d7665128b0e7e42c983f",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Prove two-row uniqueness in every (56,11,2) biplane",
@@ -4310,6 +4310,58 @@
     "statement": "For each nonclassical m-outcome POVM on ℂ^d (d,m ≥ 1), there exist finitely many rank-one density matrices and a real linear score bounded above by c on all tables from summable discrete models preserving all real linear preparation and effect identities and strictly above c on the Born table.",
     "target": null,
     "title": "[Formalization] For each nonclassical m-outcome POVM on ℂ^d (d,m ≥ 1), there exist finitely many rank-one density matrices and a real linear score… | DOI:10.22331/q-2026-07-30-2180 | §4.3, Conjecture 1, p. 10 and preceding pure-state discussion (extension)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Show the four-row uniqueness threshold is sharp on support A” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7866923650"
+    ],
+    "request": 2429,
+    "request_kind": "formalization",
+    "source_digest": "bff22cfcd42fd79a26020db30a3bae65ee54245ced154a3a94368939cadd1c02",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Show the four-row uniqueness threshold is sharp on support A",
     "translations": {}
   }
 ]
