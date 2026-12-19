@@ -3565,5 +3565,751 @@
     "target": null,
     "title": "[Formalization] Let B be a finite simple 2-connected graph of order k≥3, S a set of ℓ≥1 vertices and P a list of b two-element vertex subsets, allowing repetition. Put m=k−ℓ and h=ℓ+b. Call D⊆V(B)∖S admissible if … | No DOI | Lemma 8, p. 12 and §8.3, p. 38",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.00029v1\n- Public source: https://arxiv.org/abs/2612.00029v1\n- Source location: §8.3, pp. 38–39 (extension of Conjecture 51 and equality discussion)\n- Note location: Theorem 3, first two sentences, pp. 2–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, first two sentences, pp. 2–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let B be a finite simple 2-connected graph of order k≥3, S a set of ℓ≥1 vertices and P a list of b two-element vertex subsets, allowing repetition. Put m=k−ℓ a… | No DOI | §8.3, pp. 38–39 (extension of Conjecture 51 and equality discussion)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Reconstructs the entire deletion family from the pairs when their count is minimal.",
+    "references": [
+      "https://arxiv.org/abs/2612.00029v1"
+    ],
+    "request": 2411,
+    "request_kind": "formalization",
+    "source_digest": "84b7edc412fd7fd6b1178479aab509422e3b1f0bed765ad9a9449a8b98ca1af3",
+    "state": "preparing",
+    "statement": "Let B be a finite simple 2-connected graph of order k≥3, S a set of ℓ≥1 vertices and P a list of b two-element vertex subsets, allowing repetition. Put m=k−ℓ and h=ℓ+b. Call D⊆V(B)∖S admissible if B−D is connected and D contains no member of P. Let H have the unmarked vertices and the admissible two-element sets as edges. If |E(H)|=max(0,m−h), H is a disjoint union of min(m,h) paths including isolates, and the nonempty admissible sets are precisely all nonempty contiguous intervals of these paths.",
+    "target": null,
+    "title": "[Formalization] Let B be a finite simple 2-connected graph of order k≥3, S a set of ℓ≥1 vertices and P a list of b two-element vertex subsets, allowing repetition. Put m=k−ℓ a… | No DOI | §8.3, pp. 38–39 (extension of Conjecture 51 and equality discussion)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.00029v1\n- Public source: https://arxiv.org/abs/2612.00029v1\n- Source location: Remark 14, pp. 14–15 and §8.3, p. 39 (noncycle examples)\n- Note location: Theorem 3, last sentence and consequence on p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, last sentence and consequence on p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let B be a finite simple 2-connected graph of order k≥3, S a set of ℓ≥1 vertices and P a list of b two-element vertex subsets, allowing repetition. Put m=k−ℓ and h=ℓ+b. Ca… | No DOI | Remark 14, pp. 14–15 and §8.3, p. 39 (noncycle examples)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Decides all equality cases including noncycles from pair tests.",
+    "references": [
+      "https://arxiv.org/abs/2612.00029v1"
+    ],
+    "request": 2412,
+    "request_kind": "formalization",
+    "source_digest": "139949b4d77c6d0080a0fbc83fb38787b1099fbe60e75cca2a868e59368df989",
+    "state": "preparing",
+    "statement": "Let B be a finite simple 2-connected graph of order k≥3, S a set of ℓ≥1 vertices and P a list of b two-element vertex subsets, allowing repetition. Put m=k−ℓ and h=ℓ+b. Call D⊆V(B)∖S admissible if B−D is connected and D contains no member of P. Let H have the unmarked vertices and the admissible two-element sets as edges. Write μ_h(m) for the minimum sum of binom(g_i+1,2) over h nonnegative integers summing to m. The count is 1+μ_h(m) iff |E(H)|=max(0,m−h) and the orders of its path components padded with zeros to length h differ by at most one. For m≤h this is equivalent to every unmarked pair being prescribed or disconnecting B on deletion.",
+    "target": null,
+    "title": "[Formalization] Let B be a finite simple 2-connected graph of order k≥3, S a set of ℓ≥1 vertices and P a list of b two-element vertex subsets, allowing repetition. Put m=k−ℓ and h=ℓ+b. Ca… | No DOI | Remark 14, pp. 14–15 and §8.3, p. 39 (noncycle examples)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.00029v1\n- Public source: https://arxiv.org/abs/2612.00029v1\n- Source location: §8.3, p. 39, “How far this gets”, and §8.4(2)(i)\n- Note location: Corollary 4, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Write μ_h(m) for the minimum sum of binom(g_i+1,2) over h nonnegative integers summing to m. For a finite simple 2-connected graph B of order k≥3, j≥1 distinct roots R and positiv… | No DOI | §8.3, p. 39, “How far this gets”, and §8.4(2)(i)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the weighted application and exact obstruction to simultaneous equality for three roots.",
+    "references": [
+      "https://arxiv.org/abs/2612.00029v1"
+    ],
+    "request": 2413,
+    "request_kind": "formalization",
+    "source_digest": "d89e0844fef2037d649f71cacf67f85b6d4e0d831069185a95535bb545155ce3",
+    "state": "preparing",
+    "statement": "Write μ_h(m) for the minimum sum of binom(g_i+1,2) over h nonnegative integers summing to m. For a finite simple 2-connected graph B of order k≥3, j≥1 distinct roots R and positive real weights y_r, sum ∏_{r∈A∩R}(1+y_r) over nonempty A inducing connected subgraphs. The sum is at least k²−k+1+Σ_{i=1}^j (1+μ_i(k−i))e_i(y), where e_i is the elementary symmetric polynomial. Equality holds iff B is a cycle and every root pair has cyclic distance floor(k/2). In particular it is strict for j≥3 and k≥4.",
+    "target": null,
+    "title": "[Formalization] Write μ_h(m) for the minimum sum of binom(g_i+1,2) over h nonnegative integers summing to m. For a finite simple 2-connected graph B of order k≥3, j≥1 distinct roots R and positiv… | No DOI | §8.3, p. 39, “How far this gets”, and §8.4(2)(i)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2308.13882\n- arXiv: https://arxiv.org/abs/2308.13882v2\n- Public source: https://arxiv.org/pdf/2308.13882v2\n- Source location: §2.3, p. 7, Conjecture 2\n- Note location: Theorem 1, p. 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, p. 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer m≥1, 000110 followed by 2m copies of 2 is an even ternary word admitting no dihedral shuffle split. | DOI:10.48550/arxiv.2308.13882 | §2.3, p. 7, Conjecture 2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would certify the infinite family with a growing final run of twos.",
+    "references": [
+      "https://arxiv.org/abs/2308.13882v2",
+      "https://arxiv.org/pdf/2308.13882v2",
+      "https://doi.org/10.48550/arxiv.2308.13882"
+    ],
+    "request": 2414,
+    "request_kind": "formalization",
+    "source_digest": "579ddaf176576b7bbcbbbc49385ec2dab233f32f28c2f769aeb54697ebfd1347",
+    "state": "preparing",
+    "statement": "For every integer m≥1, 000110 followed by 2m copies of 2 is an even ternary word admitting no dihedral shuffle split.",
+    "target": null,
+    "title": "[Formalization] For every integer m≥1, 000110 followed by 2m copies of 2 is an even ternary word admitting no dihedral shuffle split. | DOI:10.48550/arxiv.2308.13882 | §2.3, p. 7, Conjecture 2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2308.13882\n- arXiv: https://arxiv.org/abs/2308.13882v2\n- Public source: https://arxiv.org/pdf/2308.13882v2\n- Source location: §2.3, p. 7, Conjecture 2\n- Note location: Theorem 1, p. 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, p. 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every even ternary word of length below eight is a dihedral shuffle square. | DOI:10.48550/arxiv.2308.13882 | §2.3, p. 7, Conjecture 2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Together with the pinned length-eight witness, this would certify the exact minimum.",
+    "references": [
+      "https://arxiv.org/abs/2308.13882v2",
+      "https://arxiv.org/pdf/2308.13882v2",
+      "https://doi.org/10.48550/arxiv.2308.13882"
+    ],
+    "request": 2415,
+    "request_kind": "formalization",
+    "source_digest": "2e15e9a6cb8ac683676ae427a909711bc62528be2fb624a4d860566abb00f538",
+    "state": "preparing",
+    "statement": "Every even ternary word of length below eight is a dihedral shuffle square.",
+    "target": null,
+    "title": "[Formalization] Every even ternary word of length below eight is a dihedral shuffle square. | DOI:10.48550/arxiv.2308.13882 | §2.3, p. 7, Conjecture 2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2308.13882\n- arXiv: https://arxiv.org/abs/2308.13882v2\n- Public source: https://arxiv.org/pdf/2308.13882v2\n- Source location: §2.3, p. 7, paragraph immediately after Conjecture 2\n- Note location: Theorem 2, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer m≥1, the concatenation 0011·2^m·01·2^m·10 is a ternary abelian square admitting no dihedral shuffle split. | DOI:10.48550/arxiv.2308.13882 | §2.3, p. 7, paragraph immediately after Conjecture 2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would certify the finite base case and the cyclic run argument for every block length.",
+    "references": [
+      "https://arxiv.org/abs/2308.13882v2",
+      "https://arxiv.org/pdf/2308.13882v2",
+      "https://doi.org/10.48550/arxiv.2308.13882"
+    ],
+    "request": 2416,
+    "request_kind": "formalization",
+    "source_digest": "a8afb7a5a3dda57153a2884053306856f624172982bd75e97fed82b36343be46",
+    "state": "preparing",
+    "statement": "For every integer m≥1, the concatenation 0011·2^m·01·2^m·10 is a ternary abelian square admitting no dihedral shuffle split.",
+    "target": null,
+    "title": "[Formalization] For every integer m≥1, the concatenation 0011·2^m·01·2^m·10 is a ternary abelian square admitting no dihedral shuffle split. | DOI:10.48550/arxiv.2308.13882 | §2.3, p. 7, paragraph immediately after Conjecture 2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2308.13882\n- arXiv: https://arxiv.org/abs/2308.13882v2\n- Public source: https://arxiv.org/pdf/2308.13882v2\n- Source location: §2.3, p. 7, paragraph immediately after Conjecture 2\n- Note location: Theorem 2, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every ternary abelian square of length below ten admits a dihedral shuffle split. | DOI:10.48550/arxiv.2308.13882 | §2.3, p. 7, paragraph immediately after Conjecture 2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would certify the length-eight enumeration used in the sharp abelian minimum.",
+    "references": [
+      "https://arxiv.org/abs/2308.13882v2",
+      "https://arxiv.org/pdf/2308.13882v2",
+      "https://doi.org/10.48550/arxiv.2308.13882"
+    ],
+    "request": 2417,
+    "request_kind": "formalization",
+    "source_digest": "bcce0d12cd5485127d028954e6194c1bc8e54067872dd9a74758bcdcaca6a788",
+    "state": "preparing",
+    "statement": "Every ternary abelian square of length below ten admits a dihedral shuffle split.",
+    "target": null,
+    "title": "[Formalization] Every ternary abelian square of length below ten admits a dihedral shuffle split. | DOI:10.48550/arxiv.2308.13882 | §2.3, p. 7, paragraph immediately after Conjecture 2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2308.13882\n- arXiv: https://arxiv.org/abs/2308.13882v2\n- Public source: https://arxiv.org/pdf/2308.13882v2\n- Source location: §2.3, p. 7, paragraph on dihedral actions on the whole word\n- Note location: Corollary 3, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer m≥1, every rotation or reflection of either 000110·2^(2m) or 0011·2^m·01·2^m·10 fails to be an ordinary shuffle square. | DOI:10.48550/arxiv.2308.13882 | §2.3, p. 7, paragraph on dihedral actions on the whole word” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would certify the relationship between whole-word symmetry and the induced symmetries on a split.",
+    "references": [
+      "https://arxiv.org/abs/2308.13882v2",
+      "https://arxiv.org/pdf/2308.13882v2",
+      "https://doi.org/10.48550/arxiv.2308.13882"
+    ],
+    "request": 2418,
+    "request_kind": "formalization",
+    "source_digest": "bbb915e7ba690826bdce697e3392a1d0cc52dbfbf4b2fdf2abd3da215ec624e1",
+    "state": "preparing",
+    "statement": "For every integer m≥1, every rotation or reflection of either 000110·2^(2m) or 0011·2^m·01·2^m·10 fails to be an ordinary shuffle square.",
+    "target": null,
+    "title": "[Formalization] For every integer m≥1, every rotation or reflection of either 000110·2^(2m) or 0011·2^m·01·2^m·10 fails to be an ordinary shuffle square. | DOI:10.48550/arxiv.2308.13882 | §2.3, p. 7, paragraph on dihedral actions on the whole word",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2308.13882\n- arXiv: https://arxiv.org/abs/2308.13882v2\n- Public source: https://arxiv.org/pdf/2308.13882v2\n- Source location: §2.4, p. 8, Conjecture 3\n- Note location: Proposition 4, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 4, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers k,n≥1, every set of permutations of n positions covering all even k-ary words of length 2n has size at least k^n/[2^(k−1) binom(2n,n)] ≥ (k/4)^n/2^(k−1). For each k≥5 … | DOI:10.48550/arxiv.2308.13882 | §2.4, p. 8, Conjecture 3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The linked declaration uses eight letters. Formalizing this bound would certify the obstruction starting at five letters.",
+    "references": [
+      "https://arxiv.org/abs/2308.13882v2",
+      "https://arxiv.org/pdf/2308.13882v2",
+      "https://doi.org/10.48550/arxiv.2308.13882"
+    ],
+    "request": 2419,
+    "request_kind": "formalization",
+    "source_digest": "cbde9126e25d1191c52caa9ab258d36ad347c8ce93412889bf9940b8924ee7d0",
+    "state": "preparing",
+    "statement": "For integers k,n≥1, every set of permutations of n positions covering all even k-ary words of length 2n has size at least k^n/[2^(k−1) binom(2n,n)] ≥ (k/4)^n/2^(k−1). For each k≥5 no constant c_k bounds the minimum size by c_k n for all n≥1.",
+    "target": null,
+    "title": "[Formalization] For integers k,n≥1, every set of permutations of n positions covering all even k-ary words of length 2n has size at least k^n/[2^(k−1) binom(2n,n)] ≥ (k/4)^n/2^(k−1). For each k≥5 … | DOI:10.48550/arxiv.2308.13882 | §2.4, p. 8, Conjecture 3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.02764v1\n- Public source: https://arxiv.org/pdf/2612.02764v1\n- Source location: §9, Question 9.1, p. 17\n- Note location: Theorem 1, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers m>k≥1, join arms of lengths k, k and m at a root, with unit weights on the short arms and constant W>0 on the long arm. Let ν_j=2−2cos(π/(2j+1)). The antisymmetric short-arm sine mode is Fied… | No DOI | §9, Question 9.1, p. 17” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It captures the parameter range, eigenspace dimension and extremal distances beyond the pinned five-vertex negation.",
+    "references": [
+      "https://arxiv.org/abs/2612.02764v1",
+      "https://arxiv.org/pdf/2612.02764v1"
+    ],
+    "request": 2420,
+    "request_kind": "formalization",
+    "source_digest": "a0938acec1785afe65ea7fc5c5009faea3d69c4aa5868da59bc18639cc1f4339",
+    "state": "preparing",
+    "statement": "For integers m>k≥1, join arms of lengths k, k and m at a root, with unit weights on the short arms and constant W>0 on the long arm. Let ν_j=2−2cos(π/(2j+1)). The antisymmetric short-arm sine mode is Fiedler exactly when W≥ν_k/ν_m. Its eigenvalue ν_k has multiplicity two at equality and one above. Above the threshold its unique extrema are at distance 2k in diameter m+k.",
+    "target": null,
+    "title": "[Formalization] For integers m>k≥1, join arms of lengths k, k and m at a root, with unit weights on the short arms and constant W>0 on the long arm. Let ν_j=2−2cos(π/(2j+1)). The antisymmetric short-arm sine mode is Fied… | No DOI | §9, Question 9.1, p. 17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.02764v1\n- Public source: https://arxiv.org/pdf/2612.02764v1\n- Source location: Theorems B and C and §9, Question 9.1\n- Note location: Corollary 2 and the following paragraph, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2 and the following paragraph, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every ε>0 a positively weighted spinal tree exists with a simple Fiedler eigenvalue, a constant-weight pendant path of at least two edges, and global extremal distance less than ε times … | No DOI | Theorems B and C and §9, Question 9.1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It records the failure of any positive universal distance ratio, counterexamples close to uniform weights, and the odd-diameter resonance in the weighted setting.",
+    "references": [
+      "https://arxiv.org/abs/2612.02764v1",
+      "https://arxiv.org/pdf/2612.02764v1"
+    ],
+    "request": 2421,
+    "request_kind": "formalization",
+    "source_digest": "dcae5b307a67d11d3b2818d71eac0afcfbecc69b8d272c2d984c6c326d21647b",
+    "state": "preparing",
+    "statement": "For every ε>0 a positively weighted spinal tree exists with a simple Fiedler eigenvalue, a constant-weight pendant path of at least two edges, and global extremal distance less than ε times its diameter. For every ε>0 there also exists a counterexample with all weights in [1,1+ε). At W=ν_1/ν_2 the three-arm tree of lengths 1, 1 and 2 has a double Fiedler eigenvalue in odd diameter.",
+    "target": null,
+    "title": "[Formalization] For every ε>0 a positively weighted spinal tree exists with a simple Fiedler eigenvalue, a constant-weight pendant path of at least two edges, and global extremal distance less than ε times … | No DOI | Theorems B and C and §9, Question 9.1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.02764v1\n- Public source: https://arxiv.org/pdf/2612.02764v1\n- Source location: §9, Question 9.1, p. 17\n- Note location: §3, Equation (1) and its equality case, pp. 2–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Equation (1) and its equality case, pp. 2–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the tree with edges 01, 12, 03 and 04 of weights 4, 4, 1 and 1 and x=(a,b,c,d,e) with zero sum, 56(xᵀLx−‖x‖²)=8(7a−3b+c)²+5(8b−5c)²+35c². Its Fiedler eigenspace is exactly span{(0,0,0,1,−1)}. This als… | No DOI | §9, Question 9.1, p. 17” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would make the witness’s exact eigenspace and the unrestricted consequence explicit declarations.",
+    "references": [
+      "https://arxiv.org/abs/2612.02764v1",
+      "https://arxiv.org/pdf/2612.02764v1"
+    ],
+    "request": 2422,
+    "request_kind": "formalization",
+    "source_digest": "bd0107b475c0a77012df7106d951cfe7f7b474f7618db75d05bb9a1d1c8a99cc",
+    "state": "preparing",
+    "statement": "For the tree with edges 01, 12, 03 and 04 of weights 4, 4, 1 and 1 and x=(a,b,c,d,e) with zero sum, 56(xᵀLx−‖x‖²)=8(7a−3b+c)²+5(8b−5c)²+35c². Its Fiedler eigenspace is exactly span{(0,0,0,1,−1)}. This also negates the assertion for arbitrary positive weights.",
+    "target": null,
+    "title": "[Formalization] For the tree with edges 01, 12, 03 and 04 of weights 4, 4, 1 and 1 and x=(a,b,c,d,e) with zero sum, 56(xᵀLx−‖x‖²)=8(7a−3b+c)²+5(8b−5c)²+35c². Its Fiedler eigenspace is exactly span{(0,0,0,1,−1)}. This als… | No DOI | §9, Question 9.1, p. 17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.02764v1\n- Public source: https://arxiv.org/pdf/2612.02764v1\n- Source location: §9, Outside the class, last paragraph, p. 17\n- Note location: Proposition 3 and the paragraph following its proof, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3 and the paragraph following its proof, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n≥2, let s_n count unlabelled spinal trees and t_n count all unlabelled trees on n vertices. Then s_n/t_n ≤ 42(5/2)^n n!/n^(n−2), hence s_n/t_n = O(n^(5/2)(5/(2e))^n). For n≥2 the… | No DOI | §9, Outside the class, last paragraph, p. 17” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would formalize an exponential answer to the separate enumerative question.",
+    "references": [
+      "https://arxiv.org/abs/2612.02764v1",
+      "https://arxiv.org/pdf/2612.02764v1"
+    ],
+    "request": 2423,
+    "request_kind": "formalization",
+    "source_digest": "14c2819f3498fba1dbe64eaafad078026dc979752b3622956753e83fd0da1cc2",
+    "state": "preparing",
+    "statement": "For n≥2, let s_n count unlabelled spinal trees and t_n count all unlabelled trees on n vertices. Then s_n/t_n ≤ 42(5/2)^n n!/n^(n−2), hence s_n/t_n = O(n^(5/2)(5/(2e))^n). For n≥2 the displayed numerical upper bound is strictly less than 1 if and only if n≥217.",
+    "target": null,
+    "title": "[Formalization] For n≥2, let s_n count unlabelled spinal trees and t_n count all unlabelled trees on n vertices. Then s_n/t_n ≤ 42(5/2)^n n!/n^(n−2), hence s_n/t_n = O(n^(5/2)(5/(2e))^n). For n≥2 the… | No DOI | §9, Outside the class, last paragraph, p. 17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.22331/q-2026-07-30-2180\n- arXiv: https://arxiv.org/abs/2504.02944v3\n- Public source: https://arxiv.org/pdf/2504.02944v3\n- Source location: §4.3, Conjecture 1, p. 10 (explicit nonemptiness)\n- Note location: §1, Theorem 1, p. 2, Eq. (4)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §1, Theorem 1, p. 2, Eq. (4), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Under the hypotheses of Theorem 1, any finite family of n normalized preparations with a strict Born violation of an inequality valid for all summable dis… | DOI:10.22331/q-2026-07-30-2180 | §4.3, Conjecture 1, p. 10 (explicit nonemptiness)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The natural number in the formal claim has implicit positivity. The empty table admits a model and both empty scores vanish.",
+    "references": [
+      "https://arxiv.org/abs/2504.02944v3",
+      "https://arxiv.org/pdf/2504.02944v3",
+      "https://doi.org/10.22331/q-2026-07-30-2180"
+    ],
+    "request": 2424,
+    "request_kind": "formalization",
+    "source_digest": "7d8ffff5e9e2f8ce97cae5faac6076157567a6d5907da46132f52110f8a91ec4",
+    "state": "preparing",
+    "statement": "Under the hypotheses of Theorem 1, any finite family of n normalized preparations with a strict Born violation of an inequality valid for all summable discrete models preserving all real linear preparation and effect identities has n ≥ 1.",
+    "target": null,
+    "title": "[Formalization] Under the hypotheses of Theorem 1, any finite family of n normalized preparations with a strict Born violation of an inequality valid for all summable dis… | DOI:10.22331/q-2026-07-30-2180 | §4.3, Conjecture 1, p. 10 (explicit nonemptiness)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.22331/q-2026-07-30-2180\n- arXiv: https://arxiv.org/abs/2504.02944v3\n- Public source: https://arxiv.org/pdf/2504.02944v3\n- Source location: Definition 3 and Eqs. (15)–(18), specialized to actual vertices\n- Note location: §2, Lemma 2, pp. 2–3, Eqs. (5)–(6)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Lemma 2, pp. 2–3, Eqs. (5)–(6), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite-outcome POVM M on ℂ^d (d,m ≥ 1), let P be the simplex of m-outcome responses satisfying every real linear effect identity, with… | DOI:10.22331/q-2026-07-30-2180 | Definition 3 and Eqs. (15)–(18), specialized to actual vertices” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The finite-hull lemmas allow any finite generating family. Identifying the extreme points gives the precise vertex parameter in the bound.",
+    "references": [
+      "https://arxiv.org/abs/2504.02944v3",
+      "https://arxiv.org/pdf/2504.02944v3",
+      "https://doi.org/10.22331/q-2026-07-30-2180"
+    ],
+    "request": 2425,
+    "request_kind": "formalization",
+    "source_digest": "386acae84e7a3afa6ae542095887c1b308f760d6375e884b16e935a7a5456a0b",
+    "state": "preparing",
+    "statement": "For a finite-outcome POVM M on ℂ^d (d,m ≥ 1), let P be the simplex of m-outcome responses satisfying every real linear effect identity, with vertices forming the columns of V, k columns and rank r. For any indexed density matrices and real table, a model exists exactly when each row has simplex weights on these actual vertices reconstructing the row and preserving every finitely supported real preparation relation.",
+    "target": null,
+    "title": "[Formalization] For a finite-outcome POVM M on ℂ^d (d,m ≥ 1), let P be the simplex of m-outcome responses satisfying every real linear effect identity, with… | DOI:10.22331/q-2026-07-30-2180 | Definition 3 and Eqs. (15)–(18), specialized to actual vertices",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.22331/q-2026-07-30-2180\n- arXiv: https://arxiv.org/abs/2504.02944v3\n- Public source: https://arxiv.org/pdf/2504.02944v3\n- Source location: §4.3, Conjecture 1, p. 10 (general compactness implication)\n- Note location: §3, Lemma 3, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Lemma 3, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite-outcome POVM M on ℂ^d (d,m ≥ 1), let P be the simplex of m-outcome responses satisfying every real linear effect identity, with ver… | DOI:10.22331/q-2026-07-30-2180 | §4.3, Conjecture 1, p. 10 (general compactness implication)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This combines the fixed-response compactness and compression results in a single implication for arbitrary tables.",
+    "references": [
+      "https://arxiv.org/abs/2504.02944v3",
+      "https://arxiv.org/pdf/2504.02944v3",
+      "https://doi.org/10.22331/q-2026-07-30-2180"
+    ],
+    "request": 2426,
+    "request_kind": "formalization",
+    "source_digest": "19f07233673d61b12ebc8c9d77d0a557deb8a5d22ab48e3091949af11947ed03",
+    "state": "preparing",
+    "statement": "For a finite-outcome POVM M on ℂ^d (d,m ≥ 1), let P be the simplex of m-outcome responses satisfying every real linear effect identity, with vertices forming the columns of V, k columns and rank r. For any indexed density matrices and any real table, if every finite restriction admits a summable discrete model respecting all real identities, the whole table admits one common such model.",
+    "target": null,
+    "title": "[Formalization] For a finite-outcome POVM M on ℂ^d (d,m ≥ 1), let P be the simplex of m-outcome responses satisfying every real linear effect identity, with ver… | DOI:10.22331/q-2026-07-30-2180 | §4.3, Conjecture 1, p. 10 (general compactness implication)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.22331/q-2026-07-30-2180\n- arXiv: https://arxiv.org/abs/2504.02944v3\n- Public source: https://arxiv.org/pdf/2504.02944v3\n- Source location: §4.3, Conjecture 1, p. 10 (strict inequality)\n- Note location: §4, proof of Theorem 1, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, proof of Theorem 1, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a positive finite dimension and outcome count, a POVM and a nonempty finite density family with Born table p outside the set C of tables admitting summabl… | DOI:10.22331/q-2026-07-30-2180 | §4.3, Conjecture 1, p. 10 (strict inequality)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The formal separation result gives existence. Projection also identifies the coefficients and the margin.",
+    "references": [
+      "https://arxiv.org/abs/2504.02944v3",
+      "https://arxiv.org/pdf/2504.02944v3",
+      "https://doi.org/10.22331/q-2026-07-30-2180"
+    ],
+    "request": 2427,
+    "request_kind": "formalization",
+    "source_digest": "b8755173275c290f38a56ab200b13b2e3911a5131b17bcedbeda9133ca751a58",
+    "state": "preparing",
+    "statement": "For a positive finite dimension and outcome count, a POVM and a nonempty finite density family with Born table p outside the set C of tables admitting summable discrete models preserving all real linear preparation and effect identities, a nearest q* in C exists. With w=p−q* and c=⟨w,q*⟩, every q in C satisfies ⟨w,q⟩≤c and ⟨w,p⟩−c=‖w‖²>0.",
+    "target": null,
+    "title": "[Formalization] For a positive finite dimension and outcome count, a POVM and a nonempty finite density family with Born table p outside the set C of tables admitting summabl… | DOI:10.22331/q-2026-07-30-2180 | §4.3, Conjecture 1, p. 10 (strict inequality)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.22331/q-2026-07-30-2180\n- arXiv: https://arxiv.org/abs/2504.02944v3\n- Public source: https://arxiv.org/pdf/2504.02944v3\n- Source location: §4.3, Conjecture 1, p. 10 and preceding pure-state discussion (extension)\n- Note location: §5, Corollary 4, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §5, Corollary 4, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each nonclassical m-outcome POVM on ℂ^d (d,m ≥ 1), there exist finitely many rank-one density matrices and a real linear score… | DOI:10.22331/q-2026-07-30-2180 | §4.3, Conjecture 1, p. 10 and preceding pure-state discussion (extension)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Spectral refinement must preserve all original relations. The finite existence declaration allows mixed states.",
+    "references": [
+      "https://arxiv.org/abs/2504.02944v3",
+      "https://arxiv.org/pdf/2504.02944v3",
+      "https://doi.org/10.22331/q-2026-07-30-2180"
+    ],
+    "request": 2428,
+    "request_kind": "formalization",
+    "source_digest": "0033de92e0bb23480789f8265cc07c6164693a0f8417a8c2754333fde995597a",
+    "state": "preparing",
+    "statement": "For each nonclassical m-outcome POVM on ℂ^d (d,m ≥ 1), there exist finitely many rank-one density matrices and a real linear score bounded above by c on all tables from summable discrete models preserving all real linear preparation and effect identities and strictly above c on the Born table.",
+    "target": null,
+    "title": "[Formalization] For each nonclassical m-outcome POVM on ℂ^d (d,m ≥ 1), there exist finitely many rank-one density matrices and a real linear score… | DOI:10.22331/q-2026-07-30-2180 | §4.3, Conjecture 1, p. 10 and preceding pure-state discussion (extension)",
+    "translations": {}
   }
 ]
