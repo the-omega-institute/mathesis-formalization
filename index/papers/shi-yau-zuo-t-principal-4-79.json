@@ -1,0 +1,328 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S0/Certificates/Algebra/ShiYauZuoTPrincipalRefutation.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:shi-yau-zuo-t-principal-4-79:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S0/Certificates/Algebra/ShiYauZuoTPrincipalRefutation.lean"
+        },
+        "lineage": "collected:shi-yau-zuo-t-principal-4-79:s1",
+        "macros": {
+          "\\mm": "\\mathfrak m"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "shi-yau-zuo-t-principal-4-79",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "If $F$ has order $q$, the conjectured equivalence holds for $d\\le q$ with the existential convention above.\nFor every such field it fails in the sufficiency direction at $d=q+1$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sharp finite-field counterexample to the T-principality conjecture of Shi, Yau and Zuo",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "shi-yau-zuo-t-principal-4-79"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:shi-yau-zuo-t-principal-4-79:2:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S0/Certificates/Algebra/ShiYauZuoTPrincipalRefutation.lean"
+        },
+        "lineage": "collected:shi-yau-zuo-t-principal-4-79:s2",
+        "macros": {
+          "\\mm": "\\mathfrak m"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "shi-yau-zuo-t-principal-4-79",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "The tuple passes \\eqref{colon} exactly when $M(y)$ has a nonzero\n$d\\times d$ minor. For $\\lambda\\in F^r$, the equality\n$Q(\\sum_i\\lambda_i g_i)=I$ holds exactly when $M(\\lambda)$ has rank $d$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sharp finite-field counterexample to the T-principality conjecture of Shi, Yau and Zuo",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "shi-yau-zuo-t-principal-4-79"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:shi-yau-zuo-t-principal-4-79:2:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S0/Certificates/Algebra/ShiYauZuoTPrincipalRefutation.lean"
+        },
+        "lineage": "collected:shi-yau-zuo-t-principal-4-79:s3",
+        "macros": {
+          "\\mm": "\\mathfrak m"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "shi-yau-zuo-t-principal-4-79",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For a $T$-full ideal of any size over $\\mathbb F_q$, choose generators\n$g_i$ of $\\Delta(I)$ so that their tuples $([Q_j(g_i)])_{j=1}^s$ span\nthe image of $\\Delta(I)$ in $(I/\\mm I)^s$. Then $I$ is $T$-principal\nexactly when some $d\\times d$ minor remains nonzero after repeatedly\nreplacing $y_i^q$ by $y_i$ in its monomials.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sharp finite-field counterexample to the T-principality conjecture of Shi, Yau and Zuo",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "shi-yau-zuo-t-principal-4-79"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:shi-yau-zuo-t-principal-4-79:2:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S0/Certificates/Algebra/ShiYauZuoTPrincipalRefutation.lean"
+        },
+        "lineage": "collected:shi-yau-zuo-t-principal-4-79:s4",
+        "macros": {
+          "\\mm": "\\mathfrak m"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "shi-yau-zuo-t-principal-4-79",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For any field and a fixed tuple as in Lemma~\\ref{rank}, the scalar\ncombinations giving $I$ are exactly the points outside the common zero\nset of the reductions of the polynomials in the colon ideal in \\eqref{colon}\n(that is, reduce each polynomial modulo $\\mm$).",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sharp finite-field counterexample to the T-principality conjecture of Shi, Yau and Zuo",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "shi-yau-zuo-t-principal-4-79"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:shi-yau-zuo-t-principal-4-79:2:s5",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S0/Certificates/Algebra/ShiYauZuoTPrincipalRefutation.lean"
+        },
+        "lineage": "collected:shi-yau-zuo-t-principal-4-79:s5",
+        "macros": {
+          "\\mm": "\\mathfrak m"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "shi-yau-zuo-t-principal-4-79",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Suppose $d=q+1$, $I$ is $T$-full and a generating tuple of $\\Delta(I)$\npasses \\eqref{colon}, yet $I$ is not $T$-principal. Two members $g,h$\nof that tuple admit constant invertible row and column operations over\n$\\mathbb F_q$ taking $uC(g)+vC(h)$ to\n\\[\n \\left[\\,\\operatorname{diag}\\big((u-tv)_{t\\in F},v\\big)\\ \\big|\\ 0\\,\\right].\n\\]\nIn particular every nonzero combination on this plane has rank $q$,\nand the images for any two distinct projective directions sum to\n$I/\\mm I$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sharp finite-field counterexample to the T-principality conjecture of Shi, Yau and Zuo",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "shi-yau-zuo-t-principal-4-79"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s6",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:shi-yau-zuo-t-principal-4-79:2:s6",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S0/Certificates/Algebra/ShiYauZuoTPrincipalRefutation.lean"
+        },
+        "lineage": "collected:shi-yau-zuo-t-principal-4-79:s6",
+        "macros": {
+          "\\mm": "\\mathfrak m"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "shi-yau-zuo-t-principal-4-79",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Under the hypotheses of Theorem~\\ref{pencil}, $I$ is the sum of two\nvalue ideals $Q(g)+Q(h)$, and two is minimal.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sharp finite-field counterexample to the T-principality conjecture of Shi, Yau and Zuo",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "shi-yau-zuo-t-principal-4-79"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "A sharp finite-field counterexample to the T-principality conjecture of Shi, Yau and Zuo",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "shi-yau-zuo-t-principal-4-79"
+}
