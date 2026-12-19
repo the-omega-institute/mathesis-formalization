@@ -1,0 +1,222 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Topology/DigitalHomotopy/LeeStaeckerQuestion74.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:lee-staecker-2025-question-7-4:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Topology/DigitalHomotopy/LeeStaeckerQuestion74.lean"
+        },
+        "lineage": "collected:lee-staecker-2025-question-7-4:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "lee-staecker-2025-question-7-4",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let \\(X\\) be a finite \\(1\\)-reducible digital image. There is a continuous\nmap \\(f\\colon X\\to X\\) with \\(f(X)\\subsetneq X\\) such that whenever\n\\(f(X)\\subseteq A\\subseteq B\\subseteq X\\), the inclusion\n\\(i\\colon A\\hookrightarrow B\\) and \\(r\\colon B\\to A\\), \\(r(x)=f(x)\\),\nsatisfy\n\\[\n  \\mathrm{id}_B\\simeq_1 i\\circ r\n  \\qquad\\text{and}\\qquad\n  \\mathrm{id}_A\\simeq_1 r\\circ i\n\\]\nin one step each.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Single-point deletion in digital images and the answer to Lee and Staecker's question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "lee-staecker-2025-question-7-4"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:lee-staecker-2025-question-7-4:2:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Topology/DigitalHomotopy/LeeStaeckerQuestion74.lean"
+        },
+        "lineage": "collected:lee-staecker-2025-question-7-4:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "lee-staecker-2025-question-7-4",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Any points outside \\(f(X)\\) may be deleted in any order. Repeated\nsingle deletions lead to an induced image of minimum cardinality in\nthe \\(1\\)-homotopy type.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Single-point deletion in digital images and the answer to Lee and Staecker's question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "lee-staecker-2025-question-7-4"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:lee-staecker-2025-question-7-4:2:s3",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Topology/DigitalHomotopy/LeeStaeckerQuestion74.lean"
+        },
+        "lineage": "collected:lee-staecker-2025-question-7-4:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "lee-staecker-2025-question-7-4",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let \\(G\\) be a nonempty connected finite irreducible image and \\(Y\\)\na finite image. For every integer \\(k\\ge0\\), the images of selfmaps of\n\\(G\\times_1 Y\\) joined to the identity in \\(k\\) steps are exactly\n\\[\n    G\\times h(Y),\\qquad h\\colon Y\\to Y\n    \\text{ joined to }\\mathrm{id}_Y\\text{ in }k\\text{ steps}.\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Single-point deletion in digital images and the answer to Lee and Staecker's question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "lee-staecker-2025-question-7-4"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:lee-staecker-2025-question-7-4:2:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Topology/DigitalHomotopy/LeeStaeckerQuestion74.lean"
+        },
+        "lineage": "collected:lee-staecker-2025-question-7-4:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "lee-staecker-2025-question-7-4",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For \\(n\\ge5\\), every nonsurjective selfmap of \\(C_n\\times_1 I\\) homotopic\nto the identity has a whole layer as its image. Any subset of the other\nlayer may be deleted in any order with the one-step equivalences of\nTheorem~1.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Single-point deletion in digital images and the answer to Lee and Staecker's question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "lee-staecker-2025-question-7-4"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Single-point deletion in digital images and the answer to Lee and Staecker's question",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "lee-staecker-2025-question-7-4"
+}

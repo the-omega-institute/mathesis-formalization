@@ -1,0 +1,222 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Geometry/KozakiKakeiConjecture13.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:kozaki-kakei-2026-even-frieze-dihedral:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Geometry/KozakiKakeiConjecture13.lean"
+        },
+        "lineage": "collected:kozaki-kakei-2026-even-frieze-dihedral:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "kozaki-kakei-2026-even-frieze-dihedral",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $n\\ge6$ and $|K|\\ge 2n$, including infinite fields. Then\n\\[\nG_a=\\begin{cases}\n\\text{the stabilizer of }\\{\\{1,4\\},\\{2,5\\},\\{3,6\\}\\} & n=6,\\ a=1,\\\\\nD_n & a^2=1\\text{ in all other cases},\\\\\nD_n^0 & a^2\\ne1.\n\\end{cases}\n\\]\nThese groups have orders $48$, $2n$ and $n$, respectively.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of Kozaki and Kakei's dihedral conjecture for even friezes",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "kozaki-kakei-2026-even-frieze-dihedral"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:kozaki-kakei-2026-even-frieze-dihedral:2:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Geometry/KozakiKakeiConjecture13.lean"
+        },
+        "lineage": "collected:kozaki-kakei-2026-even-frieze-dihedral:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "kozaki-kakei-2026-even-frieze-dihedral",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Under the hypotheses of Theorem~\\ref{main}, $\\sigma\\in G_a$ if and\nonly if $F_\\sigma=cF$ for some $c\\in K^\\times$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of Kozaki and Kakei's dihedral conjecture for even friezes",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "kozaki-kakei-2026-even-frieze-dihedral"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:kozaki-kakei-2026-even-frieze-dihedral:2:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Geometry/KozakiKakeiConjecture13.lean"
+        },
+        "lineage": "collected:kozaki-kakei-2026-even-frieze-dihedral:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "kozaki-kakei-2026-even-frieze-dihedral",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $n\\ge6$ and $|K|\\ge 2n$, the allowable group is $D_n$ except\nat six, where it preserves the three opposite pairs and has order $48$.\nFor $n=4$ over any field it is $D_4$ except in characteristics two\nand three, where it is $S_4$, vacuously in characteristic two.\nIn particular over $\\mathbb C(X)$ this proves Kozaki and Kakei's\nConjecture~13 for all $m\\ge2$, $m\\ne3$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of Kozaki and Kakei's dihedral conjecture for even friezes",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "kozaki-kakei-2026-even-frieze-dihedral"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:kozaki-kakei-2026-even-frieze-dihedral:2:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Geometry/KozakiKakeiConjecture13.lean"
+        },
+        "lineage": "collected:kozaki-kakei-2026-even-frieze-dihedral:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "kozaki-kakei-2026-even-frieze-dihedral",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $(n-2)\\times n$ matrices with $n\\ge6$ even and $|K|\\ge 2n$,\nthe permutations taking every cyclically normalized matrix to\none equivalent to a cyclically normalized matrix form exactly $G_1$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of Kozaki and Kakei's dihedral conjecture for even friezes",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "kozaki-kakei-2026-even-frieze-dihedral"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Proof of Kozaki and Kakei's dihedral conjecture for even friezes",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "kozaki-kakei-2026-even-frieze-dihedral"
+}

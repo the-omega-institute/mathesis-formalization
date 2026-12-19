@@ -1,0 +1,316 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "0682f6a7942cabd8f4b4592c0f3be8693ac87fbc",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/0682f6a7942cabd8f4b4592c0f3be8693ac87fbc/D5/S3/QuadraticForms/EvolutionAlgebras/PrincipalNilGraph.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:kmv-2026-question-15-bounded-principal-nil:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "0682f6a7942cabd8f4b4592c0f3be8693ac87fbc",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/0682f6a7942cabd8f4b4592c0f3be8693ac87fbc/D5/S3/QuadraticForms/EvolutionAlgebras/PrincipalNilGraph.lean"
+        },
+        "lineage": "collected:kmv-2026-question-15-bounded-principal-nil:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "kmv-2026-question-15-bounded-principal-nil",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "The algebra $A$ is nil if and only if $\\Gamma(A,B)$ is acyclic.\nFor every $N\\ge2$,\n\\[\n  (\\forall x\\in A,\\ x^N=0)\n  \\quad\\Longleftrightarrow\\quad\n  \\Gamma(A,B)\\text{ has no walk of length }N-1 .\n\\]\nEither condition on this line implies $A^{2^{N-2}+1}=0$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Nil versus nilpotent evolution algebras in arbitrary dimension: extending Ouattara and Savadogo to answer Kaygorodov, Martín González and Viruel",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "kmv-2026-question-15-bounded-principal-nil"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:kmv-2026-question-15-bounded-principal-nil:2:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "0682f6a7942cabd8f4b4592c0f3be8693ac87fbc",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/0682f6a7942cabd8f4b4592c0f3be8693ac87fbc/D5/S3/QuadraticForms/EvolutionAlgebras/PrincipalNilGraph.lean"
+        },
+        "lineage": "collected:kmv-2026-question-15-bounded-principal-nil:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "kmv-2026-question-15-bounded-principal-nil",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For every $m\\ge2$, $R_m$ is spanned by the squares $e_i^2$ for which\nsome walk of length $m-2$ ends at $i$. If the graph is acyclic, $P_m=R_m$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Nil versus nilpotent evolution algebras in arbitrary dimension: extending Ouattara and Savadogo to answer Kaygorodov, Martín González and Viruel",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "kmv-2026-question-15-bounded-principal-nil"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:kmv-2026-question-15-bounded-principal-nil:2:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "0682f6a7942cabd8f4b4592c0f3be8693ac87fbc",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/0682f6a7942cabd8f4b4592c0f3be8693ac87fbc/D5/S3/QuadraticForms/EvolutionAlgebras/PrincipalNilGraph.lean"
+        },
+        "lineage": "collected:kmv-2026-question-15-bounded-principal-nil:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "kmv-2026-question-15-bounded-principal-nil",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For a nonzero algebra with finite maximum walk length $h$, the least\ncommon principal exponent and least vanishing right power are $h+2$.\nThe ordinary nilpotency index lies between $h+2$ and $2^h+1$.\nBoth endpoints occur for each $h$ over every field.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Nil versus nilpotent evolution algebras in arbitrary dimension: extending Ouattara and Savadogo to answer Kaygorodov, Martín González and Viruel",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "kmv-2026-question-15-bounded-principal-nil"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:kmv-2026-question-15-bounded-principal-nil:2:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "0682f6a7942cabd8f4b4592c0f3be8693ac87fbc",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/0682f6a7942cabd8f4b4592c0f3be8693ac87fbc/D5/S3/QuadraticForms/EvolutionAlgebras/PrincipalNilGraph.lean"
+        },
+        "lineage": "collected:kmv-2026-question-15-bounded-principal-nil:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "kmv-2026-question-15-bounded-principal-nil",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Acyclicity and the set of walk lengths are independent of the natural\nbasis. In every nil evolution algebra $P_m$ is an ideal for each $m\\ge1$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Nil versus nilpotent evolution algebras in arbitrary dimension: extending Ouattara and Savadogo to answer Kaygorodov, Martín González and Viruel",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "kmv-2026-question-15-bounded-principal-nil"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:kmv-2026-question-15-bounded-principal-nil:2:s5",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "0682f6a7942cabd8f4b4592c0f3be8693ac87fbc",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/0682f6a7942cabd8f4b4592c0f3be8693ac87fbc/D5/S3/QuadraticForms/EvolutionAlgebras/PrincipalNilGraph.lean"
+        },
+        "lineage": "collected:kmv-2026-question-15-bounded-principal-nil:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "kmv-2026-question-15-bounded-principal-nil",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $A$ be a real or complex Banach space with continuous bilinear\nmultiplication and a Schauder basis whose distinct vectors multiply to\nzero. Then principal nilness, a uniform bound on walk length, and\nnilpotence are equivalent. The exponent bound of Theorem~\\ref{main} holds.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Nil versus nilpotent evolution algebras in arbitrary dimension: extending Ouattara and Savadogo to answer Kaygorodov, Martín González and Viruel",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "kmv-2026-question-15-bounded-principal-nil"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s6",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:kmv-2026-question-15-bounded-principal-nil:2:s6",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "0682f6a7942cabd8f4b4592c0f3be8693ac87fbc",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/0682f6a7942cabd8f4b4592c0f3be8693ac87fbc/D5/S3/QuadraticForms/EvolutionAlgebras/PrincipalNilGraph.lean"
+        },
+        "lineage": "collected:kmv-2026-question-15-bounded-principal-nil:s6",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "kmv-2026-question-15-bounded-principal-nil",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "In Proposition~\\ref{complete}, if the longest walk has length $h$,\nthe least vanishing right power is $h+2$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Nil versus nilpotent evolution algebras in arbitrary dimension: extending Ouattara and Savadogo to answer Kaygorodov, Martín González and Viruel",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "kmv-2026-question-15-bounded-principal-nil"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Nil versus nilpotent evolution algebras in arbitrary dimension: extending Ouattara and Savadogo to answer Kaygorodov, Martín González and Viruel",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "kmv-2026-question-15-bounded-principal-nil"
+}
