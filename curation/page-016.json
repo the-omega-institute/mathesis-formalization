@@ -5174,10 +5174,448 @@
     "request": 2449,
     "request_kind": "formalization",
     "source_digest": "d6cf6c36c2cb9c4911a9fd48099113bcfd7273aeac44fe3558dc15d67d75494d",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Bound nonconcurrent triple extensions by four",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Bound concurrent triple extensions by seven” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7875197081"
+    ],
+    "request": 2450,
+    "request_kind": "formalization",
+    "source_digest": "f14bb96bbbc94fbf252b1693a08cd0ac7530d0e1457ce572378b9c40f5855856",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Bound concurrent triple extensions by seven",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Prove that six concurrent extensions force a seventh” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7875197081"
+    ],
+    "request": 2451,
+    "request_kind": "formalization",
+    "source_digest": "9e3e7aa1925beefe151231d13e102826bb560e73f64e94d4629120fb01752f65",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Prove that six concurrent extensions force a seventh",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.22082106\n- Public source: https://math.colgate.edu/~integers/aa108/aa108.pdf\n- Source location: A108, §5, p. 15, even-spaced display below Conjecture 5.2 and discussion continuing on p. 16.\n- Note location: §8, The even-spaced input, p. 7",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §8, The even-spaced input, p. 7, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For x_m=[m+1]_{q²}, m≥1, E_x^{3,2,1}=H_x^{3,2,1}=2q⁴+4q⁶+3q⁸+q¹⁰. The full coefficient determinant at index 5 equ… | DOI:10.5281/zenodo.22082106 | A108, §5, p. 15, even-spaced display below Conjecture 5.2 and discussion continuing on p. 16.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates the full sequence from the even subsequence for the literal printed input.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.22082106",
+      "https://math.colgate.edu/~integers/aa108/aa108.pdf"
+    ],
+    "request": 2452,
+    "request_kind": "formalization",
+    "source_digest": "6b5303844428af5196dd90b8c3eadafe34f50ca312522f158c7ad537631460c1",
+    "state": "preparing",
+    "statement": "For x_m=[m+1]_{q²}, m≥1, E_x^{3,2,1}=H_x^{3,2,1}=2q⁴+4q⁶+3q⁸+q¹⁰. The full coefficient determinant at index 5 equals −8 and the consecutive determinants of (2,4,3,1) are 10 and 5.",
+    "target": null,
+    "title": "[Formalization] For x_m=[m+1]_{q²}, m≥1, E_x^{3,2,1}=H_x^{3,2,1}=2q⁴+4q⁶+3q⁸+q¹⁰. The full coefficient determinant at index 5 equ… | DOI:10.5281/zenodo.22082106 | A108, §5, p. 15, even-spaced display below Conjecture 5.2 and discussion continuing on p. 16.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.22082106\n- Public source: https://math.colgate.edu/~integers/aa108/aa108.pdf\n- Source location: A108, §5, pp. 15–16, ordinary numerical check and coefficient questions. The note gives exact domains and conventions for its checks.\n- Note location: §8, pp. 6–7, recurrences and domain table",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §8, pp. 6–7, recurrences and domain table, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For 1≤k≤n≤100, both ordinary polynomials S_q(n,k) and C_q(n,k) defined by the recurrences in §§7–8 have no… | DOI:10.5281/zenodo.22082106 | A108, §5, pp. 15–16, ordinary numerical check and coefficient questions. The note gives exact domain” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies just the finite computations, without inferring a universal inequality.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.22082106",
+      "https://math.colgate.edu/~integers/aa108/aa108.pdf"
+    ],
+    "request": 2453,
+    "request_kind": "formalization",
+    "source_digest": "acb47711bf4e860f4a80bc7b64bf4f9bef1c1884c08c409512243bb2e9368674",
+    "state": "preparing",
+    "statement": "For 1≤k≤n≤100, both ordinary polynomials S_q(n,k) and C_q(n,k) defined by the recurrences in §§7–8 have nonnegative interior coefficient determinants. For every 1≤j<p<n≤20 with inputs x_m=[m]_q or [2m−1]_q, and every 1≤j<p<n≤30 with x_m=[2m+1]_q, both E_x^{n,p,j} and H_x^{n,p,j} have nonnegative coefficients, contiguous nonzero support and nonnegative interior determinants.",
+    "target": null,
+    "title": "[Formalization] For 1≤k≤n≤100, both ordinary polynomials S_q(n,k) and C_q(n,k) defined by the recurrences in §§7–8 have no… | DOI:10.5281/zenodo.22082106 | A108, §5, pp. 15–16, ordinary numerical check and coefficient questions. The note gives exact domain",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.topol.2026.109878\n- arXiv: https://arxiv.org/abs/2509.03023v2\n- Public source: https://arxiv.org/pdf/2509.03023v2\n- Source location: §7, Question 7.4, p. 19\n- Note location: Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite 1-reducible digital image X there is one continuous nonsurjective f:X→X such that for every induced f(X) ⊆ A ⊆ B ⊆ X, inclusion A→B and f restricted to B with cod… | DOI:10.1016/j.topol.2026.109878 | §7, Question 7.4, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Quantifies over every nested pair with the same witness.",
+    "references": [
+      "https://arxiv.org/abs/2509.03023v2",
+      "https://arxiv.org/pdf/2509.03023v2",
+      "https://doi.org/10.1016/j.topol.2026.109878"
+    ],
+    "request": 2454,
+    "request_kind": "formalization",
+    "source_digest": "bdf808ed4b97640becc0f6ec771f0590fda681cab6e9caaefbcc04dfefd16b9f",
+    "state": "preparing",
+    "statement": "For every finite 1-reducible digital image X there is one continuous nonsurjective f:X→X such that for every induced f(X) ⊆ A ⊆ B ⊆ X, inclusion A→B and f restricted to B with codomain A have both composites one 1-step from the identities.",
+    "target": null,
+    "title": "[Formalization] For every finite 1-reducible digital image X there is one continuous nonsurjective f:X→X such that for every induced f(X) ⊆ A ⊆ B ⊆ X, inclusion A→B and f restricted to B with cod… | DOI:10.1016/j.topol.2026.109878 | §7, Question 7.4, p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.topol.2026.109878\n- arXiv: https://arxiv.org/abs/2509.03023v2\n- Public source: https://arxiv.org/pdf/2509.03023v2\n- Source location: §7, Theorem 7.2 and Question 7.4, pp. 18–19\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a continuous selfmap f of a finite image X one 1-step from identity, any subset of X minus f(X) may be deleted in any order with each inclusion a one-step … | DOI:10.1016/j.topol.2026.109878 | §7, Theorem 7.2 and Question 7.4, pp. 18–19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends a single deletion to a terminating reduction.",
+    "references": [
+      "https://arxiv.org/abs/2509.03023v2",
+      "https://arxiv.org/pdf/2509.03023v2",
+      "https://doi.org/10.1016/j.topol.2026.109878"
+    ],
+    "request": 2455,
+    "request_kind": "formalization",
+    "source_digest": "9b75a8d3b76a387f97007f78fbf99cf95a314c57ca1466a74abc96170d6992fc",
+    "state": "preparing",
+    "statement": "For a continuous selfmap f of a finite image X one 1-step from identity, any subset of X minus f(X) may be deleted in any order with each inclusion a one-step equivalence on both sides. Iterating single deletions while reducible reaches a minimum-cardinality representative.",
+    "target": null,
+    "title": "[Formalization] For a continuous selfmap f of a finite image X one 1-step from identity, any subset of X minus f(X) may be deleted in any order with each inclusion a one-step … | DOI:10.1016/j.topol.2026.109878 | §7, Theorem 7.2 and Question 7.4, pp. 18–19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.topol.2026.109878\n- arXiv: https://arxiv.org/abs/2509.03023v2\n- Public source: https://arxiv.org/pdf/2509.03023v2\n- Source location: §2, Definition 2.3, p. 4 and §7, Question 7.4, p. 19 (product extension)\n- Note location: Theorem 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For G a nonempty connected finite 1-irreducible image, Y finite and k a nonnegative integer, the images of selfmaps of the box pro… | DOI:10.1016/j.topol.2026.109878 | §2, Definition 2.3, p. 4 and §7, Question 7.4, p. 19 (product extension)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Classifies attainable images at fixed homotopy length.",
+    "references": [
+      "https://arxiv.org/abs/2509.03023v2",
+      "https://arxiv.org/pdf/2509.03023v2",
+      "https://doi.org/10.1016/j.topol.2026.109878"
+    ],
+    "request": 2456,
+    "request_kind": "formalization",
+    "source_digest": "71646788e4c39dfa085bec12f23012dd4dfd7224de9fe215a612065011b3a313",
+    "state": "preparing",
+    "statement": "For G a nonempty connected finite 1-irreducible image, Y finite and k a nonnegative integer, the images of selfmaps of the box product G ×₁ Y joined to its identity by k steps of 1-homotopy are exactly G × h(Y) for h:Y→Y joined to its identity in k such steps.",
+    "target": null,
+    "title": "[Formalization] For G a nonempty connected finite 1-irreducible image, Y finite and k a nonnegative integer, the images of selfmaps of the box pro… | DOI:10.1016/j.topol.2026.109878 | §2, Definition 2.3, p. 4 and §7, Question 7.4, p. 19 (product extension)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.topol.2026.109878\n- arXiv: https://arxiv.org/abs/2509.03023v2\n- Public source: https://arxiv.org/pdf/2509.03023v2\n- Source location: §7, Question 7.4 and following paragraph, p. 19 (prism extension)\n- Note location: Corollary 4 and proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4 and proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n ≥ 5 every one-step 1-homotopic deformation of the identity of C_n is a rotation and C_n is 1-irreducible. Every nonsurjective selfm… | DOI:10.1016/j.topol.2026.109878 | §7, Question 7.4 and following paragraph, p. 19 (prism extension)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates deletion from attaining the punctured image by an unbounded rank deficit.",
+    "references": [
+      "https://arxiv.org/abs/2509.03023v2",
+      "https://arxiv.org/pdf/2509.03023v2",
+      "https://doi.org/10.1016/j.topol.2026.109878"
+    ],
+    "request": 2457,
+    "request_kind": "formalization",
+    "source_digest": "dc24d353187ec7642cbaa99e57cb7525e66451516418ececf3f1f296384ea4da",
+    "state": "preparing",
+    "statement": "For n ≥ 5 every one-step 1-homotopic deformation of the identity of C_n is a rotation and C_n is 1-irreducible. Every nonsurjective selfmap of C_n ×₁ I, I two adjacent points, 1-homotopic to identity has a whole layer as image. Either layer admits arbitrary ordered deletions with both inclusion composites one step from identity.",
+    "target": null,
+    "title": "[Formalization] For n ≥ 5 every one-step 1-homotopic deformation of the identity of C_n is a rotation and C_n is 1-irreducible. Every nonsurjective selfm… | DOI:10.1016/j.topol.2026.109878 | §7, Question 7.4 and following paragraph, p. 19 (prism extension)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.topol.2026.109878\n- arXiv: https://arxiv.org/abs/2509.03023v2\n- Public source: https://arxiv.org/pdf/2509.03023v2\n- Source location: §7, paragraph after Question 7.4, p. 19\n- Note location: §3, The square",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, The square, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] On the c₁ unit square labelled a,b,c,d cyclically the map (d,a,b,a) is continuous onto {a,b,d} and gives one 1-step on both sides with inclusion. No retraction ont… | DOI:10.1016/j.topol.2026.109878 | §7, paragraph after Question 7.4, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Corrects the square assertion and isolates the retraction obstruction.",
+    "references": [
+      "https://arxiv.org/abs/2509.03023v2",
+      "https://arxiv.org/pdf/2509.03023v2",
+      "https://doi.org/10.1016/j.topol.2026.109878"
+    ],
+    "request": 2458,
+    "request_kind": "formalization",
+    "source_digest": "deecc65aa98c1879579ad2409a8346ecb9f5cc1a85464fb60fcc2402eec2d4be",
+    "state": "preparing",
+    "statement": "On the c₁ unit square labelled a,b,c,d cyclically the map (d,a,b,a) is continuous onto {a,b,d} and gives one 1-step on both sides with inclusion. No retraction onto this subset is one 1-step from the identity.",
+    "target": null,
+    "title": "[Formalization] On the c₁ unit square labelled a,b,c,d cyclically the map (d,a,b,a) is continuous onto {a,b,d} and gives one 1-step on both sides with inclusion. No retraction ont… | DOI:10.1016/j.topol.2026.109878 | §7, paragraph after Question 7.4, p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.topol.2026.109878\n- arXiv: https://arxiv.org/abs/2509.03023v2\n- Public source: https://arxiv.org/pdf/2509.03023v2\n- Source location: §2, Lemma 2.9, p. 5\n- Note location: §3, Longer homotopies and Scope",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Longer homotopies and Scope, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Attach a four-edge path z,w₁,…,w₄ at the apex z of a cone over the induced cycle v₀,…,v₄. For i=1,2 this graph is i-contractible and the map sending the cone to v₀ and wⱼ to vⱼ is i-h… | DOI:10.1016/j.topol.2026.109878 | §2, Lemma 2.9, p. 5” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Exhibits the failure of unrestricted endpoint-image equivalence.",
+    "references": [
+      "https://arxiv.org/abs/2509.03023v2",
+      "https://arxiv.org/pdf/2509.03023v2",
+      "https://doi.org/10.1016/j.topol.2026.109878"
+    ],
+    "request": 2459,
+    "request_kind": "formalization",
+    "source_digest": "03bd75f7eaeded933ae8e680d861cdc53e64b5a8a7f889f3f3e1b663e5c8d312",
+    "state": "preparing",
+    "statement": "Attach a four-edge path z,w₁,…,w₄ at the apex z of a cone over the induced cycle v₀,…,v₄. For i=1,2 this graph is i-contractible and the map sending the cone to v₀ and wⱼ to vⱼ is i-homotopic to its identity, yet its image C₅ is not i-homotopy equivalent to the graph.",
+    "target": null,
+    "title": "[Formalization] Attach a four-edge path z,w₁,…,w₄ at the apex z of a cone over the induced cycle v₀,…,v₄. For i=1,2 this graph is i-contractible and the map sending the cone to v₀ and wⱼ to vⱼ is i-h… | DOI:10.1016/j.topol.2026.109878 | §2, Lemma 2.9, p. 5",
     "translations": {}
   }
 ]
