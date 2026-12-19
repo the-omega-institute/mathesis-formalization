@@ -4363,5 +4363,519 @@
     "target": null,
     "title": "Show the four-row uniqueness threshold is sharp on support A",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.22331/q-2026-07-30-2180\n- arXiv: https://arxiv.org/abs/2504.02944v3\n- Public source: https://arxiv.org/pdf/2504.02944v3\n- Source location: Proposition 1, p. 5 and §4.3, Conjecture 1, p. 10 (extension)\n- Note location: §5, Corollary 5, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §5, Corollary 5, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any nonclassical collection of s ≥ 1 finite-outcome POVMs M_{b|y} on ℂ^d (d ≥ 1), finitely many pure preparations give a strict violation … | DOI:10.22331/q-2026-07-30-2180 | Proposition 1, p. 5 and §4.3, Conjecture 1, p. 10 (extension)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Equal flag marginals and the reverse scaling transfer the witness to several measurement settings.",
+    "references": [
+      "https://arxiv.org/abs/2504.02944v3",
+      "https://arxiv.org/pdf/2504.02944v3",
+      "https://doi.org/10.22331/q-2026-07-30-2180"
+    ],
+    "request": 2430,
+    "request_kind": "formalization",
+    "source_digest": "c6a498ec73d2f88c77bc7b9f726f465c5bbfed6c37189d76059679d4ca1f2b5e",
+    "state": "preparing",
+    "statement": "For any nonclassical collection of s ≥ 1 finite-outcome POVMs M_{b|y} on ℂ^d (d ≥ 1), finitely many pure preparations give a strict violation of a linear inequality valid for all summable discrete models preserving all real linear preparation and effect identities. Uniform flagging maps tables to q_{ab|y}/s and pulls flagged score coefficients back by division by s with unchanged bound.",
+    "target": null,
+    "title": "[Formalization] For any nonclassical collection of s ≥ 1 finite-outcome POVMs M_{b|y} on ℂ^d (d ≥ 1), finitely many pure preparations give a strict violation … | DOI:10.22331/q-2026-07-30-2180 | Proposition 1, p. 5 and §4.3, Conjecture 1, p. 10 (extension)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.22331/q-2026-07-30-2180\n- arXiv: https://arxiv.org/abs/2504.02944v3\n- Public source: https://arxiv.org/pdf/2504.02944v3\n- Source location: §4.3, Conjecture 1, p. 10 (linear lift criterion extending the conjecture)\n- Note location: §6, proof of Theorem 6, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §6, proof of Theorem 6, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite-outcome POVM M on ℂ^d (d,m ≥ 1), let P be the simplex of m-outcome responses satisfying every real linear effect ide… | DOI:10.22331/q-2026-07-30-2180 | §4.3, Conjecture 1, p. 10 (linear lift criterion extending the conjecture)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This is the precise feasibility equivalence and dimension used in the Helly argument.",
+    "references": [
+      "https://arxiv.org/abs/2504.02944v3",
+      "https://arxiv.org/pdf/2504.02944v3",
+      "https://doi.org/10.22331/q-2026-07-30-2180"
+    ],
+    "request": 2431,
+    "request_kind": "formalization",
+    "source_digest": "f5a7cc10d4292b300914f3868347ddf5f30d8aae6c58be6be9362246f7c93297",
+    "state": "preparing",
+    "statement": "For a finite-outcome POVM M on ℂ^d (d,m ≥ 1), let P be the simplex of m-outcome responses satisfying every real linear effect identity, with vertices forming the columns of V, k columns and rank r. Put B(X)_b=Tr(XM_b) on Hermitian matrices. Real-linear maps L with VL=B form a nonempty affine space of dimension d²(k−r), with ΣᵢLᵢ(X)=Tr X. A finite pure family has a noncontextual Born table iff some such L is componentwise nonnegative on that family.",
+    "target": null,
+    "title": "[Formalization] For a finite-outcome POVM M on ℂ^d (d,m ≥ 1), let P be the simplex of m-outcome responses satisfying every real linear effect ide… | DOI:10.22331/q-2026-07-30-2180 | §4.3, Conjecture 1, p. 10 (linear lift criterion extending the conjecture)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.22331/q-2026-07-30-2180\n- arXiv: https://arxiv.org/abs/2504.02944v3\n- Public source: https://arxiv.org/pdf/2504.02944v3\n- Source location: §4.3, Conjecture 1, p. 10 (quantitative extension)\n- Note location: §6, Theorem 6, pp. 4–5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §6, Theorem 6, pp. 4–5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite-outcome POVM M on ℂ^d (d,m ≥ 1), let P be the simplex of m-outcome responses satisfying every real linear effect identity, with vertices for… | DOI:10.22331/q-2026-07-30-2180 | §4.3, Conjecture 1, p. 10 (quantitative extension)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This bounds witness size by the dimension of the lift space plus one.",
+    "references": [
+      "https://arxiv.org/abs/2504.02944v3",
+      "https://arxiv.org/pdf/2504.02944v3",
+      "https://doi.org/10.22331/q-2026-07-30-2180"
+    ],
+    "request": 2432,
+    "request_kind": "formalization",
+    "source_digest": "80a1a01a9ed4bae0b8e1e2dc1537c0a3ec3507487a080474794bdf21052f1f19",
+    "state": "preparing",
+    "statement": "For a finite-outcome POVM M on ℂ^d (d,m ≥ 1), let P be the simplex of m-outcome responses satisfying every real linear effect identity, with vertices forming the columns of V, k columns and rank r. If M is nonclassical, at most d²(k−r)+1 pure preparations give a strict Born violation of a linear inequality valid for all summable discrete models preserving all real linear preparation and effect identities.",
+    "target": null,
+    "title": "[Formalization] For a finite-outcome POVM M on ℂ^d (d,m ≥ 1), let P be the simplex of m-outcome responses satisfying every real linear effect identity, with vertices for… | DOI:10.22331/q-2026-07-30-2180 | §4.3, Conjecture 1, p. 10 (quantitative extension)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.22331/q-2026-07-30-2180\n- arXiv: https://arxiv.org/abs/2504.02944v3\n- Public source: https://arxiv.org/pdf/2504.02944v3\n- Source location: Definition 3, Eqs. (15)–(18) and §4.3, Conjecture 1, p. 10 (extension)\n- Note location: §6, Theorem 6, pp. 4–5, vertex count",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §6, Theorem 6, pp. 4–5, vertex count, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite-outcome POVM M on ℂ^d (d,m ≥ 1), let P be the simplex of m-outcome responses satisfying every real linear effect identit… | DOI:10.22331/q-2026-07-30-2180 | Definition 3, Eqs. (15)–(18) and §4.3, Conjecture 1, p. 10 (extension)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Counting independent active coordinates eliminates dependence on the individual POVM.",
+    "references": [
+      "https://arxiv.org/abs/2504.02944v3",
+      "https://arxiv.org/pdf/2504.02944v3",
+      "https://doi.org/10.22331/q-2026-07-30-2180"
+    ],
+    "request": 2433,
+    "request_kind": "formalization",
+    "source_digest": "8a2001b1247c6920189ef3d20039bd5835078e6c94a3a474ccc63c19454efc12",
+    "state": "preparing",
+    "statement": "For a finite-outcome POVM M on ℂ^d (d,m ≥ 1), let P be the simplex of m-outcome responses satisfying every real linear effect identity, with vertices forming the columns of V, k columns and rank r. Then k ≤ binomial(m,r−1). For nonclassical M the pure witness count is at most 1+d² max_{1≤j≤m}(binomial(m,j−1)−j).",
+    "target": null,
+    "title": "[Formalization] For a finite-outcome POVM M on ℂ^d (d,m ≥ 1), let P be the simplex of m-outcome responses satisfying every real linear effect identit… | DOI:10.22331/q-2026-07-30-2180 | Definition 3, Eqs. (15)–(18) and §4.3, Conjecture 1, p. 10 (extension)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.22331/q-2026-07-30-2180\n- arXiv: https://arxiv.org/abs/2504.02944v3\n- Public source: https://arxiv.org/pdf/2504.02944v3\n- Source location: Proposition 1, p. 5 and §4.3, Conjecture 1, p. 10 (quantitative extension)\n- Note location: §6, paragraph after Theorem 6, p. 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §6, paragraph after Theorem 6, p. 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any nonclassical collection of s ≥ 1 finite-outcome POVMs M_{b|y} on ℂ^d (d ≥ 1), let k and r be the number and linear span d… | DOI:10.22331/q-2026-07-30-2180 | Proposition 1, p. 5 and §4.3, Conjecture 1, p. 10 (quantitative extension)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This keeps the preparation count through the exact transfer of scores.",
+    "references": [
+      "https://arxiv.org/abs/2504.02944v3",
+      "https://arxiv.org/pdf/2504.02944v3",
+      "https://doi.org/10.22331/q-2026-07-30-2180"
+    ],
+    "request": 2434,
+    "request_kind": "formalization",
+    "source_digest": "4437ba5135b40e962e282a2c1a5fe9d67e404f5255a1b7fc9084c825d74de456",
+    "state": "preparing",
+    "statement": "For any nonclassical collection of s ≥ 1 finite-outcome POVMs M_{b|y} on ℂ^d (d ≥ 1), let k and r be the number and linear span dimension of response vertices for the flagged POVM M_{b|y}/s. At most d²(k−r)+1 pure preparations strictly violate a linear inequality valid for all summable discrete models preserving all real linear preparation and effect identities.",
+    "target": null,
+    "title": "[Formalization] For any nonclassical collection of s ≥ 1 finite-outcome POVMs M_{b|y} on ℂ^d (d ≥ 1), let k and r be the number and linear span d… | DOI:10.22331/q-2026-07-30-2180 | Proposition 1, p. 5 and §4.3, Conjecture 1, p. 10 (quantitative extension)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.05302\n- arXiv: https://arxiv.org/abs/2610.05302v1\n- Public source: https://arxiv.org/abs/2610.05302v1\n- Source location: §4, Theorem 4.1(e), p. 22 and Problem 4.3, p. 24 (permutation construction)\n- Note location: Lemma 2 and equation (1)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2 and equation (1), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For N ≥ 4 let W be the real functions on unordered pairs of [N] with every incident sum zero. For w in W, summing w_ij−w_iℓ−w_kj+… | DOI:10.48550/arxiv.2610.05302 | §4, Theorem 4.1(e), p. 22 and Problem 4.3, p. 24 (permutation construction)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the orbit argument used in both proofs.",
+    "references": [
+      "https://arxiv.org/abs/2610.05302v1",
+      "https://doi.org/10.48550/arxiv.2610.05302"
+    ],
+    "request": 2435,
+    "request_kind": "formalization",
+    "source_digest": "b99d97aaa71a35af973011490765bb142b84091edf96057668e55abc4e482b0f",
+    "state": "preparing",
+    "statement": "For N ≥ 4 let W be the real functions on unordered pairs of [N] with every incident sum zero. For w in W, summing w_ij−w_iℓ−w_kj+w_kℓ over ordered distinct k,ℓ outside {i,j} gives (N−1)(N−2)w_ij. The permutation orbit of any nonzero w spans W.",
+    "target": null,
+    "title": "[Formalization] For N ≥ 4 let W be the real functions on unordered pairs of [N] with every incident sum zero. For w in W, summing w_ij−w_iℓ−w_kj+… | DOI:10.48550/arxiv.2610.05302 | §4, Theorem 4.1(e), p. 22 and Problem 4.3, p. 24 (permutation construction)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.05302\n- arXiv: https://arxiv.org/abs/2610.05302v1\n- Public source: https://arxiv.org/abs/2610.05302v1\n- Source location: Problem 4.3 and the following freedom observation, p. 24\n- Note location: §1.2, proof of Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §1.2, proof of Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers 2 ≤ D ≤ N/2, sums of centered off-diagonal squared Gram vectors of N! ordered real unit norm tight frames with N columns in dimension D… | DOI:10.48550/arxiv.2610.05302 | Problem 4.3 and the following freedom observation, p. 24” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives local control of every admissible direction beyond exact stratification.",
+    "references": [
+      "https://arxiv.org/abs/2610.05302v1",
+      "https://doi.org/10.48550/arxiv.2610.05302"
+    ],
+    "request": 2436,
+    "request_kind": "formalization",
+    "source_digest": "1649ee196ab1342ef805c831b28986b29deb0042438947dfeed06a2ff0e395cb",
+    "state": "preparing",
+    "statement": "For integers 2 ≤ D ≤ N/2, sums of centered off-diagonal squared Gram vectors of N! ordered real unit norm tight frames with N columns in dimension D contain a neighborhood of zero in the real zero-row-sum edge space, with centering constant (N−D)/(D(N−1)).",
+    "target": null,
+    "title": "[Formalization] For integers 2 ≤ D ≤ N/2, sums of centered off-diagonal squared Gram vectors of N! ordered real unit norm tight frames with N columns in dimension D… | DOI:10.48550/arxiv.2610.05302 | Problem 4.3 and the following freedom observation, p. 24",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.05302\n- arXiv: https://arxiv.org/abs/2610.05302v1\n- Public source: https://arxiv.org/abs/2610.05302v1\n- Source location: Theorem 4.1(e), p. 22 (full permutation averaging)\n- Note location: Theorem 3, equation (2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, equation (2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For N ≥ 4, the mean permutation operator over all (N−1)-cycles on the real zero-row-sum space of unordered pairs is −I/m for m=N(N−3)/2. | DOI:10.48550/arxiv.2610.05302 | Theorem 4.1(e), p. 22 (full permutation averaging)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides a quantitative replacement for averaging all permutations.",
+    "references": [
+      "https://arxiv.org/abs/2610.05302v1",
+      "https://doi.org/10.48550/arxiv.2610.05302"
+    ],
+    "request": 2437,
+    "request_kind": "formalization",
+    "source_digest": "d1907d6aeba47d2bd17d34a2fe866c7bf390c4b64127a1264a4210fe3a756c12",
+    "state": "preparing",
+    "statement": "For N ≥ 4, the mean permutation operator over all (N−1)-cycles on the real zero-row-sum space of unordered pairs is −I/m for m=N(N−3)/2.",
+    "target": null,
+    "title": "[Formalization] For N ≥ 4, the mean permutation operator over all (N−1)-cycles on the real zero-row-sum space of unordered pairs is −I/m for m=N(N−3)/2. | DOI:10.48550/arxiv.2610.05302 | Theorem 4.1(e), p. 22 (full permutation averaging)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- Alexi Morin-Duchesne · 2011-09-29 · Section 2.3, p. 9, Definition 2.5 after Eq. (10), Sections 3.2–3.3, pp. 17–19, and Section 7, p. 34. The signed sum 2 cos(π/9) − 2 cos(2π/9) − 2 cos(4π/9) vanishes. The odd-width diagonal form and this collision give fewer than 81 eigenvalues at width nine, sufficient for the full-algebra refutation via faithfulness. The paper sets accidental degeneracies aside in its selection rules.\n  https://arxiv.org/abs/1109.6397v1\n- Azat M. Gainutdinov, Wenrui Hao, Rafael I. Nepomechie, Andrew J. Sommese · 2015-07-09 · Section 4.1, printed p. 7, footnote 3, Eq. (1.1) and Appendix D. Reports 57 distinct Hamiltonian eigenvalues at p = 2 and N = 9 and states odd-width diagonalizability. Equation (1.1) at q = i is −2 times the spin image of H_n. Faithfulness transfers the count to degree 57 in the full algebra.\n  https://arxiv.org/abs/1505.02104v3",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "Audit the cited earlier result and credit; this attribution request is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1109.6397v1",
+      "https://arxiv.org/abs/1505.02104v3",
+      "https://arxiv.org/abs/2206.14462v2",
+      "https://github.com/the-omega-institute/trureturing/blob/c61e9bbe3d61227859b1c0d85bf2434bee23a2db/D5/S3/StatisticalMechanics/VertexModels/PonciniRasmussenMinpolyRefutation.lean"
+    ],
+    "request": 2438,
+    "request_kind": "attribution_review",
+    "source_digest": "1dc80c8f670d8c172b61802f03feddb6e14477c4c0d8c50cf1f5a84d796a557c",
+    "state": "preparing",
+    "statement": "For every integer n ≥ 2, the minimal-polynomial degree of the negative sum of adjacent generators in the full complex Temperley–Lieb algebra TL_n(0) equals (3^floor((n+1)/2) + (-1)^n 3^floor((n-1)/2))/2.",
+    "target": null,
+    "title": "[Prior work] For every integer n ≥ 2, the minimal-polynomial degree of the negative sum of adjacent generators in the full complex Temperley–Lieb algebra TL_n(0) equals (3^floor((n+1)/2) + (-1)^n 3^floor((… | p. 37, Appendix B.1, Conjecture B.1, Eq. (B.13)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- SCOPE Science · 2026-10-12 · Finding and Proof, lines 2–47. Refutes Conjecture 2 with 00011022, proves minimum length eight, and classifies all 48 labeled failures at that length.\n  https://github.com/SCOPE-Science/SCOPE2026/blob/bf4b9aade5ce98d67ba65bcb6f8065afc28ae0f3/2026/10/12/shortest-counterexamples-to-the-ternary-dihedral-shuffle-square--3269bd4a423d/RESULT.md\n- SCOPE Science · 2026-10-26 · Proof, item 2, and finite certificate. Refutes Conjecture 2 by cyclic zero adjacency in 00011022 and gives the shortest-length classification.\n  https://github.com/SCOPE-Science/SCOPE2026/blob/8858693172d3b9cb11ad47f674fd294c3f7ee0e7/2026/10/26/shortest-counterexamples-to-ternary-dihedral-shuffle-square-univ--87ab39b31caa/RESULT.md\n- Myles Parslow · 2026-11-20 · Conjecture Ledger, Shuffle squares and the symmetries of a polygon, How the proof goes. Gives the minimum witness 00011022 and extends its initial zero run to obtain a counterexample at every even length from eight onward.\n  https://mylesparslow.com/demos/conjecture-ledger/\n- aarushvan · 2026-11-26 · Counterexample and Infinite Family and Proof. Proves the counterexample family 0^(2m+1)11022 for m≥1, with a Lean formalization at dihedral_conjecture_false.\n  https://github.com/aarushvan/math-conjectures/blob/5c2cbddc6682ed7144914dd48d1147ca8cfcd3da/01-dihedral-shuffle-squares/PROOF.md\n- SulkBash · 2026-11-28 · OMA.disproof, line 41, and finite lemma key, line 26. Refutes the positive-length ternary conjecture with 00011022 by exhaustive comparison of splits and dihedral actions.\n  https://github.com/lefttosolve2/open-math-agents/blob/5a411a1b154dfa0eaebe97c425049982e515f03c/proofs/arxiv-2308.13882.lean#L41\n- jeanmoder · 2026-12-01 · Result, lines 41–87. Proves the same length-eight refutation and growing initial-zero family. The abelian census establishes minimum length ten with witness 0011201210.\n  https://github.com/jeanmoder/openproblems/blob/f5ea34ca37c1bad2fc6f2e9df657a9618aee712c/results/math3/438627020011/RESULT.md#L41",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "Audit the cited earlier result and credit; this attribution request is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2308.13882v2",
+      "https://github.com/SCOPE-Science/SCOPE2026/blob/8858693172d3b9cb11ad47f674fd294c3f7ee0e7/2026/10/26/shortest-counterexamples-to-ternary-dihedral-shuffle-square-univ--87ab39b31caa/RESULT.md",
+      "https://github.com/SCOPE-Science/SCOPE2026/blob/bf4b9aade5ce98d67ba65bcb6f8065afc28ae0f3/2026/10/12/shortest-counterexamples-to-the-ternary-dihedral-shuffle-square--3269bd4a423d/RESULT.md",
+      "https://github.com/aarushvan/math-conjectures/blob/5c2cbddc6682ed7144914dd48d1147ca8cfcd3da/01-dihedral-shuffle-squares/PROOF.md",
+      "https://github.com/jeanmoder/openproblems/blob/f5ea34ca37c1bad2fc6f2e9df657a9618aee712c/results/math3/438627020011/RESULT.md#L41",
+      "https://github.com/lefttosolve2/open-math-agents/blob/5a411a1b154dfa0eaebe97c425049982e515f03c/proofs/arxiv-2308.13882.lean#L41",
+      "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S1/Words/DihedralTernaryCounterexample.lean#L55",
+      "https://mylesparslow.com/demos/conjecture-ledger/"
+    ],
+    "request": 2439,
+    "request_kind": "attribution_review",
+    "source_digest": "360a1560eec1be253f1a24ad0c19d9442306e2f494716746a5985a97974b4ba2",
+    "state": "preparing",
+    "statement": "Every even ternary word is a shuffle γ-square for a dihedral permutation γ.",
+    "target": null,
+    "title": "[Prior work] Every even ternary word is a shuffle γ-square for a dihedral permutation γ. | Variations on shuffle squares, arXiv:2308.13882v2, §2.3, p. 7, Conjecture 2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.05302\n- arXiv: https://arxiv.org/abs/2610.05302v1\n- Public source: https://arxiv.org/abs/2610.05302v1\n- Source location: Problem 4.3 and following paragraph, p. 24\n- Note location: Theorem 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For either ℝ or ℂ, integers 2 ≤ D ≤ N−2, s ≥ 0 and m=N(N−3)/2, any s ordered unit norm tight frames of N columns in dimension D extend to a stratified stack of ev… | DOI:10.48550/arxiv.2610.05302 | Problem 4.3 and following paragraph, p. 24” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives an explicit polynomial threshold and allows prescribed layers.",
+    "references": [
+      "https://arxiv.org/abs/2610.05302v1",
+      "https://doi.org/10.48550/arxiv.2610.05302"
+    ],
+    "request": 2440,
+    "request_kind": "formalization",
+    "source_digest": "4aa48fa22cbd8dab3e4db61fca6fc4b1e31fed67fc97626f22ce33b066bfaaed",
+    "state": "preparing",
+    "statement": "For either ℝ or ℂ, integers 2 ≤ D ≤ N−2, s ≥ 0 and m=N(N−3)/2, any s ordered unit norm tight frames of N columns in dimension D extend to a stratified stack of every integer size R ≥ m²+(m+1)s, with all pair averages (N−D)/(D(N−1)).",
+    "target": null,
+    "title": "[Formalization] For either ℝ or ℂ, integers 2 ≤ D ≤ N−2, s ≥ 0 and m=N(N−3)/2, any s ordered unit norm tight frames of N columns in dimension D extend to a stratified stack of ev… | DOI:10.48550/arxiv.2610.05302 | Problem 4.3 and following paragraph, p. 24",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.05302\n- arXiv: https://arxiv.org/abs/2610.05302v1\n- Public source: https://arxiv.org/abs/2610.05302v1\n- Source location: Theorem 3.4(g), p. 10 and Problem 4.3, p. 24\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over ℝ or ℂ, for integers 2 ≤ D ≤ N−2 and R ≥ (N(N−3)/2)² there exist N rank-R subspaces in dimension DR whose projections sum to (N/D)I and with diagonal cross… | DOI:10.48550/arxiv.2610.05302 | Theorem 3.4(g), p. 10 and Problem 4.3, p. 24” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Transfers the quantitative bound to equichordal tight fusion frames.",
+    "references": [
+      "https://arxiv.org/abs/2610.05302v1",
+      "https://doi.org/10.48550/arxiv.2610.05302"
+    ],
+    "request": 2441,
+    "request_kind": "formalization",
+    "source_digest": "8e3a7e32907e44ab277a14bb54f8de4eb056b1d046cf4828e7fe523416995bce",
+    "state": "preparing",
+    "statement": "Over ℝ or ℂ, for integers 2 ≤ D ≤ N−2 and R ≥ (N(N−3)/2)² there exist N rank-R subspaces in dimension DR whose projections sum to (N/D)I and with diagonal cross-Gram matrices of squared Frobenius norm R(N−D)/(D(N−1)) for distinct labels in suitable orthonormal bases.",
+    "target": null,
+    "title": "[Formalization] Over ℝ or ℂ, for integers 2 ≤ D ≤ N−2 and R ≥ (N(N−3)/2)² there exist N rank-R subspaces in dimension DR whose projections sum to (N/D)I and with diagonal cross… | DOI:10.48550/arxiv.2610.05302 | Theorem 3.4(g), p. 10 and Problem 4.3, p. 24",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.05302\n- arXiv: https://arxiv.org/abs/2610.05302v1\n- Public source: https://arxiv.org/abs/2610.05302v1\n- Source location: Example 4.4, pp. 24–25 and Theorem 4.1(b–d), pp. 21–22\n- Note location: Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For either ℝ or ℂ, D in {2,3} and any positive integer R, a stratified unit norm tight frame stack with five columns in dimension D exists if and only… | DOI:10.48550/arxiv.2610.05302 | Example 4.4, pp. 24–25 and Theorem 4.1(b–d), pp. 21–22” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Completes the parameter classification beyond the single formal real three-layer witness.",
+    "references": [
+      "https://arxiv.org/abs/2610.05302v1",
+      "https://doi.org/10.48550/arxiv.2610.05302"
+    ],
+    "request": 2442,
+    "request_kind": "formalization",
+    "source_digest": "04fc2d70c8baeb4678df4616ab61b987b8ebaa0fcc70e8cb7d5980ba4f3538b6",
+    "state": "preparing",
+    "statement": "For either ℝ or ℂ, D in {2,3} and any positive integer R, a stratified unit norm tight frame stack with five columns in dimension D exists if and only if R ≥ 2.",
+    "target": null,
+    "title": "[Formalization] For either ℝ or ℂ, D in {2,3} and any positive integer R, a stratified unit norm tight frame stack with five columns in dimension D exists if and only… | DOI:10.48550/arxiv.2610.05302 | Example 4.4, pp. 24–25 and Theorem 4.1(b–d), pp. 21–22",
+    "translations": {}
   }
 ]
