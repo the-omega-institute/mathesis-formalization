@@ -5278,7 +5278,7 @@
     "request": 2451,
     "request_kind": "formalization",
     "source_digest": "9e3e7aa1925beefe151231d13e102826bb560e73f64e94d4629120fb01752f65",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Prove that six concurrent extensions force a seventh",

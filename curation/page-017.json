@@ -1424,5 +1424,475 @@
     "target": null,
     "title": "[Formalization] Let a₁=1 and aₙ₊₁=#{1≤i≤n : aᵢ divides aₙ}. Let b₁=0 and bₙ₊₁=#{1≤i<n : bᵢ divides bₙ}, with every integer dividing 0 and 0 dividing no positive integer. For n≥5, bₙ… | No DOI | Revision 1, zero-start variant in the paragraph after Question",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://mathoverflow.net/questions/515669\n- Source location: Revision 1, Alternative formulation, first paragraph\n- Note location: Section 1, paragraph after Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1, paragraph after Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a₁=1 and aₙ₊₁=#{1≤i≤n : aᵢ divides aₙ} for n≥1, if aᵢ=p is the jth occurrence of a prime p, then aᵢ₊₁=j+2. | No DOI | Revision 1, Alternative formulation, first paragraph” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the successor formula for 3 to arbitrary primes and identifies first prime occurrences as witnesses.",
+    "references": [
+      "https://mathoverflow.net/questions/515669"
+    ],
+    "request": 2537,
+    "request_kind": "formalization",
+    "source_digest": "e0d75ef68c4ce281c815f79464916c67a7228b600871bc92cac5b85a0b614cb8",
+    "state": "preparing",
+    "statement": "For a₁=1 and aₙ₊₁=#{1≤i≤n : aᵢ divides aₙ} for n≥1, if aᵢ=p is the jth occurrence of a prime p, then aᵢ₊₁=j+2.",
+    "target": null,
+    "title": "[Formalization] For a₁=1 and aₙ₊₁=#{1≤i≤n : aᵢ divides aₙ} for n≥1, if aᵢ=p is the jth occurrence of a prime p, then aᵢ₊₁=j+2. | No DOI | Revision 1, Alternative formulation, first paragraph",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Arith/Factorization/PrimeWordWeight.lean#L445\n- Source location: prime_word_product_bound, line 445, provides the related inequality\n- Note location: Section 3, proof of Lemma 2, shuffle equality",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, proof of Lemma 2, shuffle equality, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For positive integers A,m,n with gcd(m,n)=1, let Ω(v) count prime factors with multiplicity and b(v) count ordered words of primes of product v, including the e… | No DOI | prime_word_product_bound, line 445, provides the related inequality” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the exact multiplicity of interleavings for disjoint prime supports.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Arith/Factorization/PrimeWordWeight.lean#L445"
+    ],
+    "request": 2538,
+    "request_kind": "formalization",
+    "source_digest": "a82bd4cd8cb8b041e01f1880bcc7d472255f77bccc18de41005315f2f548ce44",
+    "state": "preparing",
+    "statement": "For positive integers A,m,n with gcd(m,n)=1, let Ω(v) count prime factors with multiplicity and b(v) count ordered words of primes of product v, including the empty word for 1. With W_A(v)=A^Ω(v)b(v), W_A(mn)=binom(Ω(m)+Ω(n),Ω(m)) W_A(m)W_A(n).",
+    "target": null,
+    "title": "[Formalization] For positive integers A,m,n with gcd(m,n)=1, let Ω(v) count prime factors with multiplicity and b(v) count ordered words of primes of product v, including the e… | No DOI | prime_word_product_bound, line 445, provides the related inequality",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://mathoverflow.net/questions/376929\n- Source location: Revision 7, Questions 2 and 3, with the source maximum taken at index N+1\n- Note location: Sections 1 and 6, maximum and density deductions",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Sections 1 and 6, maximum and density deductions, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a₁=1 and aₙ₊₁=#{1≤i≤n : aᵢ divides aₙ} for n≥1, M_N=max{aᵢ : 1≤i≤N} satisfies M_N²≥N−1 for every N≥1. The only ones occur at indices 1 and 2, and the … | No DOI | Revision 7, Questions 2 and 3, with the source maximum taken at index N+1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Makes the quantitative consequences of pair injectivity and initial multiplicities explicit for both follow-up questions.",
+    "references": [
+      "https://mathoverflow.net/questions/376929"
+    ],
+    "request": 2539,
+    "request_kind": "formalization",
+    "source_digest": "427364706e906696f60d6be12836965ac557ba2b7968a712cc1beeb8753ed9c4",
+    "state": "preparing",
+    "statement": "For a₁=1 and aₙ₊₁=#{1≤i≤n : aᵢ divides aₙ} for n≥1, M_N=max{aᵢ : 1≤i≤N} satisfies M_N²≥N−1 for every N≥1. The only ones occur at indices 1 and 2, and the only two occurs at index 3. Thus the sets of indices of 1 and of 2 each have asymptotic density zero.",
+    "target": null,
+    "title": "[Formalization] For a₁=1 and aₙ₊₁=#{1≤i≤n : aᵢ divides aₙ} for n≥1, M_N=max{aᵢ : 1≤i≤N} satisfies M_N²≥N−1 for every N≥1. The only ones occur at indices 1 and 2, and the … | No DOI | Revision 7, Questions 2 and 3, with the source maximum taken at index N+1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.22248v1\n- Public source: https://arxiv.org/pdf/2610.22248v1\n- Source location: §2.2.2, Question 15, p. 22\n- Note location: Lemma 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a natural Hamel basis over any field and m ≥ 2, R_m is spanned by e_i² for vertices i reached by walks of length m−2. If acyclic, every nonzero left-associated basis product of degree m is the mth … | No DOI | §2.2.2, Question 15, p. 22” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the full subspaces degree by degree, including over finite fields.",
+    "references": [
+      "https://arxiv.org/abs/2610.22248v1",
+      "https://arxiv.org/pdf/2610.22248v1"
+    ],
+    "request": 2540,
+    "request_kind": "formalization",
+    "source_digest": "25122b09c510ca838798f6256225aa8e0ea96756c3289bc0bca3c072e76a4890",
+    "state": "preparing",
+    "statement": "For a natural Hamel basis over any field and m ≥ 2, R_m is spanned by e_i² for vertices i reached by walks of length m−2. If acyclic, every nonzero left-associated basis product of degree m is the mth principal power of the sum of its distinct input vectors and span{x^m}=R_m.",
+    "target": null,
+    "title": "[Formalization] For a natural Hamel basis over any field and m ≥ 2, R_m is spanned by e_i² for vertices i reached by walks of length m−2. If acyclic, every nonzero left-associated basis product of degree m is the mth … | No DOI | §2.2.2, Question 15, p. 22",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.22248v1\n- Public source: https://arxiv.org/pdf/2610.22248v1\n- Source location: §2.2.2, Question 15, p. 22\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a nonzero evolution algebra over a field with maximum walk length h, the least principal and right indices equal h+2 and the ordinary index lies in [h+2,2^h+1]. Both endpoints occur over each field… | No DOI | §2.2.2, Question 15, p. 22” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies sharpness in both directions, including cancellation in characteristic two.",
+    "references": [
+      "https://arxiv.org/abs/2610.22248v1",
+      "https://arxiv.org/pdf/2610.22248v1"
+    ],
+    "request": 2541,
+    "request_kind": "formalization",
+    "source_digest": "b943e6afc208d19cf0c0789c84c0155fd610b6d52f4ad517cc9a357a86e7d718",
+    "state": "preparing",
+    "statement": "For a nonzero evolution algebra over a field with maximum walk length h, the least principal and right indices equal h+2 and the ordinary index lies in [h+2,2^h+1]. Both endpoints occur over each field for every h ≥ 0, with dimension allowed to vary. In finite dimension d>0 an acyclic graph gives index at most 2^(d−1)+1.",
+    "target": null,
+    "title": "[Formalization] For a nonzero evolution algebra over a field with maximum walk length h, the least principal and right indices equal h+2 and the ordinary index lies in [h+2,2^h+1]. Both endpoints occur over each field… | No DOI | §2.2.2, Question 15, p. 22",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.22248v1\n- Public source: https://arxiv.org/pdf/2610.22248v1\n- Source location: Question 27, p. 24\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any Hamel evolution algebra over a field, all natural bases give the same acyclicity and set of finite walk lengths. In the principal-nil case every span{x^m} for m ≥ 1 is an ideal. | No DOI | Question 27, p. 24” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Makes the basis comparison and ideal assertion explicit.",
+    "references": [
+      "https://arxiv.org/abs/2610.22248v1",
+      "https://arxiv.org/pdf/2610.22248v1"
+    ],
+    "request": 2542,
+    "request_kind": "formalization",
+    "source_digest": "f440082417e4773f034834ddd14db2b91ed44747de76deee5868b3f31aa5c1ef",
+    "state": "preparing",
+    "statement": "For any Hamel evolution algebra over a field, all natural bases give the same acyclicity and set of finite walk lengths. In the principal-nil case every span{x^m} for m ≥ 1 is an ideal.",
+    "target": null,
+    "title": "[Formalization] For any Hamel evolution algebra over a field, all natural bases give the same acyclicity and set of finite walk lengths. In the principal-nil case every span{x^m} for m ≥ 1 is an ideal. | No DOI | Question 27, p. 24",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1404.5523v1\n- Public source: https://arxiv.org/pdf/1404.5523v1\n- Source location: Theorem 3.1, p. 8\n- Note location: §2 following Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2 following Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] A nonzero evolution algebra with every basis square nonzero has walks of every finite length. Over every field the one-generator shift e_i²=e_(i+1), i≥0, with zero mixed products is principal nil of unbounded i… | No DOI | Theorem 3.1, p. 8” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates the two hypotheses of Question 15.",
+    "references": [
+      "https://arxiv.org/abs/1404.5523v1",
+      "https://arxiv.org/pdf/1404.5523v1"
+    ],
+    "request": 2543,
+    "request_kind": "formalization",
+    "source_digest": "5401b4a756b92f3e1a1eab8e8749a5ad2ffbf401bbd3e118e065004337ac4ed5",
+    "state": "preparing",
+    "statement": "A nonzero evolution algebra with every basis square nonzero has walks of every finite length. Over every field the one-generator shift e_i²=e_(i+1), i≥0, with zero mixed products is principal nil of unbounded index and is not nilpotent. The Z/4Z example of Tian and Zou with e_i²=2e_i+e_(i+1) has unbounded principal index by reduction modulo two.",
+    "target": null,
+    "title": "[Formalization] A nonzero evolution algebra with every basis square nonzero has walks of every finite length. Over every field the one-generator shift e_i²=e_(i+1), i≥0, with zero mixed products is principal nil of unbounded i… | No DOI | Theorem 3.1, p. 8",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.22248v1\n- Public source: https://arxiv.org/pdf/2610.22248v1\n- Source location: §1.5, p. 9, paragraph preceding Proposition 9\n- Note location: Proposition 5 and following paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 5 and following paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a real or complex Banach space with continuous bilinear multiplication and a natural Schauder basis, principal nilness, uniform boundedness of walk lengths and ordinary nilpotenc… | No DOI | §1.5, p. 9, paragraph preceding Proposition 9” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Transfers the theorem to infinite support by Baire category and continuity.",
+    "references": [
+      "https://arxiv.org/abs/2610.22248v1",
+      "https://arxiv.org/pdf/2610.22248v1"
+    ],
+    "request": 2544,
+    "request_kind": "formalization",
+    "source_digest": "015ccd56d20593ee4e2c7535f0c3564a72083b39e7073bf3164bc5adfb503949",
+    "state": "preparing",
+    "statement": "For a real or complex Banach space with continuous bilinear multiplication and a natural Schauder basis, principal nilness, uniform boundedness of walk lengths and ordinary nilpotence are equivalent. Identity x^N=0 for N≥2 implies A^(2^(N−2)+1)=0. Separate continuity suffices for commutative Hilbert products.",
+    "target": null,
+    "title": "[Formalization] For a real or complex Banach space with continuous bilinear multiplication and a natural Schauder basis, principal nilness, uniform boundedness of walk lengths and ordinary nilpotenc… | No DOI | §1.5, p. 9, paragraph preceding Proposition 9",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2311.08387v2\n- Public source: https://arxiv.org/pdf/2311.08387v2\n- Source location: Example 4.8 p. 16 and Theorem 4.11(ii) ⇒ (i) pp. 17–18\n- Note location: Example 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Example 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] On ℓ² of disjoint unit chains of every length m≥1 with zero mixed products, multiplication is continuous and each vertex has finite forward depth. The vector constant 2^(−m)… | No DOI | Example 4.8 p. 16 and Theorem 4.11(ii) ⇒ (i) pp. 17–18” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Corrects the implication from finite individual depths.",
+    "references": [
+      "https://arxiv.org/abs/2311.08387v2",
+      "https://arxiv.org/pdf/2311.08387v2"
+    ],
+    "request": 2545,
+    "request_kind": "formalization",
+    "source_digest": "2fc245a8fd82be4d19da04cecb5ac31a8d6e88bc1dd1fa0306f47ae26f840dd0",
+    "state": "preparing",
+    "statement": "On ℓ² of disjoint unit chains of every length m≥1 with zero mixed products, multiplication is continuous and each vertex has finite forward depth. The vector constant 2^(−m) on chain m has terminal coordinate 2^(−m(m+1)) in power m+1, so is not nil.",
+    "target": null,
+    "title": "[Formalization] On ℓ² of disjoint unit chains of every length m≥1 with zero mixed products, multiplication is continuous and each vertex has finite forward depth. The vector constant 2^(−m)… | No DOI | Example 4.8 p. 16 and Theorem 4.11(ii) ⇒ (i) pp. 17–18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Prove seven-point closure in (56,11,2) biplanes” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7887461862"
+    ],
+    "request": 2546,
+    "request_kind": "formalization",
+    "source_digest": "178f8bf130ff08c561ded883427122aa6b7d6e90bdb3e02b92d3193c3b956877",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "Prove seven-point closure in (56,11,2) biplanes",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Determine exterior incidence degrees after seven-point closure” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7889221370"
+    ],
+    "request": 2547,
+    "request_kind": "formalization",
+    "source_digest": "1e52c50822216ef3a88e4f3f3801d2d32e91bde034045194181ac63042542e82",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Determine exterior incidence degrees after seven-point closure",
+    "translations": {}
   }
 ]
