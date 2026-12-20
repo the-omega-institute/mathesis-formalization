@@ -1,0 +1,363 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/FiniteGroups/Quandles/MilitaruQuestionTwo.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:militaru-2026-question-2-rack-automorphism-groups:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/FiniteGroups/Quandles/MilitaruQuestionTwo.lean"
+        },
+        "lineage": "collected:militaru-2026-question-2-rack-automorphism-groups:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "militaru-2026-question-2-rack-automorphism-groups",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For \\(n\\ge2\\) there is a quandle on \\(296n+2560(n-1)\\) points with full\nautomorphism group \\(G^n\\). If \\(K\\) is a centerless group with no section isomorphic to \\(G\\), then\n\\(G\\times K\\) is centerless and is not the full automorphism group of any\nrack. In particular, taking \\(K=1\\) gives a centerless group of order\n\\(16^2\\cdot5=1280\\) that no rack or quandle realizes.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Realizing powers of Saki's counterexample to Militaru's Question 2 on rack automorphism groups",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "militaru-2026-question-2-rack-automorphism-groups"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:militaru-2026-question-2-rack-automorphism-groups:1:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/FiniteGroups/Quandles/MilitaruQuestionTwo.lean"
+        },
+        "lineage": "collected:militaru-2026-question-2-rack-automorphism-groups:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "militaru-2026-question-2-rack-automorphism-groups",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Suppose \\(L\\) is centerless and \\(\\beta\\) is an outer automorphism of \\(L\\).\nIf \\((\\beta(H),\\beta(s))\\) is simultaneously conjugate to \\((H,s)\\)\nfor every pair satisfying\n\\begin{equation}\n s\\in L,\\qquad H\\le C_L(s),\\qquad N_{C_L(s)}(H)=H,\n\\end{equation}\nthen no rack has full automorphism group \\(L\\).\nFor realization, let \\(L\\) be finite and select a set of simultaneous conjugacy\nclasses in \\eqref{pair} whose setwise stabilizer in \\(\\operatorname{Aut}(L)\\)\nconsists of inner automorphisms. If the conjugates of the selected \\(s\\)'s\ngenerate \\(L\\), a quandle realizes \\(L\\) with one orbit \\(L/H\\) per class.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Realizing powers of Saki's counterexample to Militaru's Question 2 on rack automorphism groups",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "militaru-2026-question-2-rack-automorphism-groups"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:militaru-2026-question-2-rack-automorphism-groups:1:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/FiniteGroups/Quandles/MilitaruQuestionTwo.lean"
+        },
+        "lineage": "collected:militaru-2026-question-2-rack-automorphism-groups:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "militaru-2026-question-2-rack-automorphism-groups",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "A rack with centerless full automorphism group is a quandle.\nIf that group is finite, the rack is finite.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Realizing powers of Saki's counterexample to Militaru's Question 2 on rack automorphism groups",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "militaru-2026-question-2-rack-automorphism-groups"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:militaru-2026-question-2-rack-automorphism-groups:1:s4",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/FiniteGroups/Quandles/MilitaruQuestionTwo.lean"
+        },
+        "lineage": "collected:militaru-2026-question-2-rack-automorphism-groups:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "militaru-2026-question-2-rack-automorphism-groups",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "If \\(H\\) is self-normalizing in \\(C\\times E\\), then\n\\(A/A_0\\simeq B/B_0\\) is centerless. If \\(A\\) is a finite \\(p\\)-group,\nthen \\(H=A\\times B\\) and \\(N_C(A)=A\\).",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Realizing powers of Saki's counterexample to Militaru's Question 2 on rack automorphism groups",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "militaru-2026-question-2-rack-automorphism-groups"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:militaru-2026-question-2-rack-automorphism-groups:1:s5",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/FiniteGroups/Quandles/MilitaruQuestionTwo.lean"
+        },
+        "lineage": "collected:militaru-2026-question-2-rack-automorphism-groups:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "militaru-2026-question-2-rack-automorphism-groups",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Every automorphism of \\(G\\) preserving the classes of \\(d\\) and \\(u\\)\nis, modulo inner automorphisms, of the form\n\\[\n S_c(d)=d,\\qquad S_c(v,z)=(v,z+cv^8),\\qquad c\\in F .\n\\]\nThe only inner \\(S_c\\) is \\(S_0\\).",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Realizing powers of Saki's counterexample to Militaru's Question 2 on rack automorphism groups",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "militaru-2026-question-2-rack-automorphism-groups"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s6",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:militaru-2026-question-2-rack-automorphism-groups:1:s6",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/FiniteGroups/Quandles/MilitaruQuestionTwo.lean"
+        },
+        "lineage": "collected:militaru-2026-question-2-rack-automorphism-groups:s6",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "militaru-2026-question-2-rack-automorphism-groups",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Realizability by finite quandles is not inherited by direct factors.\nAlso \\(G\\times S_3^m\\) is excluded for every \\(m\\ge1\\).",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Realizing powers of Saki's counterexample to Militaru's Question 2 on rack automorphism groups",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "militaru-2026-question-2-rack-automorphism-groups"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s7",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:militaru-2026-question-2-rack-automorphism-groups:1:s7",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/FiniteGroups/Quandles/MilitaruQuestionTwo.lean"
+        },
+        "lineage": "collected:militaru-2026-question-2-rack-automorphism-groups:s7",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "militaru-2026-question-2-rack-automorphism-groups",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Jung's third open question \\cite[p.~12]{J} has a negative answer even for\na nonsplit extension with nonabelian simple kernel.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Realizing powers of Saki's counterexample to Militaru's Question 2 on rack automorphism groups",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "militaru-2026-question-2-rack-automorphism-groups"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Realizing powers of Saki's counterexample to Militaru's Question 2 on rack automorphism groups",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "militaru-2026-question-2-rack-automorphism-groups"
+}
