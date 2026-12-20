@@ -1889,10 +1889,1452 @@
     "request": 2547,
     "request_kind": "formalization",
     "source_digest": "1e52c50822216ef3a88e4f3f3801d2d32e91bde034045194181ac63042542e82",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Determine exterior incidence degrees after seven-point closure",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Force the third triangle in a seven-vertex two-factorization” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7890849834"
+    ],
+    "request": 2548,
+    "request_kind": "formalization",
+    "source_digest": "8d3c892a81652b2b14af21318584de1d234b66f1a92e4278088be21b8195a033",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Force the third triangle in a seven-vertex two-factorization",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2311.08387v2\n- Public source: https://arxiv.org/pdf/2311.08387v2\n- Source location: Theorem 4.5 p. 15 and Lemma 4.10 p. 17\n- Note location: Example 7",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Example 7, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] On ℓ² indexed from one, zero mixed products and e_i²=∑_{j>i}2^(−j)e_j define continuous multiplication with acyclic graph, shortest-distance depth one and no descendant sink. The vector x_i… | No DOI | Theorem 4.5 p. 15 and Lemma 4.10 p. 17” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates uniform shortest distances from bounded walk length.",
+    "references": [
+      "https://arxiv.org/abs/2311.08387v2",
+      "https://arxiv.org/pdf/2311.08387v2"
+    ],
+    "request": 2549,
+    "request_kind": "formalization",
+    "source_digest": "b08ec11ea7f53a52ef5c604cdb212cd83c8a8070b62d41f59f65c7acff4e04eb",
+    "state": "preparing",
+    "statement": "On ℓ² indexed from one, zero mixed products and e_i²=∑_{j>i}2^(−j)e_j define continuous multiplication with acyclic graph, shortest-distance depth one and no descendant sink. The vector x_i=2^(−i) has (x^r)_r>0 for all r≥1.",
+    "target": null,
+    "title": "[Formalization] On ℓ² indexed from one, zero mixed products and e_i²=∑_{j>i}2^(−j)e_j define continuous multiplication with acyclic graph, shortest-distance depth one and no descendant sink. The vector x_i… | No DOI | Theorem 4.5 p. 15 and Lemma 4.10 p. 17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2311.08387v2\n- Public source: https://arxiv.org/pdf/2311.08387v2\n- Source location: Corollary 4.6 p. 16\n- Note location: Corollary 8",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 8, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a real or complex Banach evolution algebra with continuous product and natural Schauder basis of maximum walk length h, the first zero right power has degree h+2. Countably many disjoint unit chains of le… | No DOI | Corollary 4.6 p. 16” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Corrects the right-index formula.",
+    "references": [
+      "https://arxiv.org/abs/2311.08387v2",
+      "https://arxiv.org/pdf/2311.08387v2"
+    ],
+    "request": 2550,
+    "request_kind": "formalization",
+    "source_digest": "f3f0eeb6676ee5853b4252e42b2b0d781350de2d4ccdf1e5bc0f0ab2967c43b5",
+    "state": "preparing",
+    "statement": "For a real or complex Banach evolution algebra with continuous product and natural Schauder basis of maximum walk length h, the first zero right power has degree h+2. Countably many disjoint unit chains of length one on ℓ² have right index three.",
+    "target": null,
+    "title": "[Formalization] For a real or complex Banach evolution algebra with continuous product and natural Schauder basis of maximum walk length h, the first zero right power has degree h+2. Countably many disjoint unit chains of le… | No DOI | Corollary 4.6 p. 16",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.01102v1\n- Public source: https://arxiv.org/pdf/2611.01102v1\n- Source location: Section 6, p. 21, closed formula request\n- Note location: Theorem 1, displayed definition of h(G)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, displayed definition of h(G), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite simple graph G with an edge, the largest nonnegative k bounded by all degrees and satisfying all disjoint block inequalities equals the minimum of the minimum degree and … | No DOI | Section 6, p. 21, closed formula request” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connect the maximal feasible integer in minimum_rank_eq to the explicit floor expression.",
+    "references": [
+      "https://arxiv.org/abs/2611.01102v1",
+      "https://arxiv.org/pdf/2611.01102v1"
+    ],
+    "request": 2551,
+    "request_kind": "formalization",
+    "source_digest": "2ca28e337da1024008751b6fd9162bce94ef6a763355fc1969eac7a3beaf324f",
+    "state": "preparing",
+    "statement": "For every finite simple graph G with an edge, the largest nonnegative k bounded by all degrees and satisfying all disjoint block inequalities equals the minimum of the minimum degree and all floors of sums of external boundary sizes divided by t−1 over t≥2 disjoint nonempty blocks.",
+    "target": null,
+    "title": "[Formalization] For every finite simple graph G with an edge, the largest nonnegative k bounded by all degrees and satisfying all disjoint block inequalities equals the minimum of the minimum degree and … | No DOI | Section 6, p. 21, closed formula request",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.01102v1\n- Public source: https://arxiv.org/pdf/2611.01102v1\n- Source location: Question 2.5, p. 4 and Corollary 6.4, p. 17\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite simple graph G on n vertices over an infinite field and 1≤r≤n, some matrix with the exact off-diagonal graph pattern has nonzero kernel supports exactly all subsets of siz… | No DOI | Question 2.5, p. 4 and Corollary 6.4, p. 17” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Capture every support, including nonminimal ones.",
+    "references": [
+      "https://arxiv.org/abs/2611.01102v1",
+      "https://arxiv.org/pdf/2611.01102v1"
+    ],
+    "request": 2552,
+    "request_kind": "formalization",
+    "source_digest": "28c5fcca11867928f73048e0c3751387c1daa8f6f2686cc410ca2ad7788ac886",
+    "state": "preparing",
+    "statement": "For a finite simple graph G on n vertices over an infinite field and 1≤r≤n, some matrix with the exact off-diagonal graph pattern has nonzero kernel supports exactly all subsets of size >r iff k=n−r is bounded by every degree and every t≥2 disjoint nonempty blocks have total external boundary at least k(t−1).",
+    "target": null,
+    "title": "[Formalization] For a finite simple graph G on n vertices over an infinite field and 1≤r≤n, some matrix with the exact off-diagonal graph pattern has nonzero kernel supports exactly all subsets of siz… | No DOI | Question 2.5, p. 4 and Corollary 6.4, p. 17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.01102v1\n- Public source: https://arxiv.org/pdf/2611.01102v1\n- Source location: Definition 6.1, p. 16 and Theorem 6.7, p. 18\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite simple graph on n vertices, the minimum rank of a uniform matroid all of whose circuits are forts is 0 for an edgeless graph and n minus its minimum positive degree other… | No DOI | Definition 6.1, p. 16 and Theorem 6.7, p. 18” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Correct the isolate exception to the matroid formula.",
+    "references": [
+      "https://arxiv.org/abs/2611.01102v1",
+      "https://arxiv.org/pdf/2611.01102v1"
+    ],
+    "request": 2553,
+    "request_kind": "formalization",
+    "source_digest": "c543727c2c76cd21cd5831f21f2d5910e8d335748754b14819afc48eb91fed50",
+    "state": "preparing",
+    "statement": "For a finite simple graph on n vertices, the minimum rank of a uniform matroid all of whose circuits are forts is 0 for an edgeless graph and n minus its minimum positive degree otherwise. In particular K2 plus an isolated vertex gives 2.",
+    "target": null,
+    "title": "[Formalization] For a finite simple graph on n vertices, the minimum rank of a uniform matroid all of whose circuits are forts is 0 for an edgeless graph and n minus its minimum positive degree other… | No DOI | Definition 6.1, p. 16 and Theorem 6.7, p. 18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.01102v1\n- Public source: https://arxiv.org/pdf/2611.01102v1\n- Source location: Theorem 6.7, p. 18\n- Note location: Section 4, paragraph after Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 4, paragraph after Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every disconnected finite simple graph on n vertices with an edge the real symmetric full-spark minimum is n. For an edgeless graph it is 0. | No DOI | Theorem 6.7, p. 18” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separate the symmetric edge cases from the free choice of opposite entries.",
+    "references": [
+      "https://arxiv.org/abs/2611.01102v1",
+      "https://arxiv.org/pdf/2611.01102v1"
+    ],
+    "request": 2554,
+    "request_kind": "formalization",
+    "source_digest": "c5be13a4e5d664f26d9ae523a26abc482da4039b5c1e85e54ed1e2687a995898",
+    "state": "preparing",
+    "statement": "For every disconnected finite simple graph on n vertices with an edge the real symmetric full-spark minimum is n. For an edgeless graph it is 0.",
+    "target": null,
+    "title": "[Formalization] For every disconnected finite simple graph on n vertices with an edge the real symmetric full-spark minimum is n. For an edgeless graph it is 0. | No DOI | Theorem 6.7, p. 18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.01102v1\n- Public source: https://arxiv.org/pdf/2611.01102v1\n- Source location: Section 6, (6.2) and Examples 6.10–6.11, pp. 19–21\n- Note location: Corollary 5 and following paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5 and following paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite simple graph with an edge, deleting s vertices and leaving m≥2 components forces maximum infinite-field full-spark nullity at most min(δ,s+floor(s/(m−1))). Equa… | No DOI | Section 6, (6.2) and Examples 6.10–6.11, pp. 19–21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Prove a sharp separator bound with a family attaining it.",
+    "references": [
+      "https://arxiv.org/abs/2611.01102v1",
+      "https://arxiv.org/pdf/2611.01102v1"
+    ],
+    "request": 2555,
+    "request_kind": "formalization",
+    "source_digest": "2347301a3d9c5d33bd84c647bbc5633812d4bc3c78118fd88233a6b8e3e3ff70",
+    "state": "preparing",
+    "statement": "For every finite simple graph with an edge, deleting s vertices and leaving m≥2 components forces maximum infinite-field full-spark nullity at most min(δ,s+floor(s/(m−1))). Equality holds when the deleted set is a clique joined to all remaining vertices and every component is complete. For s=1,m=2 with both outer sizes ≥2 the rank minimum is n−2. For fixed s and m≥s+2 the equality examples have nullity s with arbitrarily large minimum degree.",
+    "target": null,
+    "title": "[Formalization] For every finite simple graph with an edge, deleting s vertices and leaving m≥2 components forces maximum infinite-field full-spark nullity at most min(δ,s+floor(s/(m−1))). Equa… | No DOI | Section 6, (6.2) and Examples 6.10–6.11, pp. 19–21",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.01102v1\n- Public source: https://arxiv.org/pdf/2611.01102v1\n- Source location: Section 6, p. 21, finite-field extension of the rank question\n- Note location: Corollary 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite simple graph on n vertices, 1≤r≤n and finite field of order q≥n+r−1, a full-spark graph matrix of rank r exists iff k=n−r is at most every degree and… | No DOI | Section 6, p. 21, finite-field extension of the rank question” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extend the criterion to prescribed finite fields with exact supports via the GM-MDS theorem.",
+    "references": [
+      "https://arxiv.org/abs/2611.01102v1",
+      "https://arxiv.org/pdf/2611.01102v1"
+    ],
+    "request": 2556,
+    "request_kind": "formalization",
+    "source_digest": "6b41372f7536f1053a9ddd5ca4b974f2e51578e043ee9e2684277c342ac0f491",
+    "state": "preparing",
+    "statement": "For every finite simple graph on n vertices, 1≤r≤n and finite field of order q≥n+r−1, a full-spark graph matrix of rank r exists iff k=n−r is at most every degree and any t≥2 disjoint nonempty blocks have external boundary sum at least k(t−1).",
+    "target": null,
+    "title": "[Formalization] For every finite simple graph on n vertices, 1≤r≤n and finite field of order q≥n+r−1, a full-spark graph matrix of rank r exists iff k=n−r is at most every degree and… | No DOI | Section 6, p. 21, finite-field extension of the rank question",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.01102v1\n- Public source: https://arxiv.org/pdf/2611.01102v1\n- Source location: Section 6, p. 21, binary variant of the rank question\n- Note location: Proposition 7, proof and four-cycle example",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 7, proof and four-cycle example, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite simple graph with an edge that is not complete, the binary Laplacian principal cofactor at any vertex is the parity of the spanning-tree count, and the binar… | No DOI | Section 6, p. 21, binary variant of the rank question” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Link the formal binary cofactor criterion to tree enumeration and certify the field-dependent example.",
+    "references": [
+      "https://arxiv.org/abs/2611.01102v1",
+      "https://arxiv.org/pdf/2611.01102v1"
+    ],
+    "request": 2557,
+    "request_kind": "formalization",
+    "source_digest": "f675986a5b6b39fb4aa93fb9940d9047ebb1cd7ec867aa1bf6a7882642caaf1c",
+    "state": "preparing",
+    "statement": "For every finite simple graph with an edge that is not complete, the binary Laplacian principal cofactor at any vertex is the parity of the spanning-tree count, and the binary full-spark minimum is n−1 for odd count and n for even count. C4 has binary minimum 4 and minimum 2 over every infinite field.",
+    "target": null,
+    "title": "[Formalization] For every finite simple graph with an edge that is not complete, the binary Laplacian principal cofactor at any vertex is the parity of the spanning-tree count, and the binar… | No DOI | Section 6, p. 21, binary variant of the rank question",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24497440\n- Public source: https://doi.org/10.5281/zenodo.24497440\n- Source location: Theorem 3, pp. 3–4, denominator bound extended by Lemma 2\n- Note location: Lemma 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For U,V in Q[x,t], D=V(x,0), D(0)=1, put N_d=D^(d+1)[t^d](U/V) for d≥0. Then N_d is polynomial and congruent to (−[t]V)^d U(x,0) modulo D. For any d≥… | DOI:10.5281/zenodo.24497440 | Theorem 3, pp. 3–4, denominator bound extended by Lemma 2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "One coprimality test determines exactness at every positive count.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24497440"
+    ],
+    "request": 2558,
+    "request_kind": "formalization",
+    "source_digest": "2b69a6c084fc5e50b737532333b7a564dcce3e4f49599cd20d3271c66ca2447b",
+    "state": "preparing",
+    "statement": "For U,V in Q[x,t], D=V(x,0), D(0)=1, put N_d=D^(d+1)[t^d](U/V) for d≥0. Then N_d is polynomial and congruent to (−[t]V)^d U(x,0) modulo D. For any d≥1 the reduced denominator is D^(d+1) iff gcd(D,N_1)=1, which also suffices at zero.",
+    "target": null,
+    "title": "[Formalization] For U,V in Q[x,t], D=V(x,0), D(0)=1, put N_d=D^(d+1)[t^d](U/V) for d≥0. Then N_d is polynomial and congruent to (−[t]V)^d U(x,0) modulo D. For any d≥… | DOI:10.5281/zenodo.24497440 | Theorem 3, pp. 3–4, denominator bound extended by Lemma 2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24497440\n- Public source: https://doi.org/10.5281/zenodo.24497440\n- Source location: Theorem 3 and Corollary 4, pp. 3–5, transfer and orbit reduction\n- Note location: Sections 2–3, equation (1)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Sections 2–3, equation (1), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For Hardin’s n by k strips with horizontal and both diagonal bonds, let the length m vary at fixed k≥2 or fixed n≥1. Let L_d count labelled th… | DOI:10.5281/zenodo.24497440 | Theorem 3 and Corollary 4, pp. 3–5, transfer and orbit reduction” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes the finite truncation and includes monochrome exceptions.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24497440"
+    ],
+    "request": 2559,
+    "request_kind": "formalization",
+    "source_digest": "da30c05cc93470f307ee61208a04160e745eca90611465d0164db8564d9ab4b0",
+    "state": "preparing",
+    "statement": "For Hardin’s n by k strips with horizontal and both diagonal bonds, let the length m vary at fixed k≥2 or fixed n≥1. Let L_d count labelled three-colorings by positive length with d monochromatic bonds, and let D=det(I−xB) for the zero-cost transfer on the ℓ proper types under permutations and reversal. Then deg(D^(d+1)L_d)≤(ℓ+1)(d+1), and six times the canonical count at length m is [x^m]L_d+3[(k−1)(3n−2)=d].",
+    "target": null,
+    "title": "[Formalization] For Hardin’s n by k strips with horizontal and both diagonal bonds, let the length m vary at fixed k≥2 or fixed n≥1. Let L_d count labelled th… | DOI:10.5281/zenodo.24497440 | Theorem 3 and Corollary 4, pp. 3–5, transfer and orbit reduction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24497440\n- Public source: https://doi.org/10.5281/zenodo.24497440\n- Source location: Theorem 3 and Corollaries 4 and 6, pp. 3–6, extended from d=2\n- Note location: Theorem 1 and Sections 3–4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and Sections 3–4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every d≥0 the canonical series of the preceding strip model in OEIS A229637 with exactly d mistakes has reduced denominator D^(d+1) for fixed… | DOI:10.5281/zenodo.24497440 | Theorem 3 and Corollaries 4 and 6, pp. 3–6, extended from d=2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the twelve gcd calculations and all-count minimality.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24497440"
+    ],
+    "request": 2560,
+    "request_kind": "formalization",
+    "source_digest": "aa7a32a053a4a38955b2c67a4b3aa7e11d39dd13474b43929f1d7f25c48bfef7",
+    "state": "preparing",
+    "statement": "For every d≥0 the canonical series of the preceding strip model in OEIS A229637 with exactly d mistakes has reduced denominator D^(d+1) for fixed widths 2–7 and fixed heights 1–6. Here D is the zero-cost orbit determinant and its respective degrees are (1,2,2,6,9,19) and (1,2,3,6,10,23). Minimal eventual rational homogeneous orders equal those degrees times d+1. For width six D=1−18x+56x²+81x³−280x⁴−12x⁵+259x⁶−78x⁷−24x⁸+5x⁹.",
+    "target": null,
+    "title": "[Formalization] For every d≥0 the canonical series of the preceding strip model in OEIS A229637 with exactly d mistakes has reduced denominator D^(d+1) for fixed… | DOI:10.5281/zenodo.24497440 | Theorem 3 and Corollaries 4 and 6, pp. 3–6, extended from d=2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24497440\n- Public source: https://doi.org/10.5281/zenodo.24497440\n- Source location: Corollaries 4 and 6, pp. 4–6\n- Note location: Section 3 table and Corollaries 3–4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3 table and Corollaries 3–4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In the same strips at d=2 let A_2 count canonical colorings by positive length. D³A_2 has degrees (5,7,9,20,30,60) and leading coefficients (−2,−88,25,−80,128,−20736) for fixed w… | DOI:10.5281/zenodo.24497440 | Corollaries 4 and 6, pp. 4–6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the missing sharp boundary and companion identities beyond the pinned six-column recurrence.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24497440"
+    ],
+    "request": 2561,
+    "request_kind": "formalization",
+    "source_digest": "b3eb77989754ba339f5a64038d84ab5064a0def2536bb024b9f694d052c41234",
+    "state": "preparing",
+    "statement": "In the same strips at d=2 let A_2 count canonical colorings by positive length. D³A_2 has degrees (5,7,9,20,30,60) and leading coefficients (−2,−88,25,−80,128,−20736) for fixed widths 2–7. The respective values for heights 1–6 are (6,6,12,21,33,72) and (−4,−20,8,−1280,8211456,88260480000). For width six coefficients at degrees 28–33 are (−77620,2740,128,0,0,0). With zero extension, the recurrence holds above each degree and fails at it by that leading coefficient. Width one gives zero.",
+    "target": null,
+    "title": "[Formalization] In the same strips at d=2 let A_2 count canonical colorings by positive length. D³A_2 has degrees (5,7,9,20,30,60) and leading coefficients (−2,−88,25,−80,128,−20736) for fixed w… | DOI:10.5281/zenodo.24497440 | Corollaries 4 and 6, pp. 4–6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24497440\n- Public source: https://doi.org/10.5281/zenodo.24497440\n- Source location: Corollaries 5–6, pp. 5–6\n- Note location: Section 4 after Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 4 after Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For d=2 in A229637 the canonical two-column count at each n≥1 equals A229600(n) under even-row swaps and canonical relabelling. For one row of width k the count is 0,0,1 for k=1,2,3 … | DOI:10.5281/zenodo.24497440 | Corollaries 5–6, pp. 5–6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Checks both cross-references including the exceptional orbit.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24497440"
+    ],
+    "request": 2562,
+    "request_kind": "formalization",
+    "source_digest": "8e9c119c6fd1617f486c47f5c0950e1f09b9348bbc046af4b1a100584e73beee",
+    "state": "preparing",
+    "statement": "For d=2 in A229637 the canonical two-column count at each n≥1 equals A229600(n) under even-row swaps and canonical relabelling. For one row of width k the count is 0,0,1 for k=1,2,3 and binomial(k−1,2)2^(k−4)=A052482(k−2) for k≥4.",
+    "target": null,
+    "title": "[Formalization] For d=2 in A229637 the canonical two-column count at each n≥1 equals A229600(n) under even-row swaps and canonical relabelling. For one row of width k the count is 0,0,1 for k=1,2,3 … | DOI:10.5281/zenodo.24497440 | Corollaries 5–6, pp. 5–6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.04809v2\n- Public source: https://arxiv.org/abs/2610.04809v2\n- Source location: §10, Conjecture 10.1, p. 62 (generalization here)\n- Note location: Theorem 1 and proof, §§1–2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and proof, §§1–2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n ≥ 1 and integers i ≤ bᵢ ≤ n with b nondecreasing, let Aᵢⱼ = 1 if j ≤ bᵢ and 0 otherwise. Write P(S) for its principal permanent on S, P(∅)=1, and F_s for the product of P o… | No DOI | §10, Conjecture 10.1, p. 62 (generalization here)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Unifies many cuts and arbitrary deletions and preserves the stronger comparison before multiplication.",
+    "references": [
+      "https://arxiv.org/abs/2610.04809v2"
+    ],
+    "request": 2563,
+    "request_kind": "formalization",
+    "source_digest": "d83ba6556a48c88d4fb217e07fb3ec19c9f28495d094a98ee9a66ab42942a563",
+    "state": "preparing",
+    "statement": "For n ≥ 1 and integers i ≤ bᵢ ≤ n with b nondecreasing, let Aᵢⱼ = 1 if j ≤ bᵢ and 0 otherwise. Write P(S) for its principal permanent on S, P(∅)=1, and F_s for the product of P over residues in [n] modulo s. After deleting any k indices, 0 ≤ k ≤ n, partition the remaining increasing list into r ≥ 1 consecutive blocks, possibly empty. For every integer s ≥ r+k the product of P on the blocks is at least F_s. More precisely the list of counts |B∩[i,bᵢ]| for each surviving i in its block B, padded with k ones and sorted decreasingly, dominates coordinatewise the decreasing rearrangement of 1+floor((bᵢ−i)/s) for all i.",
+    "target": null,
+    "title": "[Formalization] For n ≥ 1 and integers i ≤ bᵢ ≤ n with b nondecreasing, let Aᵢⱼ = 1 if j ≤ bᵢ and 0 otherwise. Write P(S) for its principal permanent on S, P(∅)=1, and F_s for the product of P o… | No DOI | §10, Conjecture 10.1, p. 62 (generalization here)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.04809v2\n- Public source: https://arxiv.org/abs/2610.04809v2\n- Source location: §10, Conjecture 10.1, p. 62 (sharpness of the extension here)\n- Note location: Theorem 1, sharpness paragraph in §2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, sharpness paragraph in §2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n ≥ 1 and integers i ≤ bᵢ ≤ n with b nondecreasing, let Aᵢⱼ = 1 if j ≤ bᵢ and 0 otherwise. Write P(S) for its principal permanent on S, P(∅)=1, and F_s for the pr… | No DOI | §10, Conjecture 10.1, p. 62 (sharpness of the extension here)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies optimality uniformly in n.",
+    "references": [
+      "https://arxiv.org/abs/2610.04809v2"
+    ],
+    "request": 2564,
+    "request_kind": "formalization",
+    "source_digest": "0cd26c1a21ba0752fded832f2bb7f91921ab3e14b08ac4d4b68a361e747674ed",
+    "state": "preparing",
+    "statement": "For n ≥ 1 and integers i ≤ bᵢ ≤ n with b nondecreasing, let Aᵢⱼ = 1 if j ≤ bᵢ and 0 otherwise. Write P(S) for its principal permanent on S, P(∅)=1, and F_s for the product of P over residues in [n] modulo s. For any integers r ≥ 1, k ≥ 0 and 1 ≤ s < r+k, taking n=r+k, all bᵢ=n, deleting k indices and using r singleton blocks gives block product 1 < F_s.",
+    "target": null,
+    "title": "[Formalization] For n ≥ 1 and integers i ≤ bᵢ ≤ n with b nondecreasing, let Aᵢⱼ = 1 if j ≤ bᵢ and 0 otherwise. Write P(S) for its principal permanent on S, P(∅)=1, and F_s for the pr… | No DOI | §10, Conjecture 10.1, p. 62 (sharpness of the extension here)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.04809v2\n- Public source: https://arxiv.org/abs/2610.04809v2\n- Source location: §§5–6, Theorems 5.1–5.2 and Corollaries 6.5–6.6, pp. 22–27\n- Note location: Corollary 3, first display",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, first display, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n ≥ 1 and integers i ≤ bᵢ ≤ n with b nondecreasing, let Aᵢⱼ = 1 if j ≤ bᵢ and 0 otherwise. Write P(S) for its principal permanent on S, P(∅)=1, and F_s for the produ… | No DOI | §§5–6, Theorems 5.1–5.2 and Corollaries 6.5–6.6, pp. 22–27” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Covers both the one-cut and the singleton bounds at all larger moduli.",
+    "references": [
+      "https://arxiv.org/abs/2610.04809v2"
+    ],
+    "request": 2565,
+    "request_kind": "formalization",
+    "source_digest": "7de8ebc888daf73af5296f71d609cda7272867d0e6935d415243397d324e6798",
+    "state": "preparing",
+    "statement": "For n ≥ 1 and integers i ≤ bᵢ ≤ n with b nondecreasing, let Aᵢⱼ = 1 if j ≤ bᵢ and 0 otherwise. Write P(S) for its principal permanent on S, P(∅)=1, and F_s for the product of P over residues in [n] modulo s. For every h,p in [n] and integer s ≥ 2, P([1,h])P([h+1,n]) ≥ F_s and P([n]∖{p})P({p}) ≥ F_s.",
+    "target": null,
+    "title": "[Formalization] For n ≥ 1 and integers i ≤ bᵢ ≤ n with b nondecreasing, let Aᵢⱼ = 1 if j ≤ bᵢ and 0 otherwise. Write P(S) for its principal permanent on S, P(∅)=1, and F_s for the produ… | No DOI | §§5–6, Theorems 5.1–5.2 and Corollaries 6.5–6.6, pp. 22–27",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.04809v2\n- Public source: https://arxiv.org/abs/2610.04809v2\n- Source location: §6, Theorem 6.4, p. 26 (extended range here)\n- Note location: §2, first sentence of the proof and Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, first sentence of the proof and Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n ≥ 1 and integers i ≤ bᵢ ≤ n with b nondecreasing, let Aᵢⱼ = 1 if j ≤ bᵢ and 0 otherwise. Write P(S) for its principal permanent on S, P(∅)=1, and F_s for the product of P over r… | No DOI | §6, Theorem 6.4, p. 26 (extended range here)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives a rowwise proof of the chain including its endpoint cases.",
+    "references": [
+      "https://arxiv.org/abs/2610.04809v2"
+    ],
+    "request": 2566,
+    "request_kind": "formalization",
+    "source_digest": "52f94374b05c85bc352aaef30d247b9be5b6fe469e0f93c36f4f6743954b5a6a",
+    "state": "preparing",
+    "statement": "For n ≥ 1 and integers i ≤ bᵢ ≤ n with b nondecreasing, let Aᵢⱼ = 1 if j ≤ bᵢ and 0 otherwise. Write P(S) for its principal permanent on S, P(∅)=1, and F_s for the product of P over residues in [n] modulo s. For every integer s ≥ 1, F_s = ∏_{i=1}^n (1+floor((bᵢ−i)/s)) ≥ F_{s+1}.",
+    "target": null,
+    "title": "[Formalization] For n ≥ 1 and integers i ≤ bᵢ ≤ n with b nondecreasing, let Aᵢⱼ = 1 if j ≤ bᵢ and 0 otherwise. Write P(S) for its principal permanent on S, P(∅)=1, and F_s for the product of P over r… | No DOI | §6, Theorem 6.4, p. 26 (extended range here)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.25785\n- arXiv: https://arxiv.org/abs/2611.25785v1\n- Public source: https://arxiv.org/pdf/2611.25785v1\n- Source location: §2 (25)–(26), §3 Proposition 11 and Conjecture 13, pp. 4, 9\n- Note location: Theorem 1, §1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, §1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n=2m≥6 and a∈K× with |K|≥2n, among two-row matrices over K with pairwise independent columns, the permutations preserving −V/U=a universally … | DOI:10.48550/arxiv.2611.25785 | §2 (25)–(26), §3 Proposition 11 and Conjecture 13, pp. 4, 9” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the level-one theorem to other levels and finite fields and proves the exceptional converse.",
+    "references": [
+      "https://arxiv.org/abs/2611.25785v1",
+      "https://arxiv.org/pdf/2611.25785v1",
+      "https://doi.org/10.48550/arxiv.2611.25785"
+    ],
+    "request": 2567,
+    "request_kind": "formalization",
+    "source_digest": "0a9983e386c1f994574b49160b0338db34f62a548e2d66b228e9c4fb75089cfd",
+    "state": "preparing",
+    "statement": "For n=2m≥6 and a∈K× with |K|≥2n, among two-row matrices over K with pairwise independent columns, the permutations preserving −V/U=a universally form the opposite-pair stabilizer of order 48 if (n,a)=(6,1), otherwise D_n if a²=1 and the order-n subgroup of D_n preserving both alternating matchings individually if a²≠1. U and V are the products of cyclically oriented consecutive minors starting at odd and even indices respectively.",
+    "target": null,
+    "title": "[Formalization] For n=2m≥6 and a∈K× with |K|≥2n, among two-row matrices over K with pairwise independent columns, the permutations preserving −V/U=a universally … | DOI:10.48550/arxiv.2611.25785 | §2 (25)–(26), §3 Proposition 11 and Conjecture 13, pp. 4, 9",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.25785\n- arXiv: https://arxiv.org/abs/2611.25785v1\n- Public source: https://arxiv.org/pdf/2611.25785v1\n- Source location: §2 (25)–(26), p. 4, affine-level extension\n- Note location: Lemma 2, §2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, §2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For even n≥6, |K|≥2n and a∈K×, set F=a∏_{i odd}(x_{i+1}−x_i)+∏_{i even}(x_{i+1}−x_i) on cyclic indices 1,…,n. A permutation preserves its zero set on distinct K-c… | DOI:10.48550/arxiv.2611.25785 | §2 (25)–(26), p. 4, affine-level extension” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the finite grid argument in arbitrary characteristic.",
+    "references": [
+      "https://arxiv.org/abs/2611.25785v1",
+      "https://arxiv.org/pdf/2611.25785v1",
+      "https://doi.org/10.48550/arxiv.2611.25785"
+    ],
+    "request": 2568,
+    "request_kind": "formalization",
+    "source_digest": "36190dad94060df21a7b98ec562b4279a7e11290e5a78da3f2b6b54c152df17e",
+    "state": "preparing",
+    "statement": "For even n≥6, |K|≥2n and a∈K×, set F=a∏_{i odd}(x_{i+1}−x_i)+∏_{i even}(x_{i+1}−x_i) on cyclic indices 1,…,n. A permutation preserves its zero set on distinct K-coordinates iff the permuted polynomial is a nonzero scalar multiple of F.",
+    "target": null,
+    "title": "[Formalization] For even n≥6, |K|≥2n and a∈K×, set F=a∏_{i odd}(x_{i+1}−x_i)+∏_{i even}(x_{i+1}−x_i) on cyclic indices 1,…,n. A permutation preserves its zero set on distinct K-c… | DOI:10.48550/arxiv.2611.25785 | §2 (25)–(26), p. 4, affine-level extension",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.25785\n- arXiv: https://arxiv.org/abs/2611.25785v1\n- Public source: https://arxiv.org/pdf/2611.25785v1\n- Source location: §3 (53) and Conjecture 13, p. 9, generalization of the level-one setting\n- Note location: §3, pair counts and determinant in the proof of Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, pair counts and determinant in the proof of Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For F as in Lemma 2, m=n/2, the counts of support monomials containing a given distinct pair are 2^(m−2) on edges, 2^(m−1) for noned… | DOI:10.48550/arxiv.2611.25785 | §3 (53) and Conjecture 13, p. 9, generalization of the level-one setting” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the precise cancellation responsible for enhanced symmetry.",
+    "references": [
+      "https://arxiv.org/abs/2611.25785v1",
+      "https://arxiv.org/pdf/2611.25785v1",
+      "https://doi.org/10.48550/arxiv.2611.25785"
+    ],
+    "request": 2569,
+    "request_kind": "formalization",
+    "source_digest": "faae00e76fc1315ac52aa81688b04bffdfe9f859f74b8bd70c7553d7b073c3a4",
+    "state": "preparing",
+    "statement": "For F as in Lemma 2, m=n/2, the counts of support monomials containing a given distinct pair are 2^(m−2) on edges, 2^(m−1) for nonedges of opposite parity, and 2^(m−1)−δ for equal parity, where δ=2 if a=(−1)^(m+1) and δ=1 otherwise. For n=6,a=1, F equals minus the determinant with rows (1,x_i+x_{i+3},x_i x_{i+3}) for i=1,2,3.",
+    "target": null,
+    "title": "[Formalization] For F as in Lemma 2, m=n/2, the counts of support monomials containing a given distinct pair are 2^(m−2) on edges, 2^(m−1) for noned… | DOI:10.48550/arxiv.2611.25785 | §3 (53) and Conjecture 13, p. 9, generalization of the level-one setting",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.25785\n- arXiv: https://arxiv.org/abs/2611.25785v1\n- Public source: https://arxiv.org/pdf/2611.25785v1\n- Source location: §2 (15)–(16), (24)–(26), Theorem 7(ii), §3 Proposition 11 and Conjecture 13\n- Note location: Corollary 3, §4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, §4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n=2m≥4 over a field K, assume n=4 or |K|≥2n. A two-row matrix with all pairwise minors nonzero is equivalent by GL₂ and unit … | DOI:10.48550/arxiv.2611.25785 | §2 (15)–(16), (24)–(26), Theorem 7(ii), §3 Proposition 11 and Conjecture 13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the arbitrary-field normalization criterion and exact characteristic exceptions beyond ℂ(X).",
+    "references": [
+      "https://arxiv.org/abs/2611.25785v1",
+      "https://arxiv.org/pdf/2611.25785v1",
+      "https://doi.org/10.48550/arxiv.2611.25785"
+    ],
+    "request": 2570,
+    "request_kind": "formalization",
+    "source_digest": "94e287a6ffeb304d72aa0a348556090898d5732bff45877f41a1b3781fcdf1c1",
+    "state": "preparing",
+    "statement": "For n=2m≥4 over a field K, assume n=4 or |K|≥2n. A two-row matrix with all pairwise minors nonzero is equivalent by GL₂ and unit column scalings to a unique representative with first three columns (0,−1),(1,0),(1,1) and sorted cycle minors one iff U+V=0. Permutations always admitting this renormalization on normalized inputs form D_n except at n=6 (full opposite-pair stabilizer) and n=4 in characteristics 2 or 3 (S₄, empty locus in characteristic 2).",
+    "target": null,
+    "title": "[Formalization] For n=2m≥4 over a field K, assume n=4 or |K|≥2n. A two-row matrix with all pairwise minors nonzero is equivalent by GL₂ and unit … | DOI:10.48550/arxiv.2611.25785 | §2 (15)–(16), (24)–(26), Theorem 7(ii), §3 Proposition 11 and Conjecture 13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.25785\n- arXiv: https://arxiv.org/abs/2611.25785v1\n- Public source: https://arxiv.org/pdf/2611.25785v1\n- Source location: Remark 15, pp. 10–11, complementary rank specialization\n- Note location: Corollary 4, §4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, §4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For even n≥6 and |K|≥2n, consider (n−2)×n matrices over K with all maximal minors nonzero and all increasingly ordered maximal minors on cyclic inter… | DOI:10.48550/arxiv.2611.25785 | Remark 15, pp. 10–11, complementary rank specialization” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Transfers the symmetry classification to a precise higher-rank locus.",
+    "references": [
+      "https://arxiv.org/abs/2611.25785v1",
+      "https://arxiv.org/pdf/2611.25785v1",
+      "https://doi.org/10.48550/arxiv.2611.25785"
+    ],
+    "request": 2571,
+    "request_kind": "formalization",
+    "source_digest": "c5051985da7ddba07a50385f7e510010bd21ae28249bcbbfab15bbfeff50e376",
+    "state": "preparing",
+    "statement": "For even n≥6 and |K|≥2n, consider (n−2)×n matrices over K with all maximal minors nonzero and all increasingly ordered maximal minors on cyclic intervals equal to one. The permutations taking every such matrix to an equivalent such matrix under invertible row operations and unit column scalings form D_n for n≥8 and the stabilizer of {{1,4},{2,5},{3,6}} for n=6.",
+    "target": null,
+    "title": "[Formalization] For even n≥6 and |K|≥2n, consider (n−2)×n matrices over K with all maximal minors nonzero and all increasingly ordered maximal minors on cyclic inter… | DOI:10.48550/arxiv.2611.25785 | Remark 15, pp. 10–11, complementary rank specialization",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.4213/im9488e\n- Public source: https://m.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=9488&what=fullteng&option_lang=eng\n- Source location: §4.6, Conjecture 4.79, p. 1217\n- Note location: Theorem 1, §2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, §2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each finite field F of order q, on A=F⋉F^(q+1) with square-zero maximal ideal I and axes indexed by F∪{∞}, take Q_i(a,x)=(a,L_i(x)e_i) with L_t=x_0−tx_∞ and L_∞=x_∞. This is a T-ma… | DOI:10.4213/im9488e | §4.6, Conjecture 4.79, p. 1217” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the binary certificate to all finite fields.",
+    "references": [
+      "https://doi.org/10.4213/im9488e",
+      "https://m.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=9488&what=fullteng&option_lang=eng"
+    ],
+    "request": 2572,
+    "request_kind": "formalization",
+    "source_digest": "d48eaaa1136d960a4ea72f3a4a401fa8a6de21284d5008e1ac75bcf958570a44",
+    "state": "preparing",
+    "statement": "For each finite field F of order q, on A=F⋉F^(q+1) with square-zero maximal ideal I and axes indexed by F∪{∞}, take Q_i(a,x)=(a,L_i(x)e_i) with L_t=x_0−tx_∞ and L_∞=x_∞. This is a T-map, d=q+1, Δ(I)=Q(I)=I, every generating tuple passes the colon test and no f has Q(f)=I.",
+    "target": null,
+    "title": "[Formalization] For each finite field F of order q, on A=F⋉F^(q+1) with square-zero maximal ideal I and axes indexed by F∪{∞}, take Q_i(a,x)=(a,L_i(x)e_i) with L_t=x_0−tx_∞ and L_∞=x_∞. This is a T-ma… | DOI:10.4213/im9488e | §4.6, Conjecture 4.79, p. 1217",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.4213/im9488e\n- Public source: https://m.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=9488&what=fullteng&option_lang=eng\n- Source location: Definition 4.68, p. 1214 and Lemma 4.81, p. 1217\n- Note location: Lemma 2 and Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2 and Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let (A,m) be a commutative Noetherian local F-algebra with residue field F via the structure map, Q a finite family of F-linear endomorphisms satisfying Q(af) ⊆ Q(f) … | DOI:10.4213/im9488e | Definition 4.68, p. 1214 and Lemma 4.81, p. 1217” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Links generic and pointwise ideal tests to ranks.",
+    "references": [
+      "https://doi.org/10.4213/im9488e",
+      "https://m.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=9488&what=fullteng&option_lang=eng"
+    ],
+    "request": 2573,
+    "request_kind": "formalization",
+    "source_digest": "d0c001c78ca71e3e9dfe1e87a252fd0e44c36ba0242b65c178615c61fdb2eb3e",
+    "state": "preparing",
+    "statement": "Let (A,m) be a commutative Noetherian local F-algebra with residue field F via the structure map, Q a finite family of F-linear endomorphisms satisfying Q(af) ⊆ Q(f) for their value ideals, I an ideal, J=Δ(I) and d=dim_F(I/mI). Assume Q(J)=I. For any tuple g generating J put S=A[y], σ=Σ yᵢgᵢ, K=(Q(σ):IS) and M(y) the matrix of component columns modulo mI. K escapes mS iff M has generic rank d. For each λ∈F^r, Q(Σλᵢgᵢ)=I iff rank M(λ)=d iff some polynomial of K reduces to a nonzero value at λ.",
+    "target": null,
+    "title": "[Formalization] Let (A,m) be a commutative Noetherian local F-algebra with residue field F via the structure map, Q a finite family of F-linear endomorphisms satisfying Q(af) ⊆ Q(f) … | DOI:10.4213/im9488e | Definition 4.68, p. 1214 and Lemma 4.81, p. 1217",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.4213/im9488e\n- Public source: https://m.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=9488&what=fullteng&option_lang=eng\n- Source location: Theorem 4.76, p. 1216 and Conjecture 4.79, p. 1217\n- Note location: Theorem 1 and §3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and §3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let (A,m) be a commutative Noetherian local F-algebra with residue field F via the structure map, Q a finite family of F-linear endomorphisms satisfying Q(af) ⊆ Q(f… | DOI:10.4213/im9488e | Theorem 4.76, p. 1216 and Conjecture 4.79, p. 1217” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Proves the sharp positive range with an explicit tuple quantifier.",
+    "references": [
+      "https://doi.org/10.4213/im9488e",
+      "https://m.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=9488&what=fullteng&option_lang=eng"
+    ],
+    "request": 2574,
+    "request_kind": "formalization",
+    "source_digest": "96875a9d191154e155e4116d7ca34f618f3c5d7ca55921cbbba0bce8f4a23f02",
+    "state": "preparing",
+    "statement": "Let (A,m) be a commutative Noetherian local F-algebra with residue field F via the structure map, Q a finite family of F-linear endomorphisms satisfying Q(af) ⊆ Q(f) for their value ideals, I an ideal, J=Δ(I) and d=dim_F(I/mI). Over infinite F or |F|≥d, I=Q(f) for some f iff Q(J)=I and some ideal-generating tuple g of J satisfies (Q(Σ yᵢgᵢ):I A[y]) ⊈ m A[y]. Necessity holds over every field.",
+    "target": null,
+    "title": "[Formalization] Let (A,m) be a commutative Noetherian local F-algebra with residue field F via the structure map, Q a finite family of F-linear endomorphisms satisfying Q(af) ⊆ Q(f… | DOI:10.4213/im9488e | Theorem 4.76, p. 1216 and Conjecture 4.79, p. 1217",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.4213/im9488e\n- Public source: https://m.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=9488&what=fullteng&option_lang=eng\n- Source location: Question 1.2, p. 1186 and Algorithm 4.82, p. 1217\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let (A,m) be a commutative Noetherian local F-algebra with residue field F via the structure map, Q a finite family of F-linear endomorphisms satisfying Q(af) ⊆ Q(f)… | DOI:10.4213/im9488e | Question 1.2, p. 1186 and Algorithm 4.82, p. 1217” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives an exact all-size test.",
+    "references": [
+      "https://doi.org/10.4213/im9488e",
+      "https://m.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=9488&what=fullteng&option_lang=eng"
+    ],
+    "request": 2575,
+    "request_kind": "formalization",
+    "source_digest": "fdfe859ff039ddbb7da64d2d9d660f2281b48b2921ce59416d1b3a76df577674",
+    "state": "preparing",
+    "statement": "Let (A,m) be a commutative Noetherian local F-algebra with residue field F via the structure map, Q a finite family of F-linear endomorphisms satisfying Q(af) ⊆ Q(f) for their value ideals, I an ideal, J=Δ(I) and d=dim_F(I/mI). For |F|=q and Q(J)=I one can augment any ideal-generating tuple of J to span the F-image of f↦C(f)=([Q_j(f)])_j modulo mI. For any such augmented tuple g, I is T-principal iff some d-rowed maximal minor of Σ yᵢ C(gᵢ) has nonzero remainder modulo (yᵢ^q−yᵢ)ᵢ.",
+    "target": null,
+    "title": "[Formalization] Let (A,m) be a commutative Noetherian local F-algebra with residue field F via the structure map, Q a finite family of F-linear endomorphisms satisfying Q(af) ⊆ Q(f)… | DOI:10.4213/im9488e | Question 1.2, p. 1186 and Algorithm 4.82, p. 1217",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.4213/im9488e\n- Public source: https://m.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=9488&what=fullteng&option_lang=eng\n- Source location: Conjecture 4.79, p. 1217, extremal case\n- Note location: Theorem 5 and Corollary 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 5 and Corollary 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let (A,m) be a commutative Noetherian local F-algebra with residue field F via the structure map, Q a finite family of F-linear endomorphisms satisfying Q(af) ⊆ Q(f) for their… | DOI:10.4213/im9488e | Conjecture 4.79, p. 1217, extremal case” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Explains the structure of every first failure.",
+    "references": [
+      "https://doi.org/10.4213/im9488e",
+      "https://m.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=9488&what=fullteng&option_lang=eng"
+    ],
+    "request": 2576,
+    "request_kind": "formalization",
+    "source_digest": "f387339e83131ddecae4a4dd50e236277f965f2be5da6d66f06f418539ef04ce",
+    "state": "preparing",
+    "statement": "Let (A,m) be a commutative Noetherian local F-algebra with residue field F via the structure map, Q a finite family of F-linear endomorphisms satisfying Q(af) ⊆ Q(f) for their value ideals, I an ideal, J=Δ(I) and d=dim_F(I/mI). For |F|=q, d=q+1, Q(J)=I and I not T-principal, every tuple generating J that passes Definition 4.68 contains g,h such that uC(g)+vC(h), where C(f) has columns [Q_j(f)] modulo mI, is equivalent by constant invertible row and column operations to [diag((u−tv)_{t∈F},v) | 0]. Each nonzero direction has rank q. Any two distinct directions give value ideals summing to I and two is minimal.",
+    "target": null,
+    "title": "[Formalization] Let (A,m) be a commutative Noetherian local F-algebra with residue field F via the structure map, Q a finite family of F-linear endomorphisms satisfying Q(af) ⊆ Q(f) for their… | DOI:10.4213/im9488e | Conjecture 4.79, p. 1217, extremal case",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.4213/im9488e\n- Public source: https://m.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=9488&what=fullteng&option_lang=eng\n- Source location: Proposition 4.69, p. 1214\n- Note location: Example 7",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Example 7, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every field F there is a finite-dimensional commutative local F-algebra with residue field F, a T-map Q and a T-principal ideal W with two minimal generating tuples for Δ(W) of length f… | DOI:10.4213/im9488e | Proposition 4.69, p. 1214” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates tuple dependence from the rational-point obstruction.",
+    "references": [
+      "https://doi.org/10.4213/im9488e",
+      "https://m.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=9488&what=fullteng&option_lang=eng"
+    ],
+    "request": 2577,
+    "request_kind": "formalization",
+    "source_digest": "5a901bd395d71e2ffe05fcb3e3bed410d81661a07d07b30a53a6022bf383963b",
+    "state": "preparing",
+    "statement": "For every field F there is a finite-dimensional commutative local F-algebra with residue field F, a T-map Q and a T-principal ideal W with two minimal generating tuples for Δ(W) of length four, exactly one of which passes the colon test of Definition 4.68.",
+    "target": null,
+    "title": "[Formalization] For every field F there is a finite-dimensional commutative local F-algebra with residue field F, a T-map Q and a T-principal ideal W with two minimal generating tuples for Δ(W) of length f… | DOI:10.4213/im9488e | Proposition 4.69, p. 1214",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.20890v1\n- Public source: https://arxiv.org/pdf/2610.20890v1\n- Source location: Definition 1, p. 4\n- Note location: §1, root convention",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §1, root convention, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any finite poset with least element and at least two elements, a singleton mapped to a maximal point satisfies the path-count identity of Definition 1 and is not surjective. | No DOI | Definition 1, p. 4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Distinguishes the literal identity from the intended rooted lattice.",
+    "references": [
+      "https://arxiv.org/abs/2610.20890v1",
+      "https://arxiv.org/pdf/2610.20890v1"
+    ],
+    "request": 2578,
+    "request_kind": "formalization",
+    "source_digest": "6e958c952b1b1fa372d7f91c08b43631ccf933b47220e5ca909d2d254881fefa",
+    "state": "preparing",
+    "statement": "For any finite poset with least element and at least two elements, a singleton mapped to a maximal point satisfies the path-count identity of Definition 1 and is not surjective.",
+    "target": null,
+    "title": "[Formalization] For any finite poset with least element and at least two elements, a singleton mapped to a maximal point satisfies the path-count identity of Definition 1 and is not surjective. | No DOI | Definition 1, p. 4",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.20890v1\n- Public source: https://arxiv.org/pdf/2610.20890v1\n- Source location: Remark 4, p. 14\n- Note location: §1, forest construction",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §1, forest construction, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any finite forest ordered by ancestry, add a least element with two incomparable covers and let each forest root cover both. Its split lattice is rank-isomorphic to the downsets by separation, equivalently to… | No DOI | Remark 4, p. 14” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Transfers rooted subtree counts to arbitrary forest realizations.",
+    "references": [
+      "https://arxiv.org/abs/2610.20890v1",
+      "https://arxiv.org/pdf/2610.20890v1"
+    ],
+    "request": 2579,
+    "request_kind": "formalization",
+    "source_digest": "fd3ccdb481c4efa9c2864b526699bc131ecc7cc09b748df7f84839c66ec77339",
+    "state": "preparing",
+    "statement": "For any finite forest ordered by ancestry, add a least element with two incomparable covers and let each forest root cover both. Its split lattice is rank-isomorphic to the downsets by separation, equivalently to connected induced subtrees containing an added common root with size shifted by one.",
+    "target": null,
+    "title": "[Formalization] For any finite forest ordered by ancestry, add a least element with two incomparable covers and let each forest root cover both. Its split lattice is rank-isomorphic to the downsets by separation, equivalently to… | No DOI | Remark 4, p. 14",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.20890v1\n- Public source: https://arxiv.org/pdf/2610.20890v1\n- Source location: Question 1, §4 p. 23\n- Note location: Theorem 1, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In that construction take two chains on p,q vertices ending in h,l additional leaves respectively, all positive with p≥l and q≥h. For j≥0 the count at p+q+j is C(h+l,j)+Σ_{i>j}(C(h,i)+C(l,i)), with coefficie… | No DOI | Question 1, §4 p. 23” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the symmetric finite witness to the two-parameter leaf counts.",
+    "references": [
+      "https://arxiv.org/abs/2610.20890v1",
+      "https://arxiv.org/pdf/2610.20890v1"
+    ],
+    "request": 2580,
+    "request_kind": "formalization",
+    "source_digest": "ee0174ba5ed0ec2cccbd816e8fe66acfaff35fe85815d2a276cdfca27973d883",
+    "state": "preparing",
+    "statement": "In that construction take two chains on p,q vertices ending in h,l additional leaves respectively, all positive with p≥l and q≥h. For j≥0 the count at p+q+j is C(h+l,j)+Σ_{i>j}(C(h,i)+C(l,i)), with coefficients outside range zero.",
+    "target": null,
+    "title": "[Formalization] In that construction take two chains on p,q vertices ending in h,l additional leaves respectively, all positive with p≥l and q≥h. For j≥0 the count at p+q+j is C(h+l,j)+Σ_{i>j}(C(h,i)+C(l,i)), with coefficie… | No DOI | Question 1, §4 p. 23",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.20890v1\n- Public source: https://arxiv.org/pdf/2610.20890v1\n- Source location: Question 1, §4 p. 23\n- Note location: Corollary 2 and following paragraph, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2 and following paragraph, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer N≥13 some rooted N-element poset has a distributive path-cover lattice with ranks 11,10,11 starting at N−8, hence neither log-concave nor unimodal. For all N≥15 one can instead obtain 15,14… | No DOI | Question 1, §4 p. 23” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies both infinite families.",
+    "references": [
+      "https://arxiv.org/abs/2610.20890v1",
+      "https://arxiv.org/pdf/2610.20890v1"
+    ],
+    "request": 2581,
+    "request_kind": "formalization",
+    "source_digest": "00d761406d5050a1b594aa19db0bdc0cf5220aa2c9f79c7eaf51902868ad3afc",
+    "state": "preparing",
+    "statement": "For every integer N≥13 some rooted N-element poset has a distributive path-cover lattice with ranks 11,10,11 starting at N−8, hence neither log-concave nor unimodal. For all N≥15 one can instead obtain 15,14,17 starting at N−9.",
+    "target": null,
+    "title": "[Formalization] For every integer N≥13 some rooted N-element poset has a distributive path-cover lattice with ranks 11,10,11 starting at N−8, hence neither log-concave nor unimodal. For all N≥15 one can instead obtain 15,14… | No DOI | Question 1, §4 p. 23",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.20890v1\n- Public source: https://arxiv.org/pdf/2610.20890v1\n- Source location: Proposition 7, p. 14 and Question 2, §4 p. 23\n- Note location: Theorem 3, pp. 2–3, necessity",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, pp. 2–3, necessity, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite rooted base the split lattice is a sublattice of the product of partition lattices on the multiple-path vertices. A partial tuple extends iff it respects every chain com… | No DOI | Proposition 7, p. 14 and Question 2, §4 p. 23” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Recovers the intrinsic coordinate data including realizability of partial tuples.",
+    "references": [
+      "https://arxiv.org/abs/2610.20890v1",
+      "https://arxiv.org/pdf/2610.20890v1"
+    ],
+    "request": 2582,
+    "request_kind": "formalization",
+    "source_digest": "2b78cd482f51d61abe9008cc26f689ba6db3d6b83d98395c7b4be451b49ad34b",
+    "state": "preparing",
+    "statement": "For a finite rooted base the split lattice is a sublattice of the product of partition lattices on the multiple-path vertices. A partial tuple extends iff it respects every chain composite between specified vertices. The projection kernels are exactly the maximal proper congruences, and missing bottom–top pairs recover the strict order.",
+    "target": null,
+    "title": "[Formalization] For a finite rooted base the split lattice is a sublattice of the product of partition lattices on the multiple-path vertices. A partial tuple extends iff it respects every chain com… | No DOI | Proposition 7, p. 14 and Question 2, §4 p. 23",
     "translations": {}
   }
 ]
