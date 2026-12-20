@@ -5226,7 +5226,7 @@
     "request": 2450,
     "request_kind": "formalization",
     "source_digest": "f14bb96bbbc94fbf252b1693a08cd0ac7530d0e1457ce572378b9c40f5855856",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Bound concurrent triple extensions by seven",
@@ -6193,6 +6193,943 @@
     "statement": "For n ≥ 2 the minimum fold count over all good colorings of T(n) with more than two changes on each of the three boundary rings is 3n+4, attained by swapping two distinct corners of B_n.",
     "target": null,
     "title": "[Formalization] For n ≥ 2 the minimum fold count over all good colorings of T(n) with more than two changes on each of the three boundary rings is 3n+4, attained by swappi… | DOI:10.48550/arxiv.2611.12065 | §4.3, p. 10, extended to three nonsaturated rings",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.09136v1\n- Public source: https://arxiv.org/pdf/2611.09136v1\n- Source location: Proposition 31 and Remark 32 p. 13\n- Note location: §3 after Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3 after Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For two synchronizable complete finite DFAs with nonempty state sets over a common finite nonempty alphabet, let r,s,m be their respective reset thresholds and that of their direct product, and… | No DOI | Proposition 31 and Remark 32 p. 13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Makes the unrestricted minimum exact and exhibits strict loss.",
+    "references": [
+      "https://arxiv.org/abs/2611.09136v1",
+      "https://arxiv.org/pdf/2611.09136v1"
+    ],
+    "request": 2474,
+    "request_kind": "formalization",
+    "source_digest": "9b35a5d2b58acfe856b5f99e474436ea05355738a0281102df82c3398c9bb74b",
+    "state": "preparing",
+    "statement": "For two synchronizable complete finite DFAs with nonempty state sets over a common finite nonempty alphabet, let r,s,m be their respective reset thresholds and that of their direct product, and x,y the least product reset lengths starting with a shortest first or second reset respectively. For commutative factors m equals the minimum sum of coordinatewise maxima of two factor reset count vectors. For every n>1 there exist commutative ternary factors with r=s=n, m=n+1 and minimum 2n when both resets must be shortest.",
+    "target": null,
+    "title": "[Formalization] For two synchronizable complete finite DFAs with nonempty state sets over a common finite nonempty alphabet, let r,s,m be their respective reset thresholds and that of their direct product, and… | No DOI | Proposition 31 and Remark 32 p. 13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.09136v1\n- Public source: https://arxiv.org/pdf/2611.09136v1\n- Source location: Proposition 44 p. 18 and §7 p. 19, bullet 3\n- Note location: Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite complete deterministic Mealy factors over a common nonempty alphabet with finite homing thresholds, let r,s,m be factor and paired-output product thresholds and x,y the shor… | No DOI | Proposition 44 p. 18 and §7 p. 19, bullet 3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Includes the reduced realization obtained by signaling first entry into the absorbing quotient.",
+    "references": [
+      "https://arxiv.org/abs/2611.09136v1",
+      "https://arxiv.org/pdf/2611.09136v1"
+    ],
+    "request": 2475,
+    "request_kind": "formalization",
+    "source_digest": "507b863cf3ffff00a9fe32b005606572328261e8858fa116b4b8bda206aacaeb",
+    "state": "preparing",
+    "statement": "For finite complete deterministic Mealy factors over a common nonempty alphabet with finite homing thresholds, let r,s,m be factor and paired-output product thresholds and x,y the shortest product homing lengths with shortest respective homing prefixes. Exactly max(r,s) ≤ m ≤ x,y ≤ r+s with x=m if m=r and y=m if m=s occurs, even for reduced binary input and output factors. The maximum better-order excess is max(0,min(r,s)−1). The lower endpoint is equivalent to a shortest larger-factor homing word homing both, the upper for positive thresholds to absence of compatible overlapping minimal homing blocks with union length below r+s. Both hold for rs=0.",
+    "target": null,
+    "title": "[Formalization] For finite complete deterministic Mealy factors over a common nonempty alphabet with finite homing thresholds, let r,s,m be factor and paired-output product thresholds and x,y the shor… | No DOI | Proposition 44 p. 18 and §7 p. 19, bullet 3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.09136v1\n- Public source: https://arxiv.org/pdf/2611.09136v1\n- Source location: Propositions 12 and 15 p. 7, Propositions 45–46 p. 19\n- Note location: Corollary 6, first two claims",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, first two claims, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite complete factors with finite reset thresholds r,s, either shortest factor word can be used first on its own tape in an optimal parallel reset of length max(r,s) or… | No DOI | Propositions 12 and 15 p. 7, Propositions 45–46 p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes prefix compatibility for independent inputs.",
+    "references": [
+      "https://arxiv.org/abs/2611.09136v1",
+      "https://arxiv.org/pdf/2611.09136v1"
+    ],
+    "request": 2476,
+    "request_kind": "formalization",
+    "source_digest": "452ee32879b24ce187d5a066dd29659adde0765db78324d6fd082b7a0b005034",
+    "state": "preparing",
+    "statement": "For finite complete factors with finite reset thresholds r,s, either shortest factor word can be used first on its own tape in an optimal parallel reset of length max(r,s) or an optimal disjoint-alphabet sequential reset of length r+s. This holds for homing with finite homing thresholds and paired or active-tape outputs respectively.",
+    "target": null,
+    "title": "[Formalization] For finite complete factors with finite reset thresholds r,s, either shortest factor word can be used first on its own tape in an optimal parallel reset of length max(r,s) or… | No DOI | Propositions 12 and 15 p. 7, Propositions 45–46 p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.09136v1\n- Public source: https://arxiv.org/pdf/2611.09136v1\n- Source location: Proposition 16 p. 8 and §7 p. 19, bullet 5\n- Note location: Corollary 6, union",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, union, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For two finite complete synchronizable DFAs on the same nonempty state set with disjoint alphabets and thresholds r,s ≥ 2, the attainable union thresholds are precisely 2 through min(r,… | No DOI | Proposition 16 p. 8 and §7 p. 19, bullet 5” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds attainment throughout the union interval.",
+    "references": [
+      "https://arxiv.org/abs/2611.09136v1",
+      "https://arxiv.org/pdf/2611.09136v1"
+    ],
+    "request": 2477,
+    "request_kind": "formalization",
+    "source_digest": "2e7c2598fc95d22f0981578d06c65576203a5a90e53e8b8332272c1bd0270b33",
+    "state": "preparing",
+    "statement": "For two finite complete synchronizable DFAs on the same nonempty state set with disjoint alphabets and thresholds r,s ≥ 2, the attainable union thresholds are precisely 2 through min(r,s). If min(r,s)=1 the union threshold is 1. If either threshold is zero all three are zero.",
+    "target": null,
+    "title": "[Formalization] For two finite complete synchronizable DFAs on the same nonempty state set with disjoint alphabets and thresholds r,s ≥ 2, the attainable union thresholds are precisely 2 through min(r,… | No DOI | Proposition 16 p. 8 and §7 p. 19, bullet 5",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1305.0336v1\n- Public source: https://arxiv.org/pdf/1305.0336v1\n- Source location: Figures 6–7 p. 9\n- Note location: §5, comparison",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §5, comparison, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the minimal binary recognizers of words containing abaab and babab respectively the product reset threshold is 8 and the shortest-prefix costs are 9 and 8 respectively. | No DOI | Figures 6–7 p. 9” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Distinguishes failure in one order from failure in both.",
+    "references": [
+      "https://arxiv.org/abs/1305.0336v1",
+      "https://arxiv.org/pdf/1305.0336v1"
+    ],
+    "request": 2478,
+    "request_kind": "formalization",
+    "source_digest": "5c50cc6794cbb2436b95029e6358876d8f5631710a4950f1887804d091a1e547",
+    "state": "preparing",
+    "statement": "For the minimal binary recognizers of words containing abaab and babab respectively the product reset threshold is 8 and the shortest-prefix costs are 9 and 8 respectively.",
+    "target": null,
+    "title": "[Formalization] For the minimal binary recognizers of words containing abaab and babab respectively the product reset threshold is 8 and the shortest-prefix costs are 9 and 8 respectively. | No DOI | Figures 6–7 p. 9",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.12065\n- arXiv: https://arxiv.org/abs/2611.12065v1\n- Public source: https://arxiv.org/pdf/2611.12065v1\n- Source location: §6, p. 11, second Question, extended to the next fold count\n- Note location: Theorem 1, second assertion",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, second assertion, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every n ≥ 2, among good colorings of T(n) other than the two opposite uniform sheets, the minimum fold count is 3n+2 and the minimizers are e… | DOI:10.48550/arxiv.2611.12065 | §6, p. 11, second Question, extended to the next fold count” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies every second minimizer.",
+    "references": [
+      "https://arxiv.org/abs/2611.12065v1",
+      "https://arxiv.org/pdf/2611.12065v1",
+      "https://doi.org/10.48550/arxiv.2611.12065"
+    ],
+    "request": 2479,
+    "request_kind": "formalization",
+    "source_digest": "002619aaab5068df0a38190b4e502ab9c5236303bda5a74b5f991ed0b408d707",
+    "state": "preparing",
+    "statement": "For every n ≥ 2, among good colorings of T(n) other than the two opposite uniform sheets, the minimum fold count is 3n+2 and the minimizers are exactly the six single corner swaps of the two uniform pairs.",
+    "target": null,
+    "title": "[Formalization] For every n ≥ 2, among good colorings of T(n) other than the two opposite uniform sheets, the minimum fold count is 3n+2 and the minimizers are e… | DOI:10.48550/arxiv.2611.12065 | §6, p. 11, second Question, extended to the next fold count",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.12065\n- arXiv: https://arxiv.org/abs/2611.12065v1\n- Public source: https://arxiv.org/pdf/2611.12065v1\n- Source location: Definition 4.1, p. 8 and Lemma 4.3, pp. 9–10, extended to one boundary ring\n- Note location: Proposition 2, equation (2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 2, equation (2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n ≥ 1 and a fixed coordinate, the good colorings with two changes on its outer ring are exactly all binary strip words with o… | DOI:10.48550/arxiv.2611.12065 | Definition 4.1, p. 8 and Lemma 4.3, pp. 9–10, extended to one boundary ring” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Derives the global form from one ring.",
+    "references": [
+      "https://arxiv.org/abs/2611.12065v1",
+      "https://arxiv.org/pdf/2611.12065v1",
+      "https://doi.org/10.48550/arxiv.2611.12065"
+    ],
+    "request": 2480,
+    "request_kind": "formalization",
+    "source_digest": "0447fc474893fcf9e77993aa7277245bf49f811775c8af3b7484516e3dedaa96",
+    "state": "preparing",
+    "statement": "For n ≥ 1 and a fixed coordinate, the good colorings with two changes on its outer ring are exactly all binary strip words with opposite back colors. Their fold count is 3n + 2 times the sum of n−k over 1 ≤ k < n where c_k differs from c_(k−1).",
+    "target": null,
+    "title": "[Formalization] For n ≥ 1 and a fixed coordinate, the good colorings with two changes on its outer ring are exactly all binary strip words with o… | DOI:10.48550/arxiv.2611.12065 | Definition 4.1, p. 8 and Lemma 4.3, pp. 9–10, extended to one boundary ring",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.12065\n- arXiv: https://arxiv.org/abs/2611.12065v1\n- Public source: https://arxiv.org/pdf/2611.12065v1\n- Source location: Definition 4.1, p. 8, extended to counting\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n ≥ 1 let S_n be the good colorings of T(n) with two changes on some boundary ring. The sum over S_n of t^((f−3n)/2) equals 2 + 6(∏_{j=1}^{n−1}(1+t^j)−1). | DOI:10.48550/arxiv.2611.12065 | Definition 4.1, p. 8, extended to counting” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Counts labeled strip colorings without duplication.",
+    "references": [
+      "https://arxiv.org/abs/2611.12065v1",
+      "https://arxiv.org/pdf/2611.12065v1",
+      "https://doi.org/10.48550/arxiv.2611.12065"
+    ],
+    "request": 2481,
+    "request_kind": "formalization",
+    "source_digest": "b215417e8f1710c8031daf9bf6148794dda8ace25b6abc1d2c64aea544f72065",
+    "state": "preparing",
+    "statement": "For n ≥ 1 let S_n be the good colorings of T(n) with two changes on some boundary ring. The sum over S_n of t^((f−3n)/2) equals 2 + 6(∏_{j=1}^{n−1}(1+t^j)−1).",
+    "target": null,
+    "title": "[Formalization] For n ≥ 1 let S_n be the good colorings of T(n) with two changes on some boundary ring. The sum over S_n of t^((f−3n)/2) equals 2 + 6(∏_{j=1}^{n−1}(1+t^j)−1). | DOI:10.48550/arxiv.2611.12065 | Definition 4.1, p. 8, extended to counting",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.12065\n- arXiv: https://arxiv.org/abs/2611.12065v1\n- Public source: https://arxiv.org/pdf/2611.12065v1\n- Source location: Theorem 1.1, p. 2 and §6, p. 11, extended to the next ratio\n- Note location: Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n ≥ 2 the least two distinct values of f²/(2n²) among good colorings of T(n) are 9/2 and (3n+2)²/(2n²), attained respectively by the two oppo… | DOI:10.48550/arxiv.2611.12065 | Theorem 1.1, p. 2 and §6, p. 11, extended to the next ratio” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Transfers both equality classifications to the ratio.",
+    "references": [
+      "https://arxiv.org/abs/2611.12065v1",
+      "https://arxiv.org/pdf/2611.12065v1",
+      "https://doi.org/10.48550/arxiv.2611.12065"
+    ],
+    "request": 2482,
+    "request_kind": "formalization",
+    "source_digest": "779e0a9f00c58f9051172ed0cdca11fb6b64039c98cd4b4a48b0b8fb449ea63e",
+    "state": "preparing",
+    "statement": "For n ≥ 2 the least two distinct values of f²/(2n²) among good colorings of T(n) are 9/2 and (3n+2)²/(2n²), attained respectively by the two opposite uniform sheets and their six single corner swaps.",
+    "target": null,
+    "title": "[Formalization] For n ≥ 2 the least two distinct values of f²/(2n²) among good colorings of T(n) are 9/2 and (3n+2)²/(2n²), attained respectively by the two oppo… | DOI:10.48550/arxiv.2611.12065 | Theorem 1.1, p. 2 and §6, p. 11, extended to the next ratio",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A374911/internal\n- Source location: OEIS A374911, revision 26, penultimate comment, A374911.seq line 15\n- Note location: Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every natural n with a(n)=5, 4 divides n and either 8 divides n or 5 divides n. Moreover a(20)=5 and 8 does not divide 20. | No DOI | OEIS A374911, revision 26, penultimate comment, A374911.seq line 15” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes the sharp divisibility strengthening of parity.",
+    "references": [
+      "https://oeis.org/A374911/internal"
+    ],
+    "request": 2483,
+    "request_kind": "formalization",
+    "source_digest": "d47506bf1a6271c2faad84942b665016eb69d85fafd93c767677f1d2fcef77ce",
+    "state": "preparing",
+    "statement": "For every natural n with a(n)=5, 4 divides n and either 8 divides n or 5 divides n. Moreover a(20)=5 and 8 does not divide 20.",
+    "target": null,
+    "title": "[Formalization] For every natural n with a(n)=5, 4 divides n and either 8 divides n or 5 divides n. Moreover a(20)=5 and 8 does not divide 20. | No DOI | OEIS A374911, revision 26, penultimate comment, A374911.seq line 15",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A374911/internal\n- Source location: OEIS A374911, revision 26, penultimate comment, A374911.seq line 15\n- Note location: Section 1, after Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1, after Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every n>=1, a(n)=5 iff n is composite, n divides 3^n-1 and 2^n mod n is a power of two. | No DOI | OEIS A374911, revision 26, penultimate comment, A374911.seq line 15” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the intersection of A067945 and A129492.",
+    "references": [
+      "https://oeis.org/A374911/internal"
+    ],
+    "request": 2484,
+    "request_kind": "formalization",
+    "source_digest": "5a4753a7e1ccf265e30016eba86d78721d05f9b4b9195ca757e4ed1663b00b57",
+    "state": "preparing",
+    "statement": "For every n>=1, a(n)=5 iff n is composite, n divides 3^n-1 and 2^n mod n is a power of two.",
+    "target": null,
+    "title": "[Formalization] For every n>=1, a(n)=5 iff n is composite, n divides 3^n-1 and 2^n mod n is a power of two. | No DOI | OEIS A374911, revision 26, penultimate comment, A374911.seq line 15",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A374911/internal\n- Source location: OEIS A374911, revision 26, penultimate comment, A374911.seq line 15\n- Note location: Theorem 3, first equivalence",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, first equivalence, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let m>1 be odd, 3 coprime to m, d=ord_m(2), h=ord_m(3), B=1+floor(log2 m). For each integer s>=0 and n=m*2^s, a(n)=5 iff s>=2, h divides n and (n-s) mod d < B. … | No DOI | OEIS A374911, revision 26, penultimate comment, A374911.seq line 15” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Converts the remainder criterion into an exponent test.",
+    "references": [
+      "https://oeis.org/A374911/internal"
+    ],
+    "request": 2485,
+    "request_kind": "formalization",
+    "source_digest": "325c74f2ebdbce0939f251bf11c21ad28cb6c968548d9d7e6736de2311d510cc",
+    "state": "preparing",
+    "statement": "Let m>1 be odd, 3 coprime to m, d=ord_m(2), h=ord_m(3), B=1+floor(log2 m). For each integer s>=0 and n=m*2^s, a(n)=5 iff s>=2, h divides n and (n-s) mod d < B. If m>1 is odd and divisible by 3, no such s gives five.",
+    "target": null,
+    "title": "[Formalization] Let m>1 be odd, 3 coprime to m, d=ord_m(2), h=ord_m(3), B=1+floor(log2 m). For each integer s>=0 and n=m*2^s, a(n)=5 iff s>=2, h divides n and (n-s) mod d < B. … | No DOI | OEIS A374911, revision 26, penultimate comment, A374911.seq line 15",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A374911/internal\n- Source location: OEIS A374911, revision 26, penultimate comment, A374911.seq line 15\n- Note location: Theorem 3, uniformity argument",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, uniformity argument, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer c and positive integer D put u=D/2^v2(D), E=ord_u(2) if u>1 and 1 otherwise, P=lcm(D,E). On s>=v2(D), (c*2^s-s) mod D has period P and each re… | No DOI | OEIS A374911, revision 26, penultimate comment, A374911.seq line 15” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the counting step even when the two periods share prime factors.",
+    "references": [
+      "https://oeis.org/A374911/internal"
+    ],
+    "request": 2486,
+    "request_kind": "formalization",
+    "source_digest": "aba9bdf1bd295ba33cc3f3178cb8aca8fe2ca24401648a854d60b56e477f1734",
+    "state": "preparing",
+    "statement": "For every integer c and positive integer D put u=D/2^v2(D), E=ord_u(2) if u>1 and 1 otherwise, P=lcm(D,E). On s>=v2(D), (c*2^s-s) mod D has period P and each residue occurs P/D times in any P consecutive exponents.",
+    "target": null,
+    "title": "[Formalization] For every integer c and positive integer D put u=D/2^v2(D), E=ord_u(2) if u>1 and 1 otherwise, P=lcm(D,E). On s>=v2(D), (c*2^s-s) mod D has period P and each re… | No DOI | OEIS A374911, revision 26, penultimate comment, A374911.seq line 15",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A374911/internal\n- Source location: OEIS A374911, revision 26, penultimate comment, A374911.seq line 15\n- Note location: Theorem 3, block count",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, block count, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m>1 coprime to 6 set d=ord_m(2), h=ord_m(3), B=1+floor(log2 m), u_o=u/2^v2(u). If h_o does not divide m, a(m*2^s) never equals five for integers s>=0. Other… | No DOI | OEIS A374911, revision 26, penultimate comment, A374911.seq line 15” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Proves the all-odd-parts dichotomy and exact frequency.",
+    "references": [
+      "https://oeis.org/A374911/internal"
+    ],
+    "request": 2487,
+    "request_kind": "formalization",
+    "source_digest": "551c93066ba57ed2c5127883bafc8b6eab415eace0cfe131066b7960f62b9258",
+    "state": "preparing",
+    "statement": "For m>1 coprime to 6 set d=ord_m(2), h=ord_m(3), B=1+floor(log2 m), u_o=u/2^v2(u). If h_o does not divide m, a(m*2^s) never equals five for integers s>=0. Otherwise let e=ord_(d_o)(2) for d_o>1 and e=1 for d_o=1, L=lcm(d,e), S=max(2,v2(h),v2(d)). For s>=S the indicator of a(m*2^s)=5 is L-periodic with LB/d hits in each L consecutive exponents, hence frequency B/d.",
+    "target": null,
+    "title": "[Formalization] For m>1 coprime to 6 set d=ord_m(2), h=ord_m(3), B=1+floor(log2 m), u_o=u/2^v2(u). If h_o does not divide m, a(m*2^s) never equals five for integers s>=0. Other… | No DOI | OEIS A374911, revision 26, penultimate comment, A374911.seq line 15",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A374911/internal\n- Source location: OEIS A374911, revision 26, penultimate comment, A374911.seq line 15\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers s>=0, a(5*2^s)=5 iff s>=2 and s mod 4 is in {0,2,3}. Also a(17*2^s)=5 iff s>=4 and s mod 8 is in {0,4,5,6,7}. In particular infinitely many indices… | No DOI | OEIS A374911, revision 26, penultimate comment, A374911.seq line 15” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Completes both directions beyond the sufficient lifting conditions.",
+    "references": [
+      "https://oeis.org/A374911/internal"
+    ],
+    "request": 2488,
+    "request_kind": "formalization",
+    "source_digest": "1d95d96324af6f9dec969e71b5d21b65f3101d866832de663b733c8d53af8451",
+    "state": "preparing",
+    "statement": "For integers s>=0, a(5*2^s)=5 iff s>=2 and s mod 4 is in {0,2,3}. Also a(17*2^s)=5 iff s>=4 and s mod 8 is in {0,4,5,6,7}. In particular infinitely many indices giving five are coprime to five.",
+    "target": null,
+    "title": "[Formalization] For integers s>=0, a(5*2^s)=5 iff s>=2 and s mod 4 is in {0,2,3}. Also a(17*2^s)=5 iff s>=4 and s mod 8 is in {0,4,5,6,7}. In particular infinitely many indices… | No DOI | OEIS A374911, revision 26, penultimate comment, A374911.seq line 15",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://math.stackexchange.com/questions/4889246\n- Source location: Morga, Is this recursive function always surjective?, final parenthetical question, 28 March 2024\n- Note location: Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For coprime integers A,C>=2, b(0)=1 and b(n)=b(A^n mod n)+b(C^n mod n) for n>=1, some b(n)=3 iff gcd(A,C-1)>1 or gcd(C,A-1)>1. Thu… | No DOI | Morga, Is this recursive function always surjective?, final parenthetical question, 28 March 2024” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Settles the proposed prime-support criterion negatively.",
+    "references": [
+      "https://math.stackexchange.com/questions/4889246"
+    ],
+    "request": 2489,
+    "request_kind": "formalization",
+    "source_digest": "859127e6e98e8f5a5858e3ef03e7ec3a3350703b1c4c59e6ccc5e6f75e590466",
+    "state": "preparing",
+    "statement": "For coprime integers A,C>=2, b(0)=1 and b(n)=b(A^n mod n)+b(C^n mod n) for n>=1, some b(n)=3 iff gcd(A,C-1)>1 or gcd(C,A-1)>1. Thus bases 3 and 5 omit three.",
+    "target": null,
+    "title": "[Formalization] For coprime integers A,C>=2, b(0)=1 and b(n)=b(A^n mod n)+b(C^n mod n) for n>=1, some b(n)=3 iff gcd(A,C-1)>1 or gcd(C,A-1)>1. Thu… | No DOI | Morga, Is this recursive function always surjective?, final parenthetical question, 28 March 2024",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- Stephen J. Kirkland, Michael Neumann, Bryan L. Shader · 1998 · On a bound on algebraic connectivity: the case of equality, Theorem 2.3 and Corollary 2.5, pp. 72–75. The equal-small-weight sibling-leaf construction specializes to arms of lengths 1, 1 and 2 with leaf weights 1/4 and long-arm weights 1. The two leaf branches attain the lowest Dirichlet eigenvalue, and the leaf-supported Fiedler vector has extrema at distance 2 in diameter 3.\n  https://dml.cz/dmlcz/127399\n- Abraham Berman, Karl-Heinz Förster · 2005-07 · Algebraic connectivity of trees with a pendant edge of infinite weight, Example 3.13, Subcase 1, p. 182 and Theorem 2.5, p. 177. The depicted tree at x=1/4 and ω=1 gives the exact weighted witness after scaling by four. Its two singleton branches attain the lowest Dirichlet eigenvalue, so the Perron-branch criterion certifies the Fiedler value used in both negative answers.\n  https://doi.org/10.13001/1081-3810.1160\n- Jephian C.-H. Lin, Mahsa N. Shirazi · 2024-10 · arXiv:2410.09736v1, Definition 2.1, p. 6, Algorithm 2.13 and Theorem 2.14, pp. 10–11, and Theorem 2.24, pp. 16–17. The Type I construction and multiplicity theorem give the simple Fiedler value 1 for the witness with two signed singleton branches of Dirichlet value 1 and a zero branch of least Dirichlet value 6−2√5. Its extrema answer both alternatives negatively.\n  https://arxiv.org/pdf/2410.09736v1",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "Audit the cited earlier result and credit; this attribution request is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2410.09736v1",
+      "https://arxiv.org/pdf/2612.02764v1",
+      "https://dml.cz/dmlcz/127399",
+      "https://doi.org/10.13001/1081-3810.1160",
+      "https://github.com/the-omega-institute/trureturing/blob/9d2636e59eab5299077dea39f94d04b45c3b470f/D5/S3/Combinatorics/SpectralGraph/SpinalWeightedFiedlerRefutation.lean"
+    ],
+    "request": 2490,
+    "request_kind": "attribution_review",
+    "source_digest": "23cb163609978047588e82a5d603bde77343ae66036c46dff97e8fef1d740e03",
+    "state": "preparing",
+    "statement": "Does Theorem A hold for spinal trees with arbitrary positive edge weights, or at least for weights that are constant along each pendant path?",
+    "target": null,
+    "title": "[Prior work] Does Theorem A hold for spinal trees with arbitrary positive edge weights, or at least for weights that are constant along each pendant path? | arXiv:2612.02764v1, §9, Question 9.1, printed p. 17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- Salem Levinstein · 2026-11-26 · A Finite Irregular 3-Group Counterexample to Manna–Mandal Problem 7.10, §2, Theorem 1, pp. 2–3. Answers the second question negatively. A group of order 243 times a cyclic group of order 5 satisfies (H1) at both primes, but a central subgroup of order 3 has 30 children against 19 in (H2). The graph has no Hamiltonian path.\n  https://doi.org/10.5281/zenodo.24565009",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "Audit the cited earlier result and credit; this attribution request is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.27642v1",
+      "https://doi.org/10.5281/zenodo.24565009",
+      "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/FiniteGroups/StructureGraphs/MannaMandalSylowBoundsRefutation.lean"
+    ],
+    "request": 2491,
+    "request_kind": "attribution_review",
+    "source_digest": "d1e71af7c9502fba8084e8ebb8505eded7f4ddc1c01301c063282f2c07ac4bb3",
+    "state": "preparing",
+    "statement": "Let K be a nilpotent group of odd order. Does (H1) imply (H2), as it does for abelian Sylow subgroups (proof of Corollary 7.8(iii))?",
+    "target": null,
+    "title": "[Prior work] Let K be a nilpotent group of odd order. Does (H1) imply (H2), as it does for abelian Sylow subgroups (proof of Corollar… | Manna and Mandal, arXiv:2611.27642v1, §7.4, p. 15, Problem 7.10, second question. Conditions (H1) and (H2) in §7.3, p.…",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- Enrico Formenti and Supreeti Kamilya · 2026-06-12 · GASCom 2026, Malosco, presentation slides 40, 43 and 49. Announces the negative answer to Question 1. Slide 43 strikes out 9 and marks 18 as a question. Slide 49 explicitly answers H = ℕ negatively. The slides give no exclusion proof.\n  https://drive.google.com/file/d/1hx6IBB-PMt2V27jNU9D13cVALZg_EnSJ/view",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "Audit the cited earlier result and credit; this attribution request is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2606.13159v1",
+      "https://drive.google.com/file/d/1hx6IBB-PMt2V27jNU9D13cVALZg_EnSJ/view",
+      "https://github.com/the-omega-institute/trureturing/blob/a5ca4c0f7ce68d279afa93f02806229344d98be7/D5/S3/StatisticalMechanics/CellularAutomata/FormentiKamilyaRule115.lean"
+    ],
+    "request": 2492,
+    "request_kind": "attribution_review",
+    "source_digest": "3d02c13bf7b47362922386c6442f1da291c987f421042e4627b396d37eabe75e",
+    "state": "preparing",
+    "statement": "For RESOCA 115, in the context of finite configurations, are all multiple of 3 periods?",
+    "target": null,
+    "title": "[Prior work] For RESOCA 115, in the context of finite configurations, are all multiple of 3 periods? | Formenti and Kamilya, EPTCS 445 (2026), arXiv:2606.13159v1, §3, printed p. 97, Question 1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- Solved Conjectures (1337isnot1337) · 2026-11-21 · Brown–Mol’s conjecture, equations (1)–(6), Local zero lemma, Disproof and Supplementary exact finite witness. Refutes Conjecture 4.2 by a root in |z+1/2|<1/2 for every sufficiently large number of four-leaf branches and gives an exact 1001-vertex counterexample.\n  https://github.com/1337isnot1337/solved-conjectures/blob/7982d9f30025124dda76e183707ed521d1f372b0/results/brown-mol/PROOF.md",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "Audit the cited earlier result and credit; this attribution request is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/1810.08655v1#page=14",
+      "https://github.com/1337isnot1337/solved-conjectures/blob/7982d9f30025124dda76e183707ed521d1f372b0/results/brown-mol/PROOF.md",
+      "https://github.com/the-omega-institute/trureturing/blob/fb34785af2639563c642dfc3918067d33752ff83/D5/S3/Combinatorics/Graph/SubtreePolynomial/BrownMolConjecture42Refutation.lean"
+    ],
+    "request": 2493,
+    "request_kind": "attribution_review",
+    "source_digest": "f35984f96b45566f68ff884a8d501a7bc2af7f65f70370ad336023bf81e233c8",
+    "state": "preparing",
+    "statement": "If T is a tree of order n ≥ 2, then the subtree roots of T are contained in the annulus {z ∈ ℂ: 1/2 ≤ |z+1/2| ≤ 1/2 + (n−1)^(1/(n−1))}.",
+    "target": null,
+    "title": "[Prior work] If T is a tree of order n ≥ 2, then the subtree roots of T are contained in the annulus {z ∈ ℂ: 1/2 ≤  / z+1/2 /  ≤ 1/2 + (n−1)^(1… | J. I. Brown and L. Mol, On the roots of the subtree polynomial, arXiv:1810.08655v1, §4, p. 14, Conjecture 4.2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- Haobo Ma and Wenlin Zhang · 2026-11-21 · Normal-extension monotonicity, version 2, §4, p. 4, Lemma 6, (5) and Corollary 7.. For finite groups G and K of coprime orders, including order one, tp(G × K) = min{tp(G)^|K|, tp(K)^|G|}.\n  https://doi.org/10.5281/zenodo.24410085",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "Audit the cited earlier result and credit; this attribution request is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://d-nb.info/1346963460/34",
+      "https://doi.org/10.5281/zenodo.24410085",
+      "https://github.com/the-omega-institute/trureturing/blob/799c475f9f02d5aa903ac73a98b7a91d5fec9a4a/D5/S3/FiniteGroups/TransversalProbability/CoprimeProduct.lean"
+    ],
+    "request": 2494,
+    "request_kind": "attribution_review",
+    "source_digest": "b4ed8cf1c080cbb09387fc6b0adcfdb9b017da0b2c95b71adae651218615719f",
+    "state": "preparing",
+    "statement": "Characterise equality in (4.13). In particular, equality should hold if (|G|, |K|) = 1 (this seems plausible, and is supported by massive computational evidence).",
+    "target": null,
+    "title": "[Prior work] Characterise equality in (4.13). In particular, equality should hold if ( / G / ,  / K / ) = 1 (this seems plausible, an… | Aivazidis, Loukaki and Müller, On the common transversal probability, J. Group Theory 27 (2024), Problem 5.3, p. 1280,…",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- Tomas Rokicki · 2024-04-15 · OEIS A372008, revision 2, Comments and Example. Together the stated obstruction below maximum six and the six moves for (1,6) imply failure at (1,5) before the conjecture was posed.\n  https://oeis.org/history?seq=A372008&start=20\n- Arthur O’Dwyer · 2024-04-22 · Reverse the List of Integers, second triangle C(n,k), rows 8 and 9, column 4 and Total(n,k) below. The published enumeration gives 760 of 840 reversible at maximum eight and 1344 of 1344 at nine. Thus raising the maximum reverses the status of 80 ordered four-entry lists.\n  https://quuxplusone.github.io/blog/2024/04/22/reverse-the-list/\n- Alan Talmage · 2026-11-18 · arXiv:2611.25115v1, Lemma 2.1, pp. 3–5, list on p. 3 and (2,b) construction on p. 4. The classification itself implies the failure from (2,6) to (2,7). The conjecture is stated separately on p. 11.\n  https://arxiv.org/pdf/2611.25115v1\n- Salem Levinstein · 2026-11-26 · Counterexamples to Monotonicity in Muñiz’s List Reversal Game, §2, Theorem 1(1), p. 1 and (1a)–(1b), p. 2. Explicitly disproves the stated implication by closing the seven-state component of (2,6) and reversing (2,7) in four moves. Part (2) separately treats the opposite implication.\n  https://doi.org/10.5281/zenodo.24565022",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "Audit the cited earlier result and credit; this attribution request is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.25115v1",
+      "https://doi.org/10.5281/zenodo.24565022",
+      "https://github.com/the-omega-institute/trureturing/blob/a235b494ae170445e210d4b9d1d8ed4b0f4b8309/D5/S0/Rewriting/TalmageListReversalRefutation.lean",
+      "https://oeis.org/history?seq=A372008&start=20",
+      "https://quuxplusone.github.io/blog/2024/04/22/reverse-the-list/"
+    ],
+    "request": 2495,
+    "request_kind": "attribution_review",
+    "source_digest": "7df60294437c644bf6a6472ffdd1369b6d50879cd2b83af290873b49030f4a8c",
+    "state": "preparing",
+    "statement": "replacing the maximum value n in an irreversible list with n + 1 (leaving the rest of the list unchanged) must yield an irreversible list.",
+    "target": null,
+    "title": "[Prior work] replacing the maximum value n in an irreversible list with n + 1 (leaving the rest of the list unchanged) must yield an irreversibl… | Alan Talmage, A Density Bound for Muñiz’s List Reversal, arXiv:2611.25115v1, §4, third bullet, printed p. 11",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A374911/b374911.txt\n- Source location: Rascoe, table for A374911, indices 0 through 10000\n- Note location: Section 2, last paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, last paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Among integers 0<=n<=10000 exactly 17 satisfy a(n)=5 and exactly 10 of those satisfy 5 divides n. | No DOI | Rascoe, table for A374911, indices 0 through 10000” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the finite comparison without an asymptotic inference.",
+    "references": [
+      "https://oeis.org/A374911/b374911.txt"
+    ],
+    "request": 2496,
+    "request_kind": "formalization",
+    "source_digest": "04cad0c0cc57873dcbef090f93c61d7da61d547bc68038f69234209b35bfe380",
+    "state": "preparing",
+    "statement": "Among integers 0<=n<=10000 exactly 17 satisfy a(n)=5 and exactly 10 of those satisfy 5 divides n.",
+    "target": null,
+    "title": "[Formalization] Among integers 0<=n<=10000 exactly 17 satisfy a(n)=5 and exactly 10 of those satisfy 5 divides n. | No DOI | Rascoe, table for A374911, indices 0 through 10000",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.4204/eptcs.445.12\n- arXiv: https://arxiv.org/abs/2606.13159v1\n- Public source: https://arxiv.org/pdf/2606.13159v1\n- Source location: §3 p. 97 Questions 1–2 and §7 p. 102 list of periods\n- Note location: Theorem 1 and §3 first table",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and §3 first table, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite initial pairs on ℤ under RESOCA 115 the least periods at most 36 are exactly 3,6,12,15,27,30. Returns at 9,18,21,24,33,36 imply returns at 3,6,3,1… | DOI:10.4204/eptcs.445.12 | §3 p. 97 Questions 1–2 and §7 p. 102 list of periods” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the finite nine-step implication to the full bounded spectrum, including the second square obstruction at 36.",
+    "references": [
+      "https://arxiv.org/abs/2606.13159v1",
+      "https://arxiv.org/pdf/2606.13159v1",
+      "https://doi.org/10.4204/eptcs.445.12"
+    ],
+    "request": 2497,
+    "request_kind": "formalization",
+    "source_digest": "fc64418100f25aba948a7f0ef2332c52e9ad62c3ca9f00df8f231a10cec0f430",
+    "state": "preparing",
+    "statement": "For finite initial pairs on ℤ under RESOCA 115 the least periods at most 36 are exactly 3,6,12,15,27,30. Returns at 9,18,21,24,33,36 imply returns at 3,6,3,12,3,12 respectively.",
+    "target": null,
+    "title": "[Formalization] For finite initial pairs on ℤ under RESOCA 115 the least periods at most 36 are exactly 3,6,12,15,27,30. Returns at 9,18,21,24,33,36 imply returns at 3,6,3,1… | DOI:10.4204/eptcs.445.12 | §3 p. 97 Questions 1–2 and §7 p. 102 list of periods",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.4204/eptcs.445.12\n- arXiv: https://arxiv.org/abs/2606.13159v1\n- Public source: https://arxiv.org/pdf/2606.13159v1\n- Source location: §7 p. 102, 9* and period 18 discussion\n- Note location: Theorem 1 and §3 second table",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and §3 second table, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For arbitrary binary initial pairs on ℤ the least periods of RESOCA 115 up to 24 are exactly 1,3,6,12,15. A return at 9,18,21,24 implies a return at 3,6,3,12 respectively. | DOI:10.4204/eptcs.445.12 | §7 p. 102, 9* and period 18 discussion” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the unrestricted exclusion at nine and removes the finite support hypothesis for 18, 21 and 24.",
+    "references": [
+      "https://arxiv.org/abs/2606.13159v1",
+      "https://arxiv.org/pdf/2606.13159v1",
+      "https://doi.org/10.4204/eptcs.445.12"
+    ],
+    "request": 2498,
+    "request_kind": "formalization",
+    "source_digest": "2da717558425e7ef783c47bc5fce11455b3ccf86efb814ed2d79e5a0e1e81842",
+    "state": "preparing",
+    "statement": "For arbitrary binary initial pairs on ℤ the least periods of RESOCA 115 up to 24 are exactly 1,3,6,12,15. A return at 9,18,21,24 implies a return at 3,6,3,12 respectively.",
+    "target": null,
+    "title": "[Formalization] For arbitrary binary initial pairs on ℤ the least periods of RESOCA 115 up to 24 are exactly 1,3,6,12,15. A return at 9,18,21,24 implies a return at 3,6,3,12 respectively. | DOI:10.4204/eptcs.445.12 | §7 p. 102, 9* and period 18 discussion",
     "translations": {}
   }
 ]
