@@ -1,0 +1,128 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "60878940224c572f977cc995422210c0a431199d",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/60878940224c572f977cc995422210c0a431199d/D5/S3/StatisticalMechanics/Potts/SquareStripDefects/HardinA229604Strip.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:hardin229604-two-monochromatic-edges:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "60878940224c572f977cc995422210c0a431199d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/60878940224c572f977cc995422210c0a431199d/D5/S3/StatisticalMechanics/Potts/SquareStripDefects/HardinA229604Strip.lean"
+        },
+        "lineage": "collected:hardin229604-two-monochromatic-edges:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "hardin229604-two-monochromatic-edges",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $k=6$ and $Q=f^3$, one has $R_6(n)=0$ for $n\\ge24$, whereas\n\\[\n R_6(22)=8\\,331\\,600\\,000,\\qquad R_6(23)=-672\\,302\\,592 .\n\\]\nEvery eventual recurrence for $a_6$ has denominator divisible by $f^3$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Sharp orders for Hardin's recurrences for grid colourings with two monochromatic edges",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "hardin229604-two-monochromatic-edges"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:hardin229604-two-monochromatic-edges:2:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "60878940224c572f977cc995422210c0a431199d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/60878940224c572f977cc995422210c0a431199d/D5/S3/StatisticalMechanics/Potts/SquareStripDefects/HardinA229604Strip.lean"
+        },
+        "lineage": "collected:hardin229604-two-monochromatic-edges:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "hardin229604-two-monochromatic-edges",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Suppose $F,T\\in\\mathbb Q[z]$ have constant term one, degrees $p,t$,\nrespectively, and satisfy\n\\[\n F^*(B)x=0,\\qquad B T^*(B)(I+R)=0 .\n\\]\nThen $H=F^2T$ makes $HA_k$ a polynomial of degree at most $2p+t+2$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Sharp orders for Hardin's recurrences for grid colourings with two monochromatic edges",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "hardin229604-two-monochromatic-edges"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Sharp orders for Hardin's recurrences for grid colourings with two monochromatic edges",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "hardin229604-two-monochromatic-edges"
+}

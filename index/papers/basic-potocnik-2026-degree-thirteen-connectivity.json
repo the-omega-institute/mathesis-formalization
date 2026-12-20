@@ -1,0 +1,222 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "f353fc111fe8455c34ee185c440b199369b8b89c",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/f353fc111fe8455c34ee185c440b199369b8b89c/D5/S3/Combinatorics/Graph/VertexConnectivity/DegreeThirteen.lean#L299"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:basic-potocnik-2026-degree-thirteen-connectivity:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "f353fc111fe8455c34ee185c440b199369b8b89c",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f353fc111fe8455c34ee185c440b199369b8b89c/D5/S3/Combinatorics/Graph/VertexConnectivity/DegreeThirteen.lean#L299"
+        },
+        "lineage": "collected:basic-potocnik-2026-degree-thirteen-connectivity:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "basic-potocnik-2026-degree-thirteen-connectivity",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Every connected $13$-regular graph with at most two edge orbits has\n$\\kappa\\ge12$. The graphs attaining $12$ are precisely $Q[K_2]$\nfor connected noncomplete $6$-regular graphs $Q$ that are both\nvertex- and edge-transitive. Each has exactly two edge orbits.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Extremizers for Bašić and Potočnik's degree-thirteen connectivity question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "basic-potocnik-2026-degree-thirteen-connectivity"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:basic-potocnik-2026-degree-thirteen-connectivity:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "f353fc111fe8455c34ee185c440b199369b8b89c",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f353fc111fe8455c34ee185c440b199369b8b89c/D5/S3/Combinatorics/Graph/VertexConnectivity/DegreeThirteen.lean#L299"
+        },
+        "lineage": "collected:basic-potocnik-2026-degree-thirteen-connectivity:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "basic-potocnik-2026-degree-thirteen-connectivity",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "The unique smallest extremizer is the join of four copies of $2K_2$,\nof order~16.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Extremizers for Bašić and Potočnik's degree-thirteen connectivity question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "basic-potocnik-2026-degree-thirteen-connectivity"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:basic-potocnik-2026-degree-thirteen-connectivity:1:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "f353fc111fe8455c34ee185c440b199369b8b89c",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f353fc111fe8455c34ee185c440b199369b8b89c/D5/S3/Combinatorics/Graph/VertexConnectivity/DegreeThirteen.lean#L299"
+        },
+        "lineage": "collected:basic-potocnik-2026-degree-thirteen-connectivity:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "basic-potocnik-2026-degree-thirteen-connectivity",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For prime $d=6t+1$ with $t\\ge3$, the minimum vertex connectivity for\nconnected $d$-regular graphs with at most two edge orbits is $15$ at\n$t=3$ and is at least $4t+4$ for $t\\ge4$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Extremizers for Bašić and Potočnik's degree-thirteen connectivity question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "basic-potocnik-2026-degree-thirteen-connectivity"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:basic-potocnik-2026-degree-thirteen-connectivity:1:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "f353fc111fe8455c34ee185c440b199369b8b89c",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f353fc111fe8455c34ee185c440b199369b8b89c/D5/S3/Combinatorics/Graph/VertexConnectivity/DegreeThirteen.lean#L299"
+        },
+        "lineage": "collected:basic-potocnik-2026-degree-thirteen-connectivity:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "basic-potocnik-2026-degree-thirteen-connectivity",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For every $r\\ge2$ there is a connected vertex-transitive $3r$-regular\ngraph with exactly two edge orbits and connectivity $2r+2$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Extremizers for Bašić and Potočnik's degree-thirteen connectivity question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "basic-potocnik-2026-degree-thirteen-connectivity"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Extremizers for Bašić and Potočnik's degree-thirteen connectivity question",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "basic-potocnik-2026-degree-thirteen-connectivity"
+}
