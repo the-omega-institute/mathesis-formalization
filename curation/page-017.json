@@ -441,5 +441,988 @@
     "target": null,
     "title": "[Formalization] For each fixed k≥2, let R be the binary k-bit rows avoiding 010,101. For n≥2 let rₙ(u,v) count binary n×k rectangles avoiding contiguous 010 and 101 in all four … | No DOI | A206987 rev. 9, NAME line 5 and table. A206981 discussion rev. 19.",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A206/A206982.seq#L5-L9\n- Source location: A206982 rev. 11, lines 5 and 8–9, Hardin and Barker.\n- Note location: Theorem 4, equation (4), continuation table and proof of minimality",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 4, equation (4), continuation table and proof of minimality, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For cₙ=T(n,3), the 36 legal first pairs have exactly eight with no continuation. The other 28 give the five continuing classes of Section 3. The series Σ_{n≥1}cₙxⁿ=(6x+24x²−20… | No DOI | A206982 rev. 11, lines 5 and 8–9, Hardin and Barker.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Explains the isolated failure at height seven and certifies the exact reduced series.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A206/A206982.seq#L5-L9"
+    ],
+    "request": 2513,
+    "request_kind": "formalization",
+    "source_digest": "b5a662e78a54be896f7e76271c9eb0dbbbb4b7746ecd4673b7189a70c5834c55",
+    "state": "preparing",
+    "statement": "For cₙ=T(n,3), the 36 legal first pairs have exactly eight with no continuation. The other 28 give the five continuing classes of Section 3. The series Σ_{n≥1}cₙxⁿ=(6x+24x²−20x³−6x⁴−20x⁵+16x⁷)/(1−2x−x²−2x³+x⁴+2x⁵). The order-five relation with consecutive lag coefficients (2,1,2,−1,−2) holds at n=6, fails at n=7 by 16, and holds for every n≥8. The fraction is reduced over ℝ.",
+    "target": null,
+    "title": "[Formalization] For cₙ=T(n,3), the 36 legal first pairs have exactly eight with no continuation. The other 28 give the five continuing classes of Section 3. The series Σ_{n≥1}cₙxⁿ=(6x+24x²−20… | No DOI | A206982 rev. 11, lines 5 and 8–9, Hardin and Barker.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A206/A206982.seq#L5-L8\n- Source location: A206982 rev. 11, NAME line 5 and empirical recurrence line 8.\n- Note location: Theorem 5, width 3 row, and Corollary 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 5, width 3 row, and Corollary 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n×3 rectangles with the four-direction avoidance condition, let rₙ count completions by their first two legal rows for n≥2, M be the row-pair transition of equati… | No DOI | A206982 rev. 11, NAME line 5 and empirical recurrence line 8.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the sharp boundary-conditioned recurrence and its minimal polynomial.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A206/A206982.seq#L5-L8"
+    ],
+    "request": 2514,
+    "request_kind": "formalization",
+    "source_digest": "45c1892af917d501e1fc98e16b500f748ba592ad700af7e157644d5dfb6ebe3a",
+    "state": "preparing",
+    "statement": "For n×3 rectangles with the four-direction avoidance condition, let rₙ count completions by their first two legal rows for n≥2, M be the row-pair transition of equation (5), Tₙ be the total and q=(2,1,2,−1,−2) in increasing lag order. The vector rₙ−Σ_{j=1}^5 qⱼrₙ₋ⱼ vanishes for n≥8 and has eight nonzero coordinates summing to 16 at n=7. The recurrence is valid for the last pair by reversal and for columns after transposition. The least eventual real recurrence order of Tₙ is 5. On the span of the rₙ, M has minimal polynomial y(y⁵−Σ_{j=1}^5 qⱼy^(5−j)) and the span has dimension 6.",
+    "target": null,
+    "title": "[Formalization] For n×3 rectangles with the four-direction avoidance condition, let rₙ count completions by their first two legal rows for n≥2, M be the row-pair transition of equati… | No DOI | A206982 rev. 11, NAME line 5 and empirical recurrence line 8.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A206/A206983.seq#L5-L8\n- Source location: A206983 rev. 9, NAME line 5 and empirical recurrence line 8.\n- Note location: Theorem 5, width 4 row, and Corollary 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 5, width 4 row, and Corollary 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n×4 rectangles with the four-direction avoidance condition, define rₙ, M and Tₙ as in equation (5). Let q=(4,−4,10,−18,8,−16,−4,−3,21,13,−12) in increasing lag ord… | No DOI | A206983 rev. 9, NAME line 5 and empirical recurrence line 8.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the sharp order, onset, boundary-conditioned recurrence and transition polynomial for width four.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A206/A206983.seq#L5-L8"
+    ],
+    "request": 2515,
+    "request_kind": "formalization",
+    "source_digest": "ed86b7594622750b74d8400c4838bd4a29ee5e8369051048484ff6e098c7c5d5",
+    "state": "preparing",
+    "statement": "For n×4 rectangles with the four-direction avoidance condition, define rₙ, M and Tₙ as in equation (5). Let q=(4,−4,10,−18,8,−16,−4,−3,21,13,−12) in increasing lag order. The vector rₙ−Σ_{j=1}^11 qⱼrₙ₋ⱼ vanishes for n≥14 and has 60 nonzero coordinates summing to 408 at n=13. The recurrence is valid for the last pair by reversal and for columns after transposition. The least eventual real recurrence order of Tₙ is 11. On the span of rₙ for n≥2, M has minimal polynomial y(y^11−Σ_{j=1}^11 qⱼy^(11−j)) and the span has dimension 12.",
+    "target": null,
+    "title": "[Formalization] For n×4 rectangles with the four-direction avoidance condition, define rₙ, M and Tₙ as in equation (5). Let q=(4,−4,10,−18,8,−16,−4,−3,21,13,−12) in increasing lag ord… | No DOI | A206983 rev. 9, NAME line 5 and empirical recurrence line 8.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A206/A206984.seq#L5-L8\n- Source location: A206984 rev. 10, NAME line 5 and empirical recurrence line 8.\n- Note location: Theorem 5, width 5 row, and Corollary 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 5, width 5 row, and Corollary 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n×5 rectangles with the four-direction avoidance condition, define rₙ, M and Tₙ as in equation (5). Let q=(5,−7,17,−27,2,47,−201,−179,23,255,−331,−206,691,704,−35… | No DOI | A206984 rev. 10, NAME line 5 and empirical recurrence line 8.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the sharp order, onset, boundary-conditioned recurrence and transition polynomial for width five.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A206/A206984.seq#L5-L8"
+    ],
+    "request": 2516,
+    "request_kind": "formalization",
+    "source_digest": "6f80d863bd6b960821d5523291408fb3c7b16e1c52d11f24090ceb2290373de2",
+    "state": "preparing",
+    "statement": "For n×5 rectangles with the four-direction avoidance condition, define rₙ, M and Tₙ as in equation (5). Let q=(5,−7,17,−27,2,47,−201,−179,23,255,−331,−206,691,704,−353,−775,88,−15,86,−192,15,64,40,8,−10) in increasing lag order. The vector rₙ−Σ_{j=1}^25 qⱼrₙ₋ⱼ vanishes for n≥28 and has 142 nonzero coordinates summing to 1060 at n=27. The recurrence is valid for the last pair by reversal and for columns after transposition. The least eventual real recurrence order of Tₙ is 25. On the span of rₙ for n≥2, M has minimal polynomial y(y^25−Σ_{j=1}^25 qⱼy^(25−j)) and the span has dimension 26.",
+    "target": null,
+    "title": "[Formalization] For n×5 rectangles with the four-direction avoidance condition, define rₙ, M and Tₙ as in equation (5). Let q=(5,−7,17,−27,2,47,−201,−179,23,255,−331,−206,691,704,−35… | No DOI | A206984 rev. 10, NAME line 5 and empirical recurrence line 8.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A206/A206985.seq#L5-L8\n- Source location: A206985 rev. 9, NAME line 5 and empirical recurrence line 8.\n- Note location: Theorem 5, width 6 row, and Corollary 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 5, width 6 row, and Corollary 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n×6 rectangles with the four-direction avoidance condition, define rₙ, M and Tₙ as in equation (5). Let q=(9,−32,93,−259,478,−534,−93,36,1556,294,−3651,8447,−690,−… | No DOI | A206985 rev. 9, NAME line 5 and empirical recurrence line 8.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the sharp recurrence onset, order and two additional zero-root factors for width six.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A206/A206985.seq#L5-L8"
+    ],
+    "request": 2517,
+    "request_kind": "formalization",
+    "source_digest": "388c96e4a069cbf95d82a3e21ee381a3e7579b2dc032fb46880b565b5abeb6e6",
+    "state": "preparing",
+    "statement": "For n×6 rectangles with the four-direction avoidance condition, define rₙ, M and Tₙ as in equation (5). Let q=(9,−32,93,−259,478,−534,−93,36,1556,294,−3651,8447,−690,−5674,6636,51944,−50911,−34119,−76215,126430,211178,3381,−301486,−330384,322877,298439,−95421,−522981,−40984,78447,421368,154765,−197659,−37604,−116015,191027,83557,958,−67177,−70907,−22943,12080,7672,10360,−1803,294,−875,109,−48,4) in increasing lag order. The vector rₙ−Σ_{j=1}^50 qⱼrₙ₋ⱼ vanishes for n≥54 and has 38 nonzero coordinates summing to 48 at n=53. The recurrence is valid for the last pair by reversal and for columns after transposition. The least eventual real recurrence order of Tₙ is 50. On the span of rₙ for n≥2, M has minimal polynomial y²(y^50−Σ_{j=1}^50 qⱼy^(50−j)) and the span has dimension 52.",
+    "target": null,
+    "title": "[Formalization] For n×6 rectangles with the four-direction avoidance condition, define rₙ, M and Tₙ as in equation (5). Let q=(9,−32,93,−259,478,−534,−93,36,1556,294,−3651,8447,−690,−… | No DOI | A206985 rev. 9, NAME line 5 and empirical recurrence line 8.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A206/A206986.seq#L5-L8\n- Source location: A206986 rev. 9, NAME line 5 and empirical recurrence line 8.\n- Note location: Theorem 5, width 7 row, and Corollary 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 5, width 7 row, and Corollary 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n×7 rectangles with the four-direction avoidance condition, define rₙ, M and Tₙ as in equation (5). Let q=(12,−57,204,−712,1629,−2013,−1350,8857,−2692,40341,−18463… | No DOI | A206986 rev. 9, NAME line 5 and empirical recurrence line 8.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the order-86 recurrence, its sharp threshold and the five additional zero-root factors.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A206/A206986.seq#L5-L8"
+    ],
+    "request": 2518,
+    "request_kind": "formalization",
+    "source_digest": "cf02dd74cee2f572ee724742e31f475c0d879f1eb84c3bcb3db18cccc3668e0f",
+    "state": "preparing",
+    "statement": "For n×7 rectangles with the four-direction avoidance condition, define rₙ, M and Tₙ as in equation (5). Let q=(12,−57,204,−712,1629,−2013,−1350,8857,−2692,40341,−184639,267833,−342433,259406,82163,2551670,−1584198,−11211930,8263359,−650200,75417795,−127353208,98617983,−294853523,293977586,84609725,−1982930,−37710696,−995272981,3231800062,−1273045117,−1553881483,−5866183982,4867153776,6843320108,−6774230192,−9332999003,4369010024,20963390934,12206097010,−28409016089,−23333909730,53550932578,3481744833,−22681916085,−79404231597,26112200963,70779977384,−27744834069,−67989382455,25768829849,76157982282,38333688138,−66879893432,−31806232924,50580641882,−10727919156,18055489357,−15764909685,617435579,857583968,−17821204296,16562222210,−34783447,−4660345275,346004180,−2701874206,3769811175,185792729,−1834618236,1190435781,−362298763,−288436772,286127591,67688678,−111910582,−1679570,−3663805,6738647,7719712,−1187115,477243,−606196,−270152,60080,1536) in increasing lag order. The vector rₙ−Σ_{j=1}^86 qⱼrₙ₋ⱼ vanishes for n≥93 and has four nonzero coordinates summing to −15360 at n=92. The recurrence is valid for the last pair by reversal and for columns after transposition. The least eventual real recurrence order of Tₙ is 86. On the span of rₙ for n≥2, M has minimal polynomial y⁵(y^86−Σ_{j=1}^86 qⱼy^(86−j)) and the span has dimension 91.",
+    "target": null,
+    "title": "[Formalization] For n×7 rectangles with the four-direction avoidance condition, define rₙ, M and Tₙ as in equation (5). Let q=(12,−57,204,−712,1629,−2013,−1350,8857,−2692,40341,−18463… | No DOI | A206986 rev. 9, NAME line 5 and empirical recurrence line 8.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.18646v1\n- Public source: https://arxiv.org/pdf/2612.18646v1#page=15\n- Source location: Bašić and Potočnik, Connectivity of graphs with two edge orbits, arXiv:2612.18646v1, §6, printed p. 15, paragraph 1\n- Note location: Theorem 1, equality case and converse",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, equality case and converse, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] A finite connected 13-regular simple graph has at most two edge orbits and vertex connectivity 12 if and only if it is isomorph… | No DOI | Bašić and Potočnik, Connectivity of graphs with two edge orbits, arXiv:2612.18646v1, §6, printed p. ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Classifies all minimizers and strengthens an orbit cover to an exact count.",
+    "references": [
+      "https://arxiv.org/abs/2612.18646v1",
+      "https://arxiv.org/pdf/2612.18646v1#page=15"
+    ],
+    "request": 2519,
+    "request_kind": "formalization",
+    "source_digest": "d5189b4009db9d89dfc4e9882b4c589eac85cae98b0bb8ce5087a3f99ea14d75",
+    "state": "preparing",
+    "statement": "A finite connected 13-regular simple graph has at most two edge orbits and vertex connectivity 12 if and only if it is isomorphic to Q[K₂] for a finite connected noncomplete 6-regular vertex- and edge-transitive simple graph Q. Every such product has exactly two edge orbits.",
+    "target": null,
+    "title": "[Formalization] A finite connected 13-regular simple graph has at most two edge orbits and vertex connectivity 12 if and only if it is isomorph… | No DOI | Bašić and Potočnik, Connectivity of graphs with two edge orbits, arXiv:2612.18646v1, §6, printed p. ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.18646v1\n- Public source: https://arxiv.org/pdf/2612.18646v1#page=15\n- Source location: Bašić and Potočnik, Connectivity of graphs with two edge orbits, arXiv:2612.18646v1, §6, printed p. 15, paragraph 1\n- Note location: Corollary 2 and Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2 and Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Among finite connected 13-regular simple graphs with at most two edge orbits and vertex connectivity 12, the minimum order is 1… | No DOI | Bašić and Potočnik, Connectivity of graphs with two edge orbits, arXiv:2612.18646v1, §6, printed p. ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds least order, uniqueness and distinct edge orbits to the existential witness.",
+    "references": [
+      "https://arxiv.org/abs/2612.18646v1",
+      "https://arxiv.org/pdf/2612.18646v1#page=15"
+    ],
+    "request": 2520,
+    "request_kind": "formalization",
+    "source_digest": "e1e95305d97cc07a7ad6210b8127746b51cf1862dd9250304e5bb8e08411fe1e",
+    "state": "preparing",
+    "statement": "Among finite connected 13-regular simple graphs with at most two edge orbits and vertex connectivity 12, the minimum order is 16. The join of four copies of 2K₂ is the unique example of order 16 up to isomorphism and has exactly two edge orbits.",
+    "target": null,
+    "title": "[Formalization] Among finite connected 13-regular simple graphs with at most two edge orbits and vertex connectivity 12, the minimum order is 1… | No DOI | Bašić and Potočnik, Connectivity of graphs with two edge orbits, arXiv:2612.18646v1, §6, printed p. ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.18646v1\n- Public source: https://arxiv.org/pdf/2612.18646v1#page=15\n- Source location: Bašić and Potočnik, Connectivity of graphs with two edge orbits, arXiv:2612.18646v1, §6, printed p. 15, paragraph 1\n- Note location: Corollary 3, t = 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, t = 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Among finite connected 19-regular simple graphs with at most two edge orbits the minimum vertex connectivity is 15, attained by… | No DOI | Bašić and Potočnik, Connectivity of graphs with two edge orbits, arXiv:2612.18646v1, §6, printed p. ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Resolves the next prime case with a specific extremizer.",
+    "references": [
+      "https://arxiv.org/abs/2612.18646v1",
+      "https://arxiv.org/pdf/2612.18646v1#page=15"
+    ],
+    "request": 2521,
+    "request_kind": "formalization",
+    "source_digest": "f834e5d2333402f5dde7e414574449277878b923f5867cb4ac78397455df99d0",
+    "state": "preparing",
+    "statement": "Among finite connected 19-regular simple graphs with at most two edge orbits the minimum vertex connectivity is 15, attained by K₃,₃[K₅] with exactly two edge orbits.",
+    "target": null,
+    "title": "[Formalization] Among finite connected 19-regular simple graphs with at most two edge orbits the minimum vertex connectivity is 15, attained by… | No DOI | Bašić and Potočnik, Connectivity of graphs with two edge orbits, arXiv:2612.18646v1, §6, printed p. ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.18646v1\n- Public source: https://arxiv.org/pdf/2612.18646v1#page=15\n- Source location: Bašić and Potočnik, Connectivity of graphs with two edge orbits, arXiv:2612.18646v1, §6, printed p. 15, paragraph 1\n- Note location: Corollary 3, t ≥ 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, t ≥ 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each integer t ≥ 4 with 6t+1 prime, every finite connected (6t+1)-regular simple graph with at most two edge orbits has ver… | No DOI | Bašić and Potočnik, Connectivity of graphs with two edge orbits, arXiv:2612.18646v1, §6, printed p. ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Excludes equality in the published lower bound throughout the remaining prime range.",
+    "references": [
+      "https://arxiv.org/abs/2612.18646v1",
+      "https://arxiv.org/pdf/2612.18646v1#page=15"
+    ],
+    "request": 2522,
+    "request_kind": "formalization",
+    "source_digest": "72d3f89d69feb7fc259ba898dfeb92104721c734abff491fd825351fc2bf7e1a",
+    "state": "preparing",
+    "statement": "For each integer t ≥ 4 with 6t+1 prime, every finite connected (6t+1)-regular simple graph with at most two edge orbits has vertex connectivity at least 4t+4.",
+    "target": null,
+    "title": "[Formalization] For each integer t ≥ 4 with 6t+1 prime, every finite connected (6t+1)-regular simple graph with at most two edge orbits has ver… | No DOI | Bašić and Potočnik, Connectivity of graphs with two edge orbits, arXiv:2612.18646v1, §6, printed p. ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.18646v1\n- Public source: https://arxiv.org/pdf/2612.18646v1#page=15\n- Source location: Bašić and Potočnik, Connectivity of graphs with two edge orbits, arXiv:2612.18646v1, §6, printed p. 15, paragraph 2\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer r ≥ 2 take four cliques on labels 0 through r arranged cyclically, joining successive cliques precisely on un… | No DOI | Bašić and Potočnik, Connectivity of graphs with two edge orbits, arXiv:2612.18646v1, §6, printed p. ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Realizes the sharp vertex-transitive bound at all multiples of three from six onward.",
+    "references": [
+      "https://arxiv.org/abs/2612.18646v1",
+      "https://arxiv.org/pdf/2612.18646v1#page=15"
+    ],
+    "request": 2523,
+    "request_kind": "formalization",
+    "source_digest": "5d0ef71fdcd6d32700084d95407569b0a7de874c72f5e93ecb5fbbe6f40b08f8",
+    "state": "preparing",
+    "statement": "For every integer r ≥ 2 take four cliques on labels 0 through r arranged cyclically, joining successive cliques precisely on unequal labels and adding no opposite edges. This simple graph is connected, vertex-transitive and 3r-regular with exactly two edge orbits and vertex connectivity 2r+2.",
+    "target": null,
+    "title": "[Formalization] For every integer r ≥ 2 take four cliques on labels 0 through r arranged cyclically, joining successive cliques precisely on un… | No DOI | Bašić and Potočnik, Connectivity of graphs with two edge orbits, arXiv:2612.18646v1, §6, printed p. ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.4204/eptcs.445.12\n- arXiv: https://arxiv.org/abs/2606.13159v1\n- Public source: https://arxiv.org/pdf/2606.13159v1\n- Source location: §3 p. 98 Proposition 1 and §7 p. 102 graph search\n- Note location: Lemma 2, §2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, §2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every positive multiple n of 3, RESOCA 115 arrays for finite n-step returns are exactly background-padded walks from (B,B) to itself up to translation, B=(0… | DOI:10.4204/eptcs.445.12 | §3 p. 98 Proposition 1 and §7 p. 102 graph search” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Makes occurrence decidable by an exact maximum over one finite component.",
+    "references": [
+      "https://arxiv.org/abs/2606.13159v1",
+      "https://arxiv.org/pdf/2606.13159v1",
+      "https://doi.org/10.4204/eptcs.445.12"
+    ],
+    "request": 2524,
+    "request_kind": "formalization",
+    "source_digest": "c3d12396cbc78845b3bb2393b5d2cdfee56596baca4bc7776334212bae4be5c2",
+    "state": "preparing",
+    "statement": "For every positive multiple n of 3, RESOCA 115 arrays for finite n-step returns are exactly background-padded walks from (B,B) to itself up to translation, B=(010)^(n/3), with edges given by equation (2). The lcm of second-column cyclic orders on the returning component is attained and divisible by every such least period.",
+    "target": null,
+    "title": "[Formalization] For every positive multiple n of 3, RESOCA 115 arrays for finite n-step returns are exactly background-padded walks from (B,B) to itself up to translation, B=(0… | DOI:10.4204/eptcs.445.12 | §3 p. 98 Proposition 1 and §7 p. 102 graph search",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.4204/eptcs.445.12\n- arXiv: https://arxiv.org/abs/2606.13159v1\n- Public source: https://arxiv.org/pdf/2606.13159v1\n- Source location: §2 p. 96 equation (1), p. 97 Table 1\n- Note location: §3 equations (3)–(4) and proof of Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3 equations (3)–(4) and proof of Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] At any n>0, tests (3) and (4) on each adjacent pair are equivalent to the pointwise existence of exterior bits satisfying the two local equations. Iteratively retaining only… | DOI:10.4204/eptcs.445.12 | §2 p. 96 equation (1), p. 97 Table 1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Justifies the reduced enumeration and unrestricted certificates at every n.",
+    "references": [
+      "https://arxiv.org/abs/2606.13159v1",
+      "https://arxiv.org/pdf/2606.13159v1",
+      "https://doi.org/10.4204/eptcs.445.12"
+    ],
+    "request": 2525,
+    "request_kind": "formalization",
+    "source_digest": "517abd3e9825d34d24fd68891e7606164528396e347672b9bfd20053f6739686",
+    "state": "preparing",
+    "statement": "At any n>0, tests (3) and (4) on each adjacent pair are equivalent to the pointwise existence of exterior bits satisfying the two local equations. Iteratively retaining only vertices with predecessors and successors preserves every two-sided walk. The lcm of surviving column orders is a return time for every n-step return.",
+    "target": null,
+    "title": "[Formalization] At any n>0, tests (3) and (4) on each adjacent pair are equivalent to the pointwise existence of exterior bits satisfying the two local equations. Iteratively retaining only… | DOI:10.4204/eptcs.445.12 | §2 p. 96 equation (1), p. 97 Table 1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.4204/eptcs.445.12\n- arXiv: https://arxiv.org/abs/2606.13159v1\n- Public source: https://arxiv.org/pdf/2606.13159v1\n- Source location: §3 p. 97 Lemma 1 and Question 1\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite s under RESOCA 115, each of F^3 s=s, F^9 s=s, F^21 s=s, F^33 s=s is equivalent to s=(u,u) with u containing no adjacent ones. | DOI:10.4204/eptcs.445.12 | §3 p. 97 Lemma 1 and Question 1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Classifies all initial pairs attaining these returns.",
+    "references": [
+      "https://arxiv.org/abs/2606.13159v1",
+      "https://arxiv.org/pdf/2606.13159v1",
+      "https://doi.org/10.4204/eptcs.445.12"
+    ],
+    "request": 2526,
+    "request_kind": "formalization",
+    "source_digest": "c8ccf2e83e49c2166c5b18493e0cf9e766ce37bca25e43e0a6a98addd8f3dfc8",
+    "state": "preparing",
+    "statement": "For finite s under RESOCA 115, each of F^3 s=s, F^9 s=s, F^21 s=s, F^33 s=s is equivalent to s=(u,u) with u containing no adjacent ones.",
+    "target": null,
+    "title": "[Formalization] For finite s under RESOCA 115, each of F^3 s=s, F^9 s=s, F^21 s=s, F^33 s=s is equivalent to s=(u,u) with u containing no adjacent ones. | DOI:10.4204/eptcs.445.12 | §3 p. 97 Lemma 1 and Question 1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.4204/eptcs.445.12\n- arXiv: https://arxiv.org/abs/2606.13159v1\n- Public source: https://arxiv.org/pdf/2606.13159v1\n- Source location: §3 pp. 97–98 Question 2 and Conjecture 1\n- Note location: Corollary 4 and following paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4 and following paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Among finite RESOCA 115 least periods the first three pairs (p,p+3) in increasing p are (3,6), (12,15), (27,30), and 6 is realized while 6² is not. | DOI:10.4204/eptcs.445.12 | §3 pp. 97–98 Question 2 and Conjecture 1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies two successive twin transitions and failure of squaring beyond 3.",
+    "references": [
+      "https://arxiv.org/abs/2606.13159v1",
+      "https://arxiv.org/pdf/2606.13159v1",
+      "https://doi.org/10.4204/eptcs.445.12"
+    ],
+    "request": 2527,
+    "request_kind": "formalization",
+    "source_digest": "626dace244a89cec1aa3a8df834070978ef61c81da41a099738103aafe77fa38",
+    "state": "preparing",
+    "statement": "Among finite RESOCA 115 least periods the first three pairs (p,p+3) in increasing p are (3,6), (12,15), (27,30), and 6 is realized while 6² is not.",
+    "target": null,
+    "title": "[Formalization] Among finite RESOCA 115 least periods the first three pairs (p,p+3) in increasing p are (3,6), (12,15), (27,30), and 6 is realized while 6² is not. | DOI:10.4204/eptcs.445.12 | §3 pp. 97–98 Question 2 and Conjecture 1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.01029\n- arXiv: https://arxiv.org/abs/2611.01029v1\n- Public source: https://arxiv.org/pdf/2611.01029v1#page=16\n- Source location: §4.2, p. 16, equation (4.2) and Conjecture 4.7\n- Note location: Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For nonzero integers a,b with D=a²+4b>0 and α=(a+√D)/2, Υ₄,₃(α)=−4α(a²−b) and Υ₅,₄(α)=5aα(a²−3b). The latter vanishes exactly for (a,b)=(3m,3m²), 0≠m∈ℤ. | DOI:10.48550/arxiv.2611.01029 | §4.2, p. 16, equation (4.2) and Conjecture 4.7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the formal single witness to the two fixed-index formulas and the integral family.",
+    "references": [
+      "https://arxiv.org/abs/2611.01029v1",
+      "https://arxiv.org/pdf/2611.01029v1#page=16",
+      "https://doi.org/10.48550/arxiv.2611.01029"
+    ],
+    "request": 2528,
+    "request_kind": "formalization",
+    "source_digest": "a959fea56a5f9e04037ad8075cf4374fd0d79c9207d4a5b558fcc1454aa71495",
+    "state": "preparing",
+    "statement": "For nonzero integers a,b with D=a²+4b>0 and α=(a+√D)/2, Υ₄,₃(α)=−4α(a²−b) and Υ₅,₄(α)=5aα(a²−3b). The latter vanishes exactly for (a,b)=(3m,3m²), 0≠m∈ℤ.",
+    "target": null,
+    "title": "[Formalization] For nonzero integers a,b with D=a²+4b>0 and α=(a+√D)/2, Υ₄,₃(α)=−4α(a²−b) and Υ₅,₄(α)=5aα(a²−3b). The latter vanishes exactly for (a,b)=(3m,3m²), 0≠m∈ℤ. | DOI:10.48550/arxiv.2611.01029 | §4.2, p. 16, equation (4.2) and Conjecture 4.7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.01029\n- arXiv: https://arxiv.org/abs/2611.01029v1\n- Public source: https://arxiv.org/pdf/2611.01029v1#page=16\n- Source location: §4.2, p. 16, equation (4.2) and Conjecture 4.7\n- Note location: Proposition 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For nonzero integers a,b with D=a²+4b>0 and 1≤i<k, set d=k−i and α=(a+√D)/2. There exists Nₖ,ᵢ∈ℤ[w] of degree at most ⌊(i−1)d/2⌋ such that Υₖ,ᵢ(α)=αᵈa^((i−1)d… | DOI:10.48550/arxiv.2611.01029 | §4.2, p. 16, equation (4.2) and Conjecture 4.7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the reduction, the positivity argument, and the first-index recurrence in every degree.",
+    "references": [
+      "https://arxiv.org/abs/2611.01029v1",
+      "https://arxiv.org/pdf/2611.01029v1#page=16",
+      "https://doi.org/10.48550/arxiv.2611.01029"
+    ],
+    "request": 2529,
+    "request_kind": "formalization",
+    "source_digest": "f8027aec1e13194a8aa18504f323895d889e372877725dd4ce4ff2969fbdc981",
+    "state": "preparing",
+    "statement": "For nonzero integers a,b with D=a²+4b>0 and 1≤i<k, set d=k−i and α=(a+√D)/2. There exists Nₖ,ᵢ∈ℤ[w] of degree at most ⌊(i−1)d/2⌋ such that Υₖ,ᵢ(α)=αᵈa^((i−1)d)Nₖ,ᵢ(b/a²). Under the same hypotheses Υₖ,ᵢ(α)≠0 if b<0, and Υₖ,₁(α)=k(−α)^(k−1).",
+    "target": null,
+    "title": "[Formalization] For nonzero integers a,b with D=a²+4b>0 and 1≤i<k, set d=k−i and α=(a+√D)/2. There exists Nₖ,ᵢ∈ℤ[w] of degree at most ⌊(i−1)d/2⌋ such that Υₖ,ᵢ(α)=αᵈa^((i−1)d… | DOI:10.48550/arxiv.2611.01029 | §4.2, p. 16, equation (4.2) and Conjecture 4.7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.01029\n- arXiv: https://arxiv.org/abs/2611.01029v1\n- Public source: https://arxiv.org/pdf/2611.01029v1#page=16\n- Source location: §4.2, p. 16, equation (4.2) and Conjecture 4.7\n- Note location: Corollary 3 and following paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3 and following paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a,b∈ℤ∖{0}, D=a²+4b>0, α=(a+√D)/2 and 1≤i<k≤20, Υₖ,ᵢ(α)=0 if and only if (k,i,b/a²)∈{(4,3,1),(5,4,1/3)}. The b=1 restriction has only (a,k,i)=(±1,4,3). | DOI:10.48550/arxiv.2611.01029 | §4.2, p. 16, equation (4.2) and Conjecture 4.7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the exhaustive rational-root calculation and its consequence for b=1.",
+    "references": [
+      "https://arxiv.org/abs/2611.01029v1",
+      "https://arxiv.org/pdf/2611.01029v1#page=16",
+      "https://doi.org/10.48550/arxiv.2611.01029"
+    ],
+    "request": 2530,
+    "request_kind": "formalization",
+    "source_digest": "8f65708a6b89001bf5568b79dc4072c4d9cdf987af9c5cecbc964b2d946ef002",
+    "state": "preparing",
+    "statement": "For a,b∈ℤ∖{0}, D=a²+4b>0, α=(a+√D)/2 and 1≤i<k≤20, Υₖ,ᵢ(α)=0 if and only if (k,i,b/a²)∈{(4,3,1),(5,4,1/3)}. The b=1 restriction has only (a,k,i)=(±1,4,3).",
+    "target": null,
+    "title": "[Formalization] For a,b∈ℤ∖{0}, D=a²+4b>0, α=(a+√D)/2 and 1≤i<k≤20, Υₖ,ᵢ(α)=0 if and only if (k,i,b/a²)∈{(4,3,1),(5,4,1/3)}. The b=1 restriction has only (a,k,i)=(±1,4,3). | DOI:10.48550/arxiv.2611.01029 | §4.2, p. 16, equation (4.2) and Conjecture 4.7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.01029\n- arXiv: https://arxiv.org/abs/2611.01029v1\n- Public source: https://arxiv.org/pdf/2611.01029v1#page=6\n- Source location: Lemma 2.1, equation (2.7), p. 6 and Table 1, p. 15\n- Note location: Corollary 4, proof and following paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, proof and following paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers a,b and m>0, the ordinary determinants of (2.7) satisfy Δₖ,ᵢ(ma,m²b)=m^(i(k−i))Δₖ,ᵢ(a,b) for 0≤i≤k, k≥1. In increasing index order Δ₄(1,1)=(1… | DOI:10.48550/arxiv.2611.01029 | Lemma 2.1, equation (2.7), p. 6 and Table 1, p. 15” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the ordinary determinant hypotheses independently of the exercises.",
+    "references": [
+      "https://arxiv.org/abs/2611.01029v1",
+      "https://arxiv.org/pdf/2611.01029v1#page=6",
+      "https://doi.org/10.48550/arxiv.2611.01029"
+    ],
+    "request": 2531,
+    "request_kind": "formalization",
+    "source_digest": "be538fb6c39beb8e38e25b346c41e11985dfd54d1ec06d2e9ba902359b713169",
+    "state": "preparing",
+    "statement": "For integers a,b and m>0, the ordinary determinants of (2.7) satisfy Δₖ,ᵢ(ma,m²b)=m^(i(k−i))Δₖ,ᵢ(a,b) for 0≤i≤k, k≥1. In increasing index order Δ₄(1,1)=(1,−3,5,5,1), Δ₅(3,3)=(1,171,1296,1701,−189,1) and Δ₆,₃(3,3)=0.",
+    "target": null,
+    "title": "[Formalization] For integers a,b and m>0, the ordinary determinants of (2.7) satisfy Δₖ,ᵢ(ma,m²b)=m^(i(k−i))Δₖ,ᵢ(a,b) for 0≤i≤k, k≥1. In increasing index order Δ₄(1,1)=(1… | DOI:10.48550/arxiv.2611.01029 | Lemma 2.1, equation (2.7), p. 6 and Table 1, p. 15",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.01029\n- arXiv: https://arxiv.org/abs/2611.01029v1\n- Public source: https://arxiv.org/pdf/2611.01029v1#page=16\n- Source location: Exercises 4.1(a,b) and 4.6, pp. 15–16, Table 1 and equation (4.1)\n- Note location: Corollary 4 and following paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4 and following paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Assume O’Dorney’s Exercises 4.1(a,b) and 4.6. For each positive integer m, take u₀=0, u₁=1 and uₙ₊₂=auₙ₊₁+buₙ. At (a,b)=(3m,3m²), the fifth… | DOI:10.48550/arxiv.2611.01029 | Exercises 4.1(a,b) and 4.6, pp. 15–16, Table 1 and equation (4.1)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates the conditional continued-fraction deductions from the determinant refutation.",
+    "references": [
+      "https://arxiv.org/abs/2611.01029v1",
+      "https://arxiv.org/pdf/2611.01029v1#page=16",
+      "https://doi.org/10.48550/arxiv.2611.01029"
+    ],
+    "request": 2532,
+    "request_kind": "formalization",
+    "source_digest": "43223c89bd13113aef00cd366fd4385829573f88c51fefe933b60d377fcd42c0",
+    "state": "preparing",
+    "statement": "Assume O’Dorney’s Exercises 4.1(a,b) and 4.6. For each positive integer m, take u₀=0, u₁=1 and uₙ₊₂=auₙ₊₁+buₙ. At (a,b)=(3m,3m²), the fifth powers of successive ratios eventually have an empty fourth junction and equal adjacent patches in a suitable normalization, and the sixth powers eventually have a monster term of size Θ(((5+√21)/2)ⁿ). At (a,b)=(m,m²), the fourth powers eventually have an empty third junction and equal adjacent patches in a suitable normalization.",
+    "target": null,
+    "title": "[Formalization] Assume O’Dorney’s Exercises 4.1(a,b) and 4.6. For each positive integer m, take u₀=0, u₁=1 and uₙ₊₂=auₙ₊₁+buₙ. At (a,b)=(3m,3m²), the fifth… | DOI:10.48550/arxiv.2611.01029 | Exercises 4.1(a,b) and 4.6, pp. 15–16, Table 1 and equation (4.1)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://mathoverflow.net/questions/515669\n- Source location: Revision 1, Question and Alternative formulation. The arbitrary-list extension is new to the note.\n- Note location: Theorem 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Given L≥1 and any prescribed positive initial list a₁,…,a_L, extend it by aₙ₊₁=#{i:1≤i≤n, aᵢ divides aₙ} for n≥L. The total numbe… | No DOI | Revision 1, Question and Alternative formulation. The arbitrary-list extension is new to the note.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends exact formal coverage to arbitrary finite positive initialization and the structure of the first infinitely recurring value.",
+    "references": [
+      "https://mathoverflow.net/questions/515669"
+    ],
+    "request": 2533,
+    "request_kind": "formalization",
+    "source_digest": "a333cbed5c5bac3a2817d5cd99995cffb1ac54accab756c3805b9f11e603b2df",
+    "state": "preparing",
+    "statement": "Given L≥1 and any prescribed positive initial list a₁,…,a_L, extend it by aₙ₊₁=#{i:1≤i≤n, aᵢ divides aₙ} for n≥L. The total number r of ones is finite and positive, r+1 is the least infinitely recurring value, and the successors at successive occurrences of r+1 eventually form a consecutive sequence of integers. In particular every sufficiently large integer occurs.",
+    "target": null,
+    "title": "[Formalization] Given L≥1 and any prescribed positive initial list a₁,…,a_L, extend it by aₙ₊₁=#{i:1≤i≤n, aᵢ divides aₙ} for n≥L. The total numbe… | No DOI | Revision 1, Question and Alternative formulation. The arbitrary-list extension is new to the note.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://mathoverflow.net/questions/376929\n- Source location: Revision 7, Question 1. The arbitrary singleton start is new to the note.\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every positive u, the recurrence a₁=u and aₙ₊₁=#{i:1≤i≤n, aᵢ divides aₙ} for n≥1 attains every positive integer. | No DOI | Revision 7, Question 1. The arbitrary singleton start is new to the note.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Records full occurrence for every singleton start, including the case where an initial 3 changes the first successor ranks.",
+    "references": [
+      "https://mathoverflow.net/questions/376929"
+    ],
+    "request": 2534,
+    "request_kind": "formalization",
+    "source_digest": "cffb56fa5f4a1de67d6c0e77573bb710289176fb8505e27fc44fc7420b5076e1",
+    "state": "preparing",
+    "statement": "For every positive u, the recurrence a₁=u and aₙ₊₁=#{i:1≤i≤n, aᵢ divides aₙ} for n≥1 attains every positive integer.",
+    "target": null,
+    "title": "[Formalization] For every positive u, the recurrence a₁=u and aₙ₊₁=#{i:1≤i≤n, aᵢ divides aₙ} for n≥1 attains every positive integer. | No DOI | Revision 7, Question 1. The arbitrary singleton start is new to the note.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://mathoverflow.net/questions/515669\n- Source location: Revision 1, Alternative formulation and the final paragraph\n- Note location: Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a₁=1 and aₙ₊₁=#{1≤i≤n : aᵢ divides aₙ} for n≥1, all four conditions hold and are equivalent. Every positive integer occurs, 3 occurs infinitely often, infinitely ma… | No DOI | Revision 1, Alternative formulation and the final paragraph” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "States all the source’s equivalent formulations and its proper-divisor condition directly.",
+    "references": [
+      "https://mathoverflow.net/questions/515669"
+    ],
+    "request": 2535,
+    "request_kind": "formalization",
+    "source_digest": "c2b7772c76ac5faad3f8a58804085cb703ff1d9725e7aaaaec34f323045872a8",
+    "state": "preparing",
+    "statement": "For a₁=1 and aₙ₊₁=#{1≤i≤n : aᵢ divides aₙ} for n≥1, all four conditions hold and are equivalent. Every positive integer occurs, 3 occurs infinitely often, infinitely many distinct primes occur, and some value occurs infinitely often. Infinitely many i have no j<i with 1<aⱼ<aᵢ and aⱼ dividing aᵢ.",
+    "target": null,
+    "title": "[Formalization] For a₁=1 and aₙ₊₁=#{1≤i≤n : aᵢ divides aₙ} for n≥1, all four conditions hold and are equivalent. Every positive integer occurs, 3 occurs infinitely often, infinitely ma… | No DOI | Revision 1, Alternative formulation and the final paragraph",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://mathoverflow.net/questions/515669\n- Source location: Revision 1, zero-start variant in the paragraph after Question\n- Note location: Corollary 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let a₁=1 and aₙ₊₁=#{1≤i≤n : aᵢ divides aₙ}. Let b₁=0 and bₙ₊₁=#{1≤i<n : bᵢ divides bₙ}, with every integer dividing 0 and 0 dividing no positive integer. For n≥5, bₙ… | No DOI | Revision 1, zero-start variant in the paragraph after Question” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Transfers occurrence to the exact variant with a strict index bound and explicit zero conventions.",
+    "references": [
+      "https://mathoverflow.net/questions/515669"
+    ],
+    "request": 2536,
+    "request_kind": "formalization",
+    "source_digest": "c04c07626826feb2e2c7e86de1e3fea323f628f124e69c10bdae248a1601d720",
+    "state": "preparing",
+    "statement": "Let a₁=1 and aₙ₊₁=#{1≤i≤n : aᵢ divides aₙ}. Let b₁=0 and bₙ₊₁=#{1≤i<n : bᵢ divides bₙ}, with every integer dividing 0 and 0 dividing no positive integer. For n≥5, bₙ₊₄=aₙ. Every positive integer occurs in b.",
+    "target": null,
+    "title": "[Formalization] Let a₁=1 and aₙ₊₁=#{1≤i≤n : aᵢ divides aₙ}. Let b₁=0 and bₙ₊₁=#{1≤i<n : bᵢ divides bₙ}, with every integer dividing 0 and 0 dividing no positive integer. For n≥5, bₙ… | No DOI | Revision 1, zero-start variant in the paragraph after Question",
+    "translations": {}
   }
 ]
