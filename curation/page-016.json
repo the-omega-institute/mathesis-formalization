@@ -5617,5 +5617,498 @@
     "target": null,
     "title": "[Formalization] Attach a four-edge path z,w₁,…,w₄ at the apex z of a cone over the induced cycle v₀,…,v₄. For i=1,2 this graph is i-contractible and the map sending the cone to v₀ and wⱼ to vⱼ is i-h… | DOI:10.1016/j.topol.2026.109878 | §2, Lemma 2.9, p. 5",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.topol.2026.109878\n- arXiv: https://arxiv.org/abs/2509.03023v2\n- Public source: https://arxiv.org/pdf/2509.03023v2\n- Source location: §2, Lemmas 2.5 and 2.9, pp. 4–5 and §7, Theorem 7.3, pp. 18–19\n- Note location: §3, Scope",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Scope, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any image X and continuous selfmap f with x adjacent to f(y) whenever x is adjacent to y, every induced f(X) ⊆ A ⊆ B ⊆ X admits inclusio… | DOI:10.1016/j.topol.2026.109878 | §2, Lemmas 2.5 and 2.9, pp. 4–5 and §7, Theorem 7.3, pp. 18–19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides the cross-adjacency counterpart of the 1-step theorem.",
+    "references": [
+      "https://arxiv.org/abs/2509.03023v2",
+      "https://arxiv.org/pdf/2509.03023v2",
+      "https://doi.org/10.1016/j.topol.2026.109878"
+    ],
+    "request": 2460,
+    "request_kind": "formalization",
+    "source_digest": "8ffb7a2c60e92ba944d485b6ba3adf35bf00ab80b679e1ffd96e08a434d77c6e",
+    "state": "preparing",
+    "statement": "For any image X and continuous selfmap f with x adjacent to f(y) whenever x is adjacent to y, every induced f(X) ⊆ A ⊆ B ⊆ X admits inclusion and f restricted from B to A with both composites one 2-step from identity. Every finite 2-reducible image has such a nonsurjective f.",
+    "target": null,
+    "title": "[Formalization] For any image X and continuous selfmap f with x adjacent to f(y) whenever x is adjacent to y, every induced f(X) ⊆ A ⊆ B ⊆ X admits inclusio… | DOI:10.1016/j.topol.2026.109878 | §2, Lemmas 2.5 and 2.9, pp. 4–5 and §7, Theorem 7.3, pp. 18–19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.27642v1\n- Public source: https://arxiv.org/pdf/2611.27642v1\n- Source location: §7.4, p. 15, Problem 7.10, second question, bounds on p. 13\n- Note location: §2, Theorem 1, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Theorem 1, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For odd prime p and a≥2 let B=p^(p−1), A the zero-sum vectors of length p over Z/p^a, s the right cyclic shift and u the constant vector p^(a−1). Set P=A×{0,…,p−1} with… | No DOI | §7.4, p. 15, Problem 7.10, second question, bounds on p. 13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the all-prime family with fixed cofactor.",
+    "references": [
+      "https://arxiv.org/abs/2611.27642v1",
+      "https://arxiv.org/pdf/2611.27642v1"
+    ],
+    "request": 2461,
+    "request_kind": "formalization",
+    "source_digest": "b9ebc510bbc2f0cf64e6c33827abde54cf22a9d9a72ed649b07ff944b6f6b4f4",
+    "state": "preparing",
+    "statement": "For odd prime p and a≥2 let B=p^(p−1), A the zero-sum vectors of length p over Z/p^a, s the right cyclic shift and u the constant vector p^(a−1). Set P=A×{0,…,p−1} with product (v,i)(w,j)=(v+s^i w+⌊(i+j)/p⌋u,(i+j) mod p). This is a group of order pB^a. The subgroup C generated by (u,0) is central of order p. N_p(P)=N=(B−1)/(p−1), c_P(C)=M=(B^a+B)/p and c_P(D)≤B/p for every other nontrivial cyclic D. P×Z/(N+1) is odd nilpotent, satisfies H1 at all primes and violates H2 at C by a ratio M/(2(p−1)(N+1)−1) tending to infinity for fixed p.",
+    "target": null,
+    "title": "[Formalization] For odd prime p and a≥2 let B=p^(p−1), A the zero-sum vectors of length p over Z/p^a, s the right cyclic shift and u the constant vector p^(a−1). Set P=A×{0,…,p−1} with… | No DOI | §7.4, p. 15, Problem 7.10, second question, bounds on p. 13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.27642v1\n- Public source: https://arxiv.org/pdf/2611.27642v1\n- Source location: §7.4, p. 15, Problem 7.10, third question and Theorem 7.7 p. 14\n- Note location: §3, Corollary 2, pp. 2–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Corollary 2, pp. 2–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For odd prime p and a≥2 let B=p^(p−1), A the zero-sum vectors of length p over Z/p^a, s the right cyclic shift and u the constant vector p^(a−1). Set P=A×{0,…,p−1} … | No DOI | §7.4, p. 15, Problem 7.10, third question and Theorem 7.7 p. 14” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes both directions including the equality obstruction.",
+    "references": [
+      "https://arxiv.org/abs/2611.27642v1",
+      "https://arxiv.org/pdf/2611.27642v1"
+    ],
+    "request": 2462,
+    "request_kind": "formalization",
+    "source_digest": "22232ea66bb57f7031746d55a29ccb58f3c0f16893a200704122eccd2ee2002d",
+    "state": "preparing",
+    "statement": "For odd prime p and a≥2 let B=p^(p−1), A the zero-sum vectors of length p over Z/p^a, s the right cyclic shift and u the constant vector p^(a−1). Set P=A×{0,…,p−1} with product (v,i)(w,j)=(v+s^i w+⌊(i+j)/p⌋u,(i+j) mod p). For every odd positive t prime to p, Γ(P×Z/t×Z/2) has a Hamiltonian path iff it has a Hamiltonian cycle iff (B^a+B)/p < 2(p−1)t.",
+    "target": null,
+    "title": "[Formalization] For odd prime p and a≥2 let B=p^(p−1), A the zero-sum vectors of length p over Z/p^a, s the right cyclic shift and u the constant vector p^(a−1). Set P=A×{0,…,p−1} … | No DOI | §7.4, p. 15, Problem 7.10, third question and Theorem 7.7 p. 14",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.27642v1\n- Public source: https://arxiv.org/pdf/2611.27642v1\n- Source location: §7.4, p. 15, Problem 7.10, first question\n- Note location: §3, Corollary 3, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Corollary 3, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For K=(Z/3)^4×(Z/5)^2 both H1 and H2 hold at all primes but Γ(K×Z/2) has no Hamiltonian path and hence no Hamiltonian cycle. | No DOI | §7.4, p. 15, Problem 7.10, first question” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies a simultaneous two-factor obstruction.",
+    "references": [
+      "https://arxiv.org/abs/2611.27642v1",
+      "https://arxiv.org/pdf/2611.27642v1"
+    ],
+    "request": 2463,
+    "request_kind": "formalization",
+    "source_digest": "c392ddf9f7e314be48628683a0ebfd3ccad84412a612443ed89518affc097240",
+    "state": "preparing",
+    "statement": "For K=(Z/3)^4×(Z/5)^2 both H1 and H2 hold at all primes but Γ(K×Z/2) has no Hamiltonian path and hence no Hamiltonian cycle.",
+    "target": null,
+    "title": "[Formalization] For K=(Z/3)^4×(Z/5)^2 both H1 and H2 hold at all primes but Γ(K×Z/2) has no Hamiltonian path and hence no Hamiltonian cycle. | No DOI | §7.4, p. 15, Problem 7.10, first question",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.27642v1\n- Public source: https://arxiv.org/pdf/2611.27642v1\n- Source location: §7.4, p. 15, Problem 7.10, second and third questions\n- Note location: §4, Proposition 4 and Corollary 5, pp. 3–4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, Proposition 4 and Corollary 5, pp. 3–4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the six-coordinate algebra group P of §4 with g=1+z and every integer d≥1, put m=(81^d+11)/4, K=P^d×Z/m. Then K is odd nilpotent, satisfies H1 with N₃(P^d)=(81^d−1)/2 and… | No DOI | §7.4, p. 15, Problem 7.10, second and third questions” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the formal single example to powers and adds the path obstruction including d=1.",
+    "references": [
+      "https://arxiv.org/abs/2611.27642v1",
+      "https://arxiv.org/pdf/2611.27642v1"
+    ],
+    "request": 2464,
+    "request_kind": "formalization",
+    "source_digest": "ab144db57fd6b1b7170659e2f5881fad48354caf34c69dbe59b664ebf23c0206",
+    "state": "preparing",
+    "statement": "For the six-coordinate algebra group P of §4 with g=1+z and every integer d≥1, put m=(81^d+11)/4, K=P^d×Z/m. Then K is odd nilpotent, satisfies H1 with N₃(P^d)=(81^d−1)/2 and the diagonal subgroup generated by (g,…,g) has 324^d/3 children, exceeding 81^d+10 by an unbounded ratio as d grows. Γ(K×Z/2) has no Hamiltonian path.",
+    "target": null,
+    "title": "[Formalization] For the six-coordinate algebra group P of §4 with g=1+z and every integer d≥1, put m=(81^d+11)/4, K=P^d×Z/m. Then K is odd nilpotent, satisfies H1 with N₃(P^d)=(81^d−1)/2 and… | No DOI | §7.4, p. 15, Problem 7.10, second and third questions",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.27642v1\n- Public source: https://arxiv.org/pdf/2611.27642v1\n- Source location: §7.4, p. 15, Problem 7.10, first and third questions\n- Note location: §3, final paragraph, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, final paragraph, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For K=1 the Sylow conditions are vacuous and Γ(K×Z/2) has a Hamiltonian path and no Hamiltonian cycle. | No DOI | §7.4, p. 15, Problem 7.10, first and third questions” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Records the boundary at order two.",
+    "references": [
+      "https://arxiv.org/abs/2611.27642v1",
+      "https://arxiv.org/pdf/2611.27642v1"
+    ],
+    "request": 2465,
+    "request_kind": "formalization",
+    "source_digest": "e9b58ad1c70d999dac5159d55e91590ad033c27d72396c08492d8e54f59624b4",
+    "state": "preparing",
+    "statement": "For K=1 the Sylow conditions are vacuous and Γ(K×Z/2) has a Hamiltonian path and no Hamiltonian cycle.",
+    "target": null,
+    "title": "[Formalization] For K=1 the Sylow conditions are vacuous and Γ(K×Z/2) has a Hamiltonian path and no Hamiltonian cycle. | No DOI | §7.4, p. 15, Problem 7.10, first and third questions",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.09136v1\n- Public source: https://arxiv.org/pdf/2611.09136v1\n- Source location: §7 p. 19, bullet 4\n- Note location: §1, final paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §1, final paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the two DFAs in the §1 table the shortest resets are uniquely aa and bbb, the unique shortest product reset is bbaa, and both optimal lengths under a shortest factor prefix are 5. | No DOI | §7 p. 19, bullet 4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies both costs together, beyond the negation for a designated factor.",
+    "references": [
+      "https://arxiv.org/abs/2611.09136v1",
+      "https://arxiv.org/pdf/2611.09136v1"
+    ],
+    "request": 2466,
+    "request_kind": "formalization",
+    "source_digest": "223e059c8c481e9d09a8c7d3e267bb4629dbb9ecd6a9576e378c56167c6b126e",
+    "state": "preparing",
+    "statement": "For the two DFAs in the §1 table the shortest resets are uniquely aa and bbb, the unique shortest product reset is bbaa, and both optimal lengths under a shortest factor prefix are 5.",
+    "target": null,
+    "title": "[Formalization] For the two DFAs in the §1 table the shortest resets are uniquely aa and bbb, the unique shortest product reset is bbaa, and both optimal lengths under a shortest factor prefix are 5. | No DOI | §7 p. 19, bullet 4",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1404.2816v1\n- Public source: https://arxiv.org/pdf/1404.2816v1\n- Source location: Lemma 1 p. 2\n- Note location: Theorem 1, quotient construction",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, quotient construction, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a nonempty finite set F of words over a finite alphabet, the left quotients of the language of words containing a member of F form a finite complete automaton with exactly that language as reset language, includ… | No DOI | Lemma 1 p. 2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the pattern realization used by the joint cost theorem.",
+    "references": [
+      "https://arxiv.org/abs/1404.2816v1",
+      "https://arxiv.org/pdf/1404.2816v1"
+    ],
+    "request": 2467,
+    "request_kind": "formalization",
+    "source_digest": "ca7db4271ce9ec5b1994bc8f1a13dbc9f9c176e8959401d8f450bb20b188764b",
+    "state": "preparing",
+    "statement": "For a nonempty finite set F of words over a finite alphabet, the left quotients of the language of words containing a member of F form a finite complete automaton with exactly that language as reset language, including when F contains the empty word.",
+    "target": null,
+    "title": "[Formalization] For a nonempty finite set F of words over a finite alphabet, the left quotients of the language of words containing a member of F form a finite complete automaton with exactly that language as reset language, includ… | No DOI | Lemma 1 p. 2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.09136v1\n- Public source: https://arxiv.org/pdf/2611.09136v1\n- Source location: §7 p. 19, bullets 2 and 4\n- Note location: Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For two synchronizable complete finite DFAs with nonempty state sets over a common finite nonempty alphabet, let r,s,m be their respective reset thresholds and that of their direct product, and x,y the … | No DOI | §7 p. 19, bullets 2 and 4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Controls both constrained optima simultaneously.",
+    "references": [
+      "https://arxiv.org/abs/2611.09136v1",
+      "https://arxiv.org/pdf/2611.09136v1"
+    ],
+    "request": 2468,
+    "request_kind": "formalization",
+    "source_digest": "cfda9cd9bbfdb55a9032fcff0364aeab8c7e7fe7ae5e0cf291910caa663d4468",
+    "state": "preparing",
+    "statement": "For two synchronizable complete finite DFAs with nonempty state sets over a common finite nonempty alphabet, let r,s,m be their respective reset thresholds and that of their direct product, and x,y the least product reset lengths starting with a shortest first or second reset respectively. The attainable nonnegative integer tuples are exactly those satisfying max(r,s) ≤ m ≤ x,y ≤ r+s, m=r implies x=m, and m=s implies y=m. Binary witnesses suffice.",
+    "target": null,
+    "title": "[Formalization] For two synchronizable complete finite DFAs with nonempty state sets over a common finite nonempty alphabet, let r,s,m be their respective reset thresholds and that of their direct product, and x,y the … | No DOI | §7 p. 19, bullets 2 and 4",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.09136v1\n- Public source: https://arxiv.org/pdf/2611.09136v1\n- Source location: §7 p. 19, bullet 4\n- Note location: Corollary 2 and the following paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2 and the following paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For two synchronizable complete finite DFAs with nonempty state sets over a common finite nonempty alphabet, let r,s,m be their respective reset thresholds and that of their direct product, and x,y the least p… | No DOI | §7 p. 19, bullet 4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives sharp performance guarantees.",
+    "references": [
+      "https://arxiv.org/abs/2611.09136v1",
+      "https://arxiv.org/pdf/2611.09136v1"
+    ],
+    "request": 2469,
+    "request_kind": "formalization",
+    "source_digest": "9f1962161de7bae849f076c1ca5356c395019750e12d243672056aa414fd430b",
+    "state": "preparing",
+    "statement": "For two synchronizable complete finite DFAs with nonempty state sets over a common finite nonempty alphabet, let r,s,m be their respective reset thresholds and that of their direct product, and x,y the least product reset lengths starting with a shortest first or second reset respectively. For each r,s the maximum of min(x,y)−m is max(0,min(r,s)−1). For m>0 the supremum of min(x,y)/m is 2, approached by r=s=n, m=n+1 and x=y=2n for positive n.",
+    "target": null,
+    "title": "[Formalization] For two synchronizable complete finite DFAs with nonempty state sets over a common finite nonempty alphabet, let r,s,m be their respective reset thresholds and that of their direct product, and x,y the least p… | No DOI | §7 p. 19, bullet 4",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.09136v1\n- Public source: https://arxiv.org/pdf/2611.09136v1\n- Source location: §7 p. 19, bullet 1 and Proposition 7 pp. 5–6\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For two synchronizable complete finite DFAs with nonempty state sets over a common finite nonempty alphabet, let r,s,m be their respective reset thresholds and that of their direct pr… | No DOI | §7 p. 19, bullet 1 and Proposition 7 pp. 5–6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies finite tests for both endpoints.",
+    "references": [
+      "https://arxiv.org/abs/2611.09136v1",
+      "https://arxiv.org/pdf/2611.09136v1"
+    ],
+    "request": 2470,
+    "request_kind": "formalization",
+    "source_digest": "bfa81467ed206c42b0d81897aa034d5ed9eca48580de648eefb78c76f0cee84d",
+    "state": "preparing",
+    "statement": "For two synchronizable complete finite DFAs with nonempty state sets over a common finite nonempty alphabet, let r,s,m be their respective reset thresholds and that of their direct product, and x,y the least product reset lengths starting with a shortest first or second reset respectively. Equality m=max(r,s) holds iff some shortest reset of a larger-threshold factor resets both. For positive r,s, m=r+s iff no pair of reset blocks minimal under contiguous factor inclusion, one per factor, overlaps consistently including containment with union length below r+s. If rs=0 both equalities hold.",
+    "target": null,
+    "title": "[Formalization] For two synchronizable complete finite DFAs with nonempty state sets over a common finite nonempty alphabet, let r,s,m be their respective reset thresholds and that of their direct pr… | No DOI | §7 p. 19, bullet 1 and Proposition 7 pp. 5–6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.09136v1\n- Public source: https://arxiv.org/pdf/2611.09136v1\n- Source location: §4.1 p. 10, Proposition 24 and §7 p. 19, bullets 2 and 4\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For two synchronizable complete finite DFAs with nonempty state sets over a common finite nonempty alphabet, let r,s,m be their respective reset thresholds and that of the… | No DOI | §4.1 p. 10, Proposition 24 and §7 p. 19, bullets 2 and 4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes the two structural restrictions separately.",
+    "references": [
+      "https://arxiv.org/abs/2611.09136v1",
+      "https://arxiv.org/pdf/2611.09136v1"
+    ],
+    "request": 2471,
+    "request_kind": "formalization",
+    "source_digest": "0b5f3367ec2ef906e8c6f12f3b0f37eb8184110844a56f09868f1efe54d6486c",
+    "state": "preparing",
+    "statement": "For two synchronizable complete finite DFAs with nonempty state sets over a common finite nonempty alphabet, let r,s,m be their respective reset thresholds and that of their direct product, and x,y the least product reset lengths starting with a shortest first or second reset respectively. Every tuple satisfying Theorem 1 (max(r,s) ≤ m ≤ x,y ≤ r+s, x=m if m=r, y=m if m=s) occurs both with strongly connected binary factors and with partially ordered commutative ternary factors.",
+    "target": null,
+    "title": "[Formalization] For two synchronizable complete finite DFAs with nonempty state sets over a common finite nonempty alphabet, let r,s,m be their respective reset thresholds and that of the… | No DOI | §4.1 p. 10, Proposition 24 and §7 p. 19, bullets 2 and 4",
+    "translations": {}
   }
 ]
