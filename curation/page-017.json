@@ -4630,5 +4630,685 @@
     "target": null,
     "title": "[Formalization] For m ≥ 3 and n ≥ 1, replacing K_m in L(m,n) by any Hamiltonian-connected graph of order m preserves the DDD family under every bijection fixing the path, hence preserves b… | No DOI | Theorem 2.8, p. 6 and Problem 4.3, p. 13, lollipop case",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Prove the branching threshold and gap for unsplit incidence supports” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7894994809"
+    ],
+    "request": 2614,
+    "request_kind": "formalization",
+    "source_digest": "d65ce95aab695eadbacb6d5dc329f52cb2803be724a7e8fe757b5d6ee73b1e7b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Prove the branching threshold and gap for unsplit incidence supports",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.26653v1\n- Public source: https://arxiv.org/pdf/2611.26653v1\n- Source location: Problems 4.2 and 4.4, p. 13\n- Note location: Corollary 5, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m ≥ 3 and n ≥ 1, every DDD set of L(m,n) induces a path, an edgeless graph or the disjoint union of a path and an isolated vertex. For every nonattachment clique vertex x, {x,p₁} is DDD but fails … | No DOI | Problems 4.2 and 4.4, p. 13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives family-specific induced subgraphs and a uniform witness distinguishing the two notions.",
+    "references": [
+      "https://arxiv.org/abs/2611.26653v1",
+      "https://arxiv.org/pdf/2611.26653v1"
+    ],
+    "request": 2615,
+    "request_kind": "formalization",
+    "source_digest": "822b08bf9744af8bfe55580c7deb4d51cace164f339748041eb21949c7721c3a",
+    "state": "preparing",
+    "statement": "For m ≥ 3 and n ≥ 1, every DDD set of L(m,n) induces a path, an edgeless graph or the disjoint union of a path and an isolated vertex. For every nonattachment clique vertex x, {x,p₁} is DDD but fails the geodesic different-distance test.",
+    "target": null,
+    "title": "[Formalization] For m ≥ 3 and n ≥ 1, every DDD set of L(m,n) induces a path, an edgeless graph or the disjoint union of a path and an isolated vertex. For every nonattachment clique vertex x, {x,p₁} is DDD but fails … | No DOI | Problems 4.2 and 4.4, p. 13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.26653v1\n- Public source: https://arxiv.org/pdf/2611.26653v1\n- Source location: Theorem 2.8, p. 6 and Problem 4.3, p. 13, barbell clause\n- Note location: Corollary 6, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In Bb(m,n) for m ≥ 3 and n ≥ 0, remove all second-clique vertices except the attachment. Every nonempty subset of the remaining L(m,n+1) is DDD there if and only if it is … | No DOI | Theorem 2.8, p. 6 and Problem 4.3, p. 13, barbell clause” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates the one-sided distance test from the additional extension tests for maximality.",
+    "references": [
+      "https://arxiv.org/abs/2611.26653v1",
+      "https://arxiv.org/pdf/2611.26653v1"
+    ],
+    "request": 2616,
+    "request_kind": "formalization",
+    "source_digest": "33cece45404f010654b4b4b9fd73a5ac4299b58af5d8e86b686c03925eede087",
+    "state": "preparing",
+    "statement": "In Bb(m,n) for m ≥ 3 and n ≥ 0, remove all second-clique vertices except the attachment. Every nonempty subset of the remaining L(m,n+1) is DDD there if and only if it is DDD in the full barbell.",
+    "target": null,
+    "title": "[Formalization] In Bb(m,n) for m ≥ 3 and n ≥ 0, remove all second-clique vertices except the attachment. Every nonempty subset of the remaining L(m,n+1) is DDD there if and only if it is … | No DOI | Theorem 2.8, p. 6 and Problem 4.3, p. 13, barbell clause",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.26653\n- arXiv: https://arxiv.org/abs/2611.26653v1\n- Public source: https://arxiv.org/pdf/2611.26653v1\n- Source location: §4, Problem 4.3, p. 13, sunlet clause\n- Note location: §2, equation (1) and following sentence",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, equation (1) and following sentence, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. For distinct vertices of heights a,b (cycle 0, leaf 1) at… | DOI:10.48550/arxiv.2611.26653 | §4, Problem 4.3, p. 13, sunlet clause” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the longest-path formula beyond distinct indices with one leaf and includes shortest paths.",
+    "references": [
+      "https://arxiv.org/abs/2611.26653v1",
+      "https://arxiv.org/pdf/2611.26653v1",
+      "https://doi.org/10.48550/arxiv.2611.26653"
+    ],
+    "request": 2617,
+    "request_kind": "formalization",
+    "source_digest": "4695d95d6bb5d884c9fab43f7ccd4b697e75066788338790b312b78b327a480f",
+    "state": "preparing",
+    "statement": "Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. For distinct vertices of heights a,b (cycle 0, leaf 1) at indices i,j, both distances are a+b if i=j. Otherwise geodesic distance is δ(i,j)+a+b and detour distance is n−δ(i,j)+a+b, where δ is shorter cycle distance.",
+    "target": null,
+    "title": "[Formalization] Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. For distinct vertices of heights a,b (cycle 0, leaf 1) at… | DOI:10.48550/arxiv.2611.26653 | §4, Problem 4.3, p. 13, sunlet clause",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.26653\n- arXiv: https://arxiv.org/abs/2611.26653v1\n- Public source: https://arxiv.org/pdf/2611.26653v1\n- Source location: §4, Problem 4.3, p. 13, sunlet clause\n- Note location: §2, equation (2) and Lemma 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, equation (2) and Lemma 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. For either distance, let S be a nonempty proper set disti… | DOI:10.48550/arxiv.2611.26653 | §4, Problem 4.3, p. 13, sunlet clause” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the collision argument to arbitrary positive leaf counts and to both metrics.",
+    "references": [
+      "https://arxiv.org/abs/2611.26653v1",
+      "https://arxiv.org/pdf/2611.26653v1",
+      "https://doi.org/10.48550/arxiv.2611.26653"
+    ],
+    "request": 2618,
+    "request_kind": "formalization",
+    "source_digest": "92777995daf6ca4124402209609d38b55766d4b9ebae2063979dc647234c3170",
+    "state": "preparing",
+    "statement": "Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. For either distance, let S be a nonempty proper set distinguished by each outside vertex. A tie from a third index between two members at distinct indices forces all vertices of the third index into S. At most one index can have all its vertices in S.",
+    "target": null,
+    "title": "[Formalization] Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. For either distance, let S be a nonempty proper set disti… | DOI:10.48550/arxiv.2611.26653 | §4, Problem 4.3, p. 13, sunlet clause",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.26653\n- arXiv: https://arxiv.org/abs/2611.26653v1\n- Public source: https://arxiv.org/pdf/2611.26653v1\n- Source location: §4, Problem 4.3, p. 13, sunlet clause\n- Note location: Theorem 1, detour column and counts",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, detour column and counts, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. Write L=Σ r_i. DDD sets consist exactly of all singletons… | DOI:10.48550/arxiv.2611.26653 | §4, Problem 4.3, p. 13, sunlet clause” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The pinned extrema for n≥4 and one leaf per index leave the full lists, counts, triangle and nonuniform case uncovered.",
+    "references": [
+      "https://arxiv.org/abs/2611.26653v1",
+      "https://arxiv.org/pdf/2611.26653v1",
+      "https://doi.org/10.48550/arxiv.2611.26653"
+    ],
+    "request": 2619,
+    "request_kind": "formalization",
+    "source_digest": "d6605b02d835f451c79b2658d097f8a75eb5d64b43a8f05abfd7f7e08b0624ee",
+    "state": "preparing",
+    "statement": "Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. Write L=Σ r_i. DDD sets consist exactly of all singletons and the following maximal pairs. For n=3 all 3L cycle-vertex and leaf pairs occur. For even n all |A||B| opposite-colour pairs occur for bipartition A,B. For odd n≥5 exactly the L pendant edges occur. Both extrema equal 2. For r_i=1 throughout, the counts are 9, n² and n respectively.",
+    "target": null,
+    "title": "[Formalization] Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. Write L=Σ r_i. DDD sets consist exactly of all singletons… | DOI:10.48550/arxiv.2611.26653 | §4, Problem 4.3, p. 13, sunlet clause",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.26653\n- arXiv: https://arxiv.org/abs/2611.26653v1\n- Public source: https://arxiv.org/pdf/2611.26653v1\n- Source location: §4, Problem 4.4, p. 13, second class\n- Note location: Theorem 1, geodesic column",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, geodesic column, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. The geodesic different-distance sets are exactly all singl… | DOI:10.48550/arxiv.2611.26653 | §4, Problem 4.4, p. 13, second class” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the shortest-path classification needed for the comparison.",
+    "references": [
+      "https://arxiv.org/abs/2611.26653v1",
+      "https://arxiv.org/pdf/2611.26653v1",
+      "https://doi.org/10.48550/arxiv.2611.26653"
+    ],
+    "request": 2620,
+    "request_kind": "formalization",
+    "source_digest": "82c7ca502e0763ceaebe4798137de3c5cafd3173b5baaccd162f69c182f05262",
+    "state": "preparing",
+    "statement": "Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. The geodesic different-distance sets are exactly all singletons and the following maximal pairs. For even n these are all opposite-colour pairs. For odd n these are all pendant edges.",
+    "target": null,
+    "title": "[Formalization] Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. The geodesic different-distance sets are exactly all singl… | DOI:10.48550/arxiv.2611.26653 | §4, Problem 4.4, p. 13, second class",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.26653\n- arXiv: https://arxiv.org/abs/2611.26653v1\n- Public source: https://arxiv.org/pdf/2611.26653v1\n- Source location: §4, Problems 4.2 and 4.4, p. 13\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. The induced subgraph types of DDD sets are exactly K1 and K2 to… | DOI:10.48550/arxiv.2611.26653 | §4, Problems 4.2 and 4.4, p. 13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Addresses both classification questions within this family.",
+    "references": [
+      "https://arxiv.org/abs/2611.26653v1",
+      "https://arxiv.org/pdf/2611.26653v1",
+      "https://doi.org/10.48550/arxiv.2611.26653"
+    ],
+    "request": 2621,
+    "request_kind": "formalization",
+    "source_digest": "889071bb80e75118e2d9067199c3d79c13e03b0ae764e1a7eb4ee4db95622c68",
+    "state": "preparing",
+    "statement": "Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. The induced subgraph types of DDD sets are exactly K1 and K2 together with two isolated vertices if and only if n=3 or n is even. Neither detour number is one. The detour and geodesic families coincide if and only if n≥4.",
+    "target": null,
+    "title": "[Formalization] Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. The induced subgraph types of DDD sets are exactly K1 and K2 to… | DOI:10.48550/arxiv.2611.26653 | §4, Problems 4.2 and 4.4, p. 13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.26653\n- arXiv: https://arxiv.org/abs/2611.26653v1\n- Public source: https://arxiv.org/pdf/2611.26653v1\n- Source location: §4, Problem 4.4, p. 13, in relation to §3.6, Lemma 3.11\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. If n≥4, the two families coincide even … | DOI:10.48550/arxiv.2611.26653 | §4, Problem 4.4, p. 13, in relation to §3.6, Lemma 3.11” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates equality of set families from equality of observer partitions.",
+    "references": [
+      "https://arxiv.org/abs/2611.26653v1",
+      "https://arxiv.org/pdf/2611.26653v1",
+      "https://doi.org/10.48550/arxiv.2611.26653"
+    ],
+    "request": 2622,
+    "request_kind": "formalization",
+    "source_digest": "6d68c976e765ae510e33e42edbf8bf36425e607f46b47ab3e79e98ecb1220868",
+    "state": "preparing",
+    "statement": "Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. If n≥4, the two families coincide even though at c_0 a leaf attached to c_0 and c_1 have equal geodesic distances 1 but distinct detour distances 1 and n−1.",
+    "target": null,
+    "title": "[Formalization] Let G be a cycle of length n ≥ 3 with r_i ≥ 1 pendant leaves at each vertex i and no other vertices or edges. If n≥4, the two families coincide even … | DOI:10.48550/arxiv.2611.26653 | §4, Problem 4.4, p. 13, in relation to §3.6, Lemma 3.11",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.34096\n- arXiv: https://arxiv.org/abs/2610.34096v1\n- Public source: https://arxiv.org/pdf/2610.34096v1#page=24\n- Source location: Section 5, p. 24, Questions 5.6 and 5.9\n- Note location: Theorem 1 and Section 2, alternating order",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and Section 2, alternating order, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For φ(a,b,c,d) = ¬a ∧ ((b ∧ ¬c) ∨ d) at offsets −1,0,1,2, for all k ≥ 2 on the line with either constant background or a ring of even size N ≥ 4, a projection confin… | DOI:10.48550/arxiv.2610.34096 | Section 5, p. 24, Questions 5.6 and 5.9” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the simple binary line obstruction to repeated projections, higher arities and even rings.",
+    "references": [
+      "https://arxiv.org/abs/2610.34096v1",
+      "https://arxiv.org/pdf/2610.34096v1#page=24",
+      "https://doi.org/10.48550/arxiv.2610.34096"
+    ],
+    "request": 2623,
+    "request_kind": "formalization",
+    "source_digest": "33b91eb3a71cbb50d5ef5edb1506320cf525221e74d574c4f69de78c7570a4f5",
+    "state": "preparing",
+    "statement": "For φ(a,b,c,d) = ¬a ∧ ((b ∧ ¬c) ∨ d) at offsets −1,0,1,2, for all k ≥ 2 on the line with either constant background or a ring of even size N ≥ 4, a projection confined to one parity makes each output monotone in it in a fixed direction for that site and time. Thus completeness requires every projection on both parities.",
+    "target": null,
+    "title": "[Formalization] For φ(a,b,c,d) = ¬a ∧ ((b ∧ ¬c) ∨ d) at offsets −1,0,1,2, for all k ≥ 2 on the line with either constant background or a ring of even size N ≥ 4, a projection confin… | DOI:10.48550/arxiv.2610.34096 | Section 5, p. 24, Questions 5.6 and 5.9",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.34096\n- arXiv: https://arxiv.org/abs/2610.34096v1\n- Public source: https://arxiv.org/pdf/2610.34096v1#page=24\n- Source location: Section 5, p. 24, Question 5.6\n- Note location: Theorem 1, Section 2 orbit table",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, Section 2 orbit table, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For φ(a,b,c,d) = ¬a ∧ ((b ∧ ¬c) ∨ d) at offsets −1,0,1,2, the zero-background line seed 1xy001xy001001 starting at 0 realizes every two-variable Boolean function at sites 0 t… | DOI:10.48550/arxiv.2610.34096 | Section 5, p. 24, Question 5.6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Replaces the four-copy formal witness with an optimal multiplicity.",
+    "references": [
+      "https://arxiv.org/abs/2610.34096v1",
+      "https://arxiv.org/pdf/2610.34096v1#page=24",
+      "https://doi.org/10.48550/arxiv.2610.34096"
+    ],
+    "request": 2624,
+    "request_kind": "formalization",
+    "source_digest": "e8cc33321d4dd962ba3b64982567022d849ab353d672540d0b254920954001e6",
+    "state": "preparing",
+    "statement": "For φ(a,b,c,d) = ¬a ∧ ((b ∧ ¬c) ∨ d) at offsets −1,0,1,2, the zero-background line seed 1xy001xy001001 starting at 0 realizes every two-variable Boolean function at sites 0 through 13 by time 5, attaining two occurrences per projection simultaneously.",
+    "target": null,
+    "title": "[Formalization] For φ(a,b,c,d) = ¬a ∧ ((b ∧ ¬c) ∨ d) at offsets −1,0,1,2, the zero-background line seed 1xy001xy001001 starting at 0 realizes every two-variable Boolean function at sites 0 t… | DOI:10.48550/arxiv.2610.34096 | Section 5, p. 24, Question 5.6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.34096\n- arXiv: https://arxiv.org/abs/2610.34096v1\n- Public source: https://arxiv.org/pdf/2610.34096v1#page=24\n- Source location: Section 5, p. 24, Questions 5.6 and 5.9\n- Note location: Corollary 2, Section 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, Section 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For φ(a,b,c,d) = ¬a ∧ ((b ∧ ¬c) ∨ d) at offsets −1,0,1,2, every simple two-variable line seed or simple seed on an even ring of size at least four realizes at most t… | DOI:10.48550/arxiv.2610.34096 | Section 5, p. 24, Questions 5.6 and 5.9” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Makes the all-time bound sharp for either relative parity on the line.",
+    "references": [
+      "https://arxiv.org/abs/2610.34096v1",
+      "https://arxiv.org/pdf/2610.34096v1#page=24",
+      "https://doi.org/10.48550/arxiv.2610.34096"
+    ],
+    "request": 2625,
+    "request_kind": "formalization",
+    "source_digest": "1de49c88bc70cba6b8a839ff56b08d70a00244a74bc4d6a73709bde6efc2d98a",
+    "state": "preparing",
+    "statement": "For φ(a,b,c,d) = ¬a ∧ ((b ∧ ¬c) ∨ d) at offsets −1,0,1,2, every simple two-variable line seed or simple seed on an even ring of size at least four realizes at most ten functions. On zeros x0y11101 and 1xy001 attain ten by times three and two respectively.",
+    "target": null,
+    "title": "[Formalization] For φ(a,b,c,d) = ¬a ∧ ((b ∧ ¬c) ∨ d) at offsets −1,0,1,2, every simple two-variable line seed or simple seed on an even ring of size at least four realizes at most t… | DOI:10.48550/arxiv.2610.34096 | Section 5, p. 24, Questions 5.6 and 5.9",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.34096\n- arXiv: https://arxiv.org/abs/2610.34096v1\n- Public source: https://arxiv.org/pdf/2610.34096v1#page=24\n- Source location: Section 5, p. 24, Question 5.9\n- Note location: Section 3, The cost of lifting a ring",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, The cost of lifting a ring, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For φ(a,b,c,d) = ¬a ∧ ((b ∧ ¬c) ∨ d) at offsets −1,0,1,2, among rings with N ≥ 4 the minimum N admitting a complete simple two-variable seed is five. | DOI:10.48550/arxiv.2610.34096 | Section 5, p. 24, Question 5.9” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds the exclusion of size four to the formal cyclic witness.",
+    "references": [
+      "https://arxiv.org/abs/2610.34096v1",
+      "https://arxiv.org/pdf/2610.34096v1#page=24",
+      "https://doi.org/10.48550/arxiv.2610.34096"
+    ],
+    "request": 2626,
+    "request_kind": "formalization",
+    "source_digest": "59f572329569f78dd3f5bc1b2ffa29ece4585ad401089156b98ec66b86aa4be4",
+    "state": "preparing",
+    "statement": "For φ(a,b,c,d) = ¬a ∧ ((b ∧ ¬c) ∨ d) at offsets −1,0,1,2, among rings with N ≥ 4 the minimum N admitting a complete simple two-variable seed is five.",
+    "target": null,
+    "title": "[Formalization] For φ(a,b,c,d) = ¬a ∧ ((b ∧ ¬c) ∨ d) at offsets −1,0,1,2, among rings with N ≥ 4 the minimum N admitting a complete simple two-variable seed is five. | DOI:10.48550/arxiv.2610.34096 | Section 5, p. 24, Question 5.9",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.34096\n- arXiv: https://arxiv.org/abs/2610.34096v1\n- Public source: https://arxiv.org/pdf/2610.34096v1#page=24\n- Source location: Section 5, p. 24, Question 5.5, general clause\n- Note location: Corollary 3, Section 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, Section 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For φ(a,b,c,d) = ¬a ∧ ((b ∧ ¬c) ∨ d) at offsets −1,0,1,2, with constants the rule generates every Boolean function, and the simple seed x at 0 and y at 2 with… | DOI:10.48550/arxiv.2610.34096 | Section 5, p. 24, Question 5.5, general clause” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies a two-variable instance of the distinction already seen in Proposition 3.27 for Rule 30.",
+    "references": [
+      "https://arxiv.org/abs/2610.34096v1",
+      "https://arxiv.org/pdf/2610.34096v1#page=24",
+      "https://doi.org/10.48550/arxiv.2610.34096"
+    ],
+    "request": 2627,
+    "request_kind": "formalization",
+    "source_digest": "f01485051cea0f852b9431bc3362aa2ea1e627df502529398be1c3f70e494102",
+    "state": "preparing",
+    "statement": "For φ(a,b,c,d) = ¬a ∧ ((b ∧ ¬c) ∨ d) at offsets −1,0,1,2, with constants the rule generates every Boolean function, and the simple seed x at 0 and y at 2 with zeros elsewhere is incomplete but retains x at −2t and y at 2 for every t ≥ 0, so all four evaluations remain distinct.",
+    "target": null,
+    "title": "[Formalization] For φ(a,b,c,d) = ¬a ∧ ((b ∧ ¬c) ∨ d) at offsets −1,0,1,2, with constants the rule generates every Boolean function, and the simple seed x at 0 and y at 2 with… | DOI:10.48550/arxiv.2610.34096 | Section 5, p. 24, Question 5.5, general clause",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1515/jgth-2024-0030\n- arXiv: https://arxiv.org/abs/2209.00986v2\n- Public source: https://d-nb.info/1346963460/34\n- Source location: Proposition 3.2, p. 1242\n- Note location: §2, (1) and Lemma 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, (1) and Lemma 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite X and H ≤ X write d_X(H) = −log(P_X(H))/|X|, f(t) = log(t^t/t!)/t and t_H(x) = [H:H ∩ xHx⁻¹]. Then |H|d_X(H) is the uniform average of f(t_H(x)) over X, with d_X(H)=0 exact… | DOI:10.1515/jgth-2024-0030 | Proposition 3.2, p. 1242” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Transfers the counting formula to an average with strict comparison.",
+    "references": [
+      "https://arxiv.org/abs/2209.00986v2",
+      "https://d-nb.info/1346963460/34",
+      "https://doi.org/10.1515/jgth-2024-0030"
+    ],
+    "request": 2628,
+    "request_kind": "formalization",
+    "source_digest": "afd114c3bd50828839225439d13619b4581437e1bd443c4fda5c247ccc9460bc",
+    "state": "preparing",
+    "statement": "For finite X and H ≤ X write d_X(H) = −log(P_X(H))/|X|, f(t) = log(t^t/t!)/t and t_H(x) = [H:H ∩ xHx⁻¹]. Then |H|d_X(H) is the uniform average of f(t_H(x)) over X, with d_X(H)=0 exactly for normal H. On positive integers f increases strictly from zero, f(t) ≤ 1−1/t and f(st) ≤ f(s)+f(t), with equality in the last bound exactly for min(s,t)=1.",
+    "target": null,
+    "title": "[Formalization] For finite X and H ≤ X write d_X(H) = −log(P_X(H))/|X|, f(t) = log(t^t/t!)/t and t_H(x) = [H:H ∩ xHx⁻¹]. Then |H|d_X(H) is the uniform average of f(t_H(x)) over X, with d_X(H)=0 exact… | DOI:10.1515/jgth-2024-0030 | Proposition 3.2, p. 1242",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1515/jgth-2024-0030\n- arXiv: https://arxiv.org/abs/2209.00986v2\n- Public source: https://d-nb.info/1346963460/34\n- Source location: Problem 5.8, p. 1281\n- Note location: §2, Lemma 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Lemma 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite X and H ≤ X write d_X(H) = −log(P_X(H))/|X|, f(t) = log(t^t/t!)/t and t_H(x) = [H:H ∩ xHx⁻¹]. If U,V ≤ X and H=UV as sets then |H|d_X(H) ≤ |U|d_X(U)+|V|d_X(V). If H is nonnorma… | DOI:10.1515/jgth-2024-0030 | Problem 5.8, p. 1281” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Excludes set products without requiring commuting factors.",
+    "references": [
+      "https://arxiv.org/abs/2209.00986v2",
+      "https://d-nb.info/1346963460/34",
+      "https://doi.org/10.1515/jgth-2024-0030"
+    ],
+    "request": 2629,
+    "request_kind": "formalization",
+    "source_digest": "3512c50991b6b50bb2337361a8098768e3ad11489a8aa6ab51595f7b58118299",
+    "state": "preparing",
+    "statement": "For finite X and H ≤ X write d_X(H) = −log(P_X(H))/|X|, f(t) = log(t^t/t!)/t and t_H(x) = [H:H ∩ xHx⁻¹]. If U,V ≤ X and H=UV as sets then |H|d_X(H) ≤ |U|d_X(U)+|V|d_X(V). If H is nonnormal and both factors are proper in H, then d_X(H)<max(d_X(U),d_X(V)).",
+    "target": null,
+    "title": "[Formalization] For finite X and H ≤ X write d_X(H) = −log(P_X(H))/|X|, f(t) = log(t^t/t!)/t and t_H(x) = [H:H ∩ xHx⁻¹]. If U,V ≤ X and H=UV as sets then |H|d_X(H) ≤ |U|d_X(U)+|V|d_X(V). If H is nonnorma… | DOI:10.1515/jgth-2024-0030 | Problem 5.8, p. 1281",
+    "translations": {}
   }
 ]
