@@ -1,0 +1,445 @@
+[
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1090/conm/609/12101\n- arXiv: https://arxiv.org/abs/1206.0326v2\n- Public source: https://arxiv.org/abs/1206.0326v2\n- Source location: Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2\n- Note location: §2, Theorem 2, pp. 2–3, sharpness and minimum index",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Theorem 2, pp. 2–3, sharpness and minimum index, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every field F and integers n,k,m≥2 put S=F[x₁,…,x_m]/(x₁,…,x_m)^(n+1), W=F^k and B=binom(m+n−1,n). In S ⋉ (S* ⊗ W) gr… | DOI:10.1090/conm/609/12101 | Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the several-dual examples and limiting lower bound, including dimensions (8,7,2) at m=n=k=2.",
+    "references": [
+      "https://arxiv.org/abs/1206.0326v2",
+      "https://doi.org/10.1090/conm/609/12101"
+    ],
+    "request": 2502,
+    "request_kind": "formalization",
+    "source_digest": "8d513b3268c12dd91995bc73595965843992d7bbf3c03264f7c2aafecabc3d1d",
+    "state": "preparing",
+    "statement": "For every field F and integers n,k,m≥2 put S=F[x₁,…,x_m]/(x₁,…,x_m)^(n+1), W=F^k and B=binom(m+n−1,n). In S ⋉ (S* ⊗ W) grade (S_j)* ⊗ W in degree n+1−j. For positive part R and first layer V one has R=⊕_{d=1}^{n+1} V^d, V^d=S_d ⊕ ((S_(n+1−d))* ⊗ W) in that range, Ann_V(V^n)=0, dim V=m+kB, dim V^n=B+km, dim V^(n+1)=k and R^(n+2)=0. The ratio (m+kB)/(B+km) lies strictly between 1 and k and tends to k as m→∞ for fixed n,k. Thus k is optimal and n+2 is the minimum nilpotence index for failure at n.",
+    "target": null,
+    "title": "[Formalization] For every field F and integers n,k,m≥2 put S=F[x₁,…,x_m]/(x₁,…,x_m)^(n+1), W=F^k and B=binom(m+n−1,n). In S ⋉ (S* ⊗ W) gr… | DOI:10.1090/conm/609/12101 | Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1090/conm/609/12101\n- arXiv: https://arxiv.org/abs/1206.0326v2\n- Public source: https://arxiv.org/abs/1206.0326v2\n- Source location: Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2\n- Note location: §3, Proposition 3, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Proposition 3, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let A=⊕_{j=0}^s A_j be a finite-dimensional commutative standard graded F-algebra over a field, generated by V=A_1, with … | DOI:10.1090/conm/609/12101 | Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Reduces the annihilator question to a Hilbert-function comparison for arbitrary such algebras.",
+    "references": [
+      "https://arxiv.org/abs/1206.0326v2",
+      "https://doi.org/10.1090/conm/609/12101"
+    ],
+    "request": 2503,
+    "request_kind": "formalization",
+    "source_digest": "218c8bb4feaffb62f58de84716c2c5e66cb8c5777d6b7884c1a91be8a296cfd9",
+    "state": "preparing",
+    "statement": "Let A=⊕_{j=0}^s A_j be a finite-dimensional commutative standard graded F-algebra over a field, generated by V=A_1, with A_0=F, s≥1 and one-dimensional socle A_s. Each pairing A_i × A_(s−i) → A_s is perfect. For 1≤d<s, V^d=A_d and Ann_V(V^d)=0, hence the inequality is equivalent to dim A_1≤dim A_d, with equality at d=s−1 when s≥2. For d≥s the quotient vanishes.",
+    "target": null,
+    "title": "[Formalization] Let A=⊕_{j=0}^s A_j be a finite-dimensional commutative standard graded F-algebra over a field, generated by V=A_1, with … | DOI:10.1090/conm/609/12101 | Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/0001-8708(78)90045-2\n- Public source: https://math.mit.edu/~rstan/pubs/pubfiles/30.pdf\n- Source location: Hilbert Functions of Graded Algebras, Example 4.3, p. 70\n- Note location: §3, Corollary 4, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Corollary 4, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any field F, m≥3 and s≥4, set S=F[x₁,…,x_m]/(x₁,…,x_m)^s. In A=S ⋉ S* with (S_j)* in degree s−j the socle equals A_s and has dimension one. F… | DOI:10.1016/0001-8708(78)90045-2 | Hilbert Functions of Graded Algebras, Example 4.3, p. 70” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the exact simultaneous failure profile and the Gorenstein minimum.",
+    "references": [
+      "https://doi.org/10.1016/0001-8708(78)90045-2",
+      "https://math.mit.edu/~rstan/pubs/pubfiles/30.pdf"
+    ],
+    "request": 2504,
+    "request_kind": "formalization",
+    "source_digest": "d2a47c68f42dab073e115b1b8b26e13c63477523b3c9cbeabf6030d69a2dc7e3",
+    "state": "preparing",
+    "statement": "For any field F, m≥3 and s≥4, set S=F[x₁,…,x_m]/(x₁,…,x_m)^s. In A=S ⋉ S* with (S_j)* in degree s−j the socle equals A_s and has dimension one. For 1≤d<s the Hilbert function is H_d+H_(s−d), H_j=binom(m+j−1,j). For V=A_1 the inequality fails exactly at integers 2≤d≤s−2. Among finite-dimensional standard graded commutative Gorenstein F-algebras with A_0=F and V=A_1 the minimum socle degree permitting failure at n≥2 is n+2.",
+    "target": null,
+    "title": "[Formalization] For any field F, m≥3 and s≥4, set S=F[x₁,…,x_m]/(x₁,…,x_m)^s. In A=S ⋉ S* with (S_j)* in degree s−j the socle equals A_s and has dimension one. F… | DOI:10.1016/0001-8708(78)90045-2 | Hilbert Functions of Graded Algebras, Example 4.3, p. 70",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1309.0053v1\n- Public source: https://arxiv.org/abs/1309.0053v1\n- Source location: Bergman, Commuting matrices, and modules over Artinian local rings, §6, Question 17, Eq. (18), p. 12\n- Note location: §4, The length version, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, The length version, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every nonzero commutative ring C with identity and n≥2 there is a commutative associative C-algebra R with a submodule V su… | No DOI | Bergman, Commuting matrices, and modules over Artinian local rings, §6, Question 17, Eq. (18), p. 12” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Answers the related length question uniformly over the coefficient ring.",
+    "references": [
+      "https://arxiv.org/abs/1309.0053v1"
+    ],
+    "request": 2505,
+    "request_kind": "formalization",
+    "source_digest": "e39bbb12d4e1e44220b7324894e92e93ab48fdff19b44fcce19d4ed76b58ce57",
+    "state": "preparing",
+    "statement": "For every nonzero commutative ring C with identity and n≥2 there is a commutative associative C-algebra R with a submodule V such that V and V^n have finite length and length_C(V/Ann_V(V^n)) > length_C(V^n). Restriction from any residue field preserves products and annihilators and identifies these lengths with vector-space dimensions. At n=1 for any such R and finite-length V, length_C(V/Ann_V(V)) ≤ length_C(V).",
+    "target": null,
+    "title": "[Formalization] For every nonzero commutative ring C with identity and n≥2 there is a commutative associative C-algebra R with a submodule V su… | No DOI | Bergman, Commuting matrices, and modules over Artinian local rings, §6, Question 17, Eq. (18), p. 12",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/571197984aeda7b8b680fe3a1f6a43f9898cd441/seq/A206/A206981.seq#L5-L17\n- Source location: A206981 rev. 17, NAME line 5, refined by the two change counts. The one-column XOR encoding is in Munarini and Zagaglia Salvi, printed p. 3.\n- Note location: Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n≥1, binary n×2 rectangles avoiding contiguous 010 and 101 in rows, columns and both diagonal directions with i,j vertical … | No DOI | A206981 rev. 17, NAME line 5, refined by the two change counts. The one-column XOR encoding is in Mu” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the joint distribution underlying the weighted series.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/571197984aeda7b8b680fe3a1f6a43f9898cd441/seq/A206/A206981.seq#L5-L17"
+    ],
+    "request": 2506,
+    "request_kind": "formalization",
+    "source_digest": "461c75dfcaeff038937ab708c0c13cf4345ffd3e6f3164c4ace46464d096c9fd",
+    "state": "preparing",
+    "statement": "For n≥1, binary n×2 rectangles avoiding contiguous 010 and 101 in rows, columns and both diagonal directions with i,j vertical changes in their two columns number 4 binom(n−i,i) binom(n−j,j) for 0≤i,j≤floor(n/2), and zero otherwise. At height zero the empty rectangle has one filling and the offset-one series has zero constant term.",
+    "target": null,
+    "title": "[Formalization] For n≥1, binary n×2 rectangles avoiding contiguous 010 and 101 in rows, columns and both diagonal directions with i,j vertical … | No DOI | A206981 rev. 17, NAME line 5, refined by the two change counts. The one-column XOR encoding is in Mu",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A206/A206981.seq#L8\n- Source location: A206981 rev. 17, second FORMULA line 8 and offset line 17. A080097 rev. 57, lines 5 and 27.\n- Note location: Corollary 2, first identity",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, first identity, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n≥1 the A206981 count a(n) equals 4(b(n−1)+1), where b(m)=F(m+2)²−1 for m≥0. At n=1 the unshifted expression is 16 and a(1)=4. | No DOI | A206981 rev. 17, second FORMULA line 8 and offset line 17. A080097 rev. 57, lines 5 and 27.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the corrected offset of the empirical formula.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A206/A206981.seq#L8"
+    ],
+    "request": 2507,
+    "request_kind": "formalization",
+    "source_digest": "d67f5ba4a128e39d6d215776b277d5eb96f2cd30b8ed1df1a6e5497af83770cb",
+    "state": "preparing",
+    "statement": "For n≥1 the A206981 count a(n) equals 4(b(n−1)+1), where b(m)=F(m+2)²−1 for m≥0. At n=1 the unshifted expression is 16 and a(1)=4.",
+    "target": null,
+    "title": "[Formalization] For n≥1 the A206981 count a(n) equals 4(b(n−1)+1), where b(m)=F(m+2)²−1 for m≥0. At n=1 the unshifted expression is 16 and a(1)=4. | No DOI | A206981 rev. 17, second FORMULA line 8 and offset line 17. A080097 rev. 57, lines 5 and 27.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A080/A080097.seq#L5-L15\n- Source location: A080097 rev. 57, NAME and formulas lines 12, 13 and 15.\n- Note location: Corollary 2, first proof paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, first proof paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] With F(0)=0, F(1)=1 and b(m)=F(m+2)²−1, Σ_{m≥0} b(m)x^m=x(3−x)/((1−x²)(1−3x+x²)), b(m)=3b(m−1)−3b(m−3)+b(m−4) for m≥4, and b(m)=Σ_{j=1}^m F(j)F(j+3) for m≥0. | No DOI | A080097 rev. 57, NAME and formulas lines 12, 13 and 15.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the companion series, recurrence and product sum to the array count.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A080/A080097.seq#L5-L15"
+    ],
+    "request": 2508,
+    "request_kind": "formalization",
+    "source_digest": "014ed306871cfd4bb25d4bd655e2df5d130733a71bbcc4d8480d7e6e3ae20b31",
+    "state": "preparing",
+    "statement": "With F(0)=0, F(1)=1 and b(m)=F(m+2)²−1, Σ_{m≥0} b(m)x^m=x(3−x)/((1−x²)(1−3x+x²)), b(m)=3b(m−1)−3b(m−3)+b(m−4) for m≥4, and b(m)=Σ_{j=1}^m F(j)F(j+3) for m≥0.",
+    "target": null,
+    "title": "[Formalization] With F(0)=0, F(1)=1 and b(m)=F(m+2)²−1, Σ_{m≥0} b(m)x^m=x(3−x)/((1−x²)(1−3x+x²)), b(m)=3b(m−1)−3b(m−3)+b(m−4) for m≥4, and b(m)=Σ_{j=1}^m F(j)F(j+3) for m≥0. | No DOI | A080097 rev. 57, NAME and formulas lines 12, 13 and 15.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A006/A006355.seq#L5-L14\n- Source location: A006355 rev. 235, lines 5 and 12–14. A206987 rev. 9, line 21.\n- Note location: Corollary 2, second identity and proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, second identity and proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n≥1 the legal length-n columns avoiding 010,101 correspond bijectively by endpoint duplication to binary words of length n+2 with no singleton runs and by alterna… | No DOI | A006355 rev. 235, lines 5 and 12–14. A206987 rev. 9, line 21.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the precise length changes, inversion maps and singleton boundary case.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A006/A006355.seq#L5-L14"
+    ],
+    "request": 2509,
+    "request_kind": "formalization",
+    "source_digest": "679308f0522fc069d5c806de0165e54d1d35c85ed45ac053b4c91dd5e60f58b1",
+    "state": "preparing",
+    "statement": "For n≥1 the legal length-n columns avoiding 010,101 correspond bijectively by endpoint duplication to binary words of length n+2 with no singleton runs and by alternating bit flips to length-n words with no constant triple. These counts and the count of length-(n+1) binary words with all runs odd equal 2F(n+1).",
+    "target": null,
+    "title": "[Formalization] For n≥1 the legal length-n columns avoiding 010,101 correspond bijectively by endpoint duplication to binary words of length n+2 with no singleton runs and by alterna… | No DOI | A006355 rev. 235, lines 5 and 12–14. A206987 rev. 9, line 21.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A245869\n- Source location: NAME and CROSSREFS, column-three relation to A206981(n+2).\n- Note location: Section 1, A four-letter interpretation",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1, A four-letter interpretation, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m≥1, binary (m+2)×2 arrays avoiding contiguous 010 and 101 in rows, columns and both diagonal directions correspond bijectively to length-(m+2) words over {0,1,2,3} … | No DOI | NAME and CROSSREFS, column-three relation to A206981(n+2).” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the complementary-pair correspondence and exact offset.",
+    "references": [
+      "https://oeis.org/A245869"
+    ],
+    "request": 2510,
+    "request_kind": "formalization",
+    "source_digest": "cc0398973e603b83856e5eb139e149720da92002b904dcbdeac8f86535c83f12",
+    "state": "preparing",
+    "statement": "For m≥1, binary (m+2)×2 arrays avoiding contiguous 010 and 101 in rows, columns and both diagonal directions correspond bijectively to length-(m+2) words over {0,1,2,3} in which every consecutive triple contains two positions whose entries sum to 3. Complement each even row and read each row as a two-bit integer. Thus column 3 of A245869 at m equals A206981(m+2).",
+    "target": null,
+    "title": "[Formalization] For m≥1, binary (m+2)×2 arrays avoiding contiguous 010 and 101 in rows, columns and both diagonal directions correspond bijectively to length-(m+2) words over {0,1,2,3} … | No DOI | NAME and CROSSREFS, column-three relation to A206981(n+2).",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/571197984aeda7b8b680fe3a1f6a43f9898cd441/seq/A206/A206981.seq#L5-L17\n- Source location: A206981 rev. 17, first FORMULA line 7, generalized by separate change weights.\n- Note location: Theorem 3 and equation (3)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3 and equation (3), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over any field let P₀(z)=P₁(z)=1 and Pₙ(z)=Pₙ₋₁(z)+zPₙ₋₂(z) for n≥2. The sum of z^i over binary length-n columns avoiding contiguous 010 and 101 with… | No DOI | A206981 rev. 17, first FORMULA line 7, generalized by separate change weights.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the weighted order classification, including characteristic-dependent cancellation and all zero-weight cases.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/571197984aeda7b8b680fe3a1f6a43f9898cd441/seq/A206/A206981.seq#L5-L17"
+    ],
+    "request": 2511,
+    "request_kind": "formalization",
+    "source_digest": "537f3e074352c05bb2de02ef36b29eaece0fa9c8f99bf7debb26c4208a0b13c2",
+    "state": "preparing",
+    "statement": "Over any field let P₀(z)=P₁(z)=1 and Pₙ(z)=Pₙ₋₁(z)+zPₙ₋₂(z) for n≥2. The sum of z^i over binary length-n columns avoiding contiguous 010 and 101 with fixed first bit and i changes is Pₙ(z) for n≥1. For s,t in the field, Σ_{n≥0}Pₙ(s)Pₙ(t)xⁿ=(1−stx²)/(1−x−(s+t+2st)x²−stx³+s²t²x⁴). Its least eventual homogeneous linear recurrence order is 4 for distinct nonzero s,t, 3 for equal nonzero weights in characteristic other than 2, 2 for equal nonzero weights in characteristic 2 or exactly one zero, and 1 for two zeros. The unrestricted two-column series at positive heights over the reals is four times this series minus four and has the same order.",
+    "target": null,
+    "title": "[Formalization] Over any field let P₀(z)=P₁(z)=1 and Pₙ(z)=Pₙ₋₁(z)+zPₙ₋₂(z) for n≥2. The sum of z^i over binary length-n columns avoiding contiguous 010 and 101 with… | No DOI | A206981 rev. 17, first FORMULA line 7, generalized by separate change weights.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A206/A206987.seq#L5-L14\n- Source location: A206987 rev. 9, NAME line 5 and table. A206981 discussion rev. 19.\n- Note location: Section 4, equation (5) and following paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 4, equation (5) and following paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each fixed k≥2, let R be the binary k-bit rows avoiding 010,101. For n≥2 let rₙ(u,v) count binary n×k rectangles avoiding contiguous 010 and 101 in all four … | No DOI | A206987 rev. 9, NAME line 5 and table. A206981 discussion rev. 19.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the row-pair transition and recurrence bound for every fixed width.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A206/A206987.seq#L5-L14"
+    ],
+    "request": 2512,
+    "request_kind": "formalization",
+    "source_digest": "ba2d12b3e71e22e9d15a8b60cee976701b5a892a955a1f96b1e2c5e177f5f2bb",
+    "state": "preparing",
+    "statement": "For each fixed k≥2, let R be the binary k-bit rows avoiding 010,101. For n≥2 let rₙ(u,v) count binary n×k rectangles avoiding contiguous 010 and 101 in all four directions and starting with u,v in R. Then r₂=1 coordinatewise and rₙ₊₁(u,v)=Σ_w rₙ(v,w), summing over w in R for which u[j−δ]≠v[j] implies w[j+δ]=v[j] for δ=−1,0,1 whenever all indices lie in 1,…,k. Thus T(n,k)=Σ rₙ(u,v) has eventual order at most 4F(k+1)².",
+    "target": null,
+    "title": "[Formalization] For each fixed k≥2, let R be the binary k-bit rows avoiding 010,101. For n≥2 let rₙ(u,v) count binary n×k rectangles avoiding contiguous 010 and 101 in all four … | No DOI | A206987 rev. 9, NAME line 5 and table. A206981 discussion rev. 19.",
+    "translations": {}
+  }
+]

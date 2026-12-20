@@ -7131,5 +7131,128 @@
     "target": null,
     "title": "[Formalization] For arbitrary binary initial pairs on ℤ the least periods of RESOCA 115 up to 24 are exactly 1,3,6,12,15. A return at 9,18,21,24 implies a return at 3,6,3,12 respectively. | DOI:10.4204/eptcs.445.12 | §7 p. 102, 9* and period 18 discussion",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1090/conm/609/12101\n- arXiv: https://arxiv.org/abs/1206.0326v2\n- Public source: https://arxiv.org/abs/1206.0326v2\n- Source location: Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2\n- Note location: §1, opening paragraph, p. 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §1, opening paragraph, p. 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every field F and finite-dimensional subspace V of an associative commutative F-algebra, dim_F(V/Ann_V(V)) ≤ dim_F V. | DOI:10.1090/conm/609/12101 | Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Completes the exponent-one case of the question.",
+    "references": [
+      "https://arxiv.org/abs/1206.0326v2",
+      "https://doi.org/10.1090/conm/609/12101"
+    ],
+    "request": 2499,
+    "request_kind": "formalization",
+    "source_digest": "290f09b147ecaa5c8f50ea98693f388dbfa1d570954bb9406dff868150e6bed0",
+    "state": "preparing",
+    "statement": "For every field F and finite-dimensional subspace V of an associative commutative F-algebra, dim_F(V/Ann_V(V)) ≤ dim_F V.",
+    "target": null,
+    "title": "[Formalization] For every field F and finite-dimensional subspace V of an associative commutative F-algebra, dim_F(V/Ann_V(V)) ≤ dim_F V. | DOI:10.1090/conm/609/12101 | Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/0001-8708(78)90045-2\n- Public source: https://math.mit.edu/~rstan/pubs/pubfiles/30.pdf\n- Source location: Hilbert Functions of Graded Algebras, Example 4.3, p. 70\n- Note location: §1, Theorem 1 proof, p. 2 and §4, three-variable case and formal statements, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §1, Theorem 1 proof, p. 2 and §4, three-variable case and formal statements, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any field F, m≥3 and t=n+1 with n≥2, put S=F[x₁,…,x_m]/(x₁,…,x_m)^(t+1). In S ⋉ S* with (S_j)* in degree t+1−j, the positive part is graded-i… | DOI:10.1016/0001-8708(78)90045-2 | Hilbert Functions of Graded Algebras, Example 4.3, p. 70” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the concrete idealization and all its layers with the monomial presentation used for the family.",
+    "references": [
+      "https://doi.org/10.1016/0001-8708(78)90045-2",
+      "https://math.mit.edu/~rstan/pubs/pubfiles/30.pdf"
+    ],
+    "request": 2500,
+    "request_kind": "formalization",
+    "source_digest": "fd3e5bc92ebf4c457eb535333686f92e34517ad54cdbea28292ba86f8e626808",
+    "state": "preparing",
+    "statement": "For any field F, m≥3 and t=n+1 with n≥2, put S=F[x₁,…,x_m]/(x₁,…,x_m)^(t+1). In S ⋉ S* with (S_j)* in degree t+1−j, the positive part is graded-isomorphic to the coefficient algebra on nonconstant monomials through degree t and all dual monomials through degree t, via monomials and coordinate functionals. For V in degree one, V^d=S_d ⊕ (S_(t+1−d))* for 1≤d≤t+1. At m=t=3 this is the positive part of Stanley’s example with layers (13,12,13,1).",
+    "target": null,
+    "title": "[Formalization] For any field F, m≥3 and t=n+1 with n≥2, put S=F[x₁,…,x_m]/(x₁,…,x_m)^(t+1). In S ⋉ S* with (S_j)* in degree t+1−j, the positive part is graded-i… | DOI:10.1016/0001-8708(78)90045-2 | Hilbert Functions of Graded Algebras, Example 4.3, p. 70",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1090/conm/609/12101\n- arXiv: https://arxiv.org/abs/1206.0326v2\n- Public source: https://arxiv.org/abs/1206.0326v2\n- Source location: Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2\n- Note location: §2, Theorem 2, p. 2, upper bound",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Theorem 2, p. 2, upper bound, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For an associative commutative algebra R over any field F, finite-dimensional V⊆R and n≥1, multiplication embeds V/Ann_V(… | DOI:10.1090/conm/609/12101 | Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes the universal bound and excludes nilpotence index at most n+1 for counterexamples.",
+    "references": [
+      "https://arxiv.org/abs/1206.0326v2",
+      "https://doi.org/10.1090/conm/609/12101"
+    ],
+    "request": 2501,
+    "request_kind": "formalization",
+    "source_digest": "af9b78766db25fb8470d6518104c38927e2466b1fc46fc4d17205e7af19c4c3f",
+    "state": "preparing",
+    "statement": "For an associative commutative algebra R over any field F, finite-dimensional V⊆R and n≥1, multiplication embeds V/Ann_V(V^n) into Hom_F(V^n,V^(n+1)), so dim_F(V/Ann_V(V^n)) ≤ dim_F(V^(n+1)) dim_F(V^n). If R^(n+1)=0 the quotient is zero.",
+    "target": null,
+    "title": "[Formalization] For an associative commutative algebra R over any field F, finite-dimensional V⊆R and n≥1, multiplication embeds V/Ann_V(… | DOI:10.1090/conm/609/12101 | Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2",
+    "translations": {}
   }
 ]
