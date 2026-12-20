@@ -6110,5 +6110,89 @@
     "target": null,
     "title": "[Formalization] For two synchronizable complete finite DFAs with nonempty state sets over a common finite nonempty alphabet, let r,s,m be their respective reset thresholds and that of the… | No DOI | §4.1 p. 10, Proposition 24 and §7 p. 19, bullets 2 and 4",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.12065\n- arXiv: https://arxiv.org/abs/2611.12065v1\n- Public source: https://arxiv.org/pdf/2611.12065v1\n- Source location: §1.1, pp. 1–2 and Definition 2.1, p. 4, parity consequence\n- Note location: Corollary 4, first paragraph of proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, first paragraph of proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For all n ≥ 1 and good colorings C of T(n), f(C) ≡ n modulo 2. | DOI:10.48550/arxiv.2611.12065 | §1.1, pp. 1–2 and Definition 2.1, p. 4, parity consequence” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Excludes odd excesses by the signed tetrahedral count.",
+    "references": [
+      "https://arxiv.org/abs/2611.12065v1",
+      "https://arxiv.org/pdf/2611.12065v1",
+      "https://doi.org/10.48550/arxiv.2611.12065"
+    ],
+    "request": 2472,
+    "request_kind": "formalization",
+    "source_digest": "a574639721b9b7565b1a2c319ccc3eaf72a03aff7cfb4748ab8263a70a75e319",
+    "state": "preparing",
+    "statement": "For all n ≥ 1 and good colorings C of T(n), f(C) ≡ n modulo 2.",
+    "target": null,
+    "title": "[Formalization] For all n ≥ 1 and good colorings C of T(n), f(C) ≡ n modulo 2. | DOI:10.48550/arxiv.2611.12065 | §1.1, pp. 1–2 and Definition 2.1, p. 4, parity consequence",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.12065\n- arXiv: https://arxiv.org/abs/2611.12065v1\n- Public source: https://arxiv.org/pdf/2611.12065v1\n- Source location: §4.3, p. 10, extended to three nonsaturated rings\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n ≥ 2 the minimum fold count over all good colorings of T(n) with more than two changes on each of the three boundary rings is 3n+4, attained by swappi… | DOI:10.48550/arxiv.2611.12065 | §4.3, p. 10, extended to three nonsaturated rings” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the sharp threshold outside the strip family.",
+    "references": [
+      "https://arxiv.org/abs/2611.12065v1",
+      "https://arxiv.org/pdf/2611.12065v1",
+      "https://doi.org/10.48550/arxiv.2611.12065"
+    ],
+    "request": 2473,
+    "request_kind": "formalization",
+    "source_digest": "0506855783f4462a0cb39694d2dbb1b95da9fd0d850eeaa75952aafb7c231943",
+    "state": "preparing",
+    "statement": "For n ≥ 2 the minimum fold count over all good colorings of T(n) with more than two changes on each of the three boundary rings is 3n+4, attained by swapping two distinct corners of B_n.",
+    "target": null,
+    "title": "[Formalization] For n ≥ 2 the minimum fold count over all good colorings of T(n) with more than two changes on each of the three boundary rings is 3n+4, attained by swappi… | DOI:10.48550/arxiv.2611.12065 | §4.3, p. 10, extended to three nonsaturated rings",
+    "translations": {}
   }
 ]
