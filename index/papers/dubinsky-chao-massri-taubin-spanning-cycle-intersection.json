@@ -1,0 +1,316 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "50f58499ac084cd729aa784b0c4159145b2c1e8d",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/50f58499ac084cd729aa784b0c4159145b2c1e8d/D5/S3/Combinatorics/Graph/SpanningCycleIntersection/DubinskyChaoMassriTaubin.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:dubinsky-chao-massri-taubin-spanning-cycle-intersection:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "50f58499ac084cd729aa784b0c4159145b2c1e8d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/50f58499ac084cd729aa784b0c4159145b2c1e8d/D5/S3/Combinatorics/Graph/SpanningCycleIntersection/DubinskyChaoMassriTaubin.lean"
+        },
+        "lineage": "collected:dubinsky-chao-massri-taubin-spanning-cycle-intersection:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "dubinsky-chao-massri-taubin-spanning-cycle-intersection",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For every such $G,H$ and every spanning tree $T$ of $H$,\n\\[\n I(G)=B:=N\\binom q2+qr\\ \\le\\ I(H)\\ \\le\\ I_H(T).\n\\]\nA $\\nu$-regular graph exists for every $n\\ge2$ and\n$n-1\\le m\\le\\binom n2$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the Dubinsky–Chao–Massri–Taubin conjecture on spanning tree cycle intersections",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "dubinsky-chao-massri-taubin-spanning-cycle-intersection"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:dubinsky-chao-massri-taubin-spanning-cycle-intersection:1:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "50f58499ac084cd729aa784b0c4159145b2c1e8d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/50f58499ac084cd729aa784b0c4159145b2c1e8d/D5/S3/Combinatorics/Graph/SpanningCycleIntersection/DubinskyChaoMassriTaubin.lean"
+        },
+        "lineage": "collected:dubinsky-chao-massri-taubin-spanning-cycle-intersection:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "dubinsky-chao-massri-taubin-spanning-cycle-intersection",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For every spanning tree,\n\\begin{equation}\n I_H(T)-B=X+\\frac12\\sum_{e\\in E(T)}(d_e-q)(d_e-q-1).\n\\end{equation}\nIn particular $I_H(T)=B$ exactly when $X=0$ and every $d_e$ belongs\nto $\\{q,q+1\\}$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the Dubinsky–Chao–Massri–Taubin conjecture on spanning tree cycle intersections",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "dubinsky-chao-massri-taubin-spanning-cycle-intersection"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:dubinsky-chao-massri-taubin-spanning-cycle-intersection:1:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "50f58499ac084cd729aa784b0c4159145b2c1e8d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/50f58499ac084cd729aa784b0c4159145b2c1e8d/D5/S3/Combinatorics/Graph/SpanningCycleIntersection/DubinskyChaoMassriTaubin.lean"
+        },
+        "lineage": "collected:dubinsky-chao-massri-taubin-spanning-cycle-intersection:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "dubinsky-chao-massri-taubin-spanning-cycle-intersection",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "If $q\\ge3$, then $I_H(T)=B$ if and only if every fundamental cycle\nis a triangle and every tree edge lies in $q$ or $q+1$ fundamental cycles.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the Dubinsky–Chao–Massri–Taubin conjecture on spanning tree cycle intersections",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "dubinsky-chao-massri-taubin-spanning-cycle-intersection"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:dubinsky-chao-massri-taubin-spanning-cycle-intersection:1:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "50f58499ac084cd729aa784b0c4159145b2c1e8d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/50f58499ac084cd729aa784b0c4159145b2c1e8d/D5/S3/Combinatorics/Graph/SpanningCycleIntersection/DubinskyChaoMassriTaubin.lean"
+        },
+        "lineage": "collected:dubinsky-chao-massri-taubin-spanning-cycle-intersection:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "dubinsky-chao-massri-taubin-spanning-cycle-intersection",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Graphs without a universal vertex can attain $B$ for every $n\\ge6$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the Dubinsky–Chao–Massri–Taubin conjecture on spanning tree cycle intersections",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "dubinsky-chao-massri-taubin-spanning-cycle-intersection"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:dubinsky-chao-massri-taubin-spanning-cycle-intersection:1:s5",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "50f58499ac084cd729aa784b0c4159145b2c1e8d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/50f58499ac084cd729aa784b0c4159145b2c1e8d/D5/S3/Combinatorics/Graph/SpanningCycleIntersection/DubinskyChaoMassriTaubin.lean"
+        },
+        "lineage": "collected:dubinsky-chao-massri-taubin-spanning-cycle-intersection:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "dubinsky-chao-massri-taubin-spanning-cycle-intersection",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For even $n\\ge4$,\n\\[\n I(D_n)=B_n+(n-3)(n-5)+1,\\qquad\n I(D_n^+)=B_n+2n-7.\n\\]\nThus $I(D_n)-I(D_n^+)=n^2-10n+23=(n-5)^2-2$.\nThe inequality reverses at $n=4,6$, and the proposed drop holds for\nevery even $n\\ge8$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the Dubinsky–Chao–Massri–Taubin conjecture on spanning tree cycle intersections",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "dubinsky-chao-massri-taubin-spanning-cycle-intersection"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s6",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:dubinsky-chao-massri-taubin-spanning-cycle-intersection:1:s6",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "50f58499ac084cd729aa784b0c4159145b2c1e8d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/50f58499ac084cd729aa784b0c4159145b2c1e8d/D5/S3/Combinatorics/Graph/SpanningCycleIntersection/DubinskyChaoMassriTaubin.lean"
+        },
+        "lineage": "collected:dubinsky-chao-massri-taubin-spanning-cycle-intersection:s6",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "dubinsky-chao-massri-taubin-spanning-cycle-intersection",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "On vertices $0,\\ldots,5$, the graph with edges\n\\[\n 01,\\ 02,\\ 03,\\ 04,\\ 12,\\ 13,\\ 15,\\ 24,\\ 35\n\\]\nhas no optimal spanning tree of maximum degree four.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the Dubinsky–Chao–Massri–Taubin conjecture on spanning tree cycle intersections",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "dubinsky-chao-massri-taubin-spanning-cycle-intersection"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Proof of the Dubinsky–Chao–Massri–Taubin conjecture on spanning tree cycle intersections",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "dubinsky-chao-massri-taubin-spanning-cycle-intersection"
+}

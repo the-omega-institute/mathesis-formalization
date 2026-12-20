@@ -1,0 +1,269 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "91d58bace206b1202c2ae5086b5218316b15a6b5",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/91d58bace206b1202c2ae5086b5218316b15a6b5/D5/S3/Quantum/SpinChains/FerydouniNachtergaeleLinearSlopes.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ferydouni-nachtergaele-2026-open-spin-one-linear-slopes:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "91d58bace206b1202c2ae5086b5218316b15a6b5",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/91d58bace206b1202c2ae5086b5218316b15a6b5/D5/S3/Quantum/SpinChains/FerydouniNachtergaeleLinearSlopes.lean"
+        },
+        "lineage": "collected:ferydouni-nachtergaele-2026-open-spin-one-linear-slopes:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ferydouni-nachtergaele-2026-open-spin-one-linear-slopes",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Both slopes exist for each $L\\ge2$. There is a norm $a_s$ on\n$\\mathbb R^{2s-1}$ such that\n\\[\n \\max\\{|\\mu_s^+(L)+La_s(c)|,|\\mu_s^-(L)-La_s(c)|\\}\\le 55b .\n\\]\nFor $s=1$ one has $2/3\\le a_1(1)<1$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of Ferydouni and Nachtergaele's linear slope conjecture for the open spin-one chain",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "ferydouni-nachtergaele-2026-open-spin-one-linear-slopes"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ferydouni-nachtergaele-2026-open-spin-one-linear-slopes:1:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "91d58bace206b1202c2ae5086b5218316b15a6b5",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/91d58bace206b1202c2ae5086b5218316b15a6b5/D5/S3/Quantum/SpinChains/FerydouniNachtergaeleLinearSlopes.lean"
+        },
+        "lineage": "collected:ferydouni-nachtergaele-2026-open-spin-one-linear-slopes:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ferydouni-nachtergaele-2026-open-spin-one-linear-slopes",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "The map $U=\\gamma^{-1/2}\\sum_i w_i C_i$ restricts to a unitary\nmap from $G_n$ onto $E_L$. Writing $Q_n$ for the projection onto\n$G_n$, one has on $G_n$\n\\begin{equation}\n \\big\\|U^*T_LU-Q_n T_n|_{G_n}\\big\\|\\le 15b/\\gamma\\le45b ,\n\\end{equation}\nwhere the adjoint is taken for the restricted map.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of Ferydouni and Nachtergaele's linear slope conjecture for the open spin-one chain",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "ferydouni-nachtergaele-2026-open-spin-one-linear-slopes"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ferydouni-nachtergaele-2026-open-spin-one-linear-slopes:1:s3",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "91d58bace206b1202c2ae5086b5218316b15a6b5",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/91d58bace206b1202c2ae5086b5218316b15a6b5/D5/S3/Quantum/SpinChains/FerydouniNachtergaeleLinearSlopes.lean"
+        },
+        "lineage": "collected:ferydouni-nachtergaele-2026-open-spin-one-linear-slopes:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ferydouni-nachtergaele-2026-open-spin-one-linear-slopes",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For positive integers $p,q$,\n\\[\n -4b\\le M_{p+q}-M_p-M_q\\le b .\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of Ferydouni and Nachtergaele's linear slope conjecture for the open spin-one chain",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "ferydouni-nachtergaele-2026-open-spin-one-linear-slopes"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ferydouni-nachtergaele-2026-open-spin-one-linear-slopes:1:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "91d58bace206b1202c2ae5086b5218316b15a6b5",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/91d58bace206b1202c2ae5086b5218316b15a6b5/D5/S3/Quantum/SpinChains/FerydouniNachtergaeleLinearSlopes.lean"
+        },
+        "lineage": "collected:ferydouni-nachtergaele-2026-open-spin-one-linear-slopes:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ferydouni-nachtergaele-2026-open-spin-one-linear-slopes",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $c=(1,\\ldots,1)$ we have $1/2\\le a_s(c)\\le1$.\nIn particular the open-chain fit for spin $3/2$\n\\cite[(6.12)--(6.13), p.~35, Table~3, p.~36]{FN}\nhas a bounded remainder. Every line $(\\varepsilon,\\delta)=t(u,v)$\nwith $(u,v)\\ne(0,0)$ in (6.12) has linear slope magnitudes with\ncommon rate $a_{3/2}(u,v)$, including the coordinate axes.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of Ferydouni and Nachtergaele's linear slope conjecture for the open spin-one chain",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "ferydouni-nachtergaele-2026-open-spin-one-linear-slopes"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ferydouni-nachtergaele-2026-open-spin-one-linear-slopes:1:s5",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "91d58bace206b1202c2ae5086b5218316b15a6b5",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/91d58bace206b1202c2ae5086b5218316b15a6b5/D5/S3/Quantum/SpinChains/FerydouniNachtergaeleLinearSlopes.lean"
+        },
+        "lineage": "collected:ferydouni-nachtergaele-2026-open-spin-one-linear-slopes:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ferydouni-nachtergaele-2026-open-spin-one-linear-slopes",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For any real perturbation $B=\\sum_{j=0}^{2s}t_jP^{(j)}$ as in\n\\cite[(6.4), p.~30]{FN}, the slopes have bounded remainders with\ncommon leading magnitude $a_s((t_j-t_{2s})_{1\\le j<2s})$.\nThey stay bounded exactly when $t_1=\\cdots=t_{2s}$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of Ferydouni and Nachtergaele's linear slope conjecture for the open spin-one chain",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "ferydouni-nachtergaele-2026-open-spin-one-linear-slopes"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Proof of Ferydouni and Nachtergaele's linear slope conjecture for the open spin-one chain",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "ferydouni-nachtergaele-2026-open-spin-one-linear-slopes"
+}
