@@ -7269,7 +7269,7 @@
     "request": 2675,
     "request_kind": "formalization",
     "source_digest": "61b870209f3a33da708ea4d7d95d81a9e980b0e9e6cec3d5fe6ce2a3e048cfa8",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Derive signed cross products from affine double covers",
