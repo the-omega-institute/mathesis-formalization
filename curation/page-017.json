@@ -6343,7 +6343,7 @@
     "request": 2653,
     "request_kind": "formalization",
     "source_digest": "bd7955faf9ce8294e4461530ba30171687dd21f7b4bb7bd075b5d287fbbab981",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Prove rigidity of normalized ternary Fano row differences",
@@ -6681,6 +6681,464 @@
     "statement": "For integers p ≥ 5 and n ≥ p+1, the connected zero forcing polynomials of n-vertex trees with p leaves have a coefficientwise maximum exactly when d=n−p ≤ floor(p/3)+2.",
     "target": null,
     "title": "[Formalization] For integers p ≥ 5 and n ≥ p+1, the connected zero forcing polynomials of n-vertex trees with p leaves have a coefficientwise maximum exactly when d=n−p ≤ floor(p/3)+2. | No DOI | Proposition 5.17, p. 20 and Conjectures 6.1–6.2, pp. 22–23",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Deduce additive separability from projected Fano slope masses” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7907124443"
+    ],
+    "request": 2662,
+    "request_kind": "formalization",
+    "source_digest": "76385c0ec1394ed25aec8913ba5c3dd6bdac6da3d7b9fe864daf417656494efd",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Deduce additive separability from projected Fano slope masses",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.10985v4\n- Public source: https://arxiv.org/pdf/2611.10985v4\n- Source location: Example 5.22 and Conjecture 6.2, pp. 22–23\n- Note location: Section 4, product table p. 3 and reduction pp. 3–4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 4, product table p. 3 and reduction pp. 3–4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For p ≥ 5 and 1 ≤ d ≤ floor(p/3)+2, the maximum polynomial for p+d vertices and p leaves equals x^p B. For h=3d−p ≤ 0, B is the product of d factors x+b with balanced positive indices s… | No DOI | Example 5.22 and Conjecture 6.2, pp. 22–23” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the actual extremizers and coefficient bounds, including the finite product comparison.",
+    "references": [
+      "https://arxiv.org/abs/2611.10985v4",
+      "https://arxiv.org/pdf/2611.10985v4"
+    ],
+    "request": 2663,
+    "request_kind": "formalization",
+    "source_digest": "efb91c24a3cfedff86496093d955f6cf462586059c39cc48b2490cd15e9816bf",
+    "state": "preparing",
+    "statement": "For p ≥ 5 and 1 ≤ d ≤ floor(p/3)+2, the maximum polynomial for p+d vertices and p leaves equals x^p B. For h=3d−p ≤ 0, B is the product of d factors x+b with balanced positive indices summing to p. For h=1 through 6, use respectively P, P², Q, QP, D, Q² times enough x+3 factors to reach degree d, where P=x+2, Q=P(1+x)+1, D=P(1+x)²+2(1+x).",
+    "target": null,
+    "title": "[Formalization] For p ≥ 5 and 1 ≤ d ≤ floor(p/3)+2, the maximum polynomial for p+d vertices and p leaves equals x^p B. For h=3d−p ≤ 0, B is the product of d factors x+b with balanced positive indices s… | No DOI | Example 5.22 and Conjecture 6.2, pp. 22–23",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.10985v4\n- Public source: https://arxiv.org/pdf/2611.10985v4\n- Source location: Problem 6.3 and Conjecture 6.5, p. 23\n- Note location: Theorem 2, Section 5, p. 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, Section 5, p. 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For p ≥ 5, n ≥ 2p−1 and each 1 ≤ j ≤ floor((p+1)/3), there exists a maximal connected zero forcing polynomial of n-vertex trees with p leaves all of whose realizations in this family have st… | No DOI | Problem 6.3 and Conjecture 6.5, p. 23” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the growth lower bound at linear order and the separation by stem size.",
+    "references": [
+      "https://arxiv.org/abs/2611.10985v4",
+      "https://arxiv.org/pdf/2611.10985v4"
+    ],
+    "request": 2664,
+    "request_kind": "formalization",
+    "source_digest": "4b3bfb61739d82ecd8ba6123f8ddb43bb003e7735802241680f1c049fe2ce2c8",
+    "state": "preparing",
+    "statement": "For p ≥ 5, n ≥ 2p−1 and each 1 ≤ j ≤ floor((p+1)/3), there exists a maximal connected zero forcing polynomial of n-vertex trees with p leaves all of whose realizations in this family have stem size j. Consequently at least floor((p+1)/3) distinct maximal polynomials are pairwise incomparable.",
+    "target": null,
+    "title": "[Formalization] For p ≥ 5, n ≥ 2p−1 and each 1 ≤ j ≤ floor((p+1)/3), there exists a maximal connected zero forcing polynomial of n-vertex trees with p leaves all of whose realizations in this family have st… | No DOI | Problem 6.3 and Conjecture 6.5, p. 23",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.38757v1\n- Public source: https://arxiv.org/abs/2610.38757v1\n- Source location: Theorem 5.1 and Corollary 5.2(ii), the general order-three threshold\n- Note location: Theorem 1 and equation (1)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and equation (1), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers 0 ≤ d < e < f < a < b < c, the real-exponent Pascal determinant on rows (a,b,c) and columns (d,e,f) has exactly one positive zero ρ. It is simple,… | No DOI | Theorem 5.1 and Corollary 5.2(ii), the general order-three threshold” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This adds the exact Pascal specialization, simplicity, and the row-dependent secant bounds.",
+    "references": [
+      "https://arxiv.org/abs/2610.38757v1"
+    ],
+    "request": 2665,
+    "request_kind": "formalization",
+    "source_digest": "bdb2b470b2fa515c4742fcfa72e1ca3d122e94ab143d083ca69d8e7442b9840c",
+    "state": "preparing",
+    "statement": "For integers 0 ≤ d < e < f < a < b < c, the real-exponent Pascal determinant on rows (a,b,c) and columns (d,e,f) has exactly one positive zero ρ. It is simple, lies in (0,1), and the determinant is strictly negative on (0,ρ) and strictly positive on (ρ,∞). For A(x)=∑_{j=d}^{e−1}(x−j)⁻¹, B(x)=∑_{j=e}^{f−1}(x−j)⁻¹, and corresponding sums of squares A₂ and B₂, set H=(B₂/B−A₂/A)/(A+B). Then min H ≤ ρ ≤ max H on [a,c].",
+    "target": null,
+    "title": "[Formalization] For integers 0 ≤ d < e < f < a < b < c, the real-exponent Pascal determinant on rows (a,b,c) and columns (d,e,f) has exactly one positive zero ρ. It is simple,… | No DOI | Theorem 5.1 and Corollary 5.2(ii), the general order-three threshold",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://mathoverflow.net/questions/515594#comment1347556_515594\n- Source location: VSP’s comment 1347556 on nonvanishing for positive noninteger exponents\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The Hadamard-powered Pascal determinant on rows (3,4,5) and columns (0,1,2) has its unique positive zero in (1/9,1/5). | No DOI | VSP’s comment 1347556 on nonvanishing for positive noninteger exponents” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The interval gives a precise noninteger singularity for the same minor as the formal counterexample.",
+    "references": [
+      "https://mathoverflow.net/questions/515594#comment1347556_515594"
+    ],
+    "request": 2666,
+    "request_kind": "formalization",
+    "source_digest": "ba775f79940ad9693d18520b9560e2a71a0cea2a0bc705f03ef81c841688f37f",
+    "state": "preparing",
+    "statement": "The Hadamard-powered Pascal determinant on rows (3,4,5) and columns (0,1,2) has its unique positive zero in (1/9,1/5).",
+    "target": null,
+    "title": "[Formalization] The Hadamard-powered Pascal determinant on rows (3,4,5) and columns (0,1,2) has its unique positive zero in (1/9,1/5). | No DOI | VSP’s comment 1347556 on nonvanishing for positive noninteger exponents",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://mathoverflow.net/posts/515594/revisions\n- Source location: Revision 1, determinant and strict index separation\n- Note location: Corollary 2 and equation (2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2 and equation (2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For rows (3,4,5) and columns (0,1,2), the powered determinant D(r) equals 40ʳ+18ʳ+15ʳ−2·30ʳ−12ʳ for real r, and D(1/10) < −30/10⁶. | No DOI | Revision 1, determinant and strict index separation” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The pinned Lean witness gives the sign at 1/10. The general determinant identity and the quantitative bound would capture the exact certificate.",
+    "references": [
+      "https://mathoverflow.net/posts/515594/revisions"
+    ],
+    "request": 2667,
+    "request_kind": "formalization",
+    "source_digest": "6047bbbe9cf85bbd358a8100478cc7a502f7eae4898edba09900a5ab690b3957",
+    "state": "preparing",
+    "statement": "For rows (3,4,5) and columns (0,1,2), the powered determinant D(r) equals 40ʳ+18ʳ+15ʳ−2·30ʳ−12ʳ for real r, and D(1/10) < −30/10⁶.",
+    "target": null,
+    "title": "[Formalization] For rows (3,4,5) and columns (0,1,2), the powered determinant D(r) equals 40ʳ+18ʳ+15ʳ−2·30ʳ−12ʳ for real r, and D(1/10) < −30/10⁶. | No DOI | Revision 1, determinant and strict index separation",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.laa.2017.01.013\n- arXiv: https://arxiv.org/abs/1612.02210v2\n- Public source: https://arxiv.org/abs/1612.02210v2\n- Source location: Section 5, order-one observation and Proposition 5.1\n- Note location: Paragraph following Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Paragraph following Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For k ∈ {1,2}, all strictly separated Pascal minors of order k are strictly positive at every real exponent r > 0. | DOI:10.1016/j.laa.2017.01.013 | Section 5, order-one observation and Proposition 5.1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It records exactly which low orders have strict positivity throughout the positive exponent range.",
+    "references": [
+      "https://arxiv.org/abs/1612.02210v2",
+      "https://doi.org/10.1016/j.laa.2017.01.013"
+    ],
+    "request": 2668,
+    "request_kind": "formalization",
+    "source_digest": "10e6d2e53972eecbf5c74de01de380d06e7b32dc74d9899d30ddd83998f6aa39",
+    "state": "preparing",
+    "statement": "For k ∈ {1,2}, all strictly separated Pascal minors of order k are strictly positive at every real exponent r > 0.",
+    "target": null,
+    "title": "[Formalization] For k ∈ {1,2}, all strictly separated Pascal minors of order k are strictly positive at every real exponent r > 0. | DOI:10.1016/j.laa.2017.01.013 | Section 5, order-one observation and Proposition 5.1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.40129v1\n- Public source: https://arxiv.org/abs/2611.40129v1\n- Source location: Propositions 6.2–6.3, negative zeros and the Le Roy product\n- Note location: Proposition 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For increasing nonnegative integer row and column lists α and β of equal length with βᵢ ≤ αᵢ for every i, det[binom(αᵢ,βⱼ)ʳ] is strictly positive for every real r ≥ 2. | No DOI | Propositions 6.2–6.3, negative zeros and the Le Roy product” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This transfers the factorization to strict positivity of index-feasible minors and supplies a uniform exponent range in arbitrary order.",
+    "references": [
+      "https://arxiv.org/abs/2611.40129v1"
+    ],
+    "request": 2669,
+    "request_kind": "formalization",
+    "source_digest": "eca022ce5179285fbf62b0cb1620fbae7d58086bf4a04ce4ebd109dbc22f619b",
+    "state": "preparing",
+    "statement": "For increasing nonnegative integer row and column lists α and β of equal length with βᵢ ≤ αᵢ for every i, det[binom(αᵢ,βⱼ)ʳ] is strictly positive for every real r ≥ 2.",
+    "target": null,
+    "title": "[Formalization] For increasing nonnegative integer row and column lists α and β of equal length with βᵢ ≤ αᵢ for every i, det[binom(αᵢ,βⱼ)ʳ] is strictly positive for every real r ≥ 2. | No DOI | Propositions 6.2–6.3, negative zeros and the Le Roy product",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2112.05281\n- arXiv: https://arxiv.org/abs/2112.05281v1\n- Public source: https://arxiv.org/abs/2112.05281v1\n- Source location: §5.2, p. 20, Conjecture 5.1 (refinement)\n- Note location: Theorem 1 proof and Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 proof and Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n≥1, k≥0 and 1≤j≤n the number of π in S_n with inv(π)=k and π(1)=j is M(n−1,k−j+1), with M counting inversions, M(0,0)=1 and negative indices zero. M(n,k)>0 for… | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.1 (refinement)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the joint law and positivity beyond the quotient identity.",
+    "references": [
+      "https://arxiv.org/abs/2112.05281v1",
+      "https://doi.org/10.48550/arxiv.2112.05281"
+    ],
+    "request": 2670,
+    "request_kind": "formalization",
+    "source_digest": "91694ed48f68324342d80bf97e23237bd7b639d6fb2c7ca5da8e119c9943940b",
+    "state": "preparing",
+    "statement": "For n≥1, k≥0 and 1≤j≤n the number of π in S_n with inv(π)=k and π(1)=j is M(n−1,k−j+1), with M counting inversions, M(0,0)=1 and negative indices zero. M(n,k)>0 for k<n. On any nonempty class divide this count by M(n,k) to obtain the probability.",
+    "target": null,
+    "title": "[Formalization] For n≥1, k≥0 and 1≤j≤n the number of π in S_n with inv(π)=k and π(1)=j is M(n−1,k−j+1), with M counting inversions, M(0,0)=1 and negative indices zero. M(n,k)>0 for… | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.1 (refinement)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2112.05281\n- arXiv: https://arxiv.org/abs/2112.05281v1\n- Public source: https://arxiv.org/abs/2112.05281v1\n- Source location: §5.2, p. 20, Conjecture 5.1 and preceding paragraph\n- Note location: Corollary 2, equation (1) and §2 before Example 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, equation (1) and §2 before Example 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For k≥0 and n≥max(1,k), M(n,k)=Σ_{d=0}^k a_d binom(n+k−d−1,k−d), a_d=[q^d]∏_{i≥1}(1−q^i). Its leading term is n^k/k!. For n>k the first-letter sum at k i… | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.1 and preceding paragraph” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Fixes the polynomial conventions and distinguishes the two sums.",
+    "references": [
+      "https://arxiv.org/abs/2112.05281v1",
+      "https://doi.org/10.48550/arxiv.2112.05281"
+    ],
+    "request": 2671,
+    "request_kind": "formalization",
+    "source_digest": "ab4c2d6660d40ce1d6888ec0d948d70e46a14c63f0ea0f15b42e98a0048da50e",
+    "state": "preparing",
+    "statement": "For k≥0 and n≥max(1,k), M(n,k)=Σ_{d=0}^k a_d binom(n+k−d−1,k−d), a_d=[q^d]∏_{i≥1}(1−q^i). Its leading term is n^k/k!. For n>k the first-letter sum at k inversions has degree k, and for k>0 the sum of first letters minus one per permutation has degree k−1.",
+    "target": null,
+    "title": "[Formalization] For k≥0 and n≥max(1,k), M(n,k)=Σ_{d=0}^k a_d binom(n+k−d−1,k−d), a_d=[q^d]∏_{i≥1}(1−q^i). Its leading term is n^k/k!. For n>k the first-letter sum at k i… | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.1 and preceding paragraph",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2112.05281\n- arXiv: https://arxiv.org/abs/2112.05281v1\n- Public source: https://arxiv.org/abs/2112.05281v1\n- Source location: §5.2, p. 20, Conjecture 5.1 (asymptotics)\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For fixed integer k>0, under the uniform law at k inversions, as n→∞ the first-letter mean is 1+k/n+O_k(n⁻²) and for 0≤t≤k the probability of first letter t+1 is a… | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.1 (asymptotics)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Quantifies concentration at one.",
+    "references": [
+      "https://arxiv.org/abs/2112.05281v1",
+      "https://doi.org/10.48550/arxiv.2112.05281"
+    ],
+    "request": 2672,
+    "request_kind": "formalization",
+    "source_digest": "75c0a413b454fad7304af1eb07256ee2e7392a7d552e325a3801ad36b2aa30d7",
+    "state": "preparing",
+    "statement": "For fixed integer k>0, under the uniform law at k inversions, as n→∞ the first-letter mean is 1+k/n+O_k(n⁻²) and for 0≤t≤k the probability of first letter t+1 is asymptotic to (k!/(k−t)!) n^(−t).",
+    "target": null,
+    "title": "[Formalization] For fixed integer k>0, under the uniform law at k inversions, as n→∞ the first-letter mean is 1+k/n+O_k(n⁻²) and for 0≤t≤k the probability of first letter t+1 is a… | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.1 (asymptotics)",
     "translations": {}
   }
 ]
