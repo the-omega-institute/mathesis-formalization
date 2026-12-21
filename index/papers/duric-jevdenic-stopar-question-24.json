@@ -1,0 +1,222 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "a23bdffd22e6331a08bdfdf51bed90fb0f2ca8d1",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/a23bdffd22e6331a08bdfdf51bed90fb0f2ca8d1/D5/S3/Combinatorics/Graph/ZeroDivisor/DJSNaturalCompression.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:duric-jevdenic-stopar-question-24:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "a23bdffd22e6331a08bdfdf51bed90fb0f2ca8d1",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/a23bdffd22e6331a08bdfdf51bed90fb0f2ca8d1/D5/S3/Combinatorics/Graph/ZeroDivisor/DJSNaturalCompression.lean"
+        },
+        "lineage": "collected:duric-jevdenic-stopar-question-24:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "duric-jevdenic-stopar-question-24",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Every unital ring $A$ admits a split unital extension $S$ such that\nfor all $X\\subseteq A$ and $b\\in A$,\n\\[\n b\\in XA\\iff \\ell_S(X)b=0,\\qquad b\\in AX\\iff b\\,r_S(X)=0.\n\\]\nHere $XA,AX$ denote the generated right and left ideals (allowing\nfinite sums), $\\ell_S(X)=\\{z\\in S:zX=0\\}$ and\n$r_S(X)=\\{z\\in S:Xz=0\\}$. Vanishing means vanishing on every member.\nOne can take $S$ commutative if $A$ is commutative and of size\n$|A|^2$ if $A$ is finite.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "An affirmative answer to the zero-divisor compression question of Đurić, Jevđenić and Stopar",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "duric-jevdenic-stopar-question-24"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:duric-jevdenic-stopar-question-24:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "a23bdffd22e6331a08bdfdf51bed90fb0f2ca8d1",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/a23bdffd22e6331a08bdfdf51bed90fb0f2ca8d1/D5/S3/Combinatorics/Graph/ZeroDivisor/DJSNaturalCompression.lean"
+        },
+        "lineage": "collected:duric-jevdenic-stopar-question-24:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "duric-jevdenic-stopar-question-24",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "On all unital rings, or on all finite unital rings, the coarsest\nfamily of equivalences preserved by split unital embeddings and making\nthe edges $[a]\\to[b]\\iff ab=0$ well defined is\n\\[\n a\\sim_A b\\quad\\Longleftrightarrow\\quad aA=bA\\text{ and }Aa=Ab.\n\\]\nThe conclusion holds also with all unital homomorphisms, and in\neach case one may restrict the rings to commutative rings.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "An affirmative answer to the zero-divisor compression question of Đurić, Jevđenić and Stopar",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "duric-jevdenic-stopar-question-24"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:duric-jevdenic-stopar-question-24:1:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "a23bdffd22e6331a08bdfdf51bed90fb0f2ca8d1",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/a23bdffd22e6331a08bdfdf51bed90fb0f2ca8d1/D5/S3/Combinatorics/Graph/ZeroDivisor/DJSNaturalCompression.lean"
+        },
+        "lineage": "collected:duric-jevdenic-stopar-question-24:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "duric-jevdenic-stopar-question-24",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let each finite unital ring $A$ carry an equivalence $\\approx_A$ preserved\nby split unital embeddings between finite rings. If $xy=0$ depends\nonly on the ordered pair of classes of $x,y$ in each ring, then\n$a\\approx_A b$ implies $a=bu=vb$ for some units $u,v$ of $A$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "An affirmative answer to the zero-divisor compression question of Đurić, Jevđenić and Stopar",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "duric-jevdenic-stopar-question-24"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:duric-jevdenic-stopar-question-24:1:s4",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "a23bdffd22e6331a08bdfdf51bed90fb0f2ca8d1",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/a23bdffd22e6331a08bdfdf51bed90fb0f2ca8d1/D5/S3/Combinatorics/Graph/ZeroDivisor/DJSNaturalCompression.lean"
+        },
+        "lineage": "collected:duric-jevdenic-stopar-question-24:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "duric-jevdenic-stopar-question-24",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $V$ be a vector space of finite dimension $d\\ge2$ over $\\mathbb F_2$.\nGive $A=\\mathbb F_2\\oplus V$ componentwise addition and multiplication\n$(a,v)(b,w)=(ab,aw+bv)$. Suppose $S$ is a finite ring containing $A$\nwith the same identity. Identify $V$ with $0\\oplus V$.\nIf for every subspace $H\\le V$ and $v\\in V\\setminus H$\nthere exist $z,w\\in S$ with\n\\[\n zH=Hw=0,\\qquad zv\\ne0,\\qquad vw\\ne0,\n\\]\nthen $|S|\\ge |A|^2$. Equality is attainable.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "An affirmative answer to the zero-divisor compression question of Đurić, Jevđenić and Stopar",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "duric-jevdenic-stopar-question-24"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "An affirmative answer to the zero-divisor compression question of Đurić, Jevđenić and Stopar",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "duric-jevdenic-stopar-question-24"
+}

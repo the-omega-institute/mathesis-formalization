@@ -1,0 +1,340 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Analytic/BanachGeometry/FiniteCircularConstant.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:li-zhao-li-2026-finite-circular-constant:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Analytic/BanachGeometry/FiniteCircularConstant.lean"
+        },
+        "lineage": "collected:li-zhao-li-2026-finite-circular-constant:s1",
+        "macros": {
+          "\\Cm": "C_{\\mathrm{NJ}}^{[m]}",
+          "\\Co": "C_{\\mathrm{NJ}}^\\circ",
+          "\\X": "\\ell_\\infty^n"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "li-zhao-li-2026-finite-circular-constant",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For integers $m\\ge2$ and $n\\ge1$, let $\\X$ be complex $n$-space with the\nsupremum norm and $\\Cm$ the supremum over nonzero pairs of the mean of\n$\\|x+e^{2\\pi i k/m}y\\|^2$ over $0\\le k<m$ divided by $\\|x\\|^2+\\|y\\|^2$.\nSet $\\alpha=\\pi/m$ and write $m=nq+r$ with $0\\le r<n$. Then\n\\begin{equation}\n \\Cm(\\X)=1+\\frac{(n-r)\\sin(q\\alpha)+r\\sin((q+1)\\alpha)}\n                         {m\\sin\\alpha}.\n\\end{equation}\nFor $0\\le j<n$, put $a_j=jq+\\min(j,r)$ and $s_j=a_{j+1}-a_j$,\nwhere $a_n=m$. A maximizing pair is\n\\begin{equation}\n x_j=1,\\qquad y_j=e^{-i(2a_j+s_j-1)\\alpha}.\n\\end{equation}",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Solution of Li, Zhao and Li’s finite circular von Neumann–Jordan constant problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "li-zhao-li-2026-finite-circular-constant"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:li-zhao-li-2026-finite-circular-constant:1:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Analytic/BanachGeometry/FiniteCircularConstant.lean"
+        },
+        "lineage": "collected:li-zhao-li-2026-finite-circular-constant:s2",
+        "macros": {
+          "\\Cm": "C_{\\mathrm{NJ}}^{[m]}",
+          "\\Co": "C_{\\mathrm{NJ}}^\\circ",
+          "\\X": "\\ell_\\infty^n"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "li-zhao-li-2026-finite-circular-constant",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $m\\ge2$, $\\omega_m=e^{2\\pi i/m}$ and a set $A$ of $s$ indices modulo $m$,\n$\\big|\\sum_{k\\in A}\\omega_m^k\\big|\\le \\sin(s\\pi/m)/\\sin(\\pi/m)$.\nFor $0<s<m$, equality holds exactly for consecutive indices modulo $m$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Solution of Li, Zhao and Li’s finite circular von Neumann–Jordan constant problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "li-zhao-li-2026-finite-circular-constant"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:li-zhao-li-2026-finite-circular-constant:1:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Analytic/BanachGeometry/FiniteCircularConstant.lean"
+        },
+        "lineage": "collected:li-zhao-li-2026-finite-circular-constant:s3",
+        "macros": {
+          "\\Cm": "C_{\\mathrm{NJ}}^{[m]}",
+          "\\Co": "C_{\\mathrm{NJ}}^\\circ",
+          "\\X": "\\ell_\\infty^n"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "li-zhao-li-2026-finite-circular-constant",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "In complex $\\ell_\\infty^n$ consider pairs $(x,y)\\ne(0,0)$ maximizing the\nmean of $\\|x+e^{2\\pi ik/m}y\\|_\\infty^2$ over $0\\le k<m$ divided by\n$\\|x\\|_\\infty^2+\\|y\\|_\\infty^2$, for integers $n\\ge1,m\\ge2$.\nPut $\\alpha=\\pi/m$ and $q=\\lfloor m/n\\rfloor$. For $2\\le n\\le m$\nall such pairs arise as follows.\nPartition the roots cyclically into $n$ blocks of lengths $q$ or $q+1$\nin any order and assign them bijectively to the coordinates.\nChoose all $x_j$ of the same positive modulus. For a block starting at\n$a$ of length $s$ assigned to $j$, take $y_j=x_j e^{-i(2a+s-1)\\alpha}$.\nFor $n>m$ both norms must equal some $A>0$ and for each $m$th root\n$z$ some coordinate must satisfy $x_j=zy_j$ and $|x_j|=A$.\nThese conditions suffice. For $n=1$ every nonzero pair maximizes.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Solution of Li, Zhao and Li’s finite circular von Neumann–Jordan constant problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "li-zhao-li-2026-finite-circular-constant"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:li-zhao-li-2026-finite-circular-constant:1:s4",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Analytic/BanachGeometry/FiniteCircularConstant.lean"
+        },
+        "lineage": "collected:li-zhao-li-2026-finite-circular-constant:s4",
+        "macros": {
+          "\\Cm": "C_{\\mathrm{NJ}}^{[m]}",
+          "\\Co": "C_{\\mathrm{NJ}}^\\circ",
+          "\\X": "\\ell_\\infty^n"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "li-zhao-li-2026-finite-circular-constant",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $X$ be a nonzero complex Banach space and $m\\ge2$ an integer.\nFor $\\|x\\|^2+\\|y\\|^2=1$ put $f(t)=\\|x+e^{it}y\\|^2$.\nLet $C_m,c_m$ denote the supremum and infimum over these pairs of the\nmean of $f(2\\pi k/m)$ for $0\\le k<m$, and $C,c$ those of the normalized\nintegral over $[0,2\\pi]$. With $\\alpha=\\pi/m$,\n\\[\n 0\\le C_m-C\\le1-\\sin(\\alpha)/\\alpha\\le\\alpha^2/6,\\qquad\n 0\\le c-c_m\\le\\alpha^2/3 .\n\\]\nThe bound $1-\\sin(\\alpha)/\\alpha$ is attained on complex $\\ell_\\infty^m$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Solution of Li, Zhao and Li’s finite circular von Neumann–Jordan constant problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "li-zhao-li-2026-finite-circular-constant"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:li-zhao-li-2026-finite-circular-constant:1:s5",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Analytic/BanachGeometry/FiniteCircularConstant.lean"
+        },
+        "lineage": "collected:li-zhao-li-2026-finite-circular-constant:s5",
+        "macros": {
+          "\\Cm": "C_{\\mathrm{NJ}}^{[m]}",
+          "\\Co": "C_{\\mathrm{NJ}}^\\circ",
+          "\\X": "\\ell_\\infty^n"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "li-zhao-li-2026-finite-circular-constant",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For integers $m,n\\ge2$, the infimum over nonzero pairs in complex\n$\\ell_\\infty^n$ of the mean of $\\|x+e^{2\\pi ik/m}y\\|_\\infty^2$\nfor $0\\le k<m$ divided by $\\|x\\|_\\infty^2+\\|y\\|_\\infty^2$ is $1/2$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Solution of Li, Zhao and Li’s finite circular von Neumann–Jordan constant problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "li-zhao-li-2026-finite-circular-constant"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s6",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:li-zhao-li-2026-finite-circular-constant:1:s6",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Analytic/BanachGeometry/FiniteCircularConstant.lean"
+        },
+        "lineage": "collected:li-zhao-li-2026-finite-circular-constant:s6",
+        "macros": {
+          "\\Cm": "C_{\\mathrm{NJ}}^{[m]}",
+          "\\Co": "C_{\\mathrm{NJ}}^\\circ",
+          "\\X": "\\ell_\\infty^n"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "li-zhao-li-2026-finite-circular-constant",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For a nonzero complex Banach space $X$, write\n$R_t(x,y)=(\\|x+e^{it}y\\|^2+\\|x-e^{it}y\\|^2)/2$ for pairs with\n$\\|x\\|^2+\\|y\\|^2=1$. Let $K$ be the supremum of $R_0$ over these pairs.\nThe supremum of their normalized circle means of $\\|x+e^{it}y\\|^2$\nequals $K$ if and only if for every $\\varepsilon>0$ a single such pair\nsatisfies $R_t\\ge K-\\varepsilon$ for every real $t$.\nIn finite dimension one may require $R_t=K$ for all $t$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Solution of Li, Zhao and Li’s finite circular von Neumann–Jordan constant problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "li-zhao-li-2026-finite-circular-constant"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Solution of Li, Zhao and Li’s finite circular von Neumann–Jordan constant problem",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "li-zhao-li-2026-finite-circular-constant"
+}
