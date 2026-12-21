@@ -6729,7 +6729,7 @@
     "request": 2662,
     "request_kind": "formalization",
     "source_digest": "76385c0ec1394ed25aec8913ba5c3dd6bdac6da3d7b9fe864daf417656494efd",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Deduce additive separability from projected Fano slope masses",
@@ -7139,6 +7139,384 @@
     "statement": "For fixed integer k>0, under the uniform law at k inversions, as n→∞ the first-letter mean is 1+k/n+O_k(n⁻²) and for 0≤t≤k the probability of first letter t+1 is asymptotic to (k!/(k−t)!) n^(−t).",
     "target": null,
     "title": "[Formalization] For fixed integer k>0, under the uniform law at k inversions, as n→∞ the first-letter mean is 1+k/n+O_k(n⁻²) and for 0≤t≤k the probability of first letter t+1 is a… | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.1 (asymptotics)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2112.05281\n- arXiv: https://arxiv.org/abs/2112.05281v1\n- Public source: https://arxiv.org/abs/2112.05281v1\n- Source location: §5.2, p. 20, Conjecture 5.2 (refinement)\n- Note location: §2, equations (2) and (3)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, equations (2) and (3), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n≥k>0 and integer 0≤a≤n the number with maj=k and π(1)>a equals Σ_{S⊆[k],ΣS=k} Σ_{T⊆S} (−1)^(|S|−|T|) B_T. B_empty=1 if a=0 and zero otherwise. For T={t₁<…<t_r}… | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.2 (refinement)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Counts the full distribution including the possible cut at n.",
+    "references": [
+      "https://arxiv.org/abs/2112.05281v1",
+      "https://doi.org/10.48550/arxiv.2112.05281"
+    ],
+    "request": 2673,
+    "request_kind": "formalization",
+    "source_digest": "791dbbf96c0c099191c03240c89eea7b6747594cc9f8a2de6fc016a9e5d025bf",
+    "state": "preparing",
+    "statement": "For n≥k>0 and integer 0≤a≤n the number with maj=k and π(1)>a equals Σ_{S⊆[k],ΣS=k} Σ_{T⊆S} (−1)^(|S|−|T|) B_T. B_empty=1 if a=0 and zero otherwise. For T={t₁<…<t_r} nonempty, B_T=binom(n−a,t₁)∏_{j=2}^r binom(n−t_{j−1},t_j−t_{j−1}).",
+    "target": null,
+    "title": "[Formalization] For n≥k>0 and integer 0≤a≤n the number with maj=k and π(1)>a equals Σ_{S⊆[k],ΣS=k} Σ_{T⊆S} (−1)^(|S|−|T|) B_T. B_empty=1 if a=0 and zero otherwise. For T={t₁<…<t_r}… | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.2 (refinement)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2112.05281\n- arXiv: https://arxiv.org/abs/2112.05281v1\n- Public source: https://arxiv.org/abs/2112.05281v1\n- Source location: §5.2, p. 20, Conjecture 5.2 and preceding degree observation\n- Note location: Theorem 3 and proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3 and proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For k>0 and n≥k the class maj=k is empty exactly at (n,k)=(1,1),(2,2). Its count equals M(n,k), the inversion count. Multiplication by k! gives … | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.2 and preceding degree observation” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Specifies the integral witnesses, boundary and Mahonian identification absent from the rational existential claim.",
+    "references": [
+      "https://arxiv.org/abs/2112.05281v1",
+      "https://doi.org/10.48550/arxiv.2112.05281"
+    ],
+    "request": 2674,
+    "request_kind": "formalization",
+    "source_digest": "2ae0d115cf4413c3650aaaf12ae885b44066920e86b9707dee47d7cb7cf617ca",
+    "state": "preparing",
+    "statement": "For k>0 and n≥k the class maj=k is empty exactly at (n,k)=(1,1),(2,2). Its count equals M(n,k), the inversion count. Multiplication by k! gives a monic integer polynomial Q_k of degree k. Its first-letter sum multiplied by (k+1)! gives a monic integer polynomial P_k of degree k+1. On nonempty classes the mean is P_k(n)/((k+1)Q_k(n)).",
+    "target": null,
+    "title": "[Formalization] For k>0 and n≥k the class maj=k is empty exactly at (n,k)=(1,1),(2,2). Its count equals M(n,k), the inversion count. Multiplication by k! gives … | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.2 and preceding degree observation",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Derive signed cross products from affine double covers” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7911336515"
+    ],
+    "request": 2675,
+    "request_kind": "formalization",
+    "source_digest": "61b870209f3a33da708ea4d7d95d81a9e980b0e9e6cec3d5fe6ce2a3e048cfa8",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Derive signed cross products from affine double covers",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2112.05281\n- arXiv: https://arxiv.org/abs/2112.05281v1\n- Public source: https://arxiv.org/abs/2112.05281v1\n- Source location: §5.2, p. 20, Conjecture 5.2 (descent-set refinement)\n- Note location: §2, paragraph after Theorem 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, paragraph after Theorem 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n≥1 and D⊆{1,…,n−1}, the sum of π(1) over permutations of [n] with descent set D equals the number of permutations of [n+1] with descent set {i+1 : … | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.2 (descent-set refinement)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Relates the weighted sum to ordinary descent polynomials.",
+    "references": [
+      "https://arxiv.org/abs/2112.05281v1",
+      "https://doi.org/10.48550/arxiv.2112.05281"
+    ],
+    "request": 2676,
+    "request_kind": "formalization",
+    "source_digest": "98fe70607067bc7f72255f9538bd9c159e0ede69b52567541d2e6d2cbd82e1b1",
+    "state": "preparing",
+    "statement": "For n≥1 and D⊆{1,…,n−1}, the sum of π(1) over permutations of [n] with descent set D equals the number of permutations of [n+1] with descent set {i+1 : i∈D}.",
+    "target": null,
+    "title": "[Formalization] For n≥1 and D⊆{1,…,n−1}, the sum of π(1) over permutations of [n] with descent set D equals the number of permutations of [n+1] with descent set {i+1 : … | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.2 (descent-set refinement)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2112.05281\n- arXiv: https://arxiv.org/abs/2112.05281v1\n- Public source: https://arxiv.org/abs/2112.05281v1\n- Source location: §5.2, p. 20, equations (5.3)–(5.6)\n- Note location: Example 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Example 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For k=1,…,4 and n≥k, the pair ((k+1)! times the sum of first letters at maj=k, k! times the class size) is respectively (n²+n−2,n−1), (n³−n−6,n²−n−2), (n⁴+6n³−13n²−18n,n³… | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, equations (5.3)–(5.6)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies all four displayed examples at all applicable lengths.",
+    "references": [
+      "https://arxiv.org/abs/2112.05281v1",
+      "https://doi.org/10.48550/arxiv.2112.05281"
+    ],
+    "request": 2677,
+    "request_kind": "formalization",
+    "source_digest": "5a5997edc3e06c8357505f01f01fbdc92c9c85f202792475963caf8d77932813",
+    "state": "preparing",
+    "statement": "For k=1,…,4 and n≥k, the pair ((k+1)! times the sum of first letters at maj=k, k! times the class size) is respectively (n²+n−2,n−1), (n³−n−6,n²−n−2), (n⁴+6n³−13n²−18n,n³−7n), (n⁵+20n⁴−45n³−80n²−16n,n⁴+2n³−13n²−14n).",
+    "target": null,
+    "title": "[Formalization] For k=1,…,4 and n≥k, the pair ((k+1)! times the sum of first letters at maj=k, k! times the class size) is respectively (n²+n−2,n−1), (n³−n−6,n²−n−2), (n⁴+6n³−13n²−18n,n³… | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, equations (5.3)–(5.6)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2112.05281\n- arXiv: https://arxiv.org/abs/2112.05281v1\n- Public source: https://arxiv.org/abs/2112.05281v1\n- Source location: §5.2, p. 20, Conjecture 5.2 (limiting law)\n- Note location: Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For fixed k>0 and uniform π of major index k, sup over x∈[0,1] of |Pr(π(1)/n>x)−(1−x)^k| is O_k(1/n) as n→∞. Hence π(1)/n converges in law to Beta(1,k). | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.2 (limiting law)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies a uniform rate beyond convergence of means.",
+    "references": [
+      "https://arxiv.org/abs/2112.05281v1",
+      "https://doi.org/10.48550/arxiv.2112.05281"
+    ],
+    "request": 2678,
+    "request_kind": "formalization",
+    "source_digest": "1e62f8144e4ee1078b389d786b0fb05349ed49f12c5dd167415ca999162e39ca",
+    "state": "preparing",
+    "statement": "For fixed k>0 and uniform π of major index k, sup over x∈[0,1] of |Pr(π(1)/n>x)−(1−x)^k| is O_k(1/n) as n→∞. Hence π(1)/n converges in law to Beta(1,k).",
+    "target": null,
+    "title": "[Formalization] For fixed k>0 and uniform π of major index k, sup over x∈[0,1] of |Pr(π(1)/n>x)−(1−x)^k| is O_k(1/n) as n→∞. Hence π(1)/n converges in law to Beta(1,k). | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.2 (limiting law)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2112.05281\n- arXiv: https://arxiv.org/abs/2112.05281v1\n- Public source: https://arxiv.org/abs/2112.05281v1\n- Source location: §5.2, p. 20, Conjecture 5.2 (extension to growing k)\n- Note location: Theorem 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For 1≤k<n let N=binom(n,k), M the cardinality of C={π∈S_n : maj(π)=k} and A the permutations increasing within positions 1,…,k and k+1,…,n. The total va… | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.2 (extension to growing k)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Locates the sharp transition for the full permutation law.",
+    "references": [
+      "https://arxiv.org/abs/2112.05281v1",
+      "https://doi.org/10.48550/arxiv.2112.05281"
+    ],
+    "request": 2679,
+    "request_kind": "formalization",
+    "source_digest": "bf1956f71459185d46a82b5a577aff26cb240919bb4dfeb13f5e660fb7c59dbe",
+    "state": "preparing",
+    "statement": "For 1≤k<n let N=binom(n,k), M the cardinality of C={π∈S_n : maj(π)=k} and A the permutations increasing within positions 1,…,k and k+1,…,n. The total variation distance of the uniform laws on A,C is 1−(N−1)/max(N,M), and the probability under C of descent set {k} is (N−1)/M. If k/√n→c∈[0,∞], these converge to 1−exp(−c²) and exp(−c²), taking exp(−∞)=0. For k=1,2 the distance is 1/N and for fixed k≥3 it is k(k−2)/n+O_k(n⁻²).",
+    "target": null,
+    "title": "[Formalization] For 1≤k<n let N=binom(n,k), M the cardinality of C={π∈S_n : maj(π)=k} and A the permutations increasing within positions 1,…,k and k+1,…,n. The total va… | DOI:10.48550/arxiv.2112.05281 | §5.2, p. 20, Conjecture 5.2 (extension to growing k)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A342645\n- Source location: A342645, revision 25, lines 5–7, coefficient conjecture\n- Note location: Corollary 7",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 7, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let Q_k(X) be the eventual polynomial k!M(X,k) for inversion counts. For each m≥0 and k≥m, [X^(k−m)]Q_k=Σ_{d=0}^m a_d k!/(k−d)! e_{m−d}(0,…,k−d−1), where a_d=[q^d]∏_{i≥1}(1… | No DOI | A342645, revision 25, lines 5–7, coefficient conjecture” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes the conjecture for every diagonal and identifies the normalization.",
+    "references": [
+      "https://oeis.org/A342645"
+    ],
+    "request": 2680,
+    "request_kind": "formalization",
+    "source_digest": "98eed89d46ef70b2db542e6b86e838ed280e04d171285e9b420a4eddaca5f54a",
+    "state": "preparing",
+    "statement": "Let Q_k(X) be the eventual polynomial k!M(X,k) for inversion counts. For each m≥0 and k≥m, [X^(k−m)]Q_k=Σ_{d=0}^m a_d k!/(k−d)! e_{m−d}(0,…,k−d−1), where a_d=[q^d]∏_{i≥1}(1−q^i) and e_j is elementary symmetric with e_0=1. This polynomial in k has degree 2m and leading coefficient 1/(2^m m!)=|A290030(m)/A053657(m+1)|.",
+    "target": null,
+    "title": "[Formalization] Let Q_k(X) be the eventual polynomial k!M(X,k) for inversion counts. For each m≥0 and k≥m, [X^(k−m)]Q_k=Σ_{d=0}^m a_d k!/(k−d)! e_{m−d}(0,…,k−d−1), where a_d=[q^d]∏_{i≥1}(1… | No DOI | A342645, revision 25, lines 5–7, coefficient conjecture",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A342645\n- Source location: A342645, revision 25, lines 10–14, formulas\n- Note location: Corollary 7, final display",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 7, final display, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m=0,1,2,3 and k≥m the coefficients T(k,k−m) of A342645 equal respectively 1, (k²−3k)/2, (3k⁴−22k³+21k²−2k)/24 and (k⁶−13k⁵+37k⁴+13k³−134k²+96k)/48. | No DOI | A342645, revision 25, lines 10–14, formulas” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Proves the four individual conjectured evaluations.",
+    "references": [
+      "https://oeis.org/A342645"
+    ],
+    "request": 2681,
+    "request_kind": "formalization",
+    "source_digest": "464061f77e91bf88da66a73ecf35ca736d3c432f2683d92bdc2c77b18e98db62",
+    "state": "preparing",
+    "statement": "For m=0,1,2,3 and k≥m the coefficients T(k,k−m) of A342645 equal respectively 1, (k²−3k)/2, (3k⁴−22k³+21k²−2k)/24 and (k⁶−13k⁵+37k⁴+13k³−134k²+96k)/48.",
+    "target": null,
+    "title": "[Formalization] For m=0,1,2,3 and k≥m the coefficients T(k,k−m) of A342645 equal respectively 1, (k²−3k)/2, (3k⁴−22k³+21k²−2k)/24 and (k⁶−13k⁵+37k⁴+13k³−134k²+96k)/48. | No DOI | A342645, revision 25, lines 10–14, formulas",
     "translations": {}
   }
 ]

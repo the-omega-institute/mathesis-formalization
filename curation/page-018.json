@@ -1,0 +1,979 @@
+[
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5802/afst.1383\n- Public source: https://doi.org/10.5802/afst.1383\n- Source location: Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p. 580 and equations (1.6), (1.8)–(1.10), pp. 577–578. The indicated note result extends this setting.\n- Note location: Section 2, rational certificate",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, rational certificate, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each of the five intervals [n,n+1]/10^10, n in {16825070656,8308300260,-2846296766,-13097214679,-19189859473… | DOI:10.5802/afst.1383 | Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Records the specific quantitative margins separately from the formal root bounds.",
+    "references": [
+      "https://doi.org/10.5802/afst.1383"
+    ],
+    "request": 2682,
+    "request_kind": "formalization",
+    "source_digest": "492743cc403a9d45bbf3f245827312ae33f8f540f714cf06c6317f52ddeeabf3",
+    "state": "preparing",
+    "statement": "For each of the five intervals [n,n+1]/10^10, n in {16825070656,8308300260,-2846296766,-13097214679,-19189859473}, and a in {1/5,3/10}, the four successive unnormalized Schur margins of P_{a,t}(239w/500) in (1) exceed 10^-4,10^-8,10^-14,10^-28 respectively for every t in the interval. In the third interval P_{1/4,t}(-1)>1/3 and P_{1/4,t}(-239/500)<-1/20000.",
+    "target": null,
+    "title": "[Formalization] For each of the five intervals [n,n+1]/10^10, n in {16825070656,8308300260,-2846296766,-13097214679,-19189859473… | DOI:10.5802/afst.1383 | Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5802/afst.1383\n- Public source: https://doi.org/10.5802/afst.1383\n- Source location: Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p. 580 and equations (1.6), (1.8)–(1.10), pp. 577–578. The indicated note result extends this setting.\n- Note location: Section 3, Proposition 2, equation (2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, Proposition 2, equation (2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and… | DOI:10.5802/afst.1383 | Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies every additional eigenvalue under a full inverse image.",
+    "references": [
+      "https://doi.org/10.5802/afst.1383"
+    ],
+    "request": 2683,
+    "request_kind": "formalization",
+    "source_digest": "9fea412236e30ec01f8858499f35397ecec2f79bbc5697ada2eba562b9521d80",
+    "state": "preparing",
+    "statement": "For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and position-speed walk M_a advancing by the current speed and retaining it with probability a, otherwise refreshing uniformly. Write λ for one minus the spectral radius on stationary mean-zero functions. For a finite abelian quotient π:G→G₀ with kernel H and S=π⁻¹(S₀) for a symmetric generating set S₀ of size ≥2, let 0<a<1, χ a character of G, m=ord(χ restricted to H), b=|H|/m, ψ∘π=χ^m. The χ-block characteristic polynomial equals ∏_{s∈S₀}(z^m−a^mψ(s))^(b−1) det(z^m I−a^(m−1)Bψ), where Bψ=diag(ψ(s))(aI+(1−a)J/|S₀|) with J all ones.",
+    "target": null,
+    "title": "[Formalization] For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and… | DOI:10.5802/afst.1383 | Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5802/afst.1383\n- Public source: https://doi.org/10.5802/afst.1383\n- Source location: Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p. 580 and equations (1.6), (1.8)–(1.10), pp. 577–578. The indicated note result extends this setting.\n- Note location: Section 3, Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and… | DOI:10.5802/afst.1383 | Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the witness to groups of unbounded order.",
+    "references": [
+      "https://doi.org/10.5802/afst.1383"
+    ],
+    "request": 2684,
+    "request_kind": "formalization",
+    "source_digest": "b7e4247b96d5270f0b159b75a73324f198459b34dc36eb11af95158f4f55172e",
+    "state": "preparing",
+    "statement": "For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and position-speed walk M_a advancing by the current speed and retaining it with probability a, otherwise refreshing uniformly. Write λ for one minus the spectral radius on stationary mean-zero functions. For every surjection onto Z/11Z with odd-order kernel and S the inverse image of {±1,±2}, λ(M_{1/4}) < 261/500 < min(λ(M_{1/5}),λ(M_{3/10})).",
+    "target": null,
+    "title": "[Formalization] For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and… | DOI:10.5802/afst.1383 | Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5802/afst.1383\n- Public source: https://doi.org/10.5802/afst.1383\n- Source location: Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p. 580 and equations (1.6), (1.8)–(1.10), pp. 577–578. The indicated note result extends this setting.\n- Note location: Section 4, Corollary 4 and equation (3)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 4, Corollary 4 and equation (3), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and… | DOI:10.5802/afst.1383 | Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Proves the product result for simultaneous refresh in every dimension.",
+    "references": [
+      "https://doi.org/10.5802/afst.1383"
+    ],
+    "request": 2685,
+    "request_kind": "formalization",
+    "source_digest": "ef3e72f6a2607fe6e260d020ac35c84519f3a99f2a6bf5e93c201b15ac8d8cef",
+    "state": "preparing",
+    "statement": "For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and position-speed walk M_a advancing by the current speed and retaining it with probability a, otherwise refreshing uniformly. Write λ for one minus the spectral radius on stationary mean-zero functions. For every r≥1 on (Z/11Z)^r with S={±1,±2}^r, λ(M_{1/4}) < 261/500 < min(λ(M_{1/5}),λ(M_{3/10})). At a=1/5 and 3/10 every block with at least two nonzero frequencies has all eigenvalues of modulus <239/500.",
+    "target": null,
+    "title": "[Formalization] For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and… | DOI:10.5802/afst.1383 | Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5802/afst.1383\n- Public source: https://doi.org/10.5802/afst.1383\n- Source location: Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p. 580 and equations (1.6), (1.8)–(1.10), pp. 577–578. The indicated note result extends this setting.\n- Note location: Section 4, paragraph after Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 4, paragraph after Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and… | DOI:10.5802/afst.1383 | Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Distinguishes the valid product bound from the false 43/100 estimate.",
+    "references": [
+      "https://doi.org/10.5802/afst.1383"
+    ],
+    "request": 2686,
+    "request_kind": "formalization",
+    "source_digest": "3224a983b9051d5ee94b4c3221c3392555aee5d7ba5c829b6700dffb1ffa600c",
+    "state": "preparing",
+    "statement": "For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and position-speed walk M_a advancing by the current speed and retaining it with probability a, otherwise refreshing uniformly. Write λ for one minus the spectral radius on stationary mean-zero functions. For r=2 on (Z/11Z)^2 with S={±1,±2}² and a=3/10, frequency (1,1) has a real eigenvalue in (453/1000,454/1000).",
+    "target": null,
+    "title": "[Formalization] For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and… | DOI:10.5802/afst.1383 | Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5802/afst.1383\n- Public source: https://doi.org/10.5802/afst.1383\n- Source location: Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p. 580 and equations (1.6), (1.8)–(1.10), pp. 577–578. The indicated note result extends this setting.\n- Note location: Section 5, Theorem 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 5, Theorem 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and… | DOI:10.5802/afst.1383 | Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes the quantitative comparison independently of the failed monotonicity condition.",
+    "references": [
+      "https://doi.org/10.5802/afst.1383"
+    ],
+    "request": 2687,
+    "request_kind": "formalization",
+    "source_digest": "a9906f7cac0b5eaa265dee33ecf56dbfe5630c90ca76ae3b668207b9b32bc89c",
+    "state": "preparing",
+    "statement": "For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and position-speed walk M_a advancing by the current speed and retaining it with probability a, otherwise refreshing uniformly. Write λ for one minus the spectral radius on stationary mean-zero functions. For δ=λ(L), a*=1−min(1,√(dδ)), one has √δ/(8√d) ≤ λ(M_{a*}) ≤ max_{a∈[0,1]} λ(M_a) ≤ 4√δ.",
+    "target": null,
+    "title": "[Formalization] For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and… | DOI:10.5802/afst.1383 | Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5802/afst.1383\n- Public source: https://doi.org/10.5802/afst.1383\n- Source location: Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p. 580 and equations (1.6), (1.8)–(1.10), pp. 577–578. The indicated note result extends this setting.\n- Note location: Section 5, Corollary 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 5, Corollary 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and… | DOI:10.5802/afst.1383 | Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Proves that the power of d in the lower comparison is optimal.",
+    "references": [
+      "https://doi.org/10.5802/afst.1383"
+    ],
+    "request": 2688,
+    "request_kind": "formalization",
+    "source_digest": "bc4ea834d39f9deaf9caf1719a5d7560c848771687d97cf3f8181a0b8919f2af",
+    "state": "preparing",
+    "statement": "For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and position-speed walk M_a advancing by the current speed and retaining it with probability a, otherwise refreshing uniformly. Write λ for one minus the spectral radius on stationary mean-zero functions. For every d≥4 on Z/2Z × Z/dZ with S={(1,0)} ∪ {(0,j):j≠0}, max_{a∈[0,1]} λ(M_a)=λ(L)=2/d.",
+    "target": null,
+    "title": "[Formalization] For a finite abelian group with a symmetric generating set S of d≥2 speeds, use the uniform increment walk L and… | DOI:10.5802/afst.1383 | Diaconis and Miclo, On the spectral analysis of second-order Markov chains (2013), Conjecture 1.3, p",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2410.04711\n- arXiv: https://arxiv.org/abs/2410.04711v3\n- Public source: https://arxiv.org/abs/2410.04711v3\n- Source location: §4, p. 7, order conjecture strengthened in the note\n- Note location: Theorem 1, order bound",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, order bound, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For prime p, d ≥ 1 control qudits, n ≥ 0 target qudits and k ≥ 1, if the gate with U at one computational control string and identity at every other stri… | DOI:10.48550/arxiv.2410.04711 | §4, p. 7, order conjecture strengthened in the note” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would add quantitative and multiple-control coverage beyond the one-control prime-power corollary.",
+    "references": [
+      "https://arxiv.org/abs/2410.04711v3",
+      "https://doi.org/10.48550/arxiv.2410.04711"
+    ],
+    "request": 2689,
+    "request_kind": "formalization",
+    "source_digest": "554c4263251355b8ea151366d8336786977c4bd66007917c49f7d4c770fa213c",
+    "state": "preparing",
+    "statement": "For prime p, d ≥ 1 control qudits, n ≥ 0 target qudits and k ≥ 1, if the gate with U at one computational control string and identity at every other string belongs to Clifford level k, then U raised to p^max(0,floor(k/(p−1))−d+1) is the identity.",
+    "target": null,
+    "title": "[Formalization] For prime p, d ≥ 1 control qudits, n ≥ 0 target qudits and k ≥ 1, if the gate with U at one computational control string and identity at every other stri… | DOI:10.48550/arxiv.2410.04711 | §4, p. 7, order conjecture strengthened in the note",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1103/physreva.95.012329\n- arXiv: https://arxiv.org/abs/1608.06596\n- Public source: https://doi.org/10.1103/PhysRevA.95.012329\n- Source location: Theorems 2–3, applied to a point-supported phase\n- Note location: Theorem 1, scalar attainment",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, scalar attainment, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] At prime p and d ≥ 1 controls, a scalar target αI of exact order p^m with m ≥ 1, supported at one computational control string, gives least Clifford level … | DOI:10.1103/physreva.95.012329 | Theorems 2–3, applied to a point-supported phase” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would certify equality in the universal full-order bound.",
+    "references": [
+      "https://arxiv.org/abs/1608.06596",
+      "https://doi.org/10.1103/PhysRevA.95.012329",
+      "https://doi.org/10.1103/physreva.95.012329"
+    ],
+    "request": 2690,
+    "request_kind": "formalization",
+    "source_digest": "fd9dc1bd697d53eff7c3a6b1d7f6f5adb6cd6429e1457fd7ea916dc393593a15",
+    "state": "preparing",
+    "statement": "At prime p and d ≥ 1 controls, a scalar target αI of exact order p^m with m ≥ 1, supported at one computational control string, gives least Clifford level (m+d−1)(p−1) on every target register. The identity target gives least level 1.",
+    "target": null,
+    "title": "[Formalization] At prime p and d ≥ 1 controls, a scalar target αI of exact order p^m with m ≥ 1, supported at one computational control string, gives least Clifford level … | DOI:10.1103/physreva.95.012329 | Theorems 2–3, applied to a point-supported phase",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/math/0603462v3\n- Public source: https://arxiv.org/abs/math/0603462v3\n- Source location: Introduction's Fleck congruence and Corollary 1.3\n- Note location: Lemma 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For prime p and r ≥ 1, the coefficient gcd of the rth cyclic difference of a point indicator on Z/pZ equals p^floor((r−1)/(p−1)). | No DOI | Introduction's Fleck congruence and Corollary 1.3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The exact valuation supplies the level-dependent exponent in the commutator proof.",
+    "references": [
+      "https://arxiv.org/abs/math/0603462v3"
+    ],
+    "request": 2691,
+    "request_kind": "formalization",
+    "source_digest": "0449009753fd9b93ae4af1bdccfcf07b379e8c8789a8fde4a84eeabc574a4b74",
+    "state": "preparing",
+    "statement": "For prime p and r ≥ 1, the coefficient gcd of the rth cyclic difference of a point indicator on Z/pZ equals p^floor((r−1)/(p−1)).",
+    "target": null,
+    "title": "[Formalization] For prime p and r ≥ 1, the coefficient gcd of the rth cyclic difference of a point indicator on Z/pZ equals p^floor((r−1)/(p−1)). | No DOI | Introduction's Fleck congruence and Corollary 1.3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2606.16862v3\n- Public source: https://arxiv.org/abs/2606.16862v3\n- Source location: Proposition 3.1, derivative characterization specialized to diagonal phase gates\n- Note location: Theorem 1 proof, scalar equality argument",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 proof, scalar equality argument, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For prime p and k ≥ 1, a diagonal phase gate on d control qudits lies in Clifford level k if all its (k+1)-fold multiplicative translation differen… | No DOI | Proposition 3.1, derivative characterization specialized to diagonal phase gates” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would close the hierarchy-membership step of the direct sharpness proof.",
+    "references": [
+      "https://arxiv.org/abs/2606.16862v3"
+    ],
+    "request": 2692,
+    "request_kind": "formalization",
+    "source_digest": "1e9207f3d0d0918ddc8793cddd08eda8b17e43d9b488d6241f6b3d3eefcc2cb8",
+    "state": "preparing",
+    "statement": "For prime p and k ≥ 1, a diagonal phase gate on d control qudits lies in Clifford level k if all its (k+1)-fold multiplicative translation differences on (Z/pZ)^d are identically one.",
+    "target": null,
+    "title": "[Formalization] For prime p and k ≥ 1, a diagonal phase gate on d control qudits lies in Clifford level k if all its (k+1)-fold multiplicative translation differen… | No DOI | Proposition 3.1, derivative characterization specialized to diagonal phase gates",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1103/physreva.95.012329\n- arXiv: https://arxiv.org/abs/1608.06596\n- Public source: https://doi.org/10.1103/PhysRevA.95.012329\n- Source location: Theorems 2–3 provide the diagonal step after the restriction proved in the note\n- Note location: Section 3, second derivation from the diagonal classification",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, second derivation from the diagonal classification, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For prime p and k ≥ 1, the restriction of a level-k Clifford hierarchy unitary to the full control register tensored with a … | DOI:10.1103/physreva.95.012329 | Theorems 2–3 provide the diagonal step after the restriction proved in the note” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would certify the reduction from arbitrary targets to scalar phases.",
+    "references": [
+      "https://arxiv.org/abs/1608.06596",
+      "https://doi.org/10.1103/PhysRevA.95.012329",
+      "https://doi.org/10.1103/physreva.95.012329"
+    ],
+    "request": 2693,
+    "request_kind": "formalization",
+    "source_digest": "ff443a2b98161f42a04b0102731697438599964b33cfc674a40217dcf7aa3a5d",
+    "state": "preparing",
+    "statement": "For prime p and k ≥ 1, the restriction of a level-k Clifford hierarchy unitary to the full control register tensored with a preserved target eigenline belongs to control Clifford level k.",
+    "target": null,
+    "title": "[Formalization] For prime p and k ≥ 1, the restriction of a level-k Clifford hierarchy unitary to the full control register tensored with a … | DOI:10.1103/physreva.95.012329 | Theorems 2–3 provide the diagonal step after the restriction proved in the note",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2410.04711\n- arXiv: https://arxiv.org/abs/2410.04711v3\n- Public source: https://arxiv.org/abs/2410.04711v3\n- Source location: §4, p. 7, referring to Lemma 2.1\n- Note location: Section 3, Pauli block characterization",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, Pauli block characterization, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For prime p, a unitary on one control and n target qudits that is block diagonal in the computational control basis is a Pauli if and only if its jth block is ω^(bj)V₀ for … | DOI:10.48550/arxiv.2410.04711 | §4, p. 7, referring to Lemma 2.1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would formalize both directions of the prime-dimensional base case for block restriction.",
+    "references": [
+      "https://arxiv.org/abs/2410.04711v3",
+      "https://doi.org/10.48550/arxiv.2410.04711"
+    ],
+    "request": 2694,
+    "request_kind": "formalization",
+    "source_digest": "7706539a9f4f6c076453cf3696b147f0b6d099b12a9cde629f3c90496d610a85",
+    "state": "preparing",
+    "statement": "For prime p, a unitary on one control and n target qudits that is block diagonal in the computational control basis is a Pauli if and only if its jth block is ω^(bj)V₀ for a fixed b modulo p and a target Pauli V₀, where ω = exp(2πi/p).",
+    "target": null,
+    "title": "[Formalization] For prime p, a unitary on one control and n target qudits that is block diagonal in the computational control basis is a Pauli if and only if its jth block is ω^(bj)V₀ for … | DOI:10.48550/arxiv.2410.04711 | §4, p. 7, referring to Lemma 2.1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2410.04711\n- arXiv: https://arxiv.org/abs/2410.04711v3\n- Public source: https://arxiv.org/abs/2410.04711v3\n- Source location: §4, p. 7, referring to Theorem 2.2\n- Note location: Section 3, block restriction by induction",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, block restriction by induction, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For prime p and k ≥ 1, a level-k Clifford hierarchy unitary on one control and n target qudits that is block diagonal in the computational control basis has every target … | DOI:10.48550/arxiv.2410.04711 | §4, p. 7, referring to Theorem 2.2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would add same-level restriction for arbitrary computational control blocks.",
+    "references": [
+      "https://arxiv.org/abs/2410.04711v3",
+      "https://doi.org/10.48550/arxiv.2410.04711"
+    ],
+    "request": 2695,
+    "request_kind": "formalization",
+    "source_digest": "8a46507c77773808b25f1d974d4f43e9e614d67cd86e960f1f8c9da5db70a61f",
+    "state": "preparing",
+    "statement": "For prime p and k ≥ 1, a level-k Clifford hierarchy unitary on one control and n target qudits that is block diagonal in the computational control basis has every target block in level k on the target register.",
+    "target": null,
+    "title": "[Formalization] For prime p and k ≥ 1, a level-k Clifford hierarchy unitary on one control and n target qudits that is block diagonal in the computational control basis has every target … | DOI:10.48550/arxiv.2410.04711 | §4, p. 7, referring to Theorem 2.2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1137/24m1655755\n- arXiv: https://arxiv.org/abs/2403.01879v3\n- Public source: https://arxiv.org/abs/2403.01879v3\n- Source location: Eq. (26) and §3.3, Conjecture 1, pp. 14 and 17\n- Note location: Theorem 1 and §1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and §1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n ≥ 4 and every U in real St(n,n−1) with the induced Frobenius metric, geometric sectional curvature over tangent two-planes has minimum −1/2 and maximum 1/2. | DOI:10.1137/24m1655755 | Eq. (26) and §3.3, Conjecture 1, pp. 14 and 17” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the matrix bounds and attainment to the Riemannian curvature tensor at every point.",
+    "references": [
+      "https://arxiv.org/abs/2403.01879v3",
+      "https://doi.org/10.1137/24m1655755"
+    ],
+    "request": 2696,
+    "request_kind": "formalization",
+    "source_digest": "6ac8966b53c11e5c73200a7069b4efdf1460dcf89ee18fdf983b948e65a81c06",
+    "state": "preparing",
+    "statement": "For n ≥ 4 and every U in real St(n,n−1) with the induced Frobenius metric, geometric sectional curvature over tangent two-planes has minimum −1/2 and maximum 1/2.",
+    "target": null,
+    "title": "[Formalization] For n ≥ 4 and every U in real St(n,n−1) with the induced Frobenius metric, geometric sectional curvature over tangent two-planes has minimum −1/2 and maximum 1/2. | DOI:10.1137/24m1655755 | Eq. (26) and §3.3, Conjecture 1, pp. 14 and 17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1137/24m1655755\n- arXiv: https://arxiv.org/abs/2403.01879v3\n- Public source: https://arxiv.org/abs/2403.01879v3\n- Source location: Eq. (26) and §3.3, Conjecture 1\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n ≥ 4 at the identity frame, the Euclidean minimum occurs exactly on planes of pure rows, and the maximum exactly on planes spanned by (0;b) and ((bᵀv−vᵀb)/√2;0) for orthonorma… | DOI:10.1137/24m1655755 | Eq. (26) and §3.3, Conjecture 1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds necessity of the endpoint configurations and full interval attainment.",
+    "references": [
+      "https://arxiv.org/abs/2403.01879v3",
+      "https://doi.org/10.1137/24m1655755"
+    ],
+    "request": 2697,
+    "request_kind": "formalization",
+    "source_digest": "da43002a835ec15c47737c4d75eb557e9410077f1c15ae6f424a31376fbfaf2c",
+    "state": "preparing",
+    "statement": "For n ≥ 4 at the identity frame, the Euclidean minimum occurs exactly on planes of pure rows, and the maximum exactly on planes spanned by (0;b) and ((bᵀv−vᵀb)/√2;0) for orthonormal rows b,v. Every value in [−1/2,1/2] occurs at each frame.",
+    "target": null,
+    "title": "[Formalization] For n ≥ 4 at the identity frame, the Euclidean minimum occurs exactly on planes of pure rows, and the maximum exactly on planes spanned by (0;b) and ((bᵀv−vᵀb)/√2;0) for orthonorma… | DOI:10.1137/24m1655755 | Eq. (26) and §3.3, Conjecture 1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s10543-026-01141-9\n- arXiv: https://arxiv.org/abs/2511.01563v2\n- Public source: https://arxiv.org/abs/2511.01563v2\n- Source location: Eq. (6.1), codimension-one specialization\n- Note location: Corollary 3, first assertion",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, first assertion, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n ≥ 3 and β ≥ 1, the sectional curvature range at every frame of St(n,n−1) for the β-metric is [1−3β/2,β/2]. | DOI:10.1007/s10543-026-01141-9 | Eq. (6.1), codimension-one specialization” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds the sharp weighted extension to the Euclidean block theorem.",
+    "references": [
+      "https://arxiv.org/abs/2511.01563v2",
+      "https://doi.org/10.1007/s10543-026-01141-9"
+    ],
+    "request": 2698,
+    "request_kind": "formalization",
+    "source_digest": "74b87f1f86f2d2bd3348e9022267f7f7b2a083f1100f04330ffed3ac40815e42",
+    "state": "preparing",
+    "statement": "For n ≥ 3 and β ≥ 1, the sectional curvature range at every frame of St(n,n−1) for the β-metric is [1−3β/2,β/2].",
+    "target": null,
+    "title": "[Formalization] For n ≥ 3 and β ≥ 1, the sectional curvature range at every frame of St(n,n−1) for the β-metric is [1−3β/2,β/2]. | DOI:10.1007/s10543-026-01141-9 | Eq. (6.1), codimension-one specialization",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s10543-026-01141-9\n- arXiv: https://arxiv.org/abs/2511.01563v2\n- Public source: https://arxiv.org/abs/2511.01563v2\n- Source location: Appendix B, Theorem B.1 and its closing question\n- Note location: Corollary 3, second assertion",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, second assertion, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n ≥ 3 and 1/3 ≤ β ≤ 2/3, every tangent two-plane of St(n,n−1) for the β-metric has Kβ ≤ 7/(18β) < 1/(2β). | DOI:10.1007/s10543-026-01141-9 | Appendix B, Theorem B.1 and its closing question” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies a quantitative gap beneath the published upper bound.",
+    "references": [
+      "https://arxiv.org/abs/2511.01563v2",
+      "https://doi.org/10.1007/s10543-026-01141-9"
+    ],
+    "request": 2699,
+    "request_kind": "formalization",
+    "source_digest": "14e147f6ec42c690240f364904dae435e1d6b66cd0a5fc6aa1a8f25b768eeba7",
+    "state": "preparing",
+    "statement": "For n ≥ 3 and 1/3 ≤ β ≤ 2/3, every tangent two-plane of St(n,n−1) for the β-metric has Kβ ≤ 7/(18β) < 1/(2β).",
+    "target": null,
+    "title": "[Formalization] For n ≥ 3 and 1/3 ≤ β ≤ 2/3, every tangent two-plane of St(n,n−1) for the β-metric has Kβ ≤ 7/(18β) < 1/(2β). | DOI:10.1007/s10543-026-01141-9 | Appendix B, Theorem B.1 and its closing question",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s10543-026-01141-9\n- arXiv: https://arxiv.org/abs/2511.01563v2\n- Public source: https://arxiv.org/abs/2511.01563v2\n- Source location: Eqs. (2.1)–(2.2), Theorems 3.4 and 7.2\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n ≥ 3 and β ≥ 1, the conjugate radius of St(n,n−1) for the β-metric is at least π√(2/β), and for 1 ≤ β ≤ 2 its injectivity radius equals π. | DOI:10.1007/s10543-026-01141-9 | Eqs. (2.1)–(2.2), Theorems 3.4 and 7.2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Verifies the curvature comparison and shortest-loop argument for the exact injectivity radius.",
+    "references": [
+      "https://arxiv.org/abs/2511.01563v2",
+      "https://doi.org/10.1007/s10543-026-01141-9"
+    ],
+    "request": 2700,
+    "request_kind": "formalization",
+    "source_digest": "254119f9613df2dd3c6e72eaff779024e369872826933007ea29247f9e93bb1b",
+    "state": "preparing",
+    "statement": "For n ≥ 3 and β ≥ 1, the conjugate radius of St(n,n−1) for the β-metric is at least π√(2/β), and for 1 ≤ β ≤ 2 its injectivity radius equals π.",
+    "target": null,
+    "title": "[Formalization] For n ≥ 3 and β ≥ 1, the conjugate radius of St(n,n−1) for the β-metric is at least π√(2/β), and for 1 ≤ β ≤ 2 its injectivity radius equals π. | DOI:10.1007/s10543-026-01141-9 | Eqs. (2.1)–(2.2), Theorems 3.4 and 7.2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.13582\n- arXiv: https://arxiv.org/abs/2611.13582v1\n- Public source: https://arxiv.org/abs/2611.13582v1\n- Source location: Theorem 1.1 (p. 1), Remark 2.2 (p. 3) and Section 9 (p. 16) (bound four posed, seven is an extension)\n- Note location: Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every positive integer n, finite group G containing no elements of orders 2 through n+1 and subset A… | DOI:10.48550/arxiv.2611.13582 | Theorem 1.1 (p. 1), Remark 2.2 (p. 3) and Section 9 (p. 16) (bound four posed, seven is an extension” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the formal all-n class bound four and the separate theorem for n=7 to arbitrary n with classes of five, six and seven.",
+    "references": [
+      "https://arxiv.org/abs/2611.13582v1",
+      "https://doi.org/10.48550/arxiv.2611.13582"
+    ],
+    "request": 2701,
+    "request_kind": "formalization",
+    "source_digest": "b933c7aad7de467e5b726b139769488a521aa297879d3eecd69e659c59cae571",
+    "state": "preparing",
+    "statement": "For every positive integer n, finite group G containing no elements of orders 2 through n+1 and subset A of size n with at most seven members generating any one cyclic subgroup, there exists an enumeration a₁,...,aₙ of A with pairwise distinct aᵢⁱ for 1≤i≤n.",
+    "target": null,
+    "title": "[Formalization] For every positive integer n, finite group G containing no elements of orders 2 through n+1 and subset A… | DOI:10.48550/arxiv.2611.13582 | Theorem 1.1 (p. 1), Remark 2.2 (p. 3) and Section 9 (p. 16) (bound four posed, seven is an extension",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1002/jcd.21566\n- arXiv: https://arxiv.org/abs/1612.09443v1\n- Public source: https://arxiv.org/abs/1612.09443v1\n- Source location: Section 4, Table 1 (symbol bounds motivating the small-product lemma)\n- Note location: Lemma 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite subsets B,U of an abelian group with |B|=|U|=k>0 and |BU|<3k/2, the ratio sets B/B and U/U coincide with a subgroup H of order |BU|,… | DOI:10.1002/jcd.21566 | Section 4, Table 1 (symbol bounds motivating the small-product lemma)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Converts the finite symbol bounds to a group structure statement independent of the modulus.",
+    "references": [
+      "https://arxiv.org/abs/1612.09443v1",
+      "https://doi.org/10.1002/jcd.21566"
+    ],
+    "request": 2702,
+    "request_kind": "formalization",
+    "source_digest": "3094538d5eb860020b0e308d6e30ab0bc3308b2798a0d8ace2f837045f5d9c88",
+    "state": "preparing",
+    "statement": "For finite subsets B,U of an abelian group with |B|=|U|=k>0 and |BU|<3k/2, the ratio sets B/B and U/U coincide with a subgroup H of order |BU|, and each of B and U lies in a coset of H.",
+    "target": null,
+    "title": "[Formalization] For finite subsets B,U of an abelian group with |B|=|U|=k>0 and |BU|<3k/2, the ratio sets B/B and U/U coincide with a subgroup H of order |BU|,… | DOI:10.1002/jcd.21566 | Section 4, Table 1 (symbol bounds motivating the small-product lemma)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1002/jcd.21566\n- arXiv: https://arxiv.org/abs/1612.09443v1\n- Public source: https://arxiv.org/abs/1612.09443v1\n- Source location: Section 4, Table 1 (Latin-array bounds used for the product-array criterion)\n- Note location: Proposition 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For 3≤k≤7 and k-element subsets B,U of an abelian group K, if a homomorphism from K to a finite cyclic group is injective on B, the arra… | DOI:10.1002/jcd.21566 | Section 4, Table 1 (Latin-array bounds used for the product-array criterion)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Isolates the exact obstruction and covers all translated cyclic matchings including the ten order-eight cases.",
+    "references": [
+      "https://arxiv.org/abs/1612.09443v1",
+      "https://doi.org/10.1002/jcd.21566"
+    ],
+    "request": 2703,
+    "request_kind": "formalization",
+    "source_digest": "fe4d758a0514719e69ff4d9d8c90ab502516abbc1e380f17ace4ba19d4d9f512",
+    "state": "preparing",
+    "statement": "For 3≤k≤7 and k-element subsets B,U of an abelian group K, if a homomorphism from K to a finite cyclic group is injective on B, the array (bu) has no selection of k distinct symbols in distinct rows and columns if and only if k is even and B,U are cosets of one subgroup of order k.",
+    "target": null,
+    "title": "[Formalization] For 3≤k≤7 and k-element subsets B,U of an abelian group K, if a homomorphism from K to a finite cyclic group is injective on B, the arra… | DOI:10.1002/jcd.21566 | Section 4, Table 1 (Latin-array bounds used for the product-array criterion)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1002/jcd.21566\n- arXiv: https://arxiv.org/abs/1612.09443v1\n- Public source: https://arxiv.org/abs/1612.09443v1\n- Source location: Section 4, Table 1\n- Note location: Proposition 4, first proof paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 4, first proof paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every Latin array of order 3 or 7 has a rainbow transversal. A Latin array without a rainbow transversal of order 4, 5 or 6 has at most 5, 6 or 8 distinct symbols, respectively. | DOI:10.1002/jcd.21566 | Section 4, Table 1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides the catalogue bounds needed for the structural argument, especially the order-six and order-seven cases beyond the smaller array results.",
+    "references": [
+      "https://arxiv.org/abs/1612.09443v1",
+      "https://doi.org/10.1002/jcd.21566"
+    ],
+    "request": 2704,
+    "request_kind": "formalization",
+    "source_digest": "59317a8f64f61a637e0dee3f35eb7a150fb6fbaf7853dae6df9d52697247c0b9",
+    "state": "preparing",
+    "statement": "Every Latin array of order 3 or 7 has a rainbow transversal. A Latin array without a rainbow transversal of order 4, 5 or 6 has at most 5, 6 or 8 distinct symbols, respectively.",
+    "target": null,
+    "title": "[Formalization] Every Latin array of order 3 or 7 has a rainbow transversal. A Latin array without a rainbow transversal of order 4, 5 or 6 has at most 5, 6 or 8 distinct symbols, respectively. | DOI:10.1002/jcd.21566 | Section 4, Table 1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.13582\n- arXiv: https://arxiv.org/abs/2611.13582v1\n- Public source: https://arxiv.org/abs/2611.13582v1\n- Source location: Remark 2.2, p. 3, after the proof of Theorem 1.1\n- Note location: Lemma 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m>1 and n positive with every prime divisor of m greater than n+1, any block B of k consecutive integers in [1,n] with 3≤k≤7 and any k-element set U of … | DOI:10.48550/arxiv.2611.13582 | Remark 2.2, p. 3, after the proof of Theorem 1.1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the uniform full-modulus block result for arbitrary starting points including classes of six and seven.",
+    "references": [
+      "https://arxiv.org/abs/2611.13582v1",
+      "https://doi.org/10.48550/arxiv.2611.13582"
+    ],
+    "request": 2705,
+    "request_kind": "formalization",
+    "source_digest": "a703888d1e2578a116ff8b449c2ce42b2b5d349dddef2b6dff795fd9ec94fbcc",
+    "state": "preparing",
+    "statement": "For m>1 and n positive with every prime divisor of m greater than n+1, any block B of k consecutive integers in [1,n] with 3≤k≤7 and any k-element set U of units modulo m admit a bijection f:B→U such that the products b f(b) are pairwise distinct modulo m.",
+    "target": null,
+    "title": "[Formalization] For m>1 and n positive with every prime divisor of m greater than n+1, any block B of k consecutive integers in [1,n] with 3≤k≤7 and any k-element set U of … | DOI:10.48550/arxiv.2611.13582 | Remark 2.2, p. 3, after the proof of Theorem 1.1",
+    "translations": {}
+  }
+]
