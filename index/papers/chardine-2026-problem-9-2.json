@@ -1,0 +1,269 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "66c0f99123a0bab23a4d7bbc921275969dfa4d61",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/66c0f99123a0bab23a4d7bbc921275969dfa4d61/D5/S3/Combinatorics/Games/ChardineThreeHalves.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chardine-2026-problem-9-2:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "66c0f99123a0bab23a4d7bbc921275969dfa4d61",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/66c0f99123a0bab23a4d7bbc921275969dfa4d61/D5/S3/Combinatorics/Games/ChardineThreeHalves.lean"
+        },
+        "lineage": "collected:chardine-2026-problem-9-2:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chardine-2026-problem-9-2",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For every such walk, $2W\\le 3D$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sharp local bound for Chardine’s witness–descent problem: An alternative proof alongside the solutions of AFTD and Kapre",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "chardine-2026-problem-9-2"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chardine-2026-problem-9-2:2:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "66c0f99123a0bab23a4d7bbc921275969dfa4d61",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/66c0f99123a0bab23a4d7bbc921275969dfa4d61/D5/S3/Combinatorics/Games/ChardineThreeHalves.lean"
+        },
+        "lineage": "collected:chardine-2026-problem-9-2:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chardine-2026-problem-9-2",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "If $n_r=b_r=1$ and the sole descent from $r$ occurs at time $e$,\nthen at least $3a_{r+2}$ descents from $r+1$ occur strictly before $e$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sharp local bound for Chardine’s witness–descent problem: An alternative proof alongside the solutions of AFTD and Kapre",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "chardine-2026-problem-9-2"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chardine-2026-problem-9-2:2:s3",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "66c0f99123a0bab23a4d7bbc921275969dfa4d61",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/66c0f99123a0bab23a4d7bbc921275969dfa4d61/D5/S3/Combinatorics/Games/ChardineThreeHalves.lean"
+        },
+        "lineage": "collected:chardine-2026-problem-9-2:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chardine-2026-problem-9-2",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For every integer $m\\ge0$, among walks with $n_r=b_r=1$ and $a_{r+2}=m$,\nthe minimum number of descents from $r+1$ before the sole descent\nfrom $r$ is $3m$. If $m>0$ and the minimum is attained, the segment\nfrom the first to the last witnessed rise from $r+1$, excluding\nthe last step, is $(+-)^m$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sharp local bound for Chardine’s witness–descent problem: An alternative proof alongside the solutions of AFTD and Kapre",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "chardine-2026-problem-9-2"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chardine-2026-problem-9-2:2:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "66c0f99123a0bab23a4d7bbc921275969dfa4d61",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/66c0f99123a0bab23a4d7bbc921275969dfa4d61/D5/S3/Combinatorics/Games/ChardineThreeHalves.lean"
+        },
+        "lineage": "collected:chardine-2026-problem-9-2:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chardine-2026-problem-9-2",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For each $c\\ge1$ the following inequalities are equivalent.\n\\begin{enumerate}\n\\item Every finite word satisfies $W\\le cD$.\n\\item Every stationary law satisfies $p\\le cd$.\n\\item In every periodic sign sequence of positive mean, the number\nof witnessed rises per period is at most $c$ times the number of\ndescents per period.\n\\end{enumerate}",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sharp local bound for Chardine’s witness–descent problem: An alternative proof alongside the solutions of AFTD and Kapre",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "chardine-2026-problem-9-2"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chardine-2026-problem-9-2:2:s5",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "66c0f99123a0bab23a4d7bbc921275969dfa4d61",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/66c0f99123a0bab23a4d7bbc921275969dfa4d61/D5/S3/Combinatorics/Games/ChardineThreeHalves.lean"
+        },
+        "lineage": "collected:chardine-2026-problem-9-2:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chardine-2026-problem-9-2",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Every concatenation of $C=\\texttt{+}$, $A=\\texttt{-+++}$ and $B=\\texttt{-{}-++++-+++}$\nsatisfies $W=D$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sharp local bound for Chardine’s witness–descent problem: An alternative proof alongside the solutions of AFTD and Kapre",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "chardine-2026-problem-9-2"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "A sharp local bound for Chardine’s witness–descent problem: An alternative proof alongside the solutions of AFTD and Kapre",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "chardine-2026-problem-9-2"
+}
