@@ -6249,10 +6249,438 @@
     "request": 2651,
     "request_kind": "formalization",
     "source_digest": "e1852af556c5d3a7d25912f0c6b5901e792854f85701eef3f4c9a086c1f0eed4",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Derive uniform intercepts and the slope dichotomy for affine double covers",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2601.04351\n- arXiv: https://arxiv.org/abs/2601.04351v2\n- Public source: https://arxiv.org/pdf/2601.04351v2\n- Source location: §6, Question 6.7, p. 21\n- Note location: §3, before Theorem 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, before Theorem 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite tree T, 3≤k≤d+1 and s=min(d,diam T), every k,d-clique of size at least k lies on a path of length at most s, and ⌈ωᵏ_d(T)/(k−1)⌉=⌈(s+1)/(k−1)⌉. | DOI:10.48550/arxiv.2601.04351 | §6, Question 6.7, p. 21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the exact rounded benchmark including vacuous cliques.",
+    "references": [
+      "https://arxiv.org/abs/2601.04351v2",
+      "https://arxiv.org/pdf/2601.04351v2",
+      "https://doi.org/10.48550/arxiv.2601.04351"
+    ],
+    "request": 2652,
+    "request_kind": "formalization",
+    "source_digest": "31ebfdace8ed9bcd0eab06dc1c7135898b3ba77c7b089a3d7b3fc2ab309cb4bb",
+    "state": "preparing",
+    "statement": "For a finite tree T, 3≤k≤d+1 and s=min(d,diam T), every k,d-clique of size at least k lies on a path of length at most s, and ⌈ωᵏ_d(T)/(k−1)⌉=⌈(s+1)/(k−1)⌉.",
+    "target": null,
+    "title": "[Formalization] For a finite tree T, 3≤k≤d+1 and s=min(d,diam T), every k,d-clique of size at least k lies on a path of length at most s, and ⌈ωᵏ_d(T)/(k−1)⌉=⌈(s+1)/(k−1)⌉. | DOI:10.48550/arxiv.2601.04351 | §6, Question 6.7, p. 21",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Prove rigidity of normalized ternary Fano row differences” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7904265815"
+    ],
+    "request": 2653,
+    "request_kind": "formalization",
+    "source_digest": "bd7955faf9ce8294e4461530ba30171687dd21f7b4bb7bd075b5d287fbbab981",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Prove rigidity of normalized ternary Fano row differences",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2601.04351\n- arXiv: https://arxiv.org/abs/2601.04351v2\n- Public source: https://arxiv.org/pdf/2601.04351v2\n- Source location: §6, Question 6.7, p. 21\n- Note location: Theorem 2, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For 3≤k≤d+1 let Q(x)=max(⌈(x+1)/(k−1)⌉,⌈(x−1)/(k−2)⌉). Every finite tree T admits the depth-modulo-Q(min(d,diam T)) coloring. The complete Q(d)-ary tree of height d−1 has χᵏ_d=Q(d),… | DOI:10.48550/arxiv.2601.04351 | §6, Question 6.7, p. 21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the sharp branching obstruction and matching upper bound.",
+    "references": [
+      "https://arxiv.org/abs/2601.04351v2",
+      "https://arxiv.org/pdf/2601.04351v2",
+      "https://doi.org/10.48550/arxiv.2601.04351"
+    ],
+    "request": 2654,
+    "request_kind": "formalization",
+    "source_digest": "768d116cef26c763598424f936785b8f92d5fff154d0e8b4dc1763ccd41fcee8",
+    "state": "preparing",
+    "statement": "For 3≤k≤d+1 let Q(x)=max(⌈(x+1)/(k−1)⌉,⌈(x−1)/(k−2)⌉). Every finite tree T admits the depth-modulo-Q(min(d,diam T)) coloring. The complete Q(d)-ary tree of height d−1 has χᵏ_d=Q(d), the maximum over finite trees.",
+    "target": null,
+    "title": "[Formalization] For 3≤k≤d+1 let Q(x)=max(⌈(x+1)/(k−1)⌉,⌈(x−1)/(k−2)⌉). Every finite tree T admits the depth-modulo-Q(min(d,diam T)) coloring. The complete Q(d)-ary tree of height d−1 has χᵏ_d=Q(d),… | DOI:10.48550/arxiv.2601.04351 | §6, Question 6.7, p. 21",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2601.04351\n- arXiv: https://arxiv.org/abs/2601.04351v2\n- Public source: https://arxiv.org/pdf/2601.04351v2\n- Source location: §6, Question 6.3, p. 20\n- Note location: Corollary 3, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For 3≤k≤d+1, q=max(⌈(d+1)/(k−1)⌉,⌈(d−1)/(k−2)⌉) and n≥∑_{i=0}^{d−1}q^i, the largest χᵏ_d of n-vertex trees of maximum degree at most q+1 is q, so the corresponding graph maximum is … | DOI:10.48550/arxiv.2601.04351 | §6, Question 6.3, p. 20” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives a fixed-order degree-controlled consequence.",
+    "references": [
+      "https://arxiv.org/abs/2601.04351v2",
+      "https://arxiv.org/pdf/2601.04351v2",
+      "https://doi.org/10.48550/arxiv.2601.04351"
+    ],
+    "request": 2655,
+    "request_kind": "formalization",
+    "source_digest": "9ca170d66f598eece6b21812ef25480c9670df17d846b01b33dbf66e2195bf94",
+    "state": "preparing",
+    "statement": "For 3≤k≤d+1, q=max(⌈(d+1)/(k−1)⌉,⌈(d−1)/(k−2)⌉) and n≥∑_{i=0}^{d−1}q^i, the largest χᵏ_d of n-vertex trees of maximum degree at most q+1 is q, so the corresponding graph maximum is at least q.",
+    "target": null,
+    "title": "[Formalization] For 3≤k≤d+1, q=max(⌈(d+1)/(k−1)⌉,⌈(d−1)/(k−2)⌉) and n≥∑_{i=0}^{d−1}q^i, the largest χᵏ_d of n-vertex trees of maximum degree at most q+1 is q, so the corresponding graph maximum is … | DOI:10.48550/arxiv.2601.04351 | §6, Question 6.3, p. 20",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2601.04351\n- arXiv: https://arxiv.org/abs/2601.04351v2\n- Public source: https://arxiv.org/pdf/2601.04351v2\n- Source location: §6, Question 6.7, p. 21\n- Note location: Theorem 4, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 4, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers d≥1 and 2≤k≤d+1 all finite trees are k,d-perfect on nonempty induced subgraphs iff k=2, or k≥3 is odd and d−1≤(k−2)⌈(d+1)/(k−1)⌉, or k≥4 is even and d<3k−4. | DOI:10.48550/arxiv.2601.04351 | §6, Question 6.7, p. 21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Classifies the entire parameter range, including smaller-diameter induced components.",
+    "references": [
+      "https://arxiv.org/abs/2601.04351v2",
+      "https://arxiv.org/pdf/2601.04351v2",
+      "https://doi.org/10.48550/arxiv.2601.04351"
+    ],
+    "request": 2656,
+    "request_kind": "formalization",
+    "source_digest": "0f84e1b3f33be6909bf83e3f259d7263bec161a302b397152f4994a61d4fe9dd",
+    "state": "preparing",
+    "statement": "For integers d≥1 and 2≤k≤d+1 all finite trees are k,d-perfect on nonempty induced subgraphs iff k=2, or k≥3 is odd and d−1≤(k−2)⌈(d+1)/(k−1)⌉, or k≥4 is even and d<3k−4.",
+    "target": null,
+    "title": "[Formalization] For integers d≥1 and 2≤k≤d+1 all finite trees are k,d-perfect on nonempty induced subgraphs iff k=2, or k≥3 is odd and d−1≤(k−2)⌈(d+1)/(k−1)⌉, or k≥4 is even and d<3k−4. | DOI:10.48550/arxiv.2601.04351 | §6, Question 6.7, p. 21",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2601.04351\n- arXiv: https://arxiv.org/abs/2601.04351v2\n- Public source: https://arxiv.org/pdf/2601.04351v2\n- Source location: §6, Question 6.7, p. 21\n- Note location: Corollary 5, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For d≥2 all finite trees are 3,d-perfect iff d∈{2,3,4}. | DOI:10.48550/arxiv.2601.04351 | §6, Question 6.7, p. 21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Delimits the extension of Proposition 3.6.",
+    "references": [
+      "https://arxiv.org/abs/2601.04351v2",
+      "https://arxiv.org/pdf/2601.04351v2",
+      "https://doi.org/10.48550/arxiv.2601.04351"
+    ],
+    "request": 2657,
+    "request_kind": "formalization",
+    "source_digest": "f4dc8a0d93d7d133d6dcc76b48f075f83e35c9be7855147ce83965c83b5567c5",
+    "state": "preparing",
+    "statement": "For d≥2 all finite trees are 3,d-perfect iff d∈{2,3,4}.",
+    "target": null,
+    "title": "[Formalization] For d≥2 all finite trees are 3,d-perfect iff d∈{2,3,4}. | DOI:10.48550/arxiv.2601.04351 | §6, Question 6.7, p. 21",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2601.04351\n- arXiv: https://arxiv.org/abs/2601.04351v2\n- Public source: https://arxiv.org/pdf/2601.04351v2\n- Source location: §6, Question 6.7, p. 21\n- Note location: Theorem 6, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 6, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers a≥1, k=2a+2, m≥2, r≥a+1 and d≥2r, the tree of m arms of length r joined at one endpoint has ωᵏ_d=2r+1 and χᵏ_d=⌈(mr+1)/(ma+1)⌉. | DOI:10.48550/arxiv.2601.04351 | §6, Question 6.7, p. 21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures both the color-class capacity and the construction attaining it.",
+    "references": [
+      "https://arxiv.org/abs/2601.04351v2",
+      "https://arxiv.org/pdf/2601.04351v2",
+      "https://doi.org/10.48550/arxiv.2601.04351"
+    ],
+    "request": 2658,
+    "request_kind": "formalization",
+    "source_digest": "f64368eca36f194ca54f61b74b9e66771cefb6ba7e7f7c101e5807d595533c5d",
+    "state": "preparing",
+    "statement": "For integers a≥1, k=2a+2, m≥2, r≥a+1 and d≥2r, the tree of m arms of length r joined at one endpoint has ωᵏ_d=2r+1 and χᵏ_d=⌈(mr+1)/(ma+1)⌉.",
+    "target": null,
+    "title": "[Formalization] For integers a≥1, k=2a+2, m≥2, r≥a+1 and d≥2r, the tree of m arms of length r joined at one endpoint has ωᵏ_d=2r+1 and χᵏ_d=⌈(mr+1)/(ma+1)⌉. | DOI:10.48550/arxiv.2601.04351 | §6, Question 6.7, p. 21",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2601.04351\n- arXiv: https://arxiv.org/abs/2601.04351v2\n- Public source: https://arxiv.org/pdf/2601.04351v2\n- Source location: §6, Question 6.7, p. 21\n- Note location: Corollary 7, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 7, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For fixed even k≥4 and m≥3 the gap χᵏ_{2r}−⌈ωᵏ_{2r}/(k−1)⌉ on m equal arms of length r tends to infinity with r. For k=m=4 and r=15t+4, integer t≥0, it equals 2t+1. | DOI:10.48550/arxiv.2601.04351 | §6, Question 6.7, p. 21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Quantifies failure at fixed maximum degree.",
+    "references": [
+      "https://arxiv.org/abs/2601.04351v2",
+      "https://arxiv.org/pdf/2601.04351v2",
+      "https://doi.org/10.48550/arxiv.2601.04351"
+    ],
+    "request": 2659,
+    "request_kind": "formalization",
+    "source_digest": "403e6bb580b5d72b7b3b41b88d7f81eff2e531ff7bf093c4b2e5e08b2f38ce16",
+    "state": "preparing",
+    "statement": "For fixed even k≥4 and m≥3 the gap χᵏ_{2r}−⌈ωᵏ_{2r}/(k−1)⌉ on m equal arms of length r tends to infinity with r. For k=m=4 and r=15t+4, integer t≥0, it equals 2t+1.",
+    "target": null,
+    "title": "[Formalization] For fixed even k≥4 and m≥3 the gap χᵏ_{2r}−⌈ωᵏ_{2r}/(k−1)⌉ on m equal arms of length r tends to infinity with r. For k=m=4 and r=15t+4, integer t≥0, it equals 2t+1. | DOI:10.48550/arxiv.2601.04351 | §6, Question 6.7, p. 21",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2602.14500v3\n- Public source: https://arxiv.org/pdf/2602.14500v3\n- Source location: Definitions 1 and 29, pp. 2–3 and 15\n- Note location: Visibility covers, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Visibility covers, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite tree T, 3≤k≤d+1 and d≥diam T, χᵏ_d(T)=τ_{k−3}(T). Hence τ_{2a−1}(S_{m,r})=⌈(mr+1)/(ma+1)⌉ for a≥1, m≥2, r≥a+1. | No DOI | Definitions 1 and 29, pp. 2–3 and 15” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Transfers the formula to mutual visibility partitions.",
+    "references": [
+      "https://arxiv.org/abs/2602.14500v3",
+      "https://arxiv.org/pdf/2602.14500v3"
+    ],
+    "request": 2660,
+    "request_kind": "formalization",
+    "source_digest": "0fc47109d9afadc000e8640405a660890312505cc75dd2c547dfad8fd9dccf55",
+    "state": "preparing",
+    "statement": "For a finite tree T, 3≤k≤d+1 and d≥diam T, χᵏ_d(T)=τ_{k−3}(T). Hence τ_{2a−1}(S_{m,r})=⌈(mr+1)/(ma+1)⌉ for a≥1, m≥2, r≥a+1.",
+    "target": null,
+    "title": "[Formalization] For a finite tree T, 3≤k≤d+1 and d≥diam T, χᵏ_d(T)=τ_{k−3}(T). Hence τ_{2a−1}(S_{m,r})=⌈(mr+1)/(ma+1)⌉ for a≥1, m≥2, r≥a+1. | No DOI | Definitions 1 and 29, pp. 2–3 and 15",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.10985v4\n- Public source: https://arxiv.org/pdf/2611.10985v4\n- Source location: Proposition 5.17, p. 20 and Conjectures 6.1–6.2, pp. 22–23\n- Note location: Theorem 1, p. 1, proved in Sections 3–4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, p. 1, proved in Sections 3–4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers p ≥ 5 and n ≥ p+1, the connected zero forcing polynomials of n-vertex trees with p leaves have a coefficientwise maximum exactly when d=n−p ≤ floor(p/3)+2. | No DOI | Proposition 5.17, p. 20 and Conjectures 6.1–6.2, pp. 22–23” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This gives persistence and the least threshold beyond the sufficient large-order bound.",
+    "references": [
+      "https://arxiv.org/abs/2611.10985v4",
+      "https://arxiv.org/pdf/2611.10985v4"
+    ],
+    "request": 2661,
+    "request_kind": "formalization",
+    "source_digest": "eb86c74e17c8a7dde5535096381a84272007400394a8a3733008fa966b5072e0",
+    "state": "preparing",
+    "statement": "For integers p ≥ 5 and n ≥ p+1, the connected zero forcing polynomials of n-vertex trees with p leaves have a coefficientwise maximum exactly when d=n−p ≤ floor(p/3)+2.",
+    "target": null,
+    "title": "[Formalization] For integers p ≥ 5 and n ≥ p+1, the connected zero forcing polynomials of n-vertex trees with p leaves have a coefficientwise maximum exactly when d=n−p ≤ floor(p/3)+2. | No DOI | Proposition 5.17, p. 20 and Conjectures 6.1–6.2, pp. 22–23",
     "translations": {}
   }
 ]
