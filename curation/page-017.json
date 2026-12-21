@@ -4677,7 +4677,7 @@
     "request": 2614,
     "request_kind": "formalization",
     "source_digest": "d65ce95aab695eadbacb6d5dc329f52cb2803be724a7e8fe757b5d6ee73b1e7b",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Prove the branching threshold and gap for unsplit incidence supports",
@@ -5309,6 +5309,394 @@
     "statement": "For finite X and H ≤ X write d_X(H) = −log(P_X(H))/|X|, f(t) = log(t^t/t!)/t and t_H(x) = [H:H ∩ xHx⁻¹]. If U,V ≤ X and H=UV as sets then |H|d_X(H) ≤ |U|d_X(U)+|V|d_X(V). If H is nonnormal and both factors are proper in H, then d_X(H)<max(d_X(U),d_X(V)).",
     "target": null,
     "title": "[Formalization] For finite X and H ≤ X write d_X(H) = −log(P_X(H))/|X|, f(t) = log(t^t/t!)/t and t_H(x) = [H:H ∩ xHx⁻¹]. If U,V ≤ X and H=UV as sets then |H|d_X(H) ≤ |U|d_X(U)+|V|d_X(V). If H is nonnorma… | DOI:10.1515/jgth-2024-0030 | Problem 5.8, p. 1281",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Separate local exterior block constraints from full design intersections” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7898991423"
+    ],
+    "request": 2630,
+    "request_kind": "formalization",
+    "source_digest": "c90318dbe572353053d25fea468dffba76fa3f3c3b65409e5cba4517519cb7eb",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Separate local exterior block constraints from full design intersections",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1515/jgth-2024-0030\n- arXiv: https://arxiv.org/abs/2209.00986v2\n- Public source: https://d-nb.info/1346963460/34\n- Source location: Problem 5.8, p. 1281\n- Note location: §2, Theorem 3 and §5 opening",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Theorem 3 and §5 opening, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In every finite X with tp(X)<1 every minimizing subgroup is cyclic of prime-power order. In any nontrivial finite X some such subgroup minimizes. | DOI:10.1515/jgth-2024-0030 | Problem 5.8, p. 1281” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes the cyclic part of the question for every finite group of order greater than one.",
+    "references": [
+      "https://arxiv.org/abs/2209.00986v2",
+      "https://d-nb.info/1346963460/34",
+      "https://doi.org/10.1515/jgth-2024-0030"
+    ],
+    "request": 2631,
+    "request_kind": "formalization",
+    "source_digest": "0b746bf9dc62d7b0c76185b6f29762e2a995fa330f6e7cd0bf0c2ec7f7bed5c4",
+    "state": "preparing",
+    "statement": "In every finite X with tp(X)<1 every minimizing subgroup is cyclic of prime-power order. In any nontrivial finite X some such subgroup minimizes.",
+    "target": null,
+    "title": "[Formalization] In every finite X with tp(X)<1 every minimizing subgroup is cyclic of prime-power order. In any nontrivial finite X some such subgroup minimizes. | DOI:10.1515/jgth-2024-0030 | Problem 5.8, p. 1281",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1515/jgth-2024-0030\n- arXiv: https://arxiv.org/abs/2209.00986v2\n- Public source: https://d-nb.info/1346963460/34\n- Source location: Problem 5.7, p. 1281\n- Note location: §2, Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite X and H ≤ X write d_X(H) = −log(P_X(H))/|X|, f(t) = log(t^t/t!)/t and t_H(x) = [H:H ∩ xHx⁻¹]. For U ≤ H and m=[H:U], the absolute difference between |H|d_X(H) and |U|d_X(U) is … | DOI:10.1515/jgth-2024-0030 | Problem 5.7, p. 1281” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives a quantitative comparison along subgroup chains.",
+    "references": [
+      "https://arxiv.org/abs/2209.00986v2",
+      "https://d-nb.info/1346963460/34",
+      "https://doi.org/10.1515/jgth-2024-0030"
+    ],
+    "request": 2632,
+    "request_kind": "formalization",
+    "source_digest": "82d51d9adc0672653ac1bda7043949f4e2a6f888d7882ef9078fae693940a368",
+    "state": "preparing",
+    "statement": "For finite X and H ≤ X write d_X(H) = −log(P_X(H))/|X|, f(t) = log(t^t/t!)/t and t_H(x) = [H:H ∩ xHx⁻¹]. For U ≤ H and m=[H:U], the absolute difference between |H|d_X(H) and |U|d_X(U) is at most f(m).",
+    "target": null,
+    "title": "[Formalization] For finite X and H ≤ X write d_X(H) = −log(P_X(H))/|X|, f(t) = log(t^t/t!)/t and t_H(x) = [H:H ∩ xHx⁻¹]. For U ≤ H and m=[H:U], the absolute difference between |H|d_X(H) and |U|d_X(U) is … | DOI:10.1515/jgth-2024-0030 | Problem 5.7, p. 1281",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1515/jgth-2024-0030\n- arXiv: https://arxiv.org/abs/2209.00986v2\n- Public source: https://d-nb.info/1346963460/34\n- Source location: Problem 5.3, p. 1280 and equation (4.13), p. 1279\n- Note location: §3, Theorem 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Theorem 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite X and H ≤ X write d_X(H) = −log(P_X(H))/|X|, f(t) = log(t^t/t!)/t and t_H(x) = [H:H ∩ xHx⁻¹]. Write D(X)=max_H d_X(H). For finite G,K take every g,… | DOI:10.1515/jgth-2024-0030 | Problem 5.3, p. 1280 and equation (4.13), p. 1279” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Characterizes general equality from the conjugation data of each factor.",
+    "references": [
+      "https://arxiv.org/abs/2209.00986v2",
+      "https://d-nb.info/1346963460/34",
+      "https://doi.org/10.1515/jgth-2024-0030"
+    ],
+    "request": 2633,
+    "request_kind": "formalization",
+    "source_digest": "82bc6c67b39c05d9005e4f77b1415ef8c2c63ef67d0d70359dc88dde751117ba",
+    "state": "preparing",
+    "statement": "For finite X and H ≤ X write d_X(H) = −log(P_X(H))/|X|, f(t) = log(t^t/t!)/t and t_H(x) = [H:H ∩ xHx⁻¹]. Write D(X)=max_H d_X(H). For finite G,K take every g,k of orders p^a,p^b for one prime p, a,b≥1, e=max(a,b), q=p^e. For 0≤j≤e let B_j be the sum over units u mod p^j of the product of the two proportions of conjugators sending g^(q/p^j), respectively k^(q/p^j), to their u-th powers. Set B_0=1 and B_(e+1)=0. Then d_(G×K)(⟨(g,k)⟩)=Σ_j(B_j−B_(j+1))f(q/p^j)/q. D(G×K) is the maximum of D(G), D(K) and all these sums. Equality in (4.13) holds iff all sums are at most max(D(G),D(K)). At positive maximum the minimizers are precisely maximizing axis subgroups and maximizing mixed cyclic subgroups. At zero all subgroups minimize.",
+    "target": null,
+    "title": "[Formalization] For finite X and H ≤ X write d_X(H) = −log(P_X(H))/|X|, f(t) = log(t^t/t!)/t and t_H(x) = [H:H ∩ xHx⁻¹]. Write D(X)=max_H d_X(H). For finite G,K take every g,… | DOI:10.1515/jgth-2024-0030 | Problem 5.3, p. 1280 and equation (4.13), p. 1279",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1515/jgth-2024-0030\n- arXiv: https://arxiv.org/abs/2209.00986v2\n- Public source: https://d-nb.info/1346963460/34\n- Source location: Corollary 4.18, (4.12)–(4.13), p. 1279\n- Note location: §3, Corollary 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Corollary 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite G,K the minimum on product subgroups is M=min(tp(G)^|K|,tp(K)^|G|). For a nonempty finite family of groups of pairwise coprime orders, with N the product of o… | DOI:10.1515/jgth-2024-0030 | Corollary 4.18, (4.12)–(4.13), p. 1279” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds the equality cases and finite iteration to the two-factor numerical result.",
+    "references": [
+      "https://arxiv.org/abs/2209.00986v2",
+      "https://d-nb.info/1346963460/34",
+      "https://doi.org/10.1515/jgth-2024-0030"
+    ],
+    "request": 2634,
+    "request_kind": "formalization",
+    "source_digest": "3437de81af76dbb081ca81e7e81af36e78134e00e6ed99643107dc778360e27f",
+    "state": "preparing",
+    "statement": "For finite G,K the minimum on product subgroups is M=min(tp(G)^|K|,tp(K)^|G|). For a nonempty finite family of groups of pairwise coprime orders, with N the product of orders, the unrestricted minimum is min_i tp(G_i)^(N/|G_i|). In either case below one the minimizers in the indicated domain are exactly embedded factor minimizers attaining the minimum power. At one all subgroups in that domain minimize.",
+    "target": null,
+    "title": "[Formalization] For finite G,K the minimum on product subgroups is M=min(tp(G)^|K|,tp(K)^|G|). For a nonempty finite family of groups of pairwise coprime orders, with N the product of o… | DOI:10.1515/jgth-2024-0030 | Corollary 4.18, (4.12)–(4.13), p. 1279",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1515/jgth-2024-0030\n- arXiv: https://arxiv.org/abs/2209.00986v2\n- Public source: https://d-nb.info/1346963460/34\n- Source location: Problem 5.3, p. 1280 and equation (4.13), p. 1279\n- Note location: §3, Corollary 7",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Corollary 7, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite G,K with noncentral involutions generating minimizers in each factor, tp(G×K)<min(tp(G)^|K|,tp(K)^|G|). In S3×S3 two transpositions give probabilit… | DOI:10.1515/jgth-2024-0030 | Problem 5.3, p. 1280 and equation (4.13), p. 1279” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Detects strictness using centralizer proportions.",
+    "references": [
+      "https://arxiv.org/abs/2209.00986v2",
+      "https://d-nb.info/1346963460/34",
+      "https://doi.org/10.1515/jgth-2024-0030"
+    ],
+    "request": 2635,
+    "request_kind": "formalization",
+    "source_digest": "fb5af9c5e1ca3220c0f5fe1d7058a24e957dc14d36a62064cf6a581c25b97dab",
+    "state": "preparing",
+    "statement": "For finite G,K with noncentral involutions generating minimizers in each factor, tp(G×K)<min(tp(G)^|K|,tp(K)^|G|). In S3×S3 two transpositions give probability 2^−8 against bound 2^−6.",
+    "target": null,
+    "title": "[Formalization] For finite G,K with noncentral involutions generating minimizers in each factor, tp(G×K)<min(tp(G)^|K|,tp(K)^|G|). In S3×S3 two transpositions give probabilit… | DOI:10.1515/jgth-2024-0030 | Problem 5.3, p. 1280 and equation (4.13), p. 1279",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1515/jgth-2024-0030\n- arXiv: https://arxiv.org/abs/2209.00986v2\n- Public source: https://d-nb.info/1346963460/34\n- Source location: Lemma 4.2(ii), pp. 1256–1257 and Problem 5.3, p. 1280 and equation (4.13), p. 1279\n- Note location: §4, Theorem 8",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, Theorem 8, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let X=(A ⋊ C2) × B for finite abelian A,B of orders n>1 odd and m respectively, with generator r of C2 acting by inversion. T… | DOI:10.1515/jgth-2024-0030 | Lemma 4.2(ii), pp. 1256–1257 and Problem 5.3, p. 1280 and equation (4.13), p. 1279” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Covers mixed minimizers even with shared prime divisors.",
+    "references": [
+      "https://arxiv.org/abs/2209.00986v2",
+      "https://d-nb.info/1346963460/34",
+      "https://doi.org/10.1515/jgth-2024-0030"
+    ],
+    "request": 2636,
+    "request_kind": "formalization",
+    "source_digest": "b1045a8ce90be8d9c2b8a2ae3688741277f97bc8eb1e5c4cd31f075456b01a21",
+    "state": "preparing",
+    "statement": "Let X=(A ⋊ C2) × B for finite abelian A,B of orders n>1 odd and m respectively, with generator r of C2 acting by inversion. Then tp(X)=2^(−m(n−1)/2)=tp(A ⋊ C2)^m and its minimizers are exactly ⟨(ar,b)⟩ with a∈A, b∈B and b²=1.",
+    "target": null,
+    "title": "[Formalization] Let X=(A ⋊ C2) × B for finite abelian A,B of orders n>1 odd and m respectively, with generator r of C2 acting by inversion. T… | DOI:10.1515/jgth-2024-0030 | Lemma 4.2(ii), pp. 1256–1257 and Problem 5.3, p. 1280 and equation (4.13), p. 1279",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1515/jgth-2024-0030\n- arXiv: https://arxiv.org/abs/2209.00986v2\n- Public source: https://d-nb.info/1346963460/34\n- Source location: Theorem 4.13(ii), p. 1270 and Problem 5.5, p. 1280\n- Note location: §4, Corollary 9",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, Corollary 9, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let X=(A ⋊ C2) × B for finite abelian A,B of orders n>1 odd and m respectively, with generator r of C2 acting by inversion. Then cp(X)=(n+3)/(4n)≥tp(X) with … | DOI:10.1515/jgth-2024-0030 | Theorem 4.13(ii), p. 1270 and Problem 5.5, p. 1280” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Checks the commuting comparison on this family and the failure of the stated sufficiency condition.",
+    "references": [
+      "https://arxiv.org/abs/2209.00986v2",
+      "https://d-nb.info/1346963460/34",
+      "https://doi.org/10.1515/jgth-2024-0030"
+    ],
+    "request": 2637,
+    "request_kind": "formalization",
+    "source_digest": "c65def926462616e5310fa174dd32dbbfa8447f779562f5d088a2dad692eb85a",
+    "state": "preparing",
+    "statement": "Let X=(A ⋊ C2) × B for finite abelian A,B of orders n>1 odd and m respectively, with generator r of C2 acting by inversion. Then cp(X)=(n+3)/(4n)≥tp(X) with equality iff n=3 and m=1. S3×C4 has normal cyclic subgroup 1×C2 with quotient dihedral of order twelve but tp=1/16.",
+    "target": null,
+    "title": "[Formalization] Let X=(A ⋊ C2) × B for finite abelian A,B of orders n>1 odd and m respectively, with generator r of C2 acting by inversion. Then cp(X)=(n+3)/(4n)≥tp(X) with … | DOI:10.1515/jgth-2024-0030 | Theorem 4.13(ii), p. 1270 and Problem 5.5, p. 1280",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1515/jgth-2024-0030\n- arXiv: https://arxiv.org/abs/2209.00986v2\n- Public source: https://d-nb.info/1346963460/34\n- Source location: Problem 5.8, p. 1281\n- Note location: §5, Proposition 10",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §5, Proposition 10, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For X=(Z/4Z)^2 ⋊ C8 with generator acting by the matrix [[0,1],[1,2]], every cyclic H of core index ≤2 has P_X(H)≥2^−16, whereas the first coordinate subgroup has probability (3/64)^4. He… | DOI:10.1515/jgth-2024-0030 | Problem 5.8, p. 1281” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Answers the full core question negatively.",
+    "references": [
+      "https://arxiv.org/abs/2209.00986v2",
+      "https://d-nb.info/1346963460/34",
+      "https://doi.org/10.1515/jgth-2024-0030"
+    ],
+    "request": 2638,
+    "request_kind": "formalization",
+    "source_digest": "eeac8ae3a92111a0d36bcd22473a9c93e7cd8fb4bc1e71e15f7fb142809219b1",
+    "state": "preparing",
+    "statement": "For X=(Z/4Z)^2 ⋊ C8 with generator acting by the matrix [[0,1],[1,2]], every cyclic H of core index ≤2 has P_X(H)≥2^−16, whereas the first coordinate subgroup has probability (3/64)^4. Hence no cyclic minimizer has core index ≤2.",
+    "target": null,
+    "title": "[Formalization] For X=(Z/4Z)^2 ⋊ C8 with generator acting by the matrix [[0,1],[1,2]], every cyclic H of core index ≤2 has P_X(H)≥2^−16, whereas the first coordinate subgroup has probability (3/64)^4. He… | DOI:10.1515/jgth-2024-0030 | Problem 5.8, p. 1281",
     "translations": {}
   }
 ]
