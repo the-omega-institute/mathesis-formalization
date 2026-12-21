@@ -2527,7 +2527,7 @@
     "request": 2743,
     "request_kind": "formalization",
     "source_digest": "216a4a48ee2db77fe40275424ed05d16840620448b862be3bd9ed765a4181a49",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Construct affine double covers from cross-group intersections",
@@ -3552,6 +3552,509 @@
     "statement": "At cap n the list (1,2,n,3) has no legal move for integers 4 ≤ n ≤ 8. For n ≥ 9 its reversal distance is six. All shortest paths are the paths of (1) and their time-reversed reflections, exactly twice the number of ordered integer pairs x,y ≥ 4 with x+y=n and y outside {x,x+2,x+3}, giving four at nine.",
     "target": null,
     "title": "[Formalization] At cap n the list (1,2,n,3) has no legal move for integers 4 ≤ n ≤ 8. For n ≥ 9 its reversal distance is six. All shortest paths are the paths of (1) and their time-reversed reflecti… | No DOI | §4, third bullet, p. 11 and Appendix A, p. 12",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.25115v1\n- Public source: https://arxiv.org/pdf/2611.25115v1\n- Source location: §4, fourth bullet, p. 11\n- Note location: Corollary 4, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] At cap nine, (1,2,7,3) is reversible and (1,2,8,3) has no legal move. Together with reversibility of (1,2,9,3) this gives both changes at a single cap. | No DOI | §4, fourth bullet, p. 11” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates fixed-cap behavior from raising the initial maximum and cap together.",
+    "references": [
+      "https://arxiv.org/abs/2611.25115v1",
+      "https://arxiv.org/pdf/2611.25115v1"
+    ],
+    "request": 2769,
+    "request_kind": "formalization",
+    "source_digest": "41fd501243972eeca29ece6f868d1c4fa707b82b456f0bd3e8df8645e5396ab2",
+    "state": "preparing",
+    "statement": "At cap nine, (1,2,7,3) is reversible and (1,2,8,3) has no legal move. Together with reversibility of (1,2,9,3) this gives both changes at a single cap.",
+    "target": null,
+    "title": "[Formalization] At cap nine, (1,2,7,3) is reversible and (1,2,8,3) has no legal move. Together with reversibility of (1,2,9,3) this gives both changes at a single cap. | No DOI | §4, fourth bullet, p. 11",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.32417v1\n- Public source: https://arxiv.org/pdf/2611.32417v1\n- Source location: Proposition 3.11, p. 7 and Problem 8.6, p. 18\n- Note location: Proposition 1 and §1, p. 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 1 and §1, p. 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In a bounded q-hyperconvex T₀ quasi-metric space X the double-ball hull of every nonempty S is [inf S,sup S]. Thus the nonempty admissible sets are exactly closed order intervals, an… | No DOI | Proposition 3.11, p. 7 and Problem 8.6, p. 18” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives an exact replacement for the converse.",
+    "references": [
+      "https://arxiv.org/abs/2611.32417v1",
+      "https://arxiv.org/pdf/2611.32417v1"
+    ],
+    "request": 2770,
+    "request_kind": "formalization",
+    "source_digest": "f7adc8974745b6908c68e0a4c7006046a15b2e062080db4b90767423d698ade5",
+    "state": "preparing",
+    "statement": "In a bounded q-hyperconvex T₀ quasi-metric space X the double-ball hull of every nonempty S is [inf S,sup S]. Thus the nonempty admissible sets are exactly closed order intervals, and a nonexpansive self-map has admissible fixed set iff it fixes the interval between its least and greatest fixed points pointwise.",
+    "target": null,
+    "title": "[Formalization] In a bounded q-hyperconvex T₀ quasi-metric space X the double-ball hull of every nonempty S is [inf S,sup S]. Thus the nonempty admissible sets are exactly closed order intervals, an… | No DOI | Proposition 3.11, p. 7 and Problem 8.6, p. 18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.32417v1\n- Public source: https://arxiv.org/pdf/2611.32417v1\n- Source location: Example 4.9, p. 10 and Problem 8.6, p. 18\n- Note location: Theorem 2, following paragraph, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, following paragraph, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Any nonexpansive retract of a q-hyperconvex space is q-hyperconvex for the induced distance. In particular (x,y) ↦ (x,x) retracts the directed unit square nonexpansively onto its diagona… | No DOI | Example 4.9, p. 10 and Problem 8.6, p. 18” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the two formulations via the induced subspace.",
+    "references": [
+      "https://arxiv.org/abs/2611.32417v1",
+      "https://arxiv.org/pdf/2611.32417v1"
+    ],
+    "request": 2771,
+    "request_kind": "formalization",
+    "source_digest": "28b899fb649b5b27dab056c4c7cd7b2d0590b92a3bbeb9c05fc512046dbcc1ad",
+    "state": "preparing",
+    "statement": "Any nonexpansive retract of a q-hyperconvex space is q-hyperconvex for the induced distance. In particular (x,y) ↦ (x,x) retracts the directed unit square nonexpansively onto its diagonal.",
+    "target": null,
+    "title": "[Formalization] Any nonexpansive retract of a q-hyperconvex space is q-hyperconvex for the induced distance. In particular (x,y) ↦ (x,x) retracts the directed unit square nonexpansively onto its diagona… | No DOI | Example 4.9, p. 10 and Problem 8.6, p. 18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.32417v1\n- Public source: https://arxiv.org/pdf/2611.32417v1\n- Source location: Example 4.9, p. 10\n- Note location: Corollary 3, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every nonidentity surjective isometry of a bounded q-hyperconvex T₀ quasi-metric space has a nonadmissible fixed set closed under all ambient joins and meets including empty ones. | No DOI | Example 4.9, p. 10” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the swap to every nontrivial surjective isometry.",
+    "references": [
+      "https://arxiv.org/abs/2611.32417v1",
+      "https://arxiv.org/pdf/2611.32417v1"
+    ],
+    "request": 2772,
+    "request_kind": "formalization",
+    "source_digest": "76bcaf5ae7dabba16a8e4ac7972582bd7334c04404554876f6b3fdf007883203",
+    "state": "preparing",
+    "statement": "Every nonidentity surjective isometry of a bounded q-hyperconvex T₀ quasi-metric space has a nonadmissible fixed set closed under all ambient joins and meets including empty ones.",
+    "target": null,
+    "title": "[Formalization] Every nonidentity surjective isometry of a bounded q-hyperconvex T₀ quasi-metric space has a nonadmissible fixed set closed under all ambient joins and meets including empty ones. | No DOI | Example 4.9, p. 10",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.32417v1\n- Public source: https://arxiv.org/pdf/2611.32417v1\n- Source location: Problem 8.6, p. 18\n- Note location: Proposition 4 and binary test, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 4 and binary test, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For F in a complete lattice, closure under nonempty ambient joins and meets is equivalent to every nonempty lower cut F∩↓x having a greatest point and every nonempty upper cut F∩↑x a least point. Empty operati… | No DOI | Problem 8.6, p. 18” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates the three closure conventions.",
+    "references": [
+      "https://arxiv.org/abs/2611.32417v1",
+      "https://arxiv.org/pdf/2611.32417v1"
+    ],
+    "request": 2773,
+    "request_kind": "formalization",
+    "source_digest": "ebd870626ab3482c6c0a4a16217048f70aa6ab099c0a61fd6648e0e30d7345b5",
+    "state": "preparing",
+    "statement": "For F in a complete lattice, closure under nonempty ambient joins and meets is equivalent to every nonempty lower cut F∩↓x having a greatest point and every nonempty upper cut F∩↑x a least point. Empty operations additionally require both extrema. Binary closure is equivalent to each pair in each lower cut having an upper bound there and dually in upper cuts.",
+    "target": null,
+    "title": "[Formalization] For F in a complete lattice, closure under nonempty ambient joins and meets is equivalent to every nonempty lower cut F∩↓x having a greatest point and every nonempty upper cut F∩↑x a least point. Empty operati… | No DOI | Problem 8.6, p. 18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.32417v1\n- Public source: https://arxiv.org/pdf/2611.32417v1\n- Source location: Problem 8.6, p. 18 and Example 6.4, pp. 13–14\n- Note location: Theorem 5, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 5, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a binary sublattice missing a nonempty ambient join in a complete lattice, the smallest size of such a family is infinite regular. Every infinite regular κ occurs on the directed… | No DOI | Problem 8.6, p. 18 and Example 6.4, pp. 13–14” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Determines the exact possible first failure sizes.",
+    "references": [
+      "https://arxiv.org/abs/2611.32417v1",
+      "https://arxiv.org/pdf/2611.32417v1"
+    ],
+    "request": 2774,
+    "request_kind": "formalization",
+    "source_digest": "92391dd42a863f0d80362ef2edcdfa2553884ba94cc398372458569b54a12ee8",
+    "state": "preparing",
+    "statement": "For a binary sublattice missing a nonempty ambient join in a complete lattice, the smallest size of such a family is infinite regular. Every infinite regular κ occurs on the directed cube [0,1]^κ × [0,1] via the nonexpansive retraction (x,t) ↦ (x,max(t,inf_{|E|<κ} sup_{i∉E} x_i)). Its fixed set contains both extrema and all its ambient meets, preserves joins of fewer than κ elements and misses the join of the κ points (e_i,0).",
+    "target": null,
+    "title": "[Formalization] For a binary sublattice missing a nonempty ambient join in a complete lattice, the smallest size of such a family is infinite regular. Every infinite regular κ occurs on the directed… | No DOI | Problem 8.6, p. 18 and Example 6.4, pp. 13–14",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Prove disjoint affine matchings force one alternating fourteen-cycle” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7918951985"
+    ],
+    "request": 2775,
+    "request_kind": "formalization",
+    "source_digest": "291ca65432590dc56b54e7eef303952d7064882c998ec8ad23ca4207e5e3f314",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Prove disjoint affine matchings force one alternating fourteen-cycle",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.32417v1\n- Public source: https://arxiv.org/pdf/2611.32417v1\n- Source location: Example 5.4, p. 12 and Problem 8.4, p. 18\n- Note location: §4, pp. 3–4 and Corollary 6, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, pp. 3–4 and Corollary 6, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For Y consisting of triples in [0,1]³ with repeated maximum and q(g,h)=max_i(h_i−g_i)₊, the specialization order is modular and excludes N₅. The map to the constant maximum triple is a n… | No DOI | Example 5.4, p. 12 and Problem 8.4, p. 18” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Settles modularity of the three-point hull and gives a second diagonal.",
+    "references": [
+      "https://arxiv.org/abs/2611.32417v1",
+      "https://arxiv.org/pdf/2611.32417v1"
+    ],
+    "request": 2776,
+    "request_kind": "formalization",
+    "source_digest": "895360874029770e6deca48c569cc2db355b5ebaded77c416f06c7ecc6ad1e83",
+    "state": "preparing",
+    "statement": "For Y consisting of triples in [0,1]³ with repeated maximum and q(g,h)=max_i(h_i−g_i)₊, the specialization order is modular and excludes N₅. The map to the constant maximum triple is a nonexpansive retraction with nonadmissible fixed diagonal closed under all ambient meets and joins.",
+    "target": null,
+    "title": "[Formalization] For Y consisting of triples in [0,1]³ with repeated maximum and q(g,h)=max_i(h_i−g_i)₊, the specialization order is modular and excludes N₅. The map to the constant maximum triple is a n… | No DOI | Example 5.4, p. 12 and Problem 8.4, p. 18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.32417v1\n- Public source: https://arxiv.org/pdf/2611.32417v1\n- Source location: Problem 8.4, p. 18\n- Note location: Corollary 6, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] On the directed unit cube (a,b,c) ↦ (max(a,min(b,c)),max(a,b),c) is a nonexpansive retraction onto min(b,c)≤a≤b. Its bounded q-hyperconvex image contains an N₅ sublattice with elements 000,010,110,111,001. | No DOI | Problem 8.4, p. 18” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Distinguishes the general pentagon question from modularity of Y.",
+    "references": [
+      "https://arxiv.org/abs/2611.32417v1",
+      "https://arxiv.org/pdf/2611.32417v1"
+    ],
+    "request": 2777,
+    "request_kind": "formalization",
+    "source_digest": "afb997234d1ae8bf70f8c858294d42676b839d24329c827dd0d8ec0d95050cd2",
+    "state": "preparing",
+    "statement": "On the directed unit cube (a,b,c) ↦ (max(a,min(b,c)),max(a,b),c) is a nonexpansive retraction onto min(b,c)≤a≤b. Its bounded q-hyperconvex image contains an N₅ sublattice with elements 000,010,110,111,001.",
+    "target": null,
+    "title": "[Formalization] On the directed unit cube (a,b,c) ↦ (max(a,min(b,c)),max(a,b),c) is a nonexpansive retraction onto min(b,c)≤a≤b. Its bounded q-hyperconvex image contains an N₅ sublattice with elements 000,010,110,111,001. | No DOI | Problem 8.4, p. 18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.28581v1\n- Public source: https://arxiv.org/pdf/2611.28581v1\n- Source location: Definition 3.1 p. 3, (27) and Lemma 4.1 p. 9\n- Note location: §§1–2, (1) and the fixed algebra before (2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §§1–2, (1) and the fixed algebra before (2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over an algebraically closed field of characteristic zero, the Lie algebra on A,B with [A,[A,[A,B]]]=4[A,B] and the swapped relation maps isomorphically onto the traceless Laurent mat… | No DOI | Definition 3.1 p. 3, (27) and Lemma 4.1 p. 9” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the generator presentation to the concrete Laurent Lie algebra.",
+    "references": [
+      "https://arxiv.org/abs/2611.28581v1",
+      "https://arxiv.org/pdf/2611.28581v1"
+    ],
+    "request": 2778,
+    "request_kind": "formalization",
+    "source_digest": "6abde24c1975b9bc5fab4231a89c9e86f23b4e2274f6a67222d04da00cd37d93",
+    "state": "preparing",
+    "statement": "Over an algebraically closed field of characteristic zero, the Lie algebra on A,B with [A,[A,[A,B]]]=4[A,B] and the swapped relation maps isomorphically onto the traceless Laurent matrices M satisfying M(t⁻¹)=A M(t) A via A=[[0,1],[1,0]], B=[[0,t],[t⁻¹,0]].",
+    "target": null,
+    "title": "[Formalization] Over an algebraically closed field of characteristic zero, the Lie algebra on A,B with [A,[A,[A,B]]]=4[A,B] and the swapped relation maps isomorphically onto the traceless Laurent mat… | No DOI | Definition 3.1 p. 3, (27) and Lemma 4.1 p. 9",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/0906.5189v4\n- Public source: https://arxiv.org/pdf/0906.5189v4\n- Source location: Definition 4.7 p. 12 and Proposition 6.2 p. 25\n- Note location: §2, (2) and the weight string argument",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, (2) and the weight string argument, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. V is isomorphic to a tensor product of a character from … | No DOI | Definition 4.7 p. 12 and Proposition 6.2 p. 25” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the evaluation model and the existence of the sharpness examples.",
+    "references": [
+      "https://arxiv.org/abs/0906.5189v4",
+      "https://arxiv.org/pdf/0906.5189v4"
+    ],
+    "request": 2779,
+    "request_kind": "formalization",
+    "source_digest": "da3a0bc4022451681f83608c2e567b4de4ee7e76402c604e61aeb131c9354dcc",
+    "state": "preparing",
+    "statement": "Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. V is isomorphic to a tensor product of a character from evaluations at ±1 and symmetric powers Sym^{m_i}(F²), m_i≥1, at finitely many nonfixed nonzero t_i in distinct inversion orbits. Conversely each such product is irreducible, including the empty regular product.",
+    "target": null,
+    "title": "[Formalization] Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. V is isomorphic to a tensor product of a character from … | No DOI | Definition 4.7 p. 12 and Proposition 6.2 p. 25",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.28581v1\n- Public source: https://arxiv.org/pdf/2611.28581v1\n- Source location: §11, (62) p. 24, Problem 11.2(i)–(iv) p. 25\n- Note location: Theorem 1, §2 slope table and (3)–(4)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, §2 slope table and (3)–(4), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regular evaluatio… | No DOI | §11, (62) p. 24, Problem 11.2(i)–(iv) p. 25” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds simultaneous eigenvectors, eigenvalues and finite separation to the individual eigenspace statements.",
+    "references": [
+      "https://arxiv.org/abs/2611.28581v1",
+      "https://arxiv.org/pdf/2611.28581v1"
+    ],
+    "request": 2780,
+    "request_kind": "formalization",
+    "source_digest": "b6596be6195b4bfc1172a57262337fa7330777f019cd33243522744c20aeb34b",
+    "state": "preparing",
+    "statement": "Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regular evaluation factors Sym^{m_i}(F²) at distinct inversion orbits t_i ≠ ±1, with c_i=(1+t_i)²/(4t_i). At b=t_i⁻¹ take slope pairs (1,−1),(b,−b),(b,−1),(1,−b) for X=A,B,P,Q respectively and λ_i=1,1,c_i,c_i respectively. With u(s)=(1,s)ᵀ the tensors of u(s₊)^{m_i−j_i}u(s₋)^{j_i}, 0≤j_i≤m_i, times a fixed nonzero character vector form an eigenbasis of X[k]=(−c)^k X for every k≥0 with eigenvalues χ(X[k])+Σ_i(−c_i)^k λ_i(m_i−2j_i). The first r eigenvalues separate the tuples, also for r=0.",
+    "target": null,
+    "title": "[Formalization] Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regular evaluatio… | No DOI | §11, (62) p. 24, Problem 11.2(i)–(iv) p. 25",
     "translations": {}
   }
 ]
