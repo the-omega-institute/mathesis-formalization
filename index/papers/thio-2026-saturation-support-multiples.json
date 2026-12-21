@@ -1,0 +1,128 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "b004f338e0135068e9be077ee3abb86442fc248c",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/b004f338e0135068e9be077ee3abb86442fc248c/D5/S3/Quantum/Magic/ThioSaturationRefutation.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:thio-2026-saturation-support-multiples:3:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "b004f338e0135068e9be077ee3abb86442fc248c",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/b004f338e0135068e9be077ee3abb86442fc248c/D5/S3/Quantum/Magic/ThioSaturationRefutation.lean"
+        },
+        "lineage": "collected:thio-2026-saturation-support-multiples:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "thio-2026-saturation-support-multiples",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $G$ be a finite abelian group of odd order $d>1$ with character group\n$\\widehat G$, and let $1\\le D\\le d^2$ be an integer. In the Gross--Wigner\nframe \\eqref{eq:phase}, every $D$-element subset of $G\\times\\widehat G$\nis the support of a nonnegative Wigner law attaining the fixed-purity Shannon\nbound if and only if $D\\ge d^2-d$. On each such support the saturating\ndensity matrix is unique and has purity $d/D$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sharp Gross–Wigner support threshold for Thio et al.’s question. Extending Prakash and Gupta’s noisy Strange example",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "thio-2026-saturation-support-multiples"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:thio-2026-saturation-support-multiples:3:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "b004f338e0135068e9be077ee3abb86442fc248c",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/b004f338e0135068e9be077ee3abb86442fc248c/D5/S3/Quantum/Magic/ThioSaturationRefutation.lean"
+        },
+        "lineage": "collected:thio-2026-saturation-support-multiples:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "thio-2026-saturation-support-multiples",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "In the Gross--Wigner frame of the cyclic group of order three, the state\n$(3I-P)/8$, with identity $I$ and parity $P|x\\rangle=|-x\\rangle$,\nhas purity $3/8$ and a uniform law off the origin with Shannon entropy $\\ln 8$.\nFor any finite abelian group of odd order $d>1$, every integer strictly\nbetween $d^2-d$ and $d^2$ is a support size at Gross--Wigner fixed-purity\nShannon equality and is not divisible by $d$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sharp Gross–Wigner support threshold for Thio et al.’s question. Extending Prakash and Gupta’s noisy Strange example",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "thio-2026-saturation-support-multiples"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "A sharp Gross–Wigner support threshold for Thio et al.’s question. Extending Prakash and Gupta’s noisy Strange example",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 3,
+  "work": "thio-2026-saturation-support-multiples"
+}
