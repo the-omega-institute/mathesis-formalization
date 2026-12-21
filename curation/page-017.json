@@ -5357,7 +5357,7 @@
     "request": 2630,
     "request_kind": "formalization",
     "source_digest": "c90318dbe572353053d25fea468dffba76fa3f3c3b65409e5cba4517519cb7eb",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Separate local exterior block constraints from full design intersections",
@@ -5697,6 +5697,562 @@
     "statement": "For X=(Z/4Z)^2 ⋊ C8 with generator acting by the matrix [[0,1],[1,2]], every cyclic H of core index ≤2 has P_X(H)≥2^−16, whereas the first coordinate subgroup has probability (3/64)^4. Hence no cyclic minimizer has core index ≤2.",
     "target": null,
     "title": "[Formalization] For X=(Z/4Z)^2 ⋊ C8 with generator acting by the matrix [[0,1],[1,2]], every cyclic H of core index ≤2 has P_X(H)≥2^−16, whereas the first coordinate subgroup has probability (3/64)^4. He… | DOI:10.1515/jgth-2024-0030 | Problem 5.8, p. 1281",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1515/jgth-2024-0030\n- arXiv: https://arxiv.org/abs/2209.00986v2\n- Public source: https://d-nb.info/1346963460/34\n- Source location: Problem 5.1, p. 1280\n- Note location: §5, Corollary 11",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §5, Corollary 11, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers k≥0 and ℓ≥1 the permanent of a block diagonal matrix with ℓ singleton unit blocks and kℓ two-by-two blocks of entries 1/2 equals 2^(−kℓ) and equals P_X(H) for a subgroup H of… | DOI:10.1515/jgth-2024-0030 | Problem 5.1, p. 1280” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Realizes a family of prescribed blocks by reflection subgroups.",
+    "references": [
+      "https://arxiv.org/abs/2209.00986v2",
+      "https://d-nb.info/1346963460/34",
+      "https://doi.org/10.1515/jgth-2024-0030"
+    ],
+    "request": 2639,
+    "request_kind": "formalization",
+    "source_digest": "d974b854da1a65b8ad62053a74ece3e8374ecafb02d67f85f9ff7aa7063fb3e3",
+    "state": "preparing",
+    "statement": "For integers k≥0 and ℓ≥1 the permanent of a block diagonal matrix with ℓ singleton unit blocks and kℓ two-by-two blocks of entries 1/2 equals 2^(−kℓ) and equals P_X(H) for a subgroup H of a finite group X.",
+    "target": null,
+    "title": "[Formalization] For integers k≥0 and ℓ≥1 the permanent of a block diagonal matrix with ℓ singleton unit blocks and kℓ two-by-two blocks of entries 1/2 equals 2^(−kℓ) and equals P_X(H) for a subgroup H of… | DOI:10.1515/jgth-2024-0030 | Problem 5.1, p. 1280",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1088/1751-8121/aebddd\n- arXiv: https://arxiv.org/abs/2607.25445v3\n- Public source: https://arxiv.org/pdf/2607.25445v3\n- Source location: §2.3 (32)–(33), generalized here\n- Note location: §2 Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2 Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For positive A,c and the ordered pair Hamiltonian (1), vη=∏ A_i^(η_i/2)/√(η_i!) is an eigenvector in all nonempty sectors iff it is one for N=3 at every momentum iff q_j=c_j… | DOI:10.1088/1751-8121/aebddd | §2.3 (32)–(33), generalized here” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Characterizes the weights and adds uniqueness, including the Biasi specialization.",
+    "references": [
+      "https://arxiv.org/abs/2607.25445v3",
+      "https://arxiv.org/pdf/2607.25445v3",
+      "https://doi.org/10.1088/1751-8121/aebddd"
+    ],
+    "request": 2640,
+    "request_kind": "formalization",
+    "source_digest": "3c98dedc301f04ca5f57f1c2b18393e041e77f42dde58eece1556c97e8e3b6d7",
+    "state": "preparing",
+    "statement": "For positive A,c and the ordered pair Hamiltonian (1), vη=∏ A_i^(η_i/2)/√(η_i!) is an eigenvector in all nonempty sectors iff it is one for N=3 at every momentum iff q_j=c_j∑_{k=0}^j A_k A_{j−k}=a+bj. Then v spans the greatest eigenspace of energy aN(N−1)/2+b(N−1)M.",
+    "target": null,
+    "title": "[Formalization] For positive A,c and the ordered pair Hamiltonian (1), vη=∏ A_i^(η_i/2)/√(η_i!) is an eigenvector in all nonempty sectors iff it is one for N=3 at every momentum iff q_j=c_j… | DOI:10.1088/1751-8121/aebddd | §2.3 (32)–(33), generalized here",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1088/1751-8121/aebddd\n- arXiv: https://arxiv.org/abs/2607.25445v3\n- Public source: https://arxiv.org/pdf/2607.25445v3\n- Source location: (31) and Appendix B (48)\n- Note location: §3 Corollary 2 and proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3 Corollary 2 and proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For real σ≥1 and integer r≥1 let R_j(r)=rΓ(σj+r)/(Γ((σ−1)j+r+1)Γ(j+1)). Then [t^j](∑_{k≥0}R_k(1)t^k)^r=R_j(r) for all j≥0. For A_j=R_j(1), N≥1 and M≥0, ∥v∥²=R_M(N)/N!. | DOI:10.1088/1751-8121/aebddd | (31) and Appendix B (48)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the normalization and convolution at every integer order.",
+    "references": [
+      "https://arxiv.org/abs/2607.25445v3",
+      "https://arxiv.org/pdf/2607.25445v3",
+      "https://doi.org/10.1088/1751-8121/aebddd"
+    ],
+    "request": 2641,
+    "request_kind": "formalization",
+    "source_digest": "4aa3729af6b70fd5ba78f6cc440d93f607f673531985c942b1376a54047193bb",
+    "state": "preparing",
+    "statement": "For real σ≥1 and integer r≥1 let R_j(r)=rΓ(σj+r)/(Γ((σ−1)j+r+1)Γ(j+1)). Then [t^j](∑_{k≥0}R_k(1)t^k)^r=R_j(r) for all j≥0. For A_j=R_j(1), N≥1 and M≥0, ∥v∥²=R_M(N)/N!.",
+    "target": null,
+    "title": "[Formalization] For real σ≥1 and integer r≥1 let R_j(r)=rΓ(σj+r)/(Γ((σ−1)j+r+1)Γ(j+1)). Then [t^j](∑_{k≥0}R_k(1)t^k)^r=R_j(r) for all j≥0. For A_j=R_j(1), N≥1 and M≥0, ∥v∥²=R_M(N)/N!. | DOI:10.1088/1751-8121/aebddd | (31) and Appendix B (48)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1088/1751-8121/aebddd\n- arXiv: https://arxiv.org/abs/2607.25445v3\n- Public source: https://arxiv.org/pdf/2607.25445v3\n- Source location: §2.3 (30)–(33), higher orders introduced here\n- Note location: §4 Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4 Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For d≥2 and positive A,c let H_d=(1/d!)∑_j c_j B_j*B_j with B_j the sum over ordered d-mode removals K of momentum j weighted by √(∏_r A_{k_r}). The factorial v… | DOI:10.1088/1751-8121/aebddd | §2.3 (30)–(33), higher orders introduced here” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the sector criterion beyond pairs.",
+    "references": [
+      "https://arxiv.org/abs/2607.25445v3",
+      "https://arxiv.org/pdf/2607.25445v3",
+      "https://doi.org/10.1088/1751-8121/aebddd"
+    ],
+    "request": 2642,
+    "request_kind": "formalization",
+    "source_digest": "d4d189f841a99b49247cdfe0f358765bf164da4c23a2d7cb464c5ffc84f17c54",
+    "state": "preparing",
+    "statement": "For d≥2 and positive A,c let H_d=(1/d!)∑_j c_j B_j*B_j with B_j the sum over ordered d-mode removals K of momentum j weighted by √(∏_r A_{k_r}). The factorial vector of Theorem 1 is an eigenvector in all sectors iff it is one at N=d+1 for every M iff Q_j=c_j∑_{|K|=j}∏_r A_{k_r}=a+bj. Then for N≥d it spans the greatest eigenspace at a binom(N,d)+b binom(N−1,d−1)M. For σ≥1, A_j=R_j(1), c_j=(1+σj)/R_j(d) give a=1,b=σ. For N<d the operator is zero.",
+    "target": null,
+    "title": "[Formalization] For d≥2 and positive A,c let H_d=(1/d!)∑_j c_j B_j*B_j with B_j the sum over ordered d-mode removals K of momentum j weighted by √(∏_r A_{k_r}). The factorial v… | DOI:10.1088/1751-8121/aebddd | §2.3 (30)–(33), higher orders introduced here",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1088/1751-8121/aebddd\n- arXiv: https://arxiv.org/abs/2607.25445v3\n- Public source: https://arxiv.org/pdf/2607.25445v3\n- Source location: (28), (34) and Appendix B (46)–(49)\n- Note location: §5 Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §5 Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For positive A,c with q_j=a+bj as in Theorem 1 and complex z with finite N_c=∑|z_i|² and M_c=∑i|z_i|², h=½∑_j c_j|∑_{k=0}^j √(A_k A_{j−k}) z_k z_{j−k}|² ≤ aN_c²/2+bN_c M_… | DOI:10.1088/1751-8121/aebddd | (28), (34) and Appendix B (46)–(49)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds all equality cases to both classical upper bounds.",
+    "references": [
+      "https://arxiv.org/abs/2607.25445v3",
+      "https://arxiv.org/pdf/2607.25445v3",
+      "https://doi.org/10.1088/1751-8121/aebddd"
+    ],
+    "request": 2643,
+    "request_kind": "formalization",
+    "source_digest": "26f35fe3cf4b9e2afb3bcaafd5bb23bd76d7a87346768d9b117b7bdb28eafbd6",
+    "state": "preparing",
+    "statement": "For positive A,c with q_j=a+bj as in Theorem 1 and complex z with finite N_c=∑|z_i|² and M_c=∑i|z_i|², h=½∑_j c_j|∑_{k=0}^j √(A_k A_{j−k}) z_k z_{j−k}|² ≤ aN_c²/2+bN_c M_c, with equality iff z_i=C√A_i p^i for complex C,p satisfying the same finiteness conditions.",
+    "target": null,
+    "title": "[Formalization] For positive A,c with q_j=a+bj as in Theorem 1 and complex z with finite N_c=∑|z_i|² and M_c=∑i|z_i|², h=½∑_j c_j|∑_{k=0}^j √(A_k A_{j−k}) z_k z_{j−k}|² ≤ aN_c²/2+bN_c M_… | DOI:10.1088/1751-8121/aebddd | (28), (34) and Appendix B (46)–(49)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1088/1751-8121/aebddd\n- arXiv: https://arxiv.org/abs/2607.25445v3\n- Public source: https://arxiv.org/pdf/2607.25445v3\n- Source location: §2.2 (25)–(27)\n- Note location: §5 following Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §5 following Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For A_i=1/i!, c_j=j!/2^j the operator (1) has simple maximum N(N−1)/2 in every nonempty sector with maximizing line ℂv. | DOI:10.1088/1751-8121/aebddd | §2.2 (25)–(27)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the optimizing line in the lowest Landau level.",
+    "references": [
+      "https://arxiv.org/abs/2607.25445v3",
+      "https://arxiv.org/pdf/2607.25445v3",
+      "https://doi.org/10.1088/1751-8121/aebddd"
+    ],
+    "request": 2644,
+    "request_kind": "formalization",
+    "source_digest": "8e6122c062d4e8f2b77352fe259f50a77179c0dc65b1baeb781b950c86fb75cc",
+    "state": "preparing",
+    "statement": "For A_i=1/i!, c_j=j!/2^j the operator (1) has simple maximum N(N−1)/2 in every nonempty sector with maximizing line ℂv.",
+    "target": null,
+    "title": "[Formalization] For A_i=1/i!, c_j=j!/2^j the operator (1) has simple maximum N(N−1)/2 in every nonempty sector with maximizing line ℂv. | DOI:10.1088/1751-8121/aebddd | §2.2 (25)–(27)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1088/1751-8121/aebddd\n- arXiv: https://arxiv.org/abs/2607.25445v3\n- Public source: https://arxiv.org/pdf/2607.25445v3\n- Source location: §2.2 (29)\n- Note location: §5 Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §5 Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For A_i=1/i!, c_j=j!/2^j and complex z of finite N_c and M_c, the classical energy in §5 satisfies h≥N_c²/2−(N_c M_c−|Z|²)/4 with Z=∑_{i≥0}√(i+1) conjugate(z_{i+1})z_i. | DOI:10.1088/1751-8121/aebddd | §2.2 (29)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the companion lower bound via even relative degrees.",
+    "references": [
+      "https://arxiv.org/abs/2607.25445v3",
+      "https://arxiv.org/pdf/2607.25445v3",
+      "https://doi.org/10.1088/1751-8121/aebddd"
+    ],
+    "request": 2645,
+    "request_kind": "formalization",
+    "source_digest": "719cf722d0261b729a95e19e725c1e4816021ffc2cacbcaaba4b82e87df76c26",
+    "state": "preparing",
+    "statement": "For A_i=1/i!, c_j=j!/2^j and complex z of finite N_c and M_c, the classical energy in §5 satisfies h≥N_c²/2−(N_c M_c−|Z|²)/4 with Z=∑_{i≥0}√(i+1) conjugate(z_{i+1})z_i.",
+    "target": null,
+    "title": "[Formalization] For A_i=1/i!, c_j=j!/2^j and complex z of finite N_c and M_c, the classical energy in §5 satisfies h≥N_c²/2−(N_c M_c−|Z|²)/4 with Z=∑_{i≥0}√(i+1) conjugate(z_{i+1})z_i. | DOI:10.1088/1751-8121/aebddd | §2.2 (29)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.10985\n- arXiv: https://arxiv.org/abs/2611.10985v1\n- Public source: https://arxiv.org/pdf/2611.10985v1#page=21\n- Source location: §5, Problem 5.2, p. 21\n- Note location: Theorem 2, first paragraph of proof, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, first paragraph of proof, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite simple connected unicyclic graph of order n with p leaves and m cycle vertices of which r have off-cycle neighbors, the number of connected forcing sets of size n−1 … | DOI:10.48550/arxiv.2611.10985 | §5, Problem 5.2, p. 21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the necessary structural condition on either extremizer.",
+    "references": [
+      "https://arxiv.org/abs/2611.10985v1",
+      "https://arxiv.org/pdf/2611.10985v1#page=21",
+      "https://doi.org/10.48550/arxiv.2611.10985"
+    ],
+    "request": 2646,
+    "request_kind": "formalization",
+    "source_digest": "9336a078e5f727d418ff04836d5f8bd877124bf2fb16bbb4469825eff0d20af1",
+    "state": "preparing",
+    "statement": "For every finite simple connected unicyclic graph of order n with p leaves and m cycle vertices of which r have off-cycle neighbors, the number of connected forcing sets of size n−1 equals p+m−r.",
+    "target": null,
+    "title": "[Formalization] For every finite simple connected unicyclic graph of order n with p leaves and m cycle vertices of which r have off-cycle neighbors, the number of connected forcing sets of size n−1 … | DOI:10.48550/arxiv.2611.10985 | §5, Problem 5.2, p. 21",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.10985\n- arXiv: https://arxiv.org/abs/2611.10985v1\n- Public source: https://arxiv.org/pdf/2611.10985v1#page=21\n- Source location: §5, Problem 5.2, p. 21\n- Note location: Theorem 2, pp. 3–4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, pp. 3–4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers 1≤p≤n−3, among finite simple connected unicyclic graphs on n vertices with p leaves, a coefficientwise least connected zero forcing polynomial exists iff p=1, attained t… | DOI:10.48550/arxiv.2611.10985 | §5, Problem 5.2, p. 21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Classifies both extrema for all feasible positive leaf counts.",
+    "references": [
+      "https://arxiv.org/abs/2611.10985v1",
+      "https://arxiv.org/pdf/2611.10985v1#page=21",
+      "https://doi.org/10.48550/arxiv.2611.10985"
+    ],
+    "request": 2647,
+    "request_kind": "formalization",
+    "source_digest": "7e39ab6b6ede9dc9892c5014a237da82693944a3a2d38769da4e9bfc08f63f7d",
+    "state": "preparing",
+    "statement": "For integers 1≤p≤n−3, among finite simple connected unicyclic graphs on n vertices with p leaves, a coefficientwise least connected zero forcing polynomial exists iff p=1, attained then by a triangle with a pendant path of length n−3. A greatest exists iff p=1 and n≤6, attained then by a cycle of length n−1 with one leaf.",
+    "target": null,
+    "title": "[Formalization] For integers 1≤p≤n−3, among finite simple connected unicyclic graphs on n vertices with p leaves, a coefficientwise least connected zero forcing polynomial exists iff p=1, attained t… | DOI:10.48550/arxiv.2611.10985 | §5, Problem 5.2, p. 21",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.10985\n- arXiv: https://arxiv.org/abs/2611.10985v4\n- Public source: https://arxiv.org/pdf/2611.10985v4#page=23\n- Source location: §6, Problem 6.6, p. 23\n- Note location: Equation (3), pp. 3–4 and Corollary 3, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Equation (3), pp. 3–4 and Corollary 3, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For an m-cycle with a single pendant path of L edges, m≥3 and L≥1, put Q=1+x+…+x^L. The connected zero forcing polynomial is x^m Q + Σ_{k=2}^{m−1} x^k(m−k+kQ). Its coefficient sequen… | DOI:10.48550/arxiv.2611.10985 | §6, Problem 6.6, p. 23” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the general formula to the one-leaf case of the unimodality question.",
+    "references": [
+      "https://arxiv.org/abs/2611.10985v4",
+      "https://arxiv.org/pdf/2611.10985v4#page=23",
+      "https://doi.org/10.48550/arxiv.2611.10985"
+    ],
+    "request": 2648,
+    "request_kind": "formalization",
+    "source_digest": "68b37accbbbc7d69a86eed7b4bbb2c923c23599e4d24ebbdcb74e64d6c3a329d",
+    "state": "preparing",
+    "statement": "For an m-cycle with a single pendant path of L edges, m≥3 and L≥1, put Q=1+x+…+x^L. The connected zero forcing polynomial is x^m Q + Σ_{k=2}^{m−1} x^k(m−k+kQ). Its coefficient sequence has a mode at m−1 or m and is unimodal.",
+    "target": null,
+    "title": "[Formalization] For an m-cycle with a single pendant path of L edges, m≥3 and L≥1, put Q=1+x+…+x^L. The connected zero forcing polynomial is x^m Q + Σ_{k=2}^{m−1} x^k(m−k+kQ). Its coefficient sequen… | DOI:10.48550/arxiv.2611.10985 | §6, Problem 6.6, p. 23",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.10985\n- arXiv: https://arxiv.org/abs/2611.10985v4\n- Public source: https://arxiv.org/pdf/2611.10985v4#page=23\n- Source location: §6, Problem 6.7(2–3), p. 23\n- Note location: Corollary 3, crossing examples, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, crossing examples, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Write z_i for the coefficient of degree i in the connected zero forcing polynomial. For every n≥7 the n-vertex cycle-with-tail graphs of cycle lengths n−1 and n−2, in that order… | DOI:10.48550/arxiv.2611.10985 | §6, Problem 6.7(2–3), p. 23” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Rules out universal single crossing at equal or unequal positive leaf counts.",
+    "references": [
+      "https://arxiv.org/abs/2611.10985v4",
+      "https://arxiv.org/pdf/2611.10985v4#page=23",
+      "https://doi.org/10.48550/arxiv.2611.10985"
+    ],
+    "request": 2649,
+    "request_kind": "formalization",
+    "source_digest": "ca762985751301e452ca360f3d74d98437664d18fd4fd81e753a244b57c2e14b",
+    "state": "preparing",
+    "statement": "Write z_i for the coefficient of degree i in the connected zero forcing polynomial. For every n≥7 the n-vertex cycle-with-tail graphs of cycle lengths n−1 and n−2, in that order, have z_i differences 1,−1,1 at i=2,4,n−1. The four-cycle with a tail of length two minus the triangle with one leaf at each vertex gives differences 4,−1,1 at i=2,3,5.",
+    "target": null,
+    "title": "[Formalization] Write z_i for the coefficient of degree i in the connected zero forcing polynomial. For every n≥7 the n-vertex cycle-with-tail graphs of cycle lengths n−1 and n−2, in that order… | DOI:10.48550/arxiv.2611.10985 | §6, Problem 6.7(2–3), p. 23",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.10985\n- arXiv: https://arxiv.org/abs/2611.10985v2\n- Public source: https://arxiv.org/pdf/2611.10985v2#page=25\n- Source location: §6, Problem 6.2, p. 25\n- Note location: Following Corollary 3, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Following Corollary 3, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m≥5 and L≥2 the connected zero forcing coefficients in degrees 2,3,4 of an m-cycle with a pendant path of length L are m,m+2,m+5, so the log-concavity difference at degree 3 equa… | DOI:10.48550/arxiv.2611.10985 | §6, Problem 6.2, p. 25” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The separate nine-vertex refutation does not identify this entire family from Levinstein’s Theorem 2.",
+    "references": [
+      "https://arxiv.org/abs/2611.10985v2",
+      "https://arxiv.org/pdf/2611.10985v2#page=25",
+      "https://doi.org/10.48550/arxiv.2611.10985"
+    ],
+    "request": 2650,
+    "request_kind": "formalization",
+    "source_digest": "2936c51df30871c1eee1467b0598006e849250247537907c2556e4de39d5f49b",
+    "state": "preparing",
+    "statement": "For m≥5 and L≥2 the connected zero forcing coefficients in degrees 2,3,4 of an m-cycle with a pendant path of length L are m,m+2,m+5, so the log-concavity difference at degree 3 equals 4−m<0.",
+    "target": null,
+    "title": "[Formalization] For m≥5 and L≥2 the connected zero forcing coefficients in degrees 2,3,4 of an m-cycle with a pendant path of length L are m,m+2,m+5, so the log-concavity difference at degree 3 equa… | DOI:10.48550/arxiv.2611.10985 | §6, Problem 6.2, p. 25",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Derive uniform intercepts and the slope dichotomy for affine double covers” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7900993014"
+    ],
+    "request": 2651,
+    "request_kind": "formalization",
+    "source_digest": "e1852af556c5d3a7d25912f0c6b5901e792854f85701eef3f4c9a086c1f0eed4",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Derive uniform intercepts and the slope dichotomy for affine double covers",
     "translations": {}
   }
 ]
