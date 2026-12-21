@@ -1,0 +1,175 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "5cc8b31ee8c1e7666fc46a2c990edbbecf8714ba",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/5cc8b31ee8c1e7666fc46a2c990edbbecf8714ba/D5/S3/Combinatorics/Graph/BoundedDegree/AkhterApexRandicRefutation.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:akhter-jamil-tomescu-2015-k-apex-randic:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "5cc8b31ee8c1e7666fc46a2c990edbbecf8714ba",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/5cc8b31ee8c1e7666fc46a2c990edbbecf8714ba/D5/S3/Combinatorics/Graph/BoundedDegree/AkhterApexRandicRefutation.lean"
+        },
+        "lineage": "collected:akhter-jamil-tomescu-2015-k-apex-randic:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "akhter-jamil-tomescu-2015-k-apex-randic",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For integers $k\\ge2$, $n\\ge4k-1$, put $D=(5-2\\sqrt6)/6$,\n$E=(1/\\sqrt3-1/2)^2$ and $B_n=n/2-D$. The maximum Randi\\'c index among $k$-apex trees of order\n$n\\ge4k-1$ is\n\\[\n \\begin{cases}\n n/2-2E,& n=4k-1,\\\\\n n/2-D,& n\\ge4k.\n \\end{cases}\n\\]\nAt order $4k-1$ a graph in this class is a maximizer precisely when\none vertex has degree four and all others have degree three.\nThese are the only graphs in the stated range with $R(G)>B_n$.\nAt every order in the theorem,\n$R(G)=B_n$ holds exactly when all degrees belong to $\\{2,3\\}$\nand exactly two edges join different degrees.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sharp correction to the Randić index conjecture of Akhter, Jamil and Tomescu for k-apex trees",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "akhter-jamil-tomescu-2015-k-apex-randic"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:akhter-jamil-tomescu-2015-k-apex-randic:2:s2",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "5cc8b31ee8c1e7666fc46a2c990edbbecf8714ba",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/5cc8b31ee8c1e7666fc46a2c990edbbecf8714ba/D5/S3/Combinatorics/Graph/BoundedDegree/AkhterApexRandicRefutation.lean"
+        },
+        "lineage": "collected:akhter-jamil-tomescu-2015-k-apex-randic:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "akhter-jamil-tomescu-2015-k-apex-randic",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $G$ be a connected simple graph of minimum degree at least three\nand order $n\\ge4k-2$, where $k\\ge2$ is an integer. Suppose deleting\na set $X$ of $k$ vertices leaves an induced tree. Its Randi\\'c index satisfies\n\\[\n R(G)\\le n/2-2(n-4k+2)(1/\\sqrt3-1/2)^2.\n\\]\nEquality holds exactly when $X$ is independent, every vertex outside $X$\nhas degree three in $G$, and the degrees in $X$ are three or four.\nThe bound is attained for every $4k-2\\le n\\le5k-2$ even with minimum\ndeletion size $k$, and is strict for $n>5k-2$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sharp correction to the Randić index conjecture of Akhter, Jamil and Tomescu for k-apex trees",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "akhter-jamil-tomescu-2015-k-apex-randic"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:akhter-jamil-tomescu-2015-k-apex-randic:2:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "5cc8b31ee8c1e7666fc46a2c990edbbecf8714ba",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/5cc8b31ee8c1e7666fc46a2c990edbbecf8714ba/D5/S3/Combinatorics/Graph/BoundedDegree/AkhterApexRandicRefutation.lean"
+        },
+        "lineage": "collected:akhter-jamil-tomescu-2015-k-apex-randic:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "akhter-jamil-tomescu-2015-k-apex-randic",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $G$ be a $k$-apex tree of order $n\\ge4k-1$ with $k\\ge2$.\nIt is nonregular. If some edge joins degrees differing by at least two,\nthen $R(G)<n/2-(5-2\\sqrt6)/6$. The same strict bound holds if at least\nsix edges join unequal degrees.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sharp correction to the Randić index conjecture of Akhter, Jamil and Tomescu for k-apex trees",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "akhter-jamil-tomescu-2015-k-apex-randic"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "A sharp correction to the Randić index conjecture of Akhter, Jamil and Tomescu for k-apex trees",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "akhter-jamil-tomescu-2015-k-apex-randic"
+}

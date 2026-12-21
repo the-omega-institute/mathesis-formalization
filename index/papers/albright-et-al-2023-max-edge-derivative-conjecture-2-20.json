@@ -1,0 +1,222 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "f10ae33951765fd52a68efed6704b8fea79b4316",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/f10ae33951765fd52a68efed6704b8fea79b4316/D5/S3/Combinatorics/SpectralGraph/AlbrightMaxEdgeDerivative.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:albright-et-al-2023-max-edge-derivative-conjecture-2-20:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "f10ae33951765fd52a68efed6704b8fea79b4316",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f10ae33951765fd52a68efed6704b8fea79b4316/D5/S3/Combinatorics/SpectralGraph/AlbrightMaxEdgeDerivative.lean"
+        },
+        "lineage": "collected:albright-et-al-2023-max-edge-derivative-conjecture-2-20:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "albright-et-al-2023-max-edge-derivative-conjecture-2-20",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $A$ be the symmetric nonnegative weight matrix of a finite connected\nloopless undirected graph with degrees $d_i=\\sum_j A_{ij}$. Increase\nthe weight of a distinct pair $x,y$ by $t$ in both directions.\nFor each distinct normalized Laplacian eigenvalue $\\lambda$ let $k_\\lambda$\nbe its multiplicity and $\\partial_{xy}\\lambda$ the derivative at zero of the\nmean Rayleigh quotient on its fixed eigenspace. For any subset $S$ of\nthese eigenvalues,\n\\[\n \\left|\\sum_{\\lambda\\in S} k_\\lambda\\partial_{xy}\\lambda\\right|\n \\le b_{xy}:=\\frac{d_x+d_y-2A_{xy}}{2d_xd_y},\n \\qquad\n \\sum_\\lambda k_\\lambda|\\partial_{xy}\\lambda|\\le 2b_{xy}.\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The maximum edge derivative conjecture of Albright et al. and equality at both extremes",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "albright-et-al-2023-max-edge-derivative-conjecture-2-20"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:albright-et-al-2023-max-edge-derivative-conjecture-2-20:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "f10ae33951765fd52a68efed6704b8fea79b4316",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f10ae33951765fd52a68efed6704b8fea79b4316/D5/S3/Combinatorics/SpectralGraph/AlbrightMaxEdgeDerivative.lean"
+        },
+        "lineage": "collected:albright-et-al-2023-max-edge-derivative-conjecture-2-20:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "albright-et-al-2023-max-edge-derivative-conjecture-2-20",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "In a finite connected loopless undirected graph with nonnegative weights,\nthe mean normalized Laplacian derivative at an eigenvalue of multiplicity\n$k$ has absolute value at most $1/(2k)$ when a positive edge weight $w$\nis replaced by $w(1+t)$ and degrees are updated at $t=0$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The maximum edge derivative conjecture of Albright et al. and equality at both extremes",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "albright-et-al-2023-max-edge-derivative-conjecture-2-20"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:albright-et-al-2023-max-edge-derivative-conjecture-2-20:1:s3",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "f10ae33951765fd52a68efed6704b8fea79b4316",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f10ae33951765fd52a68efed6704b8fea79b4316/D5/S3/Combinatorics/SpectralGraph/AlbrightMaxEdgeDerivative.lean"
+        },
+        "lineage": "collected:albright-et-al-2023-max-edge-derivative-conjecture-2-20:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "albright-et-al-2023-max-edge-derivative-conjecture-2-20",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $x,y$ be distinct vertices of a finite connected simple unweighted graph.\nFor a normalized Laplacian eigenvalue $\\lambda$ of multiplicity $k$, let\n$\\partial_{xy}\\lambda$ be the derivative of the mean Rayleigh quotient\non its fixed eigenspace when the pair weight increases at unit rate.\nThen $|\\partial_{xy}\\lambda|\\le 1/k$. The following list gives exactly\nthe cases of derivative $1$ or $-1$, with $P_n$ denoting the path on\n$n$ vertices.\n\\begin{center}\n\\begin{tabular}{clc}\n\\toprule\nDerivative & Pair & Eigenvalue\\\\\n\\midrule\n$1$ & Leaves with a common neighbor & $1$ simple\\\\\n$1$ & Ends of $P_4$ & $1/2$\\\\\n$-1$ & Ends of $P_3$ & $2$\\\\\n$-1$ & Ends of $P_4$ & $3/2$\\\\\n\\bottomrule\n\\end{tabular}\n\\end{center}",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The maximum edge derivative conjecture of Albright et al. and equality at both extremes",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "albright-et-al-2023-max-edge-derivative-conjecture-2-20"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:albright-et-al-2023-max-edge-derivative-conjecture-2-20:1:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "f10ae33951765fd52a68efed6704b8fea79b4316",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f10ae33951765fd52a68efed6704b8fea79b4316/D5/S3/Combinatorics/SpectralGraph/AlbrightMaxEdgeDerivative.lean"
+        },
+        "lineage": "collected:albright-et-al-2023-max-edge-derivative-conjecture-2-20:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "albright-et-al-2023-max-edge-derivative-conjecture-2-20",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For a finite connected undirected loopless graph with symmetric nonnegative\nweights $A$ and positive degree matrix $D$, consider a transition eigenvalue\n$\\mu$ of $D^{-1}A$ of multiplicity $k$. Let $u_1,\\ldots,u_k$ be a real\nbasis of right eigenvectors orthonormal for the inner product $u^TDv$.\nUnder a unit additive change at a distinct pair $x,y$, the mean derivative\ndefined by the symmetric representative $D^{-1/2}AD^{-1/2}$ is\n\\[\n \\partial_{xy}\\mu=\\frac1k\\sum_{i=1}^k\n \\left[2u_{i,x}u_{i,y}-\\mu(u_{i,x}^2+u_{i,y}^2)\\right].\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The maximum edge derivative conjecture of Albright et al. and equality at both extremes",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "albright-et-al-2023-max-edge-derivative-conjecture-2-20"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "The maximum edge derivative conjecture of Albright et al. and equality at both extremes",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "albright-et-al-2023-max-edge-derivative-conjecture-2-20"
+}
