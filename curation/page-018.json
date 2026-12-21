@@ -3846,7 +3846,7 @@
     "request": 2775,
     "request_kind": "formalization",
     "source_digest": "291ca65432590dc56b54e7eef303952d7064882c998ec8ad23ca4207e5e3f314",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Prove disjoint affine matchings force one alternating fourteen-cycle",
@@ -4055,6 +4055,387 @@
     "statement": "Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regular evaluation factors Sym^{m_i}(F²) at distinct inversion orbits t_i ≠ ±1, with c_i=(1+t_i)²/(4t_i). At b=t_i⁻¹ take slope pairs (1,−1),(b,−b),(b,−1),(1,−b) for X=A,B,P,Q respectively and λ_i=1,1,c_i,c_i respectively. With u(s)=(1,s)ᵀ the tensors of u(s₊)^{m_i−j_i}u(s₋)^{j_i}, 0≤j_i≤m_i, times a fixed nonzero character vector form an eigenbasis of X[k]=(−c)^k X for every k≥0 with eigenvalues χ(X[k])+Σ_i(−c_i)^k λ_i(m_i−2j_i). The first r eigenvalues separate the tuples, also for r=0.",
     "target": null,
     "title": "[Formalization] Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regular evaluatio… | No DOI | §11, (62) p. 24, Problem 11.2(i)–(iv) p. 25",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/0707.2313v1\n- Public source: https://arxiv.org/pdf/0707.2313v1\n- Source location: (40), Proposition 14.8, Lemma 14.9 and Theorem 14.12\n- Note location: §2, The four lines in earlier work",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, The four lines in earlier work, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over an algebraically closed field of characteristic zero, for b=t⁻¹, t≠0,±1, β=(−b,−1,1,b), w=(1,−b,b,−1), z_j=w_j(1,β_j)ᵀ satisfy Σz_j=Σβ_j z_j=0. With x_ij acting by −1,+1 … | No DOI | (40), Proposition 14.8, Lemma 14.9 and Theorem 14.12” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the exact specialization and signs of the earlier four-line model.",
+    "references": [
+      "https://arxiv.org/abs/0707.2313v1",
+      "https://arxiv.org/pdf/0707.2313v1"
+    ],
+    "request": 2781,
+    "request_kind": "formalization",
+    "source_digest": "f0c4b03238a6bffc112f76fd234a15da1cdeb2dec432c9966b9d8b8bb1357f23",
+    "state": "preparing",
+    "statement": "Over an algebraically closed field of characteristic zero, for b=t⁻¹, t≠0,±1, β=(−b,−1,1,b), w=(1,−b,b,−1), z_j=w_j(1,β_j)ᵀ satisfy Σz_j=Σβ_j z_j=0. With x_ij acting by −1,+1 on z_i,z_j, the evaluated rows are x12,x03,−c x31,c x02 for c=(1+t)²/(4t), and the cross ratio is 1−c.",
+    "target": null,
+    "title": "[Formalization] Over an algebraically closed field of characteristic zero, for b=t⁻¹, t≠0,±1, β=(−b,−1,1,b), w=(1,−b,b,−1), z_j=w_j(1,β_j)ᵀ satisfy Σz_j=Σβ_j z_j=0. With x_ij acting by −1,+1 … | No DOI | (40), Proposition 14.8, Lemma 14.9 and Theorem 14.12",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.28581v1\n- Public source: https://arxiv.org/pdf/2611.28581v1\n- Source location: §11, Problem 11.2 p. 25, extension concerning separation\n- Note location: §3, Theorem 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Theorem 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regu… | No DOI | §11, Problem 11.2 p. 25, extension concerning separation” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies optimality and the different bounds for two-dimensional factors.",
+    "references": [
+      "https://arxiv.org/abs/2611.28581v1",
+      "https://arxiv.org/pdf/2611.28581v1"
+    ],
+    "request": 2782,
+    "request_kind": "formalization",
+    "source_digest": "74b6b66f97401939de7d4a584e6c5a5bde7defc2ece9cd7070b1c84e6fdcba99",
+    "state": "preparing",
+    "statement": "Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regular evaluation factors Sym^{m_i}(F²) at distinct inversion orbits t_i ≠ ±1, with c_i=(1+t_i)²/(4t_i). For each of the four rows and r≥1, every prescribed set of fewer than r nonnegative indices fails to separate two basis lines on some such module with r factors. Restricted to m_i=1 for every i, the least uniformly separating initial length is floor(r/2)+1 for A,B and r for P,Q.",
+    "target": null,
+    "title": "[Formalization] Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regu… | No DOI | §11, Problem 11.2 p. 25, extension concerning separation",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.28581v1\n- Public source: https://arxiv.org/pdf/2611.28581v1\n- Source location: §11, Problem 11.3 p. 25\n- Note location: §4, (5) and its coefficient formula",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, (5) and its coefficient formula, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regular evaluation factors Sym^{m_i}(… | No DOI | §11, Problem 11.3 p. 25” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Fixes the normalization, ordering and direction of every transition.",
+    "references": [
+      "https://arxiv.org/abs/2611.28581v1",
+      "https://arxiv.org/pdf/2611.28581v1"
+    ],
+    "request": 2783,
+    "request_kind": "formalization",
+    "source_digest": "27006ad4b9e2ffadd9bc30077224f71edd5c7e2374a9c3b1eb3f339a53e2a38e",
+    "state": "preparing",
+    "statement": "Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regular evaluation factors Sym^{m_i}(F²) at distinct inversion orbits t_i ≠ ±1, with c_i=(1+t_i)²/(4t_i). For any two rows X,Y of (62), let S_{X,i},S_{Y,i} be their ordered local eigenvector matrices from (3). In lexicographic order the matrix from Y to X coordinates is ⊗_i Sym^{m_i}(S_{X,i}⁻¹S_{Y,i}). For local change [[a,b],[g,h]] the (ℓ,j) entry is [x^ℓ](a+gx)^{m_i−j}(b+hx)^j. The empty product is (1) and the change from Q to A is upper triangular.",
+    "target": null,
+    "title": "[Formalization] Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regular evaluation factors Sym^{m_i}(… | No DOI | §11, Problem 11.3 p. 25",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.28581v1\n- Public source: https://arxiv.org/pdf/2611.28581v1\n- Source location: (23) p. 7, Lemma 4.2 p. 9 and Corollary 10.3 p. 24\n- Note location: §4, Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regular ev… | No DOI | (23) p. 7, Lemma 4.2 p. 9 and Corollary 10.3 p. 24” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the joint calculation to the third basis even when a node is zero.",
+    "references": [
+      "https://arxiv.org/abs/2611.28581v1",
+      "https://arxiv.org/pdf/2611.28581v1"
+    ],
+    "request": 2784,
+    "request_kind": "formalization",
+    "source_digest": "93c0bd5d839a462b27a2d3cbf8e99e6a3bf4db3647ea24aa217662ec9045dda1",
+    "state": "preparing",
+    "statement": "Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regular evaluation factors Sym^{m_i}(F²) at distinct inversion orbits t_i ≠ ±1, with c_i=(1+t_i)²/(4t_i). For z=(t+t⁻¹)/2 each of z^kA,z^kB,z^k[A,B], k≥0, has a common tensor monomial eigenbasis with first r terms separating all lines. Use the A and B columns of (3) and the coordinate columns for [A,B] with eigenvalues ∓(t_i−t_i⁻¹). The same symmetric-power transition formula holds for all pairs.",
+    "target": null,
+    "title": "[Formalization] Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regular ev… | No DOI | (23) p. 7, Lemma 4.2 p. 9 and Corollary 10.3 p. 24",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.28581v1\n- Public source: https://arxiv.org/pdf/2611.28581v1\n- Source location: Lemma 3.3 p. 4 and Problems 11.2–11.3 p. 25\n- Note location: §4, Recovering the data from A,B",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, Recovering the data from A,B, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regular evaluatio… | No DOI | Lemma 3.3 p. 4 and Problems 11.2–11.3 p. 25” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Turns existence of the bases into reconstruction from the generator matrices.",
+    "references": [
+      "https://arxiv.org/abs/2611.28581v1",
+      "https://arxiv.org/pdf/2611.28581v1"
+    ],
+    "request": 2785,
+    "request_kind": "formalization",
+    "source_digest": "3b260c0bc11230c78e4c7c4dd0fc5f9231cb74fd62a0e522e79f8ab8a0df52f5",
+    "state": "preparing",
+    "statement": "Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regular evaluation factors Sym^{m_i}(F²) at distinct inversion orbits t_i ≠ ±1, with c_i=(1+t_i)²/(4t_i). For D_k=A_k−tr(A_k)I/dim V the least-degree monic polynomial Σp_k x^k satisfying Σp_k D_k=0 is ∏(x+c_i), including 1 for r=0. Vandermonde inversion recovers the local A actions, each with m_i+1 distinct eigenvalues. Normalized traces give the generator shifts. Either root of t+t⁻¹=4c_i−2 gives an equivalent model and every nonzero simultaneous generator intertwiner to V is invertible.",
+    "target": null,
+    "title": "[Formalization] Over an algebraically closed field of characteristic zero, let V be a nonzero finite-dimensional irreducible Onsager module. Write V as a character times r nontrivial regular evaluatio… | No DOI | Lemma 3.3 p. 4 and Problems 11.2–11.3 p. 25",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2407.10355\n- arXiv: https://arxiv.org/abs/2407.10355v1\n- Public source: https://arxiv.org/pdf/2407.10355v1\n- Source location: §4, p. 20, square-root growth conjecture\n- Note location: Theorem 1, equation (1)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, equation (1), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For k≥1 let W=0(10)^k0^(k−1)1(01)^(k−1)00(10)^(k−1)10^(k−1). For b in {0,1}^k put x=0 followed by the factors 1^(b_i)0 in order from i=0 through k−1. For 0≤j<k and … | DOI:10.48550/arxiv.2407.10355 | §4, p. 20, square-root growth conjecture” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides a uniform distinguishing family of size 2^k in a fixed binary host of length 8k−1.",
+    "references": [
+      "https://arxiv.org/abs/2407.10355v1",
+      "https://arxiv.org/pdf/2407.10355v1",
+      "https://doi.org/10.48550/arxiv.2407.10355"
+    ],
+    "request": 2786,
+    "request_kind": "formalization",
+    "source_digest": "fedb62dc8a510f01dee8644baa3e3861d5f00d4f4500aa877de478d869c0323e",
+    "state": "preparing",
+    "statement": "For k≥1 let W=0(10)^k0^(k−1)1(01)^(k−1)00(10)^(k−1)10^(k−1). For b in {0,1}^k put x=0 followed by the factors 1^(b_i)0 in order from i=0 through k−1. For 0≤j<k and y=0^j 1 0^(k−1−j), (xy)^2 is a scattered subword of W iff b_j=0.",
+    "target": null,
+    "title": "[Formalization] For k≥1 let W=0(10)^k0^(k−1)1(01)^(k−1)00(10)^(k−1)10^(k−1). For b in {0,1}^k put x=0 followed by the factors 1^(b_i)0 in order from i=0 through k−1. For 0≤j<k and … | DOI:10.48550/arxiv.2407.10355 | §4, p. 20, square-root growth conjecture",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2407.10355\n- arXiv: https://arxiv.org/abs/2407.10355v1\n- Public source: https://arxiv.org/pdf/2407.10355v1\n- Source location: §4, p. 20, square-root growth conjecture\n- Note location: Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n≥1, let α₂(n) and α(n) maximize the number of left quotients of {x : xx ≼ w} over words of length at most n on binary and arbitrary nonempty finite alphabets r… | DOI:10.48550/arxiv.2407.10355 | §4, p. 20, square-root growth conjecture” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Settles the growth order even with two letters.",
+    "references": [
+      "https://arxiv.org/abs/2407.10355v1",
+      "https://arxiv.org/pdf/2407.10355v1",
+      "https://doi.org/10.48550/arxiv.2407.10355"
+    ],
+    "request": 2787,
+    "request_kind": "formalization",
+    "source_digest": "15cec968f49914756d31e3d0f13dfcc0948fb74664a3d4606de83dec78120710",
+    "state": "preparing",
+    "statement": "For n≥1, let α₂(n) and α(n) maximize the number of left quotients of {x : xx ≼ w} over words of length at most n on binary and arbitrary nonempty finite alphabets respectively. Then 2^floor((n+1)/8) ≤ α₂(n) ≤ α(n) ≤ 2^n+1.",
+    "target": null,
+    "title": "[Formalization] For n≥1, let α₂(n) and α(n) maximize the number of left quotients of {x : xx ≼ w} over words of length at most n on binary and arbitrary nonempty finite alphabets r… | DOI:10.48550/arxiv.2407.10355 | §4, p. 20, square-root growth conjecture",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2407.10355\n- arXiv: https://arxiv.org/abs/2407.10355v1\n- Public source: https://arxiv.org/pdf/2407.10355v1\n- Source location: §2, Definition 2.1 p. 6 and §4 p. 20\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each fixed integer r≥2 and n≥1, the maxima over binary words and over all finite alphabets of κ({x : x^r ≼ w}) for |w|≤n lie between 2^floor((n+1)/(4r)) and 2^n+1. … | DOI:10.48550/arxiv.2407.10355 | §2, Definition 2.1 p. 6 and §4 p. 20” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the separation proof to every fixed higher root.",
+    "references": [
+      "https://arxiv.org/abs/2407.10355v1",
+      "https://arxiv.org/pdf/2407.10355v1",
+      "https://doi.org/10.48550/arxiv.2407.10355"
+    ],
+    "request": 2788,
+    "request_kind": "formalization",
+    "source_digest": "4013e6ab1b979831c372dc021ede266e0e528ced862050d343db0e6cb451adbf",
+    "state": "preparing",
+    "statement": "For each fixed integer r≥2 and n≥1, the maxima over binary words and over all finite alphabets of κ({x : x^r ≼ w}) for |w|≤n lie between 2^floor((n+1)/(4r)) and 2^n+1. For k≥1 prefixing W from (1) by (01)^(2k(r−2)) gives the same iff test with (xy)^r.",
+    "target": null,
+    "title": "[Formalization] For each fixed integer r≥2 and n≥1, the maxima over binary words and over all finite alphabets of κ({x : x^r ≼ w}) for |w|≤n lie between 2^floor((n+1)/(4r)) and 2^n+1. … | DOI:10.48550/arxiv.2407.10355 | §2, Definition 2.1 p. 6 and §4 p. 20",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Classify translation factorizations of K7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 2789,
+    "request_kind": "formalization",
+    "source_digest": "478cddd003ef900ca2ceee27d360c01b3edfdc333ef9f7557d551a50e0364fc9",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Classify translation factorizations of K7",
     "translations": {}
   }
 ]
