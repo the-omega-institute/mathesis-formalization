@@ -1,0 +1,1236 @@
+[
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229601\n- Source location: Revision 7, Formula line 8\n- Note location: Section 5, second generating function",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 5, second generating function, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For canonical three-colourings of n by 3 grids with exactly two monochromatic edges, Σ(n≥1) a_3(n)z^n=z(1+24z−108z²+74z³+137z⁴−127z⁵+8z⁶)/(1−5z+2z²)³. | No DOI | Revision 7, Formula line 8” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Confirms Barker’s empirical width-three numerator as well as the recurrence.",
+    "references": [
+      "https://oeis.org/A229601"
+    ],
+    "request": 2863,
+    "request_kind": "formalization",
+    "source_digest": "0fc7ee66dc2dac66eb5ef13a6a22d9a48182d8a2e901233bd25e3fb8ba8c770d",
+    "state": "preparing",
+    "statement": "For canonical three-colourings of n by 3 grids with exactly two monochromatic edges, Σ(n≥1) a_3(n)z^n=z(1+24z−108z²+74z³+137z⁴−127z⁵+8z⁶)/(1−5z+2z²)³.",
+    "target": null,
+    "title": "[Formalization] For canonical three-colourings of n by 3 grids with exactly two monochromatic edges, Σ(n≥1) a_3(n)z^n=z(1+24z−108z²+74z³+137z⁴−127z⁵+8z⁶)/(1−5z+2z²)³. | No DOI | Revision 7, Formula line 8",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.55630/mem.2026.55.078-084\n- arXiv: https://arxiv.org/abs/2601.06912v1\n- Public source: https://smb.math.bas.bg/mem/index.php/memjournal/article/download/233/187#page=2\n- Source location: Kristiyan Vasilev, The edge-isoperimetric inequality for powers of cycles, Mathematics and Education in Mathematics 55 (2026), §1, printed p. 79, after Theorem 1 and before Remark 1. The question concerns maximizers. The second value is an extension.\n- Note location: Corollary 2 and its proof, p. 2, specialized in Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2 and its proof, p. 2, specialized in Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers s ≥ 1, n ≥ 2s+3 and s+1 ≤ k ≤ n−s−1, the set U = {0,…,k−2} ∪ {k} in Z/nZ is a noninterva… | DOI:10.55630/mem.2026.55.078-084 | Kristiyan Vasilev, The edge-isoperimetric inequality for powers of cycles, Mathematics and Education” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "A witness closes the gap between the strict inequality and the exact optimum among nonintervals for every admissible power and size.",
+    "references": [
+      "https://arxiv.org/abs/2601.06912v1",
+      "https://doi.org/10.55630/mem.2026.55.078-084",
+      "https://smb.math.bas.bg/mem/index.php/memjournal/article/download/233/187#page=2"
+    ],
+    "request": 2864,
+    "request_kind": "formalization",
+    "source_digest": "51877e29d68caae73596804795a2e2f2cec3203da31de5c870b07ab6069f3da2",
+    "state": "preparing",
+    "statement": "For integers s ≥ 1, n ≥ 2s+3 and s+1 ≤ k ≤ n−s−1, the set U = {0,…,k−2} ∪ {k} in Z/nZ is a noninterval k-set with exactly sk−s(s+1)/2−1 induced edges in C_n^s. Thus the upper bound for nonintervals is attained.",
+    "target": null,
+    "title": "[Formalization] For integers s ≥ 1, n ≥ 2s+3 and s+1 ≤ k ≤ n−s−1, the set U = {0,…,k−2} ∪ {k} in Z/nZ is a noninterva… | DOI:10.55630/mem.2026.55.078-084 | Kristiyan Vasilev, The edge-isoperimetric inequality for powers of cycles, Mathematics and Education",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.jcta.2021.105403\n- arXiv: https://arxiv.org/abs/1911.05912v2\n- Public source: https://arxiv.org/pdf/1911.05912v2\n- Source location: §4, p. 9, Conjecture 4.1\n- Note location: Theorem 1, §1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, §1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite nonempty X,Y in a group with m=|XY|, 2|X|>m and 3|Y|>2m, H=X⁻¹X=YY⁻¹ is a subgroup of order m. For every x∈X,y∈Y the unique containing Latin subsquare of order m has ro… | DOI:10.1016/j.jcta.2021.105403 | §4, p. 9, Conjecture 4.1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Expose the subgroup order, coset formula and uniqueness beyond the existence conclusion.",
+    "references": [
+      "https://arxiv.org/abs/1911.05912v2",
+      "https://arxiv.org/pdf/1911.05912v2",
+      "https://doi.org/10.1016/j.jcta.2021.105403"
+    ],
+    "request": 2865,
+    "request_kind": "formalization",
+    "source_digest": "2b04f8abb1cdc0630bb1a764121090fe58f45078e5be3bb80230881806a6d583",
+    "state": "preparing",
+    "statement": "For finite nonempty X,Y in a group with m=|XY|, 2|X|>m and 3|Y|>2m, H=X⁻¹X=YY⁻¹ is a subgroup of order m. For every x∈X,y∈Y the unique containing Latin subsquare of order m has rows xH, columns Hy and symbols xHy=XY.",
+    "target": null,
+    "title": "[Formalization] For finite nonempty X,Y in a group with m=|XY|, 2|X|>m and 3|Y|>2m, H=X⁻¹X=YY⁻¹ is a subgroup of order m. For every x∈X,y∈Y the unique containing Latin subsquare of order m has ro… | DOI:10.1016/j.jcta.2021.105403 | §4, p. 9, Conjecture 4.1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/0706.0635v2\n- Public source: https://arxiv.org/pdf/0706.0635v2\n- Source location: Corollary 16, equation (12), p. 12\n- Note location: Lemma 2, §2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, §2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For nonempty subsets P,Q of a finite group with 1∈Q and K=⟨Q⟩, either PQ=PK or 2|PQ|≥2|P|+|Q|. | No DOI | Corollary 16, equation (12), p. 12” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Package expansion for a right factor generating any subgroup.",
+    "references": [
+      "https://arxiv.org/abs/0706.0635v2",
+      "https://arxiv.org/pdf/0706.0635v2"
+    ],
+    "request": 2866,
+    "request_kind": "formalization",
+    "source_digest": "8494ad21250b5b16aadfe00d1aa825d7453e3a2a5b3b556fcb0929b05895f2ec",
+    "state": "preparing",
+    "statement": "For nonempty subsets P,Q of a finite group with 1∈Q and K=⟨Q⟩, either PQ=PK or 2|PQ|≥2|P|+|Q|.",
+    "target": null,
+    "title": "[Formalization] For nonempty subsets P,Q of a finite group with 1∈Q and K=⟨Q⟩, either PQ=PK or 2|PQ|≥2|P|+|Q|. | No DOI | Corollary 16, equation (12), p. 12",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.jcta.2021.105403\n- arXiv: https://arxiv.org/abs/1911.05912v2\n- Public source: https://arxiv.org/pdf/1911.05912v2\n- Source location: §4, p. 9, Conjecture 4.1 and Examples 4.1–4.2\n- Note location: Corollary 3, §3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, §3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For 0≤s≤t≤1, every finite nonempty rectangle in every group table with m distinct symbols and sorted side lengths a≤b satisfying a≥sm, b≥tm extends to a Latin… | DOI:10.1016/j.jcta.2021.105403 | §4, p. 9, Conjecture 4.1 and Examples 4.1–4.2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Include both orientations and optimality of the thresholds.",
+    "references": [
+      "https://arxiv.org/abs/1911.05912v2",
+      "https://arxiv.org/pdf/1911.05912v2",
+      "https://doi.org/10.1016/j.jcta.2021.105403"
+    ],
+    "request": 2867,
+    "request_kind": "formalization",
+    "source_digest": "c604bee762375b255bcb36f05ad51684eccf9e377b790ad20adf779de60b8123",
+    "state": "preparing",
+    "statement": "For 0≤s≤t≤1, every finite nonempty rectangle in every group table with m distinct symbols and sorted side lengths a≤b satisfying a≥sm, b≥tm extends to a Latin subsquare of order m if and only if s>1/2 and t>2/3, where the equivalence concerns the universal guarantee.",
+    "target": null,
+    "title": "[Formalization] For 0≤s≤t≤1, every finite nonempty rectangle in every group table with m distinct symbols and sorted side lengths a≤b satisfying a≥sm, b≥tm extends to a Latin… | DOI:10.1016/j.jcta.2021.105403 | §4, p. 9, Conjecture 4.1 and Examples 4.1–4.2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.jcta.2021.105403\n- arXiv: https://arxiv.org/abs/1911.05912v2\n- Public source: https://arxiv.org/pdf/1911.05912v2\n- Source location: §4, p. 9, Examples 4.1–4.2\n- Note location: Corollary 3, necessity proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, necessity proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In the additive integers neither {0}×{0,1} nor {0,1}×{0,−1} extends to a Latin subsquare on its own symbol set. | DOI:10.1016/j.jcta.2021.105403 | §4, p. 9, Examples 4.1–4.2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Give concrete sharpness witnesses.",
+    "references": [
+      "https://arxiv.org/abs/1911.05912v2",
+      "https://arxiv.org/pdf/1911.05912v2",
+      "https://doi.org/10.1016/j.jcta.2021.105403"
+    ],
+    "request": 2868,
+    "request_kind": "formalization",
+    "source_digest": "08038ffa12b22fd62ceb125e6e8ab79755d685bfb2d49e78e30e2440443ab28c",
+    "state": "preparing",
+    "statement": "In the additive integers neither {0}×{0,1} nor {0,1}×{0,−1} extends to a Latin subsquare on its own symbol set.",
+    "target": null,
+    "title": "[Formalization] In the additive integers neither {0}×{0,1} nor {0,1}×{0,−1} extends to a Latin subsquare on its own symbol set. | DOI:10.1016/j.jcta.2021.105403 | §4, p. 9, Examples 4.1–4.2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.jcta.2021.105403\n- arXiv: https://arxiv.org/abs/1911.05912v2\n- Public source: https://arxiv.org/pdf/1911.05912v2\n- Source location: §4, p. 9, question immediately before Conjecture 4.1 (single rectangle)\n- Note location: Corollary 4, §3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, §3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In any group table let a nonempty family of finite rectangles have symbol union Z of finite positive size m. If every shorter side e… | DOI:10.1016/j.jcta.2021.105403 | §4, p. 9, question immediately before Conjecture 4.1 (single rectangle)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extend the single rectangle criterion to a family with a common symbol bound.",
+    "references": [
+      "https://arxiv.org/abs/1911.05912v2",
+      "https://arxiv.org/pdf/1911.05912v2",
+      "https://doi.org/10.1016/j.jcta.2021.105403"
+    ],
+    "request": 2869,
+    "request_kind": "formalization",
+    "source_digest": "dfb3bbdbea4433b5b009920e2259805aadcbdc106452fe5fb5c9c4955b69917e",
+    "state": "preparing",
+    "statement": "In any group table let a nonempty family of finite rectangles have symbol union Z of finite positive size m. If every shorter side exceeds m/2 and every longer side exceeds 2m/3, each rectangle uses all of Z and extends uniquely on Z. Extensions sharing a row or column coincide.",
+    "target": null,
+    "title": "[Formalization] In any group table let a nonempty family of finite rectangles have symbol union Z of finite positive size m. If every shorter side e… | DOI:10.1016/j.jcta.2021.105403 | §4, p. 9, question immediately before Conjecture 4.1 (single rectangle)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.jcta.2021.105403\n- arXiv: https://arxiv.org/abs/1911.05912v2\n- Public source: https://arxiv.org/pdf/1911.05912v2\n- Source location: §4, p. 9, Conjecture 4.1 (two factors)\n- Note location: §3, paragraph following Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, paragraph following Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite nonempty X,S,Y in a group, m=|XSY|, 2|X|>m and 3|Y|>2m imply XsY=XSY for all s∈S and all rectangles (Xs)×Y have the same unique order-m extension. | DOI:10.1016/j.jcta.2021.105403 | §4, p. 9, Conjecture 4.1 (two factors)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Express invariance under choice of middle factor.",
+    "references": [
+      "https://arxiv.org/abs/1911.05912v2",
+      "https://arxiv.org/pdf/1911.05912v2",
+      "https://doi.org/10.1016/j.jcta.2021.105403"
+    ],
+    "request": 2870,
+    "request_kind": "formalization",
+    "source_digest": "58742420de468c4a5defc0ec87e7e82f3e8e68d9c9fa87a3bca33168a5ca3cb6",
+    "state": "preparing",
+    "statement": "For finite nonempty X,S,Y in a group, m=|XSY|, 2|X|>m and 3|Y|>2m imply XsY=XSY for all s∈S and all rectangles (Xs)×Y have the same unique order-m extension.",
+    "target": null,
+    "title": "[Formalization] For finite nonempty X,S,Y in a group, m=|XSY|, 2|X|>m and 3|Y|>2m imply XsY=XSY for all s∈S and all rectangles (Xs)×Y have the same unique order-m extension. | DOI:10.1016/j.jcta.2021.105403 | §4, p. 9, Conjecture 4.1 (two factors)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2404.17428v1\n- Public source: https://arxiv.org/pdf/2404.17428v1\n- Source location: §4, Definitions 14–15 and existence comment, pp. 7–8\n- Note location: Theorem 1, existence clause",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, existence clause, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers n ≥ 2 and n−1 ≤ m ≤ n(n−1)/2 there is a simple graph with n vertices and m edges having a universal vertex u such that all degrees in G−u equal q or q+1, q = floo… | No DOI | §4, Definitions 14–15 and existence comment, pp. 7–8” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides the extremizer for each feasible pair of parameters.",
+    "references": [
+      "https://arxiv.org/abs/2404.17428v1",
+      "https://arxiv.org/pdf/2404.17428v1"
+    ],
+    "request": 2871,
+    "request_kind": "formalization",
+    "source_digest": "3ea6b9ea74ce075df97ba87169d7b805b4959e90390304f0de9a8bac8a896b97",
+    "state": "preparing",
+    "statement": "For integers n ≥ 2 and n−1 ≤ m ≤ n(n−1)/2 there is a simple graph with n vertices and m edges having a universal vertex u such that all degrees in G−u equal q or q+1, q = floor(2(m−n+1)/(n−1)).",
+    "target": null,
+    "title": "[Formalization] For integers n ≥ 2 and n−1 ≤ m ≤ n(n−1)/2 there is a simple graph with n vertices and m edges having a universal vertex u such that all degrees in G−u equal q or q+1, q = floo… | No DOI | §4, Definitions 14–15 and existence comment, pp. 7–8",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2404.17428v1\n- Public source: https://arxiv.org/pdf/2404.17428v1\n- Source location: §4, Corollary 18, p. 9 and §5, p. 10 (bound refined here)\n- Note location: Lemma 2, equation (1)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, equation (1), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every spanning tree T of a finite connected simple graph H of order n ≥ 2 and size m, put N=n−1, 2(m−N)=qN+r with 0≤r<N and B=Nq(q−1)/2+qr. Let d_e count chord paths … | No DOI | §4, Corollary 18, p. 9 and §5, p. 10 (bound refined here)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates the two sources of strict inequality and characterizes equality.",
+    "references": [
+      "https://arxiv.org/abs/2404.17428v1",
+      "https://arxiv.org/pdf/2404.17428v1"
+    ],
+    "request": 2872,
+    "request_kind": "formalization",
+    "source_digest": "edac2d5400c9e6b35dfea26504e7ac5d3069e6e9ce6c01c77244c2fdc611824a",
+    "state": "preparing",
+    "statement": "For every spanning tree T of a finite connected simple graph H of order n ≥ 2 and size m, put N=n−1, 2(m−N)=qN+r with 0≤r<N and B=Nq(q−1)/2+qr. Let d_e count chord paths with terminal edge e and X count unordered pairs of distinct chord paths sharing an edge but no common terminal edge. The number I of such path pairs sharing an edge regardless of terminals satisfies I−B=X+Σ_e(d_e−q)(d_e−q−1)/2. Thus I=B iff X=0 and all d_e lie in {q,q+1}.",
+    "target": null,
+    "title": "[Formalization] For every spanning tree T of a finite connected simple graph H of order n ≥ 2 and size m, put N=n−1, 2(m−N)=qN+r with 0≤r<N and B=Nq(q−1)/2+qr. Let d_e count chord paths … | No DOI | §4, Corollary 18, p. 9 and §5, p. 10 (bound refined here)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2404.17428v1\n- Public source: https://arxiv.org/pdf/2404.17428v1\n- Source location: §5, pp. 9–10, short cycles and distribution among bonds (quantitative refinement)\n- Note location: Corollary 3 and following example",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3 and following example, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a connected simple n-vertex m-edge graph with n≥2, put N=n−1 and 2(m−N)=qN+r, 0≤r<N. If q≥3 a spanning tree scores Nq(q−1)/2+qr iff all fundam… | No DOI | §5, pp. 9–10, short cycles and distribution among bonds (quantitative refinement)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies a sharp threshold for triangle rigidity.",
+    "references": [
+      "https://arxiv.org/abs/2404.17428v1",
+      "https://arxiv.org/pdf/2404.17428v1"
+    ],
+    "request": 2873,
+    "request_kind": "formalization",
+    "source_digest": "8c449a26ef2b23ac5804d438c3a29d4b67b0a69324e84a58197a949840f943cc",
+    "state": "preparing",
+    "statement": "For a connected simple n-vertex m-edge graph with n≥2, put N=n−1 and 2(m−N)=qN+r, 0≤r<N. If q≥3 a spanning tree scores Nq(q−1)/2+qr iff all fundamental cycles are triangles and every tree edge occurs in q or q+1 of them. For the path tree in K4, q=2, r=0, score=3 and a fundamental cycle has length four.",
+    "target": null,
+    "title": "[Formalization] For a connected simple n-vertex m-edge graph with n≥2, put N=n−1 and 2(m−N)=qN+r, 0≤r<N. If q≥3 a spanning tree scores Nq(q−1)/2+qr iff all fundam… | No DOI | §5, pp. 9–10, short cycles and distribution among bonds (quantitative refinement)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2404.17428v1\n- Public source: https://arxiv.org/pdf/2404.17428v1\n- Source location: §4, p. 8, last paragraph on nonexclusive minimizers\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every n≥6, two vertex-disjoint triangles joined by a path of length n−5 with new internal vertices give a connected simple n-vertex graph without a universal vertex and wit… | No DOI | §4, p. 8, last paragraph on nonexclusive minimizers” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the observed ties to infinitely many orders.",
+    "references": [
+      "https://arxiv.org/abs/2404.17428v1",
+      "https://arxiv.org/pdf/2404.17428v1"
+    ],
+    "request": 2874,
+    "request_kind": "formalization",
+    "source_digest": "5cff155f863456b1462e29928d9bbbb8f3bccf884665fa6e1c7ebbc4767d13dc",
+    "state": "preparing",
+    "statement": "For every n≥6, two vertex-disjoint triangles joined by a path of length n−5 with new internal vertices give a connected simple n-vertex graph without a universal vertex and with intersection number zero, attaining the fixed-size bound.",
+    "target": null,
+    "title": "[Formalization] For every n≥6, two vertex-disjoint triangles joined by a path of length n−5 with new internal vertices give a connected simple n-vertex graph without a universal vertex and wit… | No DOI | §4, p. 8, last paragraph on nonexclusive minimizers",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2301.07643v2\n- Public source: https://arxiv.org/pdf/2301.07643v2\n- Source location: §4 Question 1 p. 12, Table 2 p. 15 and §7 successor conjecture p. 18\n- Note location: Theorem 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every even n≥4 let D be K_n with a perfect matching removed and D+ restore any one missing edge. With B=(n−1)(n−4)(n−5)/2+(n−4)(n−2), the minimum numbers o… | No DOI | §4 Question 1 p. 12, Table 2 p. 15 and §7 successor conjecture p. 18” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives exact minima and the corrected range of the proposed strict drop.",
+    "references": [
+      "https://arxiv.org/abs/2301.07643v2",
+      "https://arxiv.org/pdf/2301.07643v2"
+    ],
+    "request": 2875,
+    "request_kind": "formalization",
+    "source_digest": "5accf457cf7c6820550ac54df3c16d1a87418e9d8165f7d0aa16f22721766cab",
+    "state": "preparing",
+    "statement": "For every even n≥4 let D be K_n with a perfect matching removed and D+ restore any one missing edge. With B=(n−1)(n−4)(n−5)/2+(n−4)(n−2), the minimum numbers of unordered intersecting fundamental cycle pairs are I(D)=B+(n−3)(n−5)+1 and I(D+)=B+2n−7. Hence I(D)>I(D+) iff n≥8, with the reverse strict inequality for n=4,6.",
+    "target": null,
+    "title": "[Formalization] For every even n≥4 let D be K_n with a perfect matching removed and D+ restore any one missing edge. With B=(n−1)(n−4)(n−5)/2+(n−4)(n−2), the minimum numbers o… | No DOI | §4 Question 1 p. 12, Table 2 p. 15 and §7 successor conjecture p. 18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2301.07643v2\n- Public source: https://arxiv.org/pdf/2301.07643v2\n- Source location: §5, Question 2 and Table 3, p. 16\n- Note location: Proposition 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In the simple graph on 0,…,5 with edges 01,02,03,04,12,13,15,24,35 the spanning tree with edges 01,02,04,13,15 scores 3 and every spanning tree of maximum degree 4 scores 4. No optimal spanning … | No DOI | §5, Question 2 and Table 3, p. 16” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives a small explicit witness for the reported negative answer.",
+    "references": [
+      "https://arxiv.org/abs/2301.07643v2",
+      "https://arxiv.org/pdf/2301.07643v2"
+    ],
+    "request": 2876,
+    "request_kind": "formalization",
+    "source_digest": "fb720b1367e1519fa89fd57f424626dec77af7788227c8a05ff2055850bde320",
+    "state": "preparing",
+    "statement": "In the simple graph on 0,…,5 with edges 01,02,03,04,12,13,15,24,35 the spanning tree with edges 01,02,04,13,15 scores 3 and every spanning tree of maximum degree 4 scores 4. No optimal spanning tree preserves the maximum degree.",
+    "target": null,
+    "title": "[Formalization] In the simple graph on 0,…,5 with edges 01,02,03,04,12,13,15,24,35 the spanning tree with edges 01,02,04,13,15 scores 3 and every spanning tree of maximum degree 4 scores 4. No optimal spanning … | No DOI | §5, Question 2 and Table 3, p. 16",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2301.07643v2\n- Public source: https://arxiv.org/pdf/2301.07643v2\n- Source location: p. 8, observation on the minimum curve\n- Note location: Section 3, Corollary (minimum as a function of size)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, Corollary (minimum as a function of size), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n≥2 and n−1≤m<n(n−1)/2, put N=n−1 and ν=m−N. The minimum intersection number over connected simple graphs of order n and size m+1 minus that at size m equals floor(2ν/N)+floor((2ν+1)/N)… | No DOI | p. 8, observation on the minimum curve” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Makes the increments exact and distinguishes the minimum over graphs from the effect of adding an edge to a specified graph.",
+    "references": [
+      "https://arxiv.org/abs/2301.07643v2",
+      "https://arxiv.org/pdf/2301.07643v2"
+    ],
+    "request": 2877,
+    "request_kind": "formalization",
+    "source_digest": "681b919b378d80943a2a47e056cb7c2cc347d736e6d3f0ae1b286c9066f4c060",
+    "state": "preparing",
+    "statement": "For n≥2 and n−1≤m<n(n−1)/2, put N=n−1 and ν=m−N. The minimum intersection number over connected simple graphs of order n and size m+1 minus that at size m equals floor(2ν/N)+floor((2ν+1)/N), hence is nonnegative.",
+    "target": null,
+    "title": "[Formalization] For n≥2 and n−1≤m<n(n−1)/2, put N=n−1 and ν=m−N. The minimum intersection number over connected simple graphs of order n and size m+1 minus that at size m equals floor(2ν/N)+floor((2ν+1)/N)… | No DOI | p. 8, observation on the minimum curve",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1008.3094v2\n- Public source: https://arxiv.org/pdf/1008.3094v2\n- Source location: p. 1, equations (1) and (3), specialized to chromatic symmetric functions\n- Note location: §2, first paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, first paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite simple graph G and partition λ of its order, at each q≥ℓ(λ) the ordinary coefficient [s_λ]X_G equals [x^(λ+δ)]ΔX_G(x₁,…,x_q), with λ zero… | No DOI | p. 1, equations (1) and (3), specialized to chromatic symmetric functions” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects stable finite coefficients to the ordinary function.",
+    "references": [
+      "https://arxiv.org/abs/1008.3094v2",
+      "https://arxiv.org/pdf/1008.3094v2"
+    ],
+    "request": 2878,
+    "request_kind": "formalization",
+    "source_digest": "6775c873e53a2cef02b7d2e57e35bbe2a4eb5de2003ed856bac3191b66c3f6f5",
+    "state": "preparing",
+    "statement": "For every finite simple graph G and partition λ of its order, at each q≥ℓ(λ) the ordinary coefficient [s_λ]X_G equals [x^(λ+δ)]ΔX_G(x₁,…,x_q), with λ zero-padded, δ_i=q−i and Δ=det(x_i^(q−j)). It vanishes if q<χ(G).",
+    "target": null,
+    "title": "[Formalization] For every finite simple graph G and partition λ of its order, at each q≥ℓ(λ) the ordinary coefficient [s_λ]X_G equals [x^(λ+δ)]ΔX_G(x₁,…,x_q), with λ zero… | No DOI | p. 1, equations (1) and (3), specialized to chromatic symmetric functions",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2606.10176v2\n- Public source: https://arxiv.org/pdf/2606.10176v2\n- Source location: §1.2, p. 2, first and last paragraphs, Schur analogue of the simultaneous negativity question (extension)\n- Note location: Theorem 1 and §2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and §2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For positive decreasing (weakly) part sizes μ of length r≥1, the length-r Schur support of X_{K_μ} has size ≤r!, with equality … | No DOI | §1.2, p. 2, first and last paragraphs, Schur analogue of the simultaneous negativity question (exten” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the support bound and both directions of its equality criterion.",
+    "references": [
+      "https://arxiv.org/abs/2606.10176v2",
+      "https://arxiv.org/pdf/2606.10176v2"
+    ],
+    "request": 2879,
+    "request_kind": "formalization",
+    "source_digest": "8369293cbeaa6bb5f4dbe9d3e239ece4eef028e41f13c812df287f4455200e13",
+    "state": "preparing",
+    "statement": "For positive decreasing (weakly) part sizes μ of length r≥1, the length-r Schur support of X_{K_μ} has size ≤r!, with equality iff μ_i−μ_{i+1}≥r for every i<r. In equality the distinct indices λ_i=μ_i+i−σ(i), σ∈S_r, have coefficient sgn(σ).",
+    "target": null,
+    "title": "[Formalization] For positive decreasing (weakly) part sizes μ of length r≥1, the length-r Schur support of X_{K_μ} has size ≤r!, with equality … | No DOI | §1.2, p. 2, first and last paragraphs, Schur analogue of the simultaneous negativity question (exten",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2606.10176v2\n- Public source: https://arxiv.org/pdf/2606.10176v2\n- Source location: §1.2, p. 2, first and last paragraphs, Schur analogue of the simultaneous negativity question (extension)\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For r≥2 a complete r-partite graph with positive parts and r! length-r support has r!/2 negative coefficients and r!/2 positive… | No DOI | §1.2, p. 2, first and last paragraphs, Schur analogue of the simultaneous negativity question (exten” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives extremal order and simultaneous sign counts.",
+    "references": [
+      "https://arxiv.org/abs/2606.10176v2",
+      "https://arxiv.org/pdf/2606.10176v2"
+    ],
+    "request": 2880,
+    "request_kind": "formalization",
+    "source_digest": "525fbf3dce5830a2d967d850b5c40e8cc0364f936619972ac7828eac4cee9e8f",
+    "state": "preparing",
+    "statement": "For r≥2 a complete r-partite graph with positive parts and r! length-r support has r!/2 negative coefficients and r!/2 positive ones at that length. The minimum order attaining this support is r+r·binom(r,2), attained by μ_i=1+(r−i)r.",
+    "target": null,
+    "title": "[Formalization] For r≥2 a complete r-partite graph with positive parts and r! length-r support has r!/2 negative coefficients and r!/2 positive… | No DOI | §1.2, p. 2, first and last paragraphs, Schur analogue of the simultaneous negativity question (exten",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2606.10176v2\n- Public source: https://arxiv.org/pdf/2606.10176v2\n- Source location: §1.2, p. 2, first and last paragraphs, Schur analogue of the simultaneous negativity question (extension)\n- Note location: Proposition 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For partitions μ,λ of equal size and length r≥1, cut at all equal prefix sums. Then [s_λ]X_{K_μ}=M(μ)∏_I C(λ_I,μ_I), where M is… | No DOI | §1.2, p. 2, first and last paragraphs, Schur analogue of the simultaneous negativity question (exten” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Allows arbitrary internal differences between successive equalities.",
+    "references": [
+      "https://arxiv.org/abs/2606.10176v2",
+      "https://arxiv.org/pdf/2606.10176v2"
+    ],
+    "request": 2881,
+    "request_kind": "formalization",
+    "source_digest": "00e8c0f4d2cc67e9e423ff86692cc5bbb3dd19b5128b4b5e16c55bcd82cce07d",
+    "state": "preparing",
+    "statement": "For partitions μ,λ of equal size and length r≥1, cut at all equal prefix sums. Then [s_λ]X_{K_μ}=M(μ)∏_I C(λ_I,μ_I), where M is the product of part multiplicity factorials and C(u,v) sums sgn(σ) over permutations of local positions with (u_i+σ(i)−i) rearranging v.",
+    "target": null,
+    "title": "[Formalization] For partitions μ,λ of equal size and length r≥1, cut at all equal prefix sums. Then [s_λ]X_{K_μ}=M(μ)∏_I C(λ_I,μ_I), where M is… | No DOI | §1.2, p. 2, first and last paragraphs, Schur analogue of the simultaneous negativity question (exten",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2606.10176v2\n- Public source: https://arxiv.org/pdf/2606.10176v2\n- Source location: §1.2, p. 2, first and last paragraphs, Schur analogue of the simultaneous negativity question (extension)\n- Note location: Corollary 4 and following paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4 and following paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For μ=(2r−1,2r−3,…,1), r≥1, replacing consecutive blocks of lengths d_j by their means gives 2^(r−1) distinct λ with [s_λ]X_{K_… | No DOI | §1.2, p. 2, first and last paragraphs, Schur analogue of the simultaneous negativity question (exten” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Exhibits simultaneous signed coefficients on r² vertices.",
+    "references": [
+      "https://arxiv.org/abs/2606.10176v2",
+      "https://arxiv.org/pdf/2606.10176v2"
+    ],
+    "request": 2882,
+    "request_kind": "formalization",
+    "source_digest": "e2232afc7f5d81328fb3eebdc8fda21ba6bfc3ec4e63753d2f85accac91a6635",
+    "state": "preparing",
+    "statement": "For μ=(2r−1,2r−3,…,1), r≥1, replacing consecutive blocks of lengths d_j by their means gives 2^(r−1) distinct λ with [s_λ]X_{K_μ}=(−1)^(Σ_j binom(d_j,2)). Blocks consisting of j doubletons and r−2j singletons give binom(r−j,j) such indices for every integer 0≤2j≤r.",
+    "target": null,
+    "title": "[Formalization] For μ=(2r−1,2r−3,…,1), r≥1, replacing consecutive blocks of lengths d_j by their means gives 2^(r−1) distinct λ with [s_λ]X_{K_… | No DOI | §1.2, p. 2, first and last paragraphs, Schur analogue of the simultaneous negativity question (exten",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2606.10176v2\n- Public source: https://arxiv.org/pdf/2606.10176v2\n- Source location: §1.2, p. 2, first and last paragraphs, Schur analogue of the simultaneous negativity question (extension)\n- Note location: Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] If λ is a partition and μ is obtained by moving one cell from last to first row of each of several disjoint intervals of at lea… | No DOI | §1.2, p. 2, first and last paragraphs, Schur analogue of the simultaneous negativity question (exten” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends one transfer to disjoint intervals.",
+    "references": [
+      "https://arxiv.org/abs/2606.10176v2",
+      "https://arxiv.org/pdf/2606.10176v2"
+    ],
+    "request": 2883,
+    "request_kind": "formalization",
+    "source_digest": "cf3df2894ee9e41c68612e26109ba4b33c5531bd019e7994d6eb441620ca2494",
+    "state": "preparing",
+    "statement": "If λ is a partition and μ is obtained by moving one cell from last to first row of each of several disjoint intervals of at least two rows, preserving partition order and positive length, [s_λ]X_{K_μ} equals M(μ) times the product of local sums of (−1)^|F| over adjacent matchings F whose replacements (a,b)↦(a+1,b−1) give the local μ multiset.",
+    "target": null,
+    "title": "[Formalization] If λ is a partition and μ is obtained by moving one cell from last to first row of each of several disjoint intervals of at lea… | No DOI | §1.2, p. 2, first and last paragraphs, Schur analogue of the simultaneous negativity question (exten",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.25054974\n- Public source: https://doi.org/10.5281/zenodo.25054974\n- Source location: Proposition 4.1, equations (9)–(10), pp. 3–4 for the transfer rule\n- Note location: Corollary 6 and §5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6 and §5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every nonhook λ of n with r positive rows, any maximal repeated block [l,h] of value ≥2, or [1,2] if none exists, gives by transfer h→l … | DOI:10.5281/zenodo.25054974 | Proposition 4.1, equations (9)–(10), pp. 3–4 for the transfer rule” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds the universal block choice, claw and optimality assertions to the existential finite theorem.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.25054974"
+    ],
+    "request": 2884,
+    "request_kind": "formalization",
+    "source_digest": "3f18314beeea7fecc8d26bbd490ca45929393f1b76bf8394e38b2f11d6b03eef",
+    "state": "preparing",
+    "statement": "For every nonhook λ of n with r positive rows, any maximal repeated block [l,h] of value ≥2, or [1,2] if none exists, gives by transfer h→l a connected K_μ containing an induced claw with ordinary coefficient −(h−l)M(μ) and chromatic number r, maximal for negativity at λ.",
+    "target": null,
+    "title": "[Formalization] For every nonhook λ of n with r positive rows, any maximal repeated block [l,h] of value ≥2, or [1,2] if none exists, gives by transfer h→l … | DOI:10.5281/zenodo.25054974 | Proposition 4.1, equations (9)–(10), pp. 3–4 for the transfer rule",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1404.7531v4\n- Public source: https://arxiv.org/pdf/1404.7531v4\n- Source location: Theorem 1.1, pp. 1–2 for the hook direction\n- Note location: Corollary 6, final sentence and proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, final sentence and proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each simple graph G of order n≥1 and 1≤k≤n, [s_(k,1^(n−k))]X_G=Σ_{j=1}^n binom(j−1,k−1)a_j where a_j counts acyclic orientations with j sinks. Thus exactly hooks are nonnegative on… | No DOI | Theorem 1.1, pp. 1–2 for the hook direction” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Combines the hook direction with the nonhook witnesses.",
+    "references": [
+      "https://arxiv.org/abs/1404.7531v4",
+      "https://arxiv.org/pdf/1404.7531v4"
+    ],
+    "request": 2885,
+    "request_kind": "formalization",
+    "source_digest": "dcf92e8c77d0bf40527f87deaa53eef5f419aaba82c73b8a212315275d0bd1d9",
+    "state": "preparing",
+    "statement": "For each simple graph G of order n≥1 and 1≤k≤n, [s_(k,1^(n−k))]X_G=Σ_{j=1}^n binom(j−1,k−1)a_j where a_j counts acyclic orientations with j sinks. Thus exactly hooks are nonnegative on every simple graph of their order.",
+    "target": null,
+    "title": "[Formalization] For each simple graph G of order n≥1 and 1≤k≤n, [s_(k,1^(n−k))]X_G=Σ_{j=1}^n binom(j−1,k−1)a_j where a_j counts acyclic orientations with j sinks. Thus exactly hooks are nonnegative on… | No DOI | Theorem 1.1, pp. 1–2 for the hook direction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.16504v1\n- Public source: https://arxiv.org/pdf/2612.16504v1\n- Source location: Theorem 3, p. 2\n- Note location: §4, last paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, last paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For nonhook λ, transfer from the last row of length λ₂ to row one to form μ. Then [s_λ]X_{K_μ}=−M(μ) times the number of adjacent occurrences of (λ₁,λ₂) in λ. | No DOI | Theorem 3, p. 2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Treats a transfer crossing unequal row lengths.",
+    "references": [
+      "https://arxiv.org/abs/2612.16504v1",
+      "https://arxiv.org/pdf/2612.16504v1"
+    ],
+    "request": 2886,
+    "request_kind": "formalization",
+    "source_digest": "825b030635cc809a14f76814474f1eccb6fa527375aef399e0dca72362126b33",
+    "state": "preparing",
+    "statement": "For nonhook λ, transfer from the last row of length λ₂ to row one to form μ. Then [s_λ]X_{K_μ}=−M(μ) times the number of adjacent occurrences of (λ₁,λ₂) in λ.",
+    "target": null,
+    "title": "[Formalization] For nonhook λ, transfer from the last row of length λ₂ to row one to form μ. Then [s_λ]X_{K_μ}=−M(μ) times the number of adjacent occurrences of (λ₁,λ₂) in λ. | No DOI | Theorem 3, p. 2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.38074v1\n- Public source: https://arxiv.org/pdf/2609.38074v1\n- Source location: §6.2.1 (6.9)–(6.10) and §6.2.2 (6.12)–(6.13), pp. 32–35\n- Note location: §2, (2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, (2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For open spin s∈{1,3/2,2,…}, L≥2, H the sum of singlet projections and T the bond sum with arbitrary real coefficients c_j on pair spins 1≤j<2s, let m,M and m′,M′ be the co… | No DOI | §6.2.1 (6.9)–(6.10) and §6.2.2 (6.12)–(6.13), pp. 32–35” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the two edges including their signs for indefinite perturbations.",
+    "references": [
+      "https://arxiv.org/abs/2609.38074v1",
+      "https://arxiv.org/pdf/2609.38074v1"
+    ],
+    "request": 2887,
+    "request_kind": "formalization",
+    "source_digest": "5bc8e8953aed1cb0e90df1f5ffa2fcfd06da8d086ce448c9f8e7c9adde24643e",
+    "state": "preparing",
+    "statement": "For open spin s∈{1,3/2,2,…}, L≥2, H the sum of singlet projections and T the bond sum with arbitrary real coefficients c_j on pair spins 1≤j<2s, let m,M and m′,M′ be the compression extrema of T on the ground and first excited spaces of H. The one-sided slopes at zero of the ordered D_L to D_L+1 spacing of H−εT exist and equal m−M′ and M−m′, respectively, where D_L=dim ker H.",
+    "target": null,
+    "title": "[Formalization] For open spin s∈{1,3/2,2,…}, L≥2, H the sum of singlet projections and T the bond sum with arbitrary real coefficients c_j on pair spins 1≤j<2s, let m,M and m′,M′ be the co… | No DOI | §6.2.1 (6.9)–(6.10) and §6.2.2 (6.12)–(6.13), pp. 32–35",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.38074v1\n- Public source: https://arxiv.org/pdf/2609.38074v1\n- Source location: Corollary 2.4 p. 8 and (4.1)–(4.3) p. 18\n- Note location: Lemma 2, (3)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, (3), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the above open chain, d=2s+1, γ=1−2cos(π/L)/d, σ=(−1)^(2s), let C_i insert a normalized singlet on bond i. The map U=γ^(−1/2)∑ᵢ√(2/L)(−σ)^(i−1)sin(πi/L)C_i is unitary from the length … | No DOI | Corollary 2.4 p. 8 and (4.1)–(4.3) p. 18” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Transfers both spectral extrema with a length-independent error.",
+    "references": [
+      "https://arxiv.org/abs/2609.38074v1",
+      "https://arxiv.org/pdf/2609.38074v1"
+    ],
+    "request": 2888,
+    "request_kind": "formalization",
+    "source_digest": "917ae1324caa7a8e4391d9533c766bac1e4c038fd14337051f267ae3b8d2fbbd",
+    "state": "preparing",
+    "statement": "For the above open chain, d=2s+1, γ=1−2cos(π/L)/d, σ=(−1)^(2s), let C_i insert a normalized singlet on bond i. The map U=γ^(−1/2)∑ᵢ√(2/L)(−σ)^(i−1)sin(πi/L)C_i is unitary from the length L−2 ground space onto the entire first excited space. The norm distance between U* T_L U and the ground compression of T_(L−2) is at most 15‖c‖∞/γ≤45‖c‖∞, with zero sums on lengths 0,1.",
+    "target": null,
+    "title": "[Formalization] For the above open chain, d=2s+1, γ=1−2cos(π/L)/d, σ=(−1)^(2s), let C_i insert a normalized singlet on bond i. The map U=γ^(−1/2)∑ᵢ√(2/L)(−σ)^(i−1)sin(πi/L)C_i is unitary from the length … | No DOI | Corollary 2.4 p. 8 and (4.1)–(4.3) p. 18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.38074v1\n- Public source: https://arxiv.org/pdf/2609.38074v1\n- Source location: §6.2, (6.4), p. 30 and open model (6.9), p. 32\n- Note location: Lemma 3 and §5 first paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 3 and §5 first paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the open chains and arbitrary intermediate-spin coefficients above, b=‖c‖∞, p,q≥1, −4b≤M_(p+q)−M_p−M_q≤b. The limits α=lim M_L/L and β=lim m_L/L exist and |M_L−Lα|, |m_L−Lβ|≤4b … | No DOI | §6.2, (6.4), p. 30 and open model (6.9), p. 32” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Bounds the finite-length errors in both ground energies by joining rotated maximizing states.",
+    "references": [
+      "https://arxiv.org/abs/2609.38074v1",
+      "https://arxiv.org/pdf/2609.38074v1"
+    ],
+    "request": 2889,
+    "request_kind": "formalization",
+    "source_digest": "9266e2ecd4c07489ed45e39a7fdd28569b18a35c9b04d707f2a5618324ac1419",
+    "state": "preparing",
+    "statement": "For the open chains and arbitrary intermediate-spin coefficients above, b=‖c‖∞, p,q≥1, −4b≤M_(p+q)−M_p−M_q≤b. The limits α=lim M_L/L and β=lim m_L/L exist and |M_L−Lα|, |m_L−Lβ|≤4b for all L≥0.",
+    "target": null,
+    "title": "[Formalization] For the open chains and arbitrary intermediate-spin coefficients above, b=‖c‖∞, p,q≥1, −4b≤M_(p+q)−M_p−M_q≤b. The limits α=lim M_L/L and β=lim m_L/L exist and |M_L−Lα|, |m_L−Lβ|≤4b … | No DOI | §6.2, (6.4), p. 30 and open model (6.9), p. 32",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.38074v1\n- Public source: https://arxiv.org/pdf/2609.38074v1\n- Source location: §6.2.1, p. 33, after (6.10), open boundaries\n- Note location: Theorem 1 and §5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and §5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer or half-integer s≥1 the limiting ground spread a_s(c)=lim (M_L−m_L)/L is a norm on R^(2s−1). For all L≥2 the open-chain slopes in (1) satisfy max(|μ⁺+La_s(c)|,|μ⁻−La… | No DOI | §6.2.1, p. 33, after (6.10), open boundaries” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Strengthens the formal spin-one limits to bounded errors and tighter bounds, and includes all higher spins.",
+    "references": [
+      "https://arxiv.org/abs/2609.38074v1",
+      "https://arxiv.org/pdf/2609.38074v1"
+    ],
+    "request": 2890,
+    "request_kind": "formalization",
+    "source_digest": "b34201ce49856f7aaebcdc5332ae7fdffdbdecf0933ad5596d6541e2da955b66",
+    "state": "preparing",
+    "statement": "For every integer or half-integer s≥1 the limiting ground spread a_s(c)=lim (M_L−m_L)/L is a norm on R^(2s−1). For all L≥2 the open-chain slopes in (1) satisfy max(|μ⁺+La_s(c)|,|μ⁻−La_s(c)|)≤55‖c‖∞. For spin one 2/3≤a₁(1)<1.",
+    "target": null,
+    "title": "[Formalization] For every integer or half-integer s≥1 the limiting ground spread a_s(c)=lim (M_L−m_L)/L is a norm on R^(2s−1). For all L≥2 the open-chain slopes in (1) satisfy max(|μ⁺+La_s(c)|,|μ⁻−La… | No DOI | §6.2.1, p. 33, after (6.10), open boundaries",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.38074v1\n- Public source: https://arxiv.org/pdf/2609.38074v1\n- Source location: §6.2.2, (6.12)–(6.13) p. 35 and Table 3 p. 36\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer or half-integer s≥1, 1/2≤a_s(1,…,1)≤1. For spin 3/2 and every (u,v)≠(0,0), along (ε,δ)=t(u,v) in (6.12) the open-chain right and left slopes at t=0 equal −La_(3/2)(… | No DOI | §6.2.2, (6.12)–(6.13) p. 35 and Table 3 p. 36” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Covers the diagonal numerical fit and the axis and mixed-sign directions.",
+    "references": [
+      "https://arxiv.org/abs/2609.38074v1",
+      "https://arxiv.org/pdf/2609.38074v1"
+    ],
+    "request": 2891,
+    "request_kind": "formalization",
+    "source_digest": "f64ff847a5541a0b70ac9b3fb3935c5b00f6012b2f9c146939925e4a60efb096",
+    "state": "preparing",
+    "statement": "For every integer or half-integer s≥1, 1/2≤a_s(1,…,1)≤1. For spin 3/2 and every (u,v)≠(0,0), along (ε,δ)=t(u,v) in (6.12) the open-chain right and left slopes at t=0 equal −La_(3/2)(u,v) and La_(3/2)(u,v) up to errors at most 55 max(|u|,|v|), with positive rate.",
+    "target": null,
+    "title": "[Formalization] For every integer or half-integer s≥1, 1/2≤a_s(1,…,1)≤1. For spin 3/2 and every (u,v)≠(0,0), along (ε,δ)=t(u,v) in (6.12) the open-chain right and left slopes at t=0 equal −La_(3/2)(… | No DOI | §6.2.2, (6.12)–(6.13) p. 35 and Table 3 p. 36",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.38074v1\n- Public source: https://arxiv.org/pdf/2609.38074v1\n- Source location: §6.2 (6.4), p. 30\n- Note location: Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For s∈{1,3/2,2,…}, open H_L perturbed by minus ε times the bond sum of ∑_{j=0}^{2s} t_j P^(j) with real coefficients, both slopes equal the corresponding intermediate-spin slopes at c_j=t_j−t_(2s) shifted by −(… | No DOI | §6.2 (6.4), p. 30” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Classifies every rotation-invariant nearest-neighbor direction.",
+    "references": [
+      "https://arxiv.org/abs/2609.38074v1",
+      "https://arxiv.org/pdf/2609.38074v1"
+    ],
+    "request": 2892,
+    "request_kind": "formalization",
+    "source_digest": "e97920a397e1e52b29c849f595d016fd9a8392a3f04c06087af55053274aae21",
+    "state": "preparing",
+    "statement": "For s∈{1,3/2,2,…}, open H_L perturbed by minus ε times the bond sum of ∑_{j=0}^{2s} t_j P^(j) with real coefficients, both slopes equal the corresponding intermediate-spin slopes at c_j=t_j−t_(2s) shifted by −(t₀−t_(2s))γ. They are bounded in L exactly when t₁=⋯=t_(2s).",
+    "target": null,
+    "title": "[Formalization] For s∈{1,3/2,2,…}, open H_L perturbed by minus ε times the bond sum of ∑_{j=0}^{2s} t_j P^(j) with real coefficients, both slopes equal the corresponding intermediate-spin slopes at c_j=t_j−t_(2s) shifted by −(… | No DOI | §6.2 (6.4), p. 30",
+    "translations": {}
+  }
+]
