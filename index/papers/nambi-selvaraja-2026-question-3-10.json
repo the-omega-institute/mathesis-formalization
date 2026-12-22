@@ -1,0 +1,128 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "617fad570a60f116c420b313e154bb0f476124f9",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/617fad570a60f116c420b313e154bb0f476124f9/D5/S3/Factorization/IdealPowers/NambiSelvarajaSymbolicPowers.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:nambi-selvaraja-2026-question-3-10:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "617fad570a60f116c420b313e154bb0f476124f9",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/617fad570a60f116c420b313e154bb0f476124f9/D5/S3/Factorization/IdealPowers/NambiSelvarajaSymbolicPowers.lean"
+        },
+        "lineage": "collected:nambi-selvaraja-2026-question-3-10:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "nambi-selvaraja-2026-question-3-10",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $K$ be a field, $r\\ge3$ an integer and $S=K[u,v]$ with $S_i$ its space of forms of degree $i$ (zero for $i<0$). Put\n\\[\n B=\\bigoplus_{k\\ge0}S_{kr},\\qquad \\mathfrak b=\\bigoplus_{k>0}S_{kr},\n \\qquad R=B_{\\mathfrak b}.\n\\]\nLet $F$ be a squarefree form of degree $r-1$ and $L,M$ a basis of $S_1$ with $L\\nmid F$.\nThen $R$ is a two-dimensional Cohen--Macaulay local domain and $I=(FL,FM)R$ is a radical ideal of height one, prime if $F$ is irreducible. The pair $FL,FM$ is a $d$-sequence with regular first term. For $n=qr+s\\ge1$, $q\\ge0$, $0\\le s<r$, and $I^0=R$,\n\\[\n I^{(n)}=F^{rq}I^s,\\qquad\n \\operatorname{length}_R(I^{(n)}/I^n)=\\sum_{j=1}^{q}(n-rj+1).\n\\]\nFor every integer $t\\ge1$, $I^{(n)}\\subseteq I^t$ if and only if $t\\le n-q$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Delayed failure of equality of symbolic and ordinary powers in Nambi and Selvaraja's question: extending the example of Katzman, Schwede, Singh and Zhang",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "nambi-selvaraja-2026-question-3-10"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:nambi-selvaraja-2026-question-3-10:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "617fad570a60f116c420b313e154bb0f476124f9",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/617fad570a60f116c420b313e154bb0f476124f9/D5/S3/Factorization/IdealPowers/NambiSelvarajaSymbolicPowers.lean"
+        },
+        "lineage": "collected:nambi-selvaraja-2026-question-3-10:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "nambi-selvaraja-2026-question-3-10",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For any integer $r\\ge3$ let $R$ be the $r$th Veronese subring of $\\mathbb Q[u,v]$ localized at its homogeneous maximal ideal $\\mathfrak m$. Put $F=u^{r-1}-2v^{r-1}$ and $I=(Fu,Fv)R$.\nThen $I$ is a height-one prime generated by a $d$-sequence with regular first term. The set $A(I)$ of nonminimal height-two primes over $I$ where $I$ needs two generators is $\\{\\mathfrak m\\}$. For every $n\\ge1$,\n\\[\n I^{(n)}=I^n\\ \\Longleftrightarrow\\ n<r,\\qquad\n \\mathfrak m\\in\\operatorname{Ass}_R(R/I^n)\\ \\Longleftrightarrow\\ n\\ge r.\n\\]\nThe conormal module $I/I^2$ is torsion-free over $R/I$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Delayed failure of equality of symbolic and ordinary powers in Nambi and Selvaraja's question: extending the example of Katzman, Schwede, Singh and Zhang",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "nambi-selvaraja-2026-question-3-10"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Delayed failure of equality of symbolic and ordinary powers in Nambi and Selvaraja's question: extending the example of Katzman, Schwede, Singh and Zhang",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "nambi-selvaraja-2026-question-3-10"
+}

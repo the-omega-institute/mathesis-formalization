@@ -1,0 +1,222 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "f6d6a7e11b5d914e9591a32f5f6f939bc32496c7",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/f6d6a7e11b5d914e9591a32f5f6f939bc32496c7/D5/S3/Combinatorics/Graph/StarDecompositions/LeeThreshold.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:lee-2026-multipartite-star-decomposition:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "f6d6a7e11b5d914e9591a32f5f6f939bc32496c7",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f6d6a7e11b5d914e9591a32f5f6f939bc32496c7/D5/S3/Combinatorics/Graph/StarDecompositions/LeeThreshold.lean"
+        },
+        "lineage": "collected:lee-2026-multipartite-star-decomposition:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "lee-2026-multipartite-star-decomposition",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $k\\ge4$ be an integer and $G$ a finite simple complete multipartite\ngraph with at least one edge. If every edge joins vertices whose degrees\nsum to at least $k^2-1$, then its edges can be partitioned into stars\nof $k$ or $k+1$ edges, with exactly the following exceptions up to\nisomorphism, specified by their part sizes\n\\[\n K_{k(k-1)-1,k-2,1}\\quad(k\\ge4),\\qquad K_{10,1,1,1}\\quad(k=4).\n\\]\nBoth have minimum adjacent degree sum $k^2-1$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The sharp degree sum for star decompositions of complete multipartite graphs. An answer to Juho Lee’s question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "lee-2026-multipartite-star-decomposition"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:lee-2026-multipartite-star-decomposition:1:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "f6d6a7e11b5d914e9591a32f5f6f939bc32496c7",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f6d6a7e11b5d914e9591a32f5f6f939bc32496c7/D5/S3/Combinatorics/Graph/StarDecompositions/LeeThreshold.lean"
+        },
+        "lineage": "collected:lee-2026-multipartite-star-decomposition:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "lee-2026-multipartite-star-decomposition",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $k\\ge4$ be an integer and $G$ a finite simple graph with $n>0$\nvertices and $m$ edges. Suppose that for every vertex set $X$ its edge cut satisfies\n$|\\partial X|\\ge 2k|X|(n-|X|)/n$ and at least $m\\bmod k$ vertices have\ndegree at least $2k+2$. Then the edges of $G$ partition into stars of $k$ or $k+1$ edges.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The sharp degree sum for star decompositions of complete multipartite graphs. An answer to Juho Lee’s question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "lee-2026-multipartite-star-decomposition"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:lee-2026-multipartite-star-decomposition:1:s3",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "f6d6a7e11b5d914e9591a32f5f6f939bc32496c7",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f6d6a7e11b5d914e9591a32f5f6f939bc32496c7/D5/S3/Combinatorics/Graph/StarDecompositions/LeeThreshold.lean"
+        },
+        "lineage": "collected:lee-2026-multipartite-star-decomposition:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "lee-2026-multipartite-star-decomposition",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $k\\ge4$ be an integer. Join every vertex of an independent set\nof size $a\\ge1$ to every vertex of a disjoint complete multipartite graph\nwith $c>0$ vertices and $e$ edges. Put $M=\\lceil e/c\\rceil$. For an integer $0\\le d\\le a$ set\n$w=cd+e$ and $p=\\min(a,\\lfloor w/k\\rfloor)$. The resulting graph admits an edge\npartition into stars of $k$ or $k+1$ edges if\n\\[\n a-d\\in k\\mathbb Z_{\\ge0}+(k+1)\\mathbb Z_{\\ge0},\\qquad d+M\\le p,\\qquad w\\le p\\min(c,k+1).\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The sharp degree sum for star decompositions of complete multipartite graphs. An answer to Juho Lee’s question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "lee-2026-multipartite-star-decomposition"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:lee-2026-multipartite-star-decomposition:1:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "f6d6a7e11b5d914e9591a32f5f6f939bc32496c7",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f6d6a7e11b5d914e9591a32f5f6f939bc32496c7/D5/S3/Combinatorics/Graph/StarDecompositions/LeeThreshold.lean"
+        },
+        "lineage": "collected:lee-2026-multipartite-star-decomposition:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "lee-2026-multipartite-star-decomposition",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For every integer $k\\ge4$, the least integer bound on the minimum\nadjacent degree sum guaranteeing a partition of the edges into stars\nof $k$ or $k+1$ edges is $k^2$ for finite simple complete multipartite\ngraphs with edges and $k^2-1$ for complete bipartite graphs with edges.\nAt minimum adjacent sum $k^2-1$, three is the least number of parts\nin a complete multipartite graph without such a partition.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The sharp degree sum for star decompositions of complete multipartite graphs. An answer to Juho Lee’s question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "lee-2026-multipartite-star-decomposition"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "The sharp degree sum for star decompositions of complete multipartite graphs. An answer to Juho Lee’s question",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "lee-2026-multipartite-star-decomposition"
+}
