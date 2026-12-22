@@ -6109,7 +6109,7 @@
     "request": 2829,
     "request_kind": "formalization",
     "source_digest": "9a1198ad92de0d472b9647aa75f22cc5b5ed87d936a4c391356d66d6e355afe8",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Exact edge capacity when only selected bipartite vertices have degree bounds",
