@@ -4825,5 +4825,1242 @@
     "target": null,
     "title": "[Formalization] For a unital associative algebra R over an infinite field with finite sets of reflexive inverses G(x), ambient g-plus transitivity is equivalent to the following. For each… | DOI:10.48550/arxiv.2611.34245 | §4, p. 34, first further question",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.34245\n- arXiv: https://arxiv.org/abs/2611.34245v1\n- Public source: https://arxiv.org/pdf/2611.34245v1#page=33\n- Source location: §4, p. 34 and Theorem 3.22, p. 25\n- Note location: Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In a prime unital algebra over an infinite field with finite sets of reflexive choices, ambient g-plus transitivity is equivalent to requiring for each a ≤G+ b with a dist… | DOI:10.48550/arxiv.2611.34245 | §4, p. 34 and Theorem 3.22, p. 25” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Characterizes transitivity using compatible witnesses.",
+    "references": [
+      "https://arxiv.org/abs/2611.34245v1",
+      "https://arxiv.org/pdf/2611.34245v1#page=33",
+      "https://doi.org/10.48550/arxiv.2611.34245"
+    ],
+    "request": 2799,
+    "request_kind": "formalization",
+    "source_digest": "589c38349a2423ac5206ac9222584fdcd0304930c1bcf3ffc92714886c2c7103",
+    "state": "preparing",
+    "statement": "In a prime unital algebra over an infinite field with finite sets of reflexive choices, ambient g-plus transitivity is equivalent to requiring for each a ≤G+ b with a distinct successor above b that every v∈G(b) dominates some u∈G(a) in minus order. Then both relations are partial orders on the support.",
+    "target": null,
+    "title": "[Formalization] In a prime unital algebra over an infinite field with finite sets of reflexive choices, ambient g-plus transitivity is equivalent to requiring for each a ≤G+ b with a dist… | DOI:10.48550/arxiv.2611.34245 | §4, p. 34 and Theorem 3.22, p. 25",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.34245\n- arXiv: https://arxiv.org/abs/2611.34245v1\n- Public source: https://arxiv.org/pdf/2611.34245v1#page=33\n- Source location: Propositions 3.10, 3.13, 3.18, pp. 18, 19, 22\n- Note location: Corollary 5, proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] On the regular elements of any unital associative ring the minus witness relation is transitive. For arbitrary sets of reflexive choices strong g-plus implies … | DOI:10.48550/arxiv.2611.34245 | Propositions 3.10, 3.13, 3.18, pp. 18, 19, 22” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the basic order properties independently of primeness.",
+    "references": [
+      "https://arxiv.org/abs/2611.34245v1",
+      "https://arxiv.org/pdf/2611.34245v1#page=33",
+      "https://doi.org/10.48550/arxiv.2611.34245"
+    ],
+    "request": 2800,
+    "request_kind": "formalization",
+    "source_digest": "6bd88bb25d7e6c34bb3a33238e8f27a2262781f3c3e773256f1f1e726e33b5e1",
+    "state": "preparing",
+    "statement": "On the regular elements of any unital associative ring the minus witness relation is transitive. For arbitrary sets of reflexive choices strong g-plus implies g-plus and both are reflexive and antisymmetric on the support. For singleton choices strong g-plus is a partial order there.",
+    "target": null,
+    "title": "[Formalization] On the regular elements of any unital associative ring the minus witness relation is transitive. For arbitrary sets of reflexive choices strong g-plus implies … | DOI:10.48550/arxiv.2611.34245 | Propositions 3.10, 3.13, 3.18, pp. 18, 19, 22",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.34245\n- arXiv: https://arxiv.org/abs/2611.34245v1\n- Public source: https://arxiv.org/pdf/2611.34245v1#page=33\n- Source location: §4, pp. 33–34 and Theorem 3.19, p. 22\n- Note location: Corollary 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For rectangular matrices over an infinite field or bounded operators H→K between complex Hilbert spaces with x=yr=ly as space comparison and finite sets of reflexive c… | DOI:10.48550/arxiv.2611.34245 | §4, pp. 33–34 and Theorem 3.19, p. 22” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the equivalence to operators and arbitrary matrix dimensions.",
+    "references": [
+      "https://arxiv.org/abs/2611.34245v1",
+      "https://arxiv.org/pdf/2611.34245v1#page=33",
+      "https://doi.org/10.48550/arxiv.2611.34245"
+    ],
+    "request": 2801,
+    "request_kind": "formalization",
+    "source_digest": "170617d22053018638d4bbc16fc07ed5f8116cf344a68fb9d6120419a78fcc1d",
+    "state": "preparing",
+    "statement": "For rectangular matrices over an infinite field or bounded operators H→K between complex Hilbert spaces with x=yr=ly as space comparison and finite sets of reflexive choices, ambient transitivity is equivalent to the every-v minus condition of Corollary 5 and implies both partial orders on the support. This holds for singleton choices over any matrix field.",
+    "target": null,
+    "title": "[Formalization] For rectangular matrices over an infinite field or bounded operators H→K between complex Hilbert spaces with x=yr=ly as space comparison and finite sets of reflexive c… | DOI:10.48550/arxiv.2611.34245 | §4, pp. 33–34 and Theorem 3.19, p. 22",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.34245\n- arXiv: https://arxiv.org/abs/2611.34245v1\n- Public source: https://arxiv.org/pdf/2611.34245v1#page=33\n- Source location: Proposition 3.16, p. 21 and Remark 3.20, p. 24\n- Note location: After Corollary 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For After Corollary 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For rectangular matrices over any field with finite sets of reflexive choices, supported b is ambient maximal exactly at full row or column rank. For square m… | DOI:10.48550/arxiv.2611.34245 | Proposition 3.16, p. 21 and Remark 3.20, p. 24” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Removes the nonmaximality restriction for square matrices.",
+    "references": [
+      "https://arxiv.org/abs/2611.34245v1",
+      "https://arxiv.org/pdf/2611.34245v1#page=33",
+      "https://doi.org/10.48550/arxiv.2611.34245"
+    ],
+    "request": 2802,
+    "request_kind": "formalization",
+    "source_digest": "1517c6dd2b36c1aad4d670196813ddff56f82ec0b913d4b70e9f6c5f4511c776",
+    "state": "preparing",
+    "statement": "For rectangular matrices over any field with finite sets of reflexive choices, supported b is ambient maximal exactly at full row or column rank. For square matrices with ambient transitivity the two relations coincide on the support over infinite fields, and also over finite fields for singleton choices.",
+    "target": null,
+    "title": "[Formalization] For rectangular matrices over any field with finite sets of reflexive choices, supported b is ambient maximal exactly at full row or column rank. For square m… | DOI:10.48550/arxiv.2611.34245 | Proposition 3.16, p. 21 and Remark 3.20, p. 24",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.34794v1\n- Public source: https://arxiv.org/pdf/2611.34794v1\n- Source location: §6, p. 9, final two questions. The join convention is on pp. 2–3 and the singleton extension on p. 5.\n- Note location: §2, opening paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, opening paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a path of order n≥1 and minimum block order m in {1,2}, exactly the nonnegative join counts k with (k+1)m≤n occur, deleting… | No DOI | §6, p. 9, final two questions. The join convention is on pp. 2–3 and the singleton extension on p. 5” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Handles all path sizes and both conventions.",
+    "references": [
+      "https://arxiv.org/abs/2611.34794v1",
+      "https://arxiv.org/pdf/2611.34794v1"
+    ],
+    "request": 2803,
+    "request_kind": "formalization",
+    "source_digest": "6b951a1505e2af9c689ba1a0b905761f8022f574506035e667931de22ae47e42",
+    "state": "preparing",
+    "statement": "For a path of order n≥1 and minimum block order m in {1,2}, exactly the nonnegative join counts k with (k+1)m≤n occur, deleting zero if an actual join is required.",
+    "target": null,
+    "title": "[Formalization] For a path of order n≥1 and minimum block order m in {1,2}, exactly the nonnegative join counts k with (k+1)m≤n occur, deleting… | No DOI | §6, p. 9, final two questions. The join convention is on pp. 2–3 and the singleton extension on p. 5",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.34794v1\n- Public source: https://arxiv.org/pdf/2611.34794v1\n- Source location: §6, p. 9, final two questions. The join convention is on pp. 2–3 and the singleton extension on p. 5.\n- Note location: §2, reduction and Theorem 2, singleton case",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, reduction and Theorem 2, singleton case, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] A finite nonpath tree admits a chain of arbitrarily labeled paths allowing singletons iff it has maximum degree three with all … | No DOI | §6, p. 9, final two questions. The join convention is on pp. 2–3 and the singleton extension on p. 5” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Eliminates the existential cut and gives the complement and interpolation result.",
+    "references": [
+      "https://arxiv.org/abs/2611.34794v1",
+      "https://arxiv.org/pdf/2611.34794v1"
+    ],
+    "request": 2804,
+    "request_kind": "formalization",
+    "source_digest": "df4dd66c589302db09f006547c60c89849ad6a518320e63aa59fff976886dbfe",
+    "state": "preparing",
+    "statement": "A finite nonpath tree admits a chain of arbitrarily labeled paths allowing singletons iff it has maximum degree three with all cubic vertices on a path. For a finite nonpath tree of maximum degree three whose cubic vertices lie on one path, let H be their minimal span, N the largest order of a path containing H, and q the sum of ceil(|R|/2) over maximal runs R of adjacent cubic vertices on H. Exactly the integer join counts q through N−1−q occur.",
+    "target": null,
+    "title": "[Formalization] A finite nonpath tree admits a chain of arbitrarily labeled paths allowing singletons iff it has maximum degree three with all … | No DOI | §6, p. 9, final two questions. The join convention is on pp. 2–3 and the singleton extension on p. 5",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.34794v1\n- Public source: https://arxiv.org/pdf/2611.34794v1\n- Source location: §6, p. 9, final two questions. The join convention is on pp. 2–3 and the singleton extension on p. 5.\n- Note location: §2, Theorem 2, minimum order two",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Theorem 2, minimum order two, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite nonpath tree of maximum degree three whose cubic vertices lie on one path, let H be their minimal span, N the larg… | No DOI | §6, p. 9, final two questions. The join convention is on pp. 2–3 and the singleton extension on p. 5” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the parity obstruction and the full range attained by augmenting matchings.",
+    "references": [
+      "https://arxiv.org/abs/2611.34794v1",
+      "https://arxiv.org/pdf/2611.34794v1"
+    ],
+    "request": 2805,
+    "request_kind": "formalization",
+    "source_digest": "e49cebfb0b696bd6e1b398ee106f9e1a444d4821865b74e233c8272acc560235",
+    "state": "preparing",
+    "statement": "For a finite nonpath tree of maximum degree three whose cubic vertices lie on one path, let H be their minimal span, N the largest order of a path containing H, and q the sum of ceil(|R|/2) over maximal runs R of adjacent cubic vertices on H. For labeled paths of order at least two there is no chain precisely when H has odd order, every odd position is cubic and neither end has a nonleaf neighbor outside H. Otherwise the join counts are exactly q through floor((N−2)/2). All other nonpath trees admit no such chain.",
+    "target": null,
+    "title": "[Formalization] For a finite nonpath tree of maximum degree three whose cubic vertices lie on one path, let H be their minimal span, N the larg… | No DOI | §6, p. 9, final two questions. The join convention is on pp. 2–3 and the singleton extension on p. 5",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.34794v1\n- Public source: https://arxiv.org/pdf/2611.34794v1\n- Source location: §6, p. 9, final two questions. The join convention is on pp. 2–3 and the singleton extension on p. 5.\n- Note location: §3, Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite nonpath tree of maximum degree three whose cubic vertices lie on one path, let H be their minimal span, N the larg… | No DOI | §6, p. 9, final two questions. The join convention is on pp. 2–3 and the singleton extension on p. 5” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies when attachment requirements preserve the partition optimum and sharpens the block bound.",
+    "references": [
+      "https://arxiv.org/abs/2611.34794v1",
+      "https://arxiv.org/pdf/2611.34794v1"
+    ],
+    "request": 2806,
+    "request_kind": "formalization",
+    "source_digest": "c9e48a2345b43754d1167573a150b946c122c68909d718470dff4aa01d4166b8",
+    "state": "preparing",
+    "statement": "For a finite nonpath tree of maximum degree three whose cubic vertices lie on one path, let H be their minimal span, N the largest order of a path containing H, and q the sum of ceil(|R|/2) over maximal runs R of adjacent cubic vertices on H. With b cubic vertices the minimum number of blocks under each feasible convention equals the ordinary vertex-disjoint path partition minimum 1+q. Its lower and upper bounds 1+ceil(b/2) and 1+b are both attained for each b≥1.",
+    "target": null,
+    "title": "[Formalization] For a finite nonpath tree of maximum degree three whose cubic vertices lie on one path, let H be their minimal span, N the larg… | No DOI | §6, p. 9, final two questions. The join convention is on pp. 2–3 and the singleton extension on p. 5",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.34794v1\n- Public source: https://arxiv.org/pdf/2611.34794v1\n- Source location: §6, p. 9, final two questions. The join convention is on pp. 2–3 and the singleton extension on p. 5.\n- Note location: §3, Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] A finite nonempty tree is a chain of labeled paths allowing singletons and a single block iff it has neither K1,4 nor any subdi… | No DOI | §6, p. 9, final two questions. The join convention is on pp. 2–3 and the singleton extension on p. 5” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Relates the structural recognition theorem to the forbidden subtrees in the Matthew-Eucaristo solution.",
+    "references": [
+      "https://arxiv.org/abs/2611.34794v1",
+      "https://arxiv.org/pdf/2611.34794v1"
+    ],
+    "request": 2807,
+    "request_kind": "formalization",
+    "source_digest": "b1c887501c361e145f95b67b68242dbd08db860ce61d238ae828ce1898bd9ed1",
+    "state": "preparing",
+    "statement": "A finite nonempty tree is a chain of labeled paths allowing singletons and a single block iff it has neither K1,4 nor any subdivision of the tree formed by adding two pendant leaves at each leaf of K1,3 as a subgraph.",
+    "target": null,
+    "title": "[Formalization] A finite nonempty tree is a chain of labeled paths allowing singletons and a single block iff it has neither K1,4 nor any subdi… | No DOI | §6, p. 9, final two questions. The join convention is on pp. 2–3 and the singleton extension on p. 5",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.34794v1\n- Public source: https://arxiv.org/pdf/2611.34794v1\n- Source location: §6, pp. 8–9, proposed extensions to j-joins and trees.\n- Note location: §3, Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers j,k≥1, taking k disjoint finite nonempty trees and adding j distinct edges between each successive pair gives a connected graph of cycle rank (j−1)(k−1), hence … | No DOI | §6, pp. 8–9, proposed extensions to j-joins and trees.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates the tree classification from the general j-join question.",
+    "references": [
+      "https://arxiv.org/abs/2611.34794v1",
+      "https://arxiv.org/pdf/2611.34794v1"
+    ],
+    "request": 2808,
+    "request_kind": "formalization",
+    "source_digest": "11cd70320c3cb071e73ee5f5396a9f5728d6c7bff8d30c7acf7068f312529f18",
+    "state": "preparing",
+    "statement": "For integers j,k≥1, taking k disjoint finite nonempty trees and adding j distinct edges between each successive pair gives a connected graph of cycle rank (j−1)(k−1), hence a tree exactly when j=1 or k=1.",
+    "target": null,
+    "title": "[Formalization] For integers j,k≥1, taking k disjoint finite nonempty trees and adding j distinct edges between each successive pair gives a connected graph of cycle rank (j−1)(k−1), hence … | No DOI | §6, pp. 8–9, proposed extensions to j-joins and trees.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.34794v1\n- Public source: https://arxiv.org/pdf/2611.34794v1\n- Source location: §6, pp. 8–9, proposed extensions to j-joins and trees.\n- Note location: §3, paragraph following Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, paragraph following Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Membership of the transfer matrix π in the thirteen-element monoid of labeled paths does not imply existence of a path chain. Every labeling of K1,4 lies in that monoid and … | No DOI | §6, pp. 8–9, proposed extensions to j-joins and trees.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Distinguishes the determinant invariant from structural realizability.",
+    "references": [
+      "https://arxiv.org/abs/2611.34794v1",
+      "https://arxiv.org/pdf/2611.34794v1"
+    ],
+    "request": 2809,
+    "request_kind": "formalization",
+    "source_digest": "7facfe9a76d6dc61cee9e92b449e743242a25af79f3e93824c17f787cb6583e3",
+    "state": "preparing",
+    "statement": "Membership of the transfer matrix π in the thirteen-element monoid of labeled paths does not imply existence of a path chain. Every labeling of K1,4 lies in that monoid and its degree four precludes a chain even with singleton blocks.",
+    "target": null,
+    "title": "[Formalization] Membership of the transfer matrix π in the thirteen-element monoid of labeled paths does not imply existence of a path chain. Every labeling of K1,4 lies in that monoid and … | No DOI | §6, pp. 8–9, proposed extensions to j-joins and trees.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.26977v1\n- Public source: https://arxiv.org/pdf/2611.26977v1\n- Source location: §6, p. 10, Problems 6.2 and 6.3 (motivating problem)\n- Note location: §1, p. 1, paragraph on Mason",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §1, p. 1, paragraph on Mason, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any topological space X and g,h in C(X), Z(g) ⊆ Z(h) iff every maximal ideal of C(X) containing g contains h. | No DOI | §6, p. 10, Problems 6.2 and 6.3 (motivating problem)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the maximal-ideal and pointwise versions of the witness relation.",
+    "references": [
+      "https://arxiv.org/abs/2611.26977v1",
+      "https://arxiv.org/pdf/2611.26977v1"
+    ],
+    "request": 2810,
+    "request_kind": "formalization",
+    "source_digest": "2c9523326513490f86144daa7897fe63038c496443216c0d41a4a2e7e6fdd729",
+    "state": "preparing",
+    "statement": "For any topological space X and g,h in C(X), Z(g) ⊆ Z(h) iff every maximal ideal of C(X) containing g contains h.",
+    "target": null,
+    "title": "[Formalization] For any topological space X and g,h in C(X), Z(g) ⊆ Z(h) iff every maximal ideal of C(X) containing g contains h. | No DOI | §6, p. 10, Problems 6.2 and 6.3 (motivating problem)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.26977v1\n- Public source: https://arxiv.org/pdf/2611.26977v1\n- Source location: §6, p. 10, Problems 6.2 and 6.3 (motivating problem)\n- Note location: Theorem 1, pp. 1–2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, pp. 1–2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every topological X and sequence of ideals J₁,J₂,… of C(X), (⋂ⱼ Jⱼ)_z = ⋂ⱼ (Jⱼ)_z. | No DOI | §6, p. 10, Problems 6.2 and 6.3 (motivating problem)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Constructs a common multiple with prescribed zeros without assuming any ideal is closed under limits.",
+    "references": [
+      "https://arxiv.org/abs/2611.26977v1",
+      "https://arxiv.org/pdf/2611.26977v1"
+    ],
+    "request": 2811,
+    "request_kind": "formalization",
+    "source_digest": "577143128d7ea26b7143d7d69883a3841c183207647fb3db398751235cd681e9",
+    "state": "preparing",
+    "statement": "For every topological X and sequence of ideals J₁,J₂,… of C(X), (⋂ⱼ Jⱼ)_z = ⋂ⱼ (Jⱼ)_z.",
+    "target": null,
+    "title": "[Formalization] For every topological X and sequence of ideals J₁,J₂,… of C(X), (⋂ⱼ Jⱼ)_z = ⋂ⱼ (Jⱼ)_z. | No DOI | §6, p. 10, Problems 6.2 and 6.3 (motivating problem)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.26977v1\n- Public source: https://arxiv.org/pdf/2611.26977v1\n- Source location: §6, p. 10, Problems 6.2 and 6.3 (motivating problem)\n- Note location: Corollary 2, p. 2, infinite case",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, p. 2, infinite case, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any topological X, z-ideal Q of C(X) and sequence fᵢ in C(X), let I = Q ∩ ⋂ᵢ(fᵢ) and F = ⋃ᵢ Z(fᵢ). Then I_z = {h ∈ Q : F ⊆ Z(h)} and I_z = Q iff F ⊆ K(Q). | No DOI | §6, p. 10, Problems 6.2 and 6.3 (motivating problem)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the Fin k declarations to sequences.",
+    "references": [
+      "https://arxiv.org/abs/2611.26977v1",
+      "https://arxiv.org/pdf/2611.26977v1"
+    ],
+    "request": 2812,
+    "request_kind": "formalization",
+    "source_digest": "2fc3df6acfb05a22edf1963842f4956119f3c1b40adcc8a22699bf093cb5bc75",
+    "state": "preparing",
+    "statement": "For any topological X, z-ideal Q of C(X) and sequence fᵢ in C(X), let I = Q ∩ ⋂ᵢ(fᵢ) and F = ⋃ᵢ Z(fᵢ). Then I_z = {h ∈ Q : F ⊆ Z(h)} and I_z = Q iff F ⊆ K(Q).",
+    "target": null,
+    "title": "[Formalization] For any topological X, z-ideal Q of C(X) and sequence fᵢ in C(X), let I = Q ∩ ⋂ᵢ(fᵢ) and F = ⋃ᵢ Z(fᵢ). Then I_z = {h ∈ Q : F ⊆ Z(h)} and I_z = Q iff F ⊆ K(Q). | No DOI | §6, p. 10, Problems 6.2 and 6.3 (motivating problem)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.26977v1\n- Public source: https://arxiv.org/pdf/2611.26977v1\n- Source location: §6, p. 10, Problems 6.2 and 6.3 (motivating problem)\n- Note location: §2, p. 2, Problems 6.2 and 6.3 paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, p. 2, Problems 6.2 and 6.3 paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any topological X and finite list of prime ideals Pⱼ of C(X), K(⋂ⱼ Pⱼ) = ⋃ⱼ K(Pⱼ). If their intersection Q is a z-ideal and all K(Pⱼ) are empty, then for every finite or c… | No DOI | §6, p. 10, Problems 6.2 and 6.3 (motivating problem)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Translates the criterion into the prime presentation in Problem 6.2.",
+    "references": [
+      "https://arxiv.org/abs/2611.26977v1",
+      "https://arxiv.org/pdf/2611.26977v1"
+    ],
+    "request": 2813,
+    "request_kind": "formalization",
+    "source_digest": "a325cd768a191d5d192bd4fe023ef99abf67b70522e6467465ceeffc18fb24e6",
+    "state": "preparing",
+    "statement": "For any topological X and finite list of prime ideals Pⱼ of C(X), K(⋂ⱼ Pⱼ) = ⋃ⱼ K(Pⱼ). If their intersection Q is a z-ideal and all K(Pⱼ) are empty, then for every finite or countable family fᵢ, (Q ∩ ⋂ᵢ(fᵢ))_z = Q iff all fᵢ are units.",
+    "target": null,
+    "title": "[Formalization] For any topological X and finite list of prime ideals Pⱼ of C(X), K(⋂ⱼ Pⱼ) = ⋃ⱼ K(Pⱼ). If their intersection Q is a z-ideal and all K(Pⱼ) are empty, then for every finite or c… | No DOI | §6, p. 10, Problems 6.2 and 6.3 (motivating problem)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.26977v1\n- Public source: https://arxiv.org/pdf/2611.26977v1\n- Source location: §6, p. 10, Problems 6.2 and 6.3 (motivating problem)\n- Note location: Corollary 3, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a topological space X, z-closure in C(X) preserves arbitrary intersections of ideals iff it preserves every intersection of principal ideals whose generators have identica… | No DOI | §6, p. 10, Problems 6.2 and 6.3 (motivating problem)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives an exact boundary for arbitrary index sets.",
+    "references": [
+      "https://arxiv.org/abs/2611.26977v1",
+      "https://arxiv.org/pdf/2611.26977v1"
+    ],
+    "request": 2814,
+    "request_kind": "formalization",
+    "source_digest": "8fff99a960d5f6ebde085c35349af01e73ff7e2647e49b988d6dbe7b60291da7",
+    "state": "preparing",
+    "statement": "For a topological space X, z-closure in C(X) preserves arbitrary intersections of ideals iff it preserves every intersection of principal ideals whose generators have identical zero sets iff all zero sets are open.",
+    "target": null,
+    "title": "[Formalization] For a topological space X, z-closure in C(X) preserves arbitrary intersections of ideals iff it preserves every intersection of principal ideals whose generators have identica… | No DOI | §6, p. 10, Problems 6.2 and 6.3 (motivating problem)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.26977v1\n- Public source: https://arxiv.org/pdf/2611.26977v1\n- Source location: §6, p. 10, Problems 6.2 and 6.3 (motivating problem)\n- Note location: §2, p. 2, interval example after Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, p. 2, interval example after Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] On X=[0,1] let u(t)=t, Q={h ∈ C(X) : h(0)=0} and A={f ∈ C(X) : Z(f)={0}}. For b_f=(1+|f(1)|)u, the indexed zero sets coincide, yet u ∉ (Q ∩ ⋂_{f∈A}(f))_z and (Q ∩ ⋂_{f∈A}(b_f)… | No DOI | §6, p. 10, Problems 6.2 and 6.3 (motivating problem)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Shows why no unrestricted indexed zero-set criterion is possible.",
+    "references": [
+      "https://arxiv.org/abs/2611.26977v1",
+      "https://arxiv.org/pdf/2611.26977v1"
+    ],
+    "request": 2815,
+    "request_kind": "formalization",
+    "source_digest": "23f99ac83274da1d3170c17ea7f99d57dd12278b63a5d5d9c894ce806d56abd4",
+    "state": "preparing",
+    "statement": "On X=[0,1] let u(t)=t, Q={h ∈ C(X) : h(0)=0} and A={f ∈ C(X) : Z(f)={0}}. For b_f=(1+|f(1)|)u, the indexed zero sets coincide, yet u ∉ (Q ∩ ⋂_{f∈A}(f))_z and (Q ∩ ⋂_{f∈A}(b_f))_z = Q.",
+    "target": null,
+    "title": "[Formalization] On X=[0,1] let u(t)=t, Q={h ∈ C(X) : h(0)=0} and A={f ∈ C(X) : Z(f)={0}}. For b_f=(1+|f(1)|)u, the indexed zero sets coincide, yet u ∉ (Q ∩ ⋂_{f∈A}(f))_z and (Q ∩ ⋂_{f∈A}(b_f)… | No DOI | §6, p. 10, Problems 6.2 and 6.3 (motivating problem)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.26977v1\n- Public source: https://arxiv.org/pdf/2611.26977v1\n- Source location: §6, p. 10, Problem 6.1 (motivating problem)\n- Note location: Theorem 4, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 4, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every topological space X, z-ideal Q of C(X), natural k and f₁,…,fₖ in C(X), if I=Q ∩ (f₁) ∩ ⋯ ∩ (fₖ) is radical then I=I_z. | No DOI | §6, p. 10, Problem 6.1 (motivating problem)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes rigidity for every radical ideal with this presentation.",
+    "references": [
+      "https://arxiv.org/abs/2611.26977v1",
+      "https://arxiv.org/pdf/2611.26977v1"
+    ],
+    "request": 2816,
+    "request_kind": "formalization",
+    "source_digest": "aea7fc644f275fb405d03412a2ec36cc3c4db1bf7ae21ec1df56967dceebcfc1",
+    "state": "preparing",
+    "statement": "For every topological space X, z-ideal Q of C(X), natural k and f₁,…,fₖ in C(X), if I=Q ∩ (f₁) ∩ ⋯ ∩ (fₖ) is radical then I=I_z.",
+    "target": null,
+    "title": "[Formalization] For every topological space X, z-ideal Q of C(X), natural k and f₁,…,fₖ in C(X), if I=Q ∩ (f₁) ∩ ⋯ ∩ (fₖ) is radical then I=I_z. | No DOI | §6, p. 10, Problem 6.1 (motivating problem)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.26977v1\n- Public source: https://arxiv.org/pdf/2611.26977v1\n- Source location: §6, p. 10, Problem 6.1 (motivating problem)\n- Note location: Corollary 5, p. 3, first paragraph of proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, p. 3, first paragraph of proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every topological X and integer n ≥ 1, each n-absorbing ideal of C(X) is radical. | No DOI | §6, p. 10, Problem 6.1 (motivating problem)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the absorption hypothesis with Theorem 4.",
+    "references": [
+      "https://arxiv.org/abs/2611.26977v1",
+      "https://arxiv.org/pdf/2611.26977v1"
+    ],
+    "request": 2817,
+    "request_kind": "formalization",
+    "source_digest": "7d6e8713d14f2e9e97ede2ae5e749a67984c9ab44efc52f0927af7bb03c1f272",
+    "state": "preparing",
+    "statement": "For every topological X and integer n ≥ 1, each n-absorbing ideal of C(X) is radical.",
+    "target": null,
+    "title": "[Formalization] For every topological X and integer n ≥ 1, each n-absorbing ideal of C(X) is radical. | No DOI | §6, p. 10, Problem 6.1 (motivating problem)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.26977v1\n- Public source: https://arxiv.org/pdf/2611.26977v1\n- Source location: §6, p. 10, Problem 6.1 (motivating problem)\n- Note location: Corollary 5, p. 3, general obstruction",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, p. 3, general obstruction, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every topological X and integer n ≥ 1, if J is an n-absorbing non-z ideal of C(X), then J ≠ Q ∩ ⋂ᵢ(fᵢ) for every z-ideal Q and every finite family of continuous real functions fᵢ. | No DOI | §6, p. 10, Problem 6.1 (motivating problem)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Excludes every such J, strengthening the existence of a single prime counterexample.",
+    "references": [
+      "https://arxiv.org/abs/2611.26977v1",
+      "https://arxiv.org/pdf/2611.26977v1"
+    ],
+    "request": 2818,
+    "request_kind": "formalization",
+    "source_digest": "98152d5eea01a6fa53bbe704f61688521a851295ca8bde149cff7187897fc3e3",
+    "state": "preparing",
+    "statement": "For every topological X and integer n ≥ 1, if J is an n-absorbing non-z ideal of C(X), then J ≠ Q ∩ ⋂ᵢ(fᵢ) for every z-ideal Q and every finite family of continuous real functions fᵢ.",
+    "target": null,
+    "title": "[Formalization] For every topological X and integer n ≥ 1, if J is an n-absorbing non-z ideal of C(X), then J ≠ Q ∩ ⋂ᵢ(fᵢ) for every z-ideal Q and every finite family of continuous real functions fᵢ. | No DOI | §6, p. 10, Problem 6.1 (motivating problem)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.23684v2\n- Public source: https://arxiv.org/pdf/2610.23684v2\n- Source location: Proposition 4.21, p. 24 and §7 item 3, p. 33\n- Note location: §1 and Formal scope, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §1 and Formal scope, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Dropping the fixed count identifies the divisor-closed one-fixed-point submonoid of nonempty reduced skeletons with the symmetric nonnegative finite real-exponent sums of odd size, pr… | No DOI | Proposition 4.21, p. 24 and §7 item 3, p. 33” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the formal two-list witness to elasticity in the original skeleton model.",
+    "references": [
+      "https://arxiv.org/abs/2610.23684v2",
+      "https://arxiv.org/pdf/2610.23684v2"
+    ],
+    "request": 2819,
+    "request_kind": "formalization",
+    "source_digest": "b41012a634e16167648c2f73bebb621f1917f94a91eeadd68664fc969eeaa427",
+    "state": "preparing",
+    "statement": "Dropping the fixed count identifies the divisor-closed one-fixed-point submonoid of nonempty reduced skeletons with the symmetric nonnegative finite real-exponent sums of odd size, preserving atoms and length sets. For every real R, lengths 2 and L > 2R for one element imply its elasticity is at least L/2 > R, so the submonoid has infinite elasticity.",
+    "target": null,
+    "title": "[Formalization] Dropping the fixed count identifies the divisor-closed one-fixed-point submonoid of nonempty reduced skeletons with the symmetric nonnegative finite real-exponent sums of odd size, pr… | No DOI | Proposition 4.21, p. 24 and §7 item 3, p. 33",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.23684v2\n- Public source: https://arxiv.org/pdf/2610.23684v2\n- Source location: §7 items 3–4, p. 33, generalization\n- Note location: Theorem 2, pp. 2–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, pp. 2–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every simplicial complex K on n ≥ 1 vertices containing all singletons there exist an element E and pairwise distinct atoms B_i and C_F (one per vertex and facet respectively) in the one-f… | No DOI | §7 items 3–4, p. 33, generalization” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the simultaneous nonface constraints and exclusion of extra real-exponent splits.",
+    "references": [
+      "https://arxiv.org/abs/2610.23684v2",
+      "https://arxiv.org/pdf/2610.23684v2"
+    ],
+    "request": 2820,
+    "request_kind": "formalization",
+    "source_digest": "34997a58fd55ade10a09aee25a359f017438612003f9c1249c1e3ec710653620",
+    "state": "preparing",
+    "statement": "For every simplicial complex K on n ≥ 1 vertices containing all singletons there exist an element E and pairwise distinct atoms B_i and C_F (one per vertex and facet respectively) in the one-fixed-point monoid, all with integer exponents, such that the entire set of unordered atomic factorizations of E is {C_F times the product of B_i over i in F | F a facet of K}.",
+    "target": null,
+    "title": "[Formalization] For every simplicial complex K on n ≥ 1 vertices containing all singletons there exist an element E and pairwise distinct atoms B_i and C_F (one per vertex and facet respectively) in the one-f… | No DOI | §7 items 3–4, p. 33, generalization",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.23684v2\n- Public source: https://arxiv.org/pdf/2610.23684v2\n- Source location: §7 items 3–4, p. 33, generalization\n- Note location: Theorem 1, pp. 1 and 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, pp. 1 and 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For r ≥ 1 and integers ℓ₁,…,ℓᵣ ≥ 2 there exists a one-fixed-point reduced skeleton with integer exponents having exactly r atomic factorizations up to order with multiset of lengths [ℓ₁,…,ℓᵣ],… | No DOI | §7 items 3–4, p. 33, generalization” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Specifies multiplicities and exhausts all factorizations beyond the two existence witnesses.",
+    "references": [
+      "https://arxiv.org/abs/2610.23684v2",
+      "https://arxiv.org/pdf/2610.23684v2"
+    ],
+    "request": 2821,
+    "request_kind": "formalization",
+    "source_digest": "7feeae7ff40820d57b81592c8ec42271790fc63a3642b8a0cc5fad460463fbc6",
+    "state": "preparing",
+    "statement": "For r ≥ 1 and integers ℓ₁,…,ℓᵣ ≥ 2 there exists a one-fixed-point reduced skeleton with integer exponents having exactly r atomic factorizations up to order with multiset of lengths [ℓ₁,…,ℓᵣ], both in the one-fixed-point and the full reduced monoid.",
+    "target": null,
+    "title": "[Formalization] For r ≥ 1 and integers ℓ₁,…,ℓᵣ ≥ 2 there exists a one-fixed-point reduced skeleton with integer exponents having exactly r atomic factorizations up to order with multiset of lengths [ℓ₁,…,ℓᵣ],… | No DOI | §7 items 3–4, p. 33, generalization",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.23684v2\n- Public source: https://arxiv.org/pdf/2610.23684v2\n- Source location: §7 items 3–4, p. 33\n- Note location: Corollary 3, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In each of the one-fixed-point and full nonempty reduced monoids every rational elasticity ≥ 1 occurs, every positive integer occurs as a gap between consecutive lengths, and some length set is not an interva… | No DOI | §7 items 3–4, p. 33” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies exact ratios and distances, which require control of intervening lengths.",
+    "references": [
+      "https://arxiv.org/abs/2610.23684v2",
+      "https://arxiv.org/pdf/2610.23684v2"
+    ],
+    "request": 2822,
+    "request_kind": "formalization",
+    "source_digest": "eb7572e6de4e53cfd3c551f2527d0377307bad6bab0684145278ac5c2dd1be35",
+    "state": "preparing",
+    "statement": "In each of the one-fixed-point and full nonempty reduced monoids every rational elasticity ≥ 1 occurs, every positive integer occurs as a gap between consecutive lengths, and some length set is not an interval.",
+    "target": null,
+    "title": "[Formalization] In each of the one-fixed-point and full nonempty reduced monoids every rational elasticity ≥ 1 occurs, every positive integer occurs as a gap between consecutive lengths, and some length set is not an interva… | No DOI | §7 items 3–4, p. 33",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.23684v2\n- Public source: https://arxiv.org/pdf/2610.23684v2\n- Source location: Remark 4.20, p. 24 and §7 item 4, p. 33\n- Note location: Proposition 4, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 4, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every real s ≥ 0 let A=(x^s+x^(−s),0) in the full reduced monoid. Its length set is {1}. For each integer n ≥ 2, the length set of A^n is {3,…,n} if s > 0 and n is even with n ≥ 4, and… | No DOI | Remark 4.20, p. 24 and §7 item 4, p. 33” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the full odd-power interval and the sharp even-power lower bound including the exceptional zero parameter.",
+    "references": [
+      "https://arxiv.org/abs/2610.23684v2",
+      "https://arxiv.org/pdf/2610.23684v2"
+    ],
+    "request": 2823,
+    "request_kind": "formalization",
+    "source_digest": "222c7c0d0bcb999ee4e6aa91c3267c1fa7e0e623a5bceda388ee7f84321b69b9",
+    "state": "preparing",
+    "statement": "For every real s ≥ 0 let A=(x^s+x^(−s),0) in the full reduced monoid. Its length set is {1}. For each integer n ≥ 2, the length set of A^n is {3,…,n} if s > 0 and n is even with n ≥ 4, and {2,…,n} otherwise.",
+    "target": null,
+    "title": "[Formalization] For every real s ≥ 0 let A=(x^s+x^(−s),0) in the full reduced monoid. Its length set is {1}. For each integer n ≥ 2, the length set of A^n is {3,…,n} if s > 0 and n is even with n ≥ 4, and… | No DOI | Remark 4.20, p. 24 and §7 item 4, p. 33",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.05057v2\n- Public source: https://arxiv.org/pdf/2611.05057v2#page=15\n- Source location: §6, p. 15, Conjecture 6.1 and final paragraph on powers\n- Note location: Theorem 1, p. 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, p. 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers q≥0 and n≥10000+1000q and real α≥1, among connected simple n-vertex graphs with n+q−1 edges, the spectral radius with edge weights (dᵢdⱼ)^α is maximized unique… | No DOI | §6, p. 15, Conjecture 6.1 and final paragraph on powers” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the formal α=1 result to powers, small q and a linear sufficient order.",
+    "references": [
+      "https://arxiv.org/abs/2611.05057v2",
+      "https://arxiv.org/pdf/2611.05057v2#page=15"
+    ],
+    "request": 2824,
+    "request_kind": "formalization",
+    "source_digest": "d6235a464cbb099563b58122382aacaf0f6e582fcb08170163cf3a05f5f6239a",
+    "state": "preparing",
+    "statement": "For integers q≥0 and n≥10000+1000q and real α≥1, among connected simple n-vertex graphs with n+q−1 edges, the spectral radius with edge weights (dᵢdⱼ)^α is maximized uniquely up to isomorphism by the edge with q common neighbours and n−q−2 leaves divided as evenly as possible between its ends.",
+    "target": null,
+    "title": "[Formalization] For integers q≥0 and n≥10000+1000q and real α≥1, among connected simple n-vertex graphs with n+q−1 edges, the spectral radius with edge weights (dᵢdⱼ)^α is maximized unique… | No DOI | §6, p. 15, Conjecture 6.1 and final paragraph on powers",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.05057v2\n- Public source: https://arxiv.org/pdf/2611.05057v2#page=3\n- Source location: Theorem 1.2, p. 3, and §6, p. 15\n- Note location: Corollary 2, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Uniformly for integers q≥0 and n≥10000+1000q, set s=n+q, P=⌊s²/4⌋ and b=s/2+7q−1. As s→∞ the largest second Zagreb spectral radius for connected simple graphs of order n and cyclomatic number q i… | No DOI | Theorem 1.2, p. 3, and §6, p. 15” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the small-q expansion to growing cyclomatic number.",
+    "references": [
+      "https://arxiv.org/abs/2611.05057v2",
+      "https://arxiv.org/pdf/2611.05057v2#page=3"
+    ],
+    "request": 2825,
+    "request_kind": "formalization",
+    "source_digest": "6a330bfe4df33e4e82db7b5a771eecff613ee2ac5948b1b6782c93d9748b52a7",
+    "state": "preparing",
+    "statement": "Uniformly for integers q≥0 and n≥10000+1000q, set s=n+q, P=⌊s²/4⌋ and b=s/2+7q−1. As s→∞ the largest second Zagreb spectral radius for connected simple graphs of order n and cyclomatic number q is P+b−b²/P+O(1/s), hence P+s/2+7q−2+O_q(1/s) for fixed q.",
+    "target": null,
+    "title": "[Formalization] Uniformly for integers q≥0 and n≥10000+1000q, set s=n+q, P=⌊s²/4⌋ and b=s/2+7q−1. As s→∞ the largest second Zagreb spectral radius for connected simple graphs of order n and cyclomatic number q i… | No DOI | Theorem 1.2, p. 3, and §6, p. 15",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.dam.2024.10.025\n- arXiv: https://arxiv.org/abs/2403.13525v1\n- Public source: https://arxiv.org/pdf/2403.13525v1#page=9\n- Source location: Definition 6.6 and Conjecture 6.7(1)–(3), pp. 9–10\n- Note location: Corollary 3 and proof, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3 and proof, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each fixed integer q≥0 and g(x,y)=(x+y)²+xy, g has property P** and ρ_g(H_{n,q})/n^(5/2) tends to 1/(4√2). The star with q disjoint edges added among … | DOI:10.1016/j.dam.2024.10.025 | Definition 6.6 and Conjecture 6.7(1)–(3), pp. 9–10” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates fixed-sum strictness from the growth condition needed for power weights. The positive power cases follow from Theorem 1.",
+    "references": [
+      "https://arxiv.org/abs/2403.13525v1",
+      "https://arxiv.org/pdf/2403.13525v1#page=9",
+      "https://doi.org/10.1016/j.dam.2024.10.025"
+    ],
+    "request": 2826,
+    "request_kind": "formalization",
+    "source_digest": "b282863e85d4e4c1000212f574f3a697ad0d125f943f6337e8ee79dc65a00f62",
+    "state": "preparing",
+    "statement": "For each fixed integer q≥0 and g(x,y)=(x+y)²+xy, g has property P** and ρ_g(H_{n,q})/n^(5/2) tends to 1/(4√2). The star with q disjoint edges added among its leaves has radius at least n²√(n−1) for n≥max(2,2q+1), so eventually beats H_{n,q}, including for q=0,1,2.",
+    "target": null,
+    "title": "[Formalization] For each fixed integer q≥0 and g(x,y)=(x+y)²+xy, g has property P** and ρ_g(H_{n,q})/n^(5/2) tends to 1/(4√2). The star with q disjoint edges added among … | DOI:10.1016/j.dam.2024.10.025 | Definition 6.6 and Conjecture 6.7(1)–(3), pp. 9–10",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2612.02111\n- arXiv: https://arxiv.org/abs/2612.02111v1\n- Public source: https://arxiv.org/pdf/2612.02111v1#page=23\n- Source location: Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4\n- Note location: Section 2, unitary construction",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, unitary construction, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any real C¹ angles θ,φ on ℝ with 0<θ<π and 0≤φ<2π, the matrix U with rows (cos(θ/2),−sin(θ/2)) and exp… | DOI:10.48550/arxiv.2612.02111 | Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Realizes arbitrary smooth chart paths used for sharpness.",
+    "references": [
+      "https://arxiv.org/abs/2612.02111v1",
+      "https://arxiv.org/pdf/2612.02111v1#page=23",
+      "https://doi.org/10.48550/arxiv.2612.02111"
+    ],
+    "request": 2827,
+    "request_kind": "formalization",
+    "source_digest": "c1b64d1b5971df6fec1678becaca99a48707be692657ea190c472b5ed46ce158",
+    "state": "preparing",
+    "statement": "For any real C¹ angles θ,φ on ℝ with 0<θ<π and 0≤φ<2π, the matrix U with rows (cos(θ/2),−sin(θ/2)) and exp(iφ)(sin(θ/2),cos(θ/2)) is C¹ unitary and H=iU′U* is continuous Hermitian with iψ′=Hψ for its normalized first column ψ.",
+    "target": null,
+    "title": "[Formalization] For any real C¹ angles θ,φ on ℝ with 0<θ<π and 0≤φ<2π, the matrix U with rows (cos(θ/2),−sin(θ/2)) and exp… | DOI:10.48550/arxiv.2612.02111 | Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2612.02111\n- arXiv: https://arxiv.org/abs/2612.02111v1\n- Public source: https://arxiv.org/pdf/2612.02111v1#page=23\n- Source location: Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4\n- Note location: Theorem 2, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For continuous monotone x=−cos θ and y=φ in a pole-free unwrapped chart each varying on both parts of a<b<… | DOI:10.48550/arxiv.2612.02111 | Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes necessity and exact realization beyond the fixed witness.",
+    "references": [
+      "https://arxiv.org/abs/2612.02111v1",
+      "https://arxiv.org/pdf/2612.02111v1#page=23",
+      "https://doi.org/10.48550/arxiv.2612.02111"
+    ],
+    "request": 2828,
+    "request_kind": "formalization",
+    "source_digest": "f07889d8b8dd45968e559a18d91e0cb72bec9758d9e387acf168baf4f3f7b352",
+    "state": "preparing",
+    "statement": "For continuous monotone x=−cos θ and y=φ in a pole-free unwrapped chart each varying on both parts of a<b<c, prescribe arbitrary w=(b−a)/(c−a), p=Δ₁x/Δx, q=Δ₁y/Δy, C₁=C(a,b), C₂=C(b,c) in (0,1), where Δ₁ and Δ denote first and total ranges. Put r=pq, m=max(p,q), D=w(1−r+rC₁), L=D+(1−w)(1−m)C₂ and R=D+(1−w)(1−r)C₂. Exactly L<C(a,c)<R is attainable, including every interior value by normalized C¹ states with continuous Hermitian Hamiltonians and three distinct endpoint rays.",
+    "target": null,
+    "title": "[Formalization] For continuous monotone x=−cos θ and y=φ in a pole-free unwrapped chart each varying on both parts of a<b<… | DOI:10.48550/arxiv.2612.02111 | Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4",
+    "translations": {}
   }
 ]
