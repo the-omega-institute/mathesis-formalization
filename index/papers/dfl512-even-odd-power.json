@@ -1,0 +1,128 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "b05ceb497bd134559c3c0f84d925c1643f7c65cb",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/b05ceb497bd134559c3c0f84d925c1643f7c65cb/D5/S3/Combinatorics/Partitions/EvenBaseOddPowerSelfConjugateCMP.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:dfl512-even-odd-power:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "b05ceb497bd134559c3c0f84d925c1643f7c65cb",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/b05ceb497bd134559c3c0f84d925c1643f7c65cb/D5/S3/Combinatorics/Partitions/EvenBaseOddPowerSelfConjugateCMP.lean"
+        },
+        "lineage": "collected:dfl512-even-odd-power:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "dfl512-even-odd-power",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $m=2h$ for an integer $h\\ge1$. For positive odd integers $r$,\nlet $S_m(r)$ count the self-conjugate partitions of $m^r$ whose parts\nare nonnegative integral powers of $m$. Then\n\\begin{align*}\n S_m(r)&=0 &&(r<m+1),\\\\\n S_m(r)&=1 &&(m+1\\le r<3m-1),\\\\\n S_m(3m-1)&=1+\\binom{m-2}{h-1}\\binom{m-1}{h-1}\n                 +\\binom{m+h-2}{h-2},\n\\end{align*}\nwhere a binomial coefficient with negative lower index is zero.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Uniqueness in Dietz, Flowers and Lockard's odd-power question for self-conjugate partitions beyond the Ma-Zhang threshold",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "dfl512-even-odd-power"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:dfl512-even-odd-power:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "b05ceb497bd134559c3c0f84d925c1643f7c65cb",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/b05ceb497bd134559c3c0f84d925c1643f7c65cb/D5/S3/Combinatorics/Partitions/EvenBaseOddPowerSelfConjugateCMP.lean"
+        },
+        "lineage": "collected:dfl512-even-odd-power:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "dfl512-even-odd-power",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For an even integer $m\\ge2$ and a positive odd integer $r$,\nthere are at least two self-conjugate partitions of $m^r$ into\npowers of $m$ (including $1$) exactly when $r\\ge3m-1$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Uniqueness in Dietz, Flowers and Lockard's odd-power question for self-conjugate partitions beyond the Ma-Zhang threshold",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "dfl512-even-odd-power"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Uniqueness in Dietz, Flowers and Lockard's odd-power question for self-conjugate partitions beyond the Ma-Zhang threshold",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "dfl512-even-odd-power"
+}

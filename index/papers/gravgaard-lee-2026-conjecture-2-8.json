@@ -1,0 +1,140 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "4180091953eec0634b66744bd54bc841433bfea5",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/4180091953eec0634b66744bd54bc841433bfea5/D5/S1/Depth/ContinuedFractions/GravgaardLeeZeroResidue.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:gravgaard-lee-2026-conjecture-2-8:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "4180091953eec0634b66744bd54bc841433bfea5",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/4180091953eec0634b66744bd54bc841433bfea5/D5/S1/Depth/ContinuedFractions/GravgaardLeeZeroResidue.lean"
+        },
+        "lineage": "collected:gravgaard-lee-2026-conjecture-2-8:s1",
+        "macros": {
+          "\\BA": "\\mathrm{BA}",
+          "\\Q": "\\mathbb Q",
+          "\\R": "\\mathbb R",
+          "\\Z": "\\mathbb Z",
+          "\\pin": "https://github.com/the-omega-institute/trureturing/blob/4180091953eec0634b66744bd54bc841433bfea5/D5/S1/Depth/ContinuedFractions/GravgaardLeeZeroResidue.lean"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "gravgaard-lee-2026-conjecture-2-8",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $B$ consist of the irrationals in $(0,1)$ with bounded regular\ncontinued-fraction digits and let $C=[0,1]\\setminus B$. Then\n\\[\n B+C=(0,2)\\setminus\\Q,\\qquad B+C+\\Z=\\R\\setminus\\Q.\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Sharp translation bounds and the Simmons–Weiss criterion for Gravgaard and Lee’s mixed sumset conjecture",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "gravgaard-lee-2026-conjecture-2-8"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:gravgaard-lee-2026-conjecture-2-8:2:s2",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "4180091953eec0634b66744bd54bc841433bfea5",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/4180091953eec0634b66744bd54bc841433bfea5/D5/S1/Depth/ContinuedFractions/GravgaardLeeZeroResidue.lean"
+        },
+        "lineage": "collected:gravgaard-lee-2026-conjecture-2-8:s2",
+        "macros": {
+          "\\BA": "\\mathrm{BA}",
+          "\\Q": "\\mathbb Q",
+          "\\R": "\\mathbb R",
+          "\\Z": "\\mathbb Z",
+          "\\pin": "https://github.com/the-omega-institute/trureturing/blob/4180091953eec0634b66744bd54bc841433bfea5/D5/S1/Depth/ContinuedFractions/GravgaardLeeZeroResidue.lean"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "gravgaard-lee-2026-conjecture-2-8",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $N\\ge2$ be an integer and $x=[0;a_1,a_2,\\ldots]$ have independent,\nidentically distributed digits with support $\\{1,\\ldots,N\\}$. With\nprobability one, for every integral matrix\n$M=\\left(\\begin{smallmatrix}a&b\\\\c&d\\end{smallmatrix}\\right)$\nwith $\\gcd(a,b,c,d)=1$ and $D=|ad-bc|>0$,\n\\[\n L\\left(\\frac{ax+b}{cx+d}\\right)=D L(x),\\qquad\n L(u)=\\limsup_{q\\to\\infty}\\frac{1}{q\\,\\mathrm{dist}(qu,\\Z)}.\n\\]\nIn particular $L(r-x)=h^2 L(x)=L(x+r)$ for every reduced rational\n$r=k/h$ with $h>0$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Sharp translation bounds and the Simmons–Weiss criterion for Gravgaard and Lee’s mixed sumset conjecture",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "gravgaard-lee-2026-conjecture-2-8"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Sharp translation bounds and the Simmons–Weiss criterion for Gravgaard and Lee’s mixed sumset conjecture",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "gravgaard-lee-2026-conjecture-2-8"
+}
