@@ -6114,5 +6114,1341 @@
     "target": null,
     "title": "[Formalization] Exact edge capacity when only selected bipartite vertices have degree bounds",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2612.02111\n- arXiv: https://arxiv.org/abs/2612.02111v1\n- Public source: https://arxiv.org/pdf/2612.02111v1#page=23\n- Source location: Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4\n- Note location: Corollary 3, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] With the monotone data and bounds of Theorem 2, T=C₁+C₂≥R forces C(a,c)<T, T≤L forces C(a,c)>T, and L<T<R … | DOI:10.48550/arxiv.2612.02111 | Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Classifies the information supplied by local measurements.",
+    "references": [
+      "https://arxiv.org/abs/2612.02111v1",
+      "https://arxiv.org/pdf/2612.02111v1#page=23",
+      "https://doi.org/10.48550/arxiv.2612.02111"
+    ],
+    "request": 2830,
+    "request_kind": "formalization",
+    "source_digest": "9e9dc762aa0463f7abcc47ab8ef7a58f75b2a48a28eabfbf2c6207bc704e4c69",
+    "state": "preparing",
+    "statement": "With the monotone data and bounds of Theorem 2, T=C₁+C₂≥R forces C(a,c)<T, T≤L forces C(a,c)>T, and L<T<R allows all three comparisons. For w=p=q=1/2, C₁=1/5, C₂=3/10, 19/40<T=1/2<41/80 and all signs occur with the same endpoint rays.",
+    "target": null,
+    "title": "[Formalization] With the monotone data and bounds of Theorem 2, T=C₁+C₂≥R forces C(a,c)<T, T≤L forces C(a,c)>T, and L<T<R … | DOI:10.48550/arxiv.2612.02111 | Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2612.02111\n- arXiv: https://arxiv.org/abs/2612.02111v1\n- Public source: https://arxiv.org/pdf/2612.02111v1#page=23\n- Source location: Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4\n- Note location: Corollary 4, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For continuous monotone chart angles varying on both parts, at any fixed w=(b−a)/(c−a) and r=M[a,b]/M[a,c]… | DOI:10.48550/arxiv.2612.02111 | Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Rules out every constant multiplicative repair.",
+    "references": [
+      "https://arxiv.org/abs/2612.02111v1",
+      "https://arxiv.org/pdf/2612.02111v1#page=23",
+      "https://doi.org/10.48550/arxiv.2612.02111"
+    ],
+    "request": 2831,
+    "request_kind": "formalization",
+    "source_digest": "7141c662ba09a63ed35a7d8bead9058cc9884e178e0b485bd984ab4de2c24dbc",
+    "state": "preparing",
+    "statement": "For continuous monotone chart angles varying on both parts, at any fixed w=(b−a)/(c−a) and r=M[a,b]/M[a,c] in (0,1), the excess C(a,c)−C(a,b)−C(b,c) has unattained supremum w(1−r), and C(a,c)/(C(a,b)+C(b,c)) is unbounded, even for C¹ qubits with continuous Hermitian H and distinct endpoint rays.",
+    "target": null,
+    "title": "[Formalization] For continuous monotone chart angles varying on both parts, at any fixed w=(b−a)/(c−a) and r=M[a,b]/M[a,c]… | DOI:10.48550/arxiv.2612.02111 | Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2612.02111\n- arXiv: https://arxiv.org/abs/2612.02111v1\n- Public source: https://arxiv.org/pdf/2612.02111v1#page=23\n- Source location: Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4\n- Note location: Corollary 5, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For continuous chart angles varying on both parts without monotonicity restrictions and fixed w=(b−a)/(c−a… | DOI:10.48550/arxiv.2612.02111 | Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Quantifies the effect of allowing returns, including r=1.",
+    "references": [
+      "https://arxiv.org/abs/2612.02111v1",
+      "https://arxiv.org/pdf/2612.02111v1#page=23",
+      "https://doi.org/10.48550/arxiv.2612.02111"
+    ],
+    "request": 2832,
+    "request_kind": "formalization",
+    "source_digest": "a8ddc465fd00113e653f09b6f963984faf73ca9ae25786c45bc860d15306b9ee",
+    "state": "preparing",
+    "statement": "For continuous chart angles varying on both parts without monotonicity restrictions and fixed w=(b−a)/(c−a) in (0,1), r=M[a,b]/M[a,c] in (0,1], the excess C(a,c)−C(a,b)−C(b,c) has unattained supremum 1−wr, also for C¹ qubits with continuous Hermitian H and distinct endpoint rays.",
+    "target": null,
+    "title": "[Formalization] For continuous chart angles varying on both parts without monotonicity restrictions and fixed w=(b−a)/(c−a… | DOI:10.48550/arxiv.2612.02111 | Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2612.02111\n- arXiv: https://arxiv.org/abs/2612.02111v1\n- Public source: https://arxiv.org/pdf/2612.02111v1#page=23\n- Source location: Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4\n- Note location: Corollary 6, p. 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, p. 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For 0<α,β≤1 and S(z)=3u²−2u³ with u=min(1,max(0,z)), take q(t)=S(t/α)−S((t−1)/β)/2, θ=arccos(1/2−q), φ=q. … | DOI:10.48550/arxiv.2612.02111 | Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Determines the sign for every ramp width.",
+    "references": [
+      "https://arxiv.org/abs/2612.02111v1",
+      "https://arxiv.org/pdf/2612.02111v1#page=23",
+      "https://doi.org/10.48550/arxiv.2612.02111"
+    ],
+    "request": 2833,
+    "request_kind": "formalization",
+    "source_digest": "fef4739abe3f6257b65ba003ba7c7f31ac1ed04eed7b7fb139c7aeab1a16fd4d",
+    "state": "preparing",
+    "statement": "For 0<α,β≤1 and S(z)=3u²−2u³ with u=min(1,max(0,z)), take q(t)=S(t/α)−S((t−1)/β)/2, θ=arccos(1/2−q), φ=q. Then C(0,1)=22α/35, C(1,2)=22β/35 and C(0,2)−C(0,1)−C(1,2)=3/8−11α/35−4β/5.",
+    "target": null,
+    "title": "[Formalization] For 0<α,β≤1 and S(z)=3u²−2u³ with u=min(1,max(0,z)), take q(t)=S(t/α)−S((t−1)/β)/2, θ=arccos(1/2−q), φ=q. … | DOI:10.48550/arxiv.2612.02111 | Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2612.02111\n- arXiv: https://arxiv.org/abs/2612.02111v1\n- Public source: https://arxiv.org/pdf/2612.02111v1#page=23\n- Source location: Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4\n- Note location: Corollary 7 and application, p. 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 7 and application, p. 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a<b<c with continuous x=−cos θ and y=φ, one nonconstant affine and the other varying on each part, bot… | DOI:10.48550/arxiv.2612.02111 | Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Explains all four source inequalities.",
+    "references": [
+      "https://arxiv.org/abs/2612.02111v1",
+      "https://arxiv.org/pdf/2612.02111v1#page=23",
+      "https://doi.org/10.48550/arxiv.2612.02111"
+    ],
+    "request": 2834,
+    "request_kind": "formalization",
+    "source_digest": "fbbbd5e143e95159ddc46e396f2fc0fd5fd8220d154d454cd036bd1457faf4a4",
+    "state": "preparing",
+    "statement": "For a<b<c with continuous x=−cos θ and y=φ, one nonconstant affine and the other varying on each part, both local complexities exceed 1/2 and C(a,c)<C(a,b)+C(b,c). This holds for all splits in [0,π/(2ω₀)] with x=−cos(2ω₀t), y=ν₀t, ω₀,ν₀>0 and continuous unwrapped azimuth including endpoint limits.",
+    "target": null,
+    "title": "[Formalization] For a<b<c with continuous x=−cos θ and y=φ, one nonconstant affine and the other varying on each part, bot… | DOI:10.48550/arxiv.2612.02111 | Sec. V.B.2, p. 23, Eq. (115) and following paragraph, with definitions (1), (3), (6)–(13), pp. 2–4",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2612.02111\n- arXiv: https://arxiv.org/abs/2612.02111v1\n- Public source: https://arxiv.org/pdf/2612.02111v1#page=18\n- Source location: Sec. IV, Eqs. (97)–(103), pp. 18–19\n- Note location: Section 5, antipodal transformation, p. 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 5, antipodal transformation, p. 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For continuous angles with θ in (0,π) and φ and φ+π in [0,2π), the map (θ,φ)↦(π−θ,φ+π) in the same time parameter preserves V, M and C on every interval with both angles… | DOI:10.48550/arxiv.2612.02111 | Sec. IV, Eqs. (97)–(103), pp. 18–19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Relates the sign test to the source symmetry.",
+    "references": [
+      "https://arxiv.org/abs/2612.02111v1",
+      "https://arxiv.org/pdf/2612.02111v1#page=18",
+      "https://doi.org/10.48550/arxiv.2612.02111"
+    ],
+    "request": 2835,
+    "request_kind": "formalization",
+    "source_digest": "f71e55b2561bad8719f44b7a01591e4cc36d0addbbf5c9a814a1f5b66adf68d2",
+    "state": "preparing",
+    "statement": "For continuous angles with θ in (0,π) and φ and φ+π in [0,2π), the map (θ,φ)↦(π−θ,φ+π) in the same time parameter preserves V, M and C on every interval with both angles varying.",
+    "target": null,
+    "title": "[Formalization] For continuous angles with θ in (0,π) and φ and φ+π in [0,2π), the map (θ,φ)↦(π−θ,φ+π) in the same time parameter preserves V, M and C on every interval with both angles… | DOI:10.48550/arxiv.2612.02111 | Sec. IV, Eqs. (97)–(103), pp. 18–19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2608.14618\n- arXiv: https://arxiv.org/abs/2608.14618v1\n- Public source: https://arxiv.org/pdf/2608.14618v1#page=9\n- Source location: Conjecture 4.2, printed p. 9\n- Note location: §1, final paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §1, final paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For R = F₂[x,y]/(x,y)² and every integer k ≥ 2, ζ_k(R) = 1 − (1+4k)/6^k. This equals 1−2^(−k) precisely for k=2. | DOI:10.48550/arxiv.2608.14618 | Conjecture 4.2, printed p. 9” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the pair calculation to every length.",
+    "references": [
+      "https://arxiv.org/abs/2608.14618v1",
+      "https://arxiv.org/pdf/2608.14618v1#page=9",
+      "https://doi.org/10.48550/arxiv.2608.14618"
+    ],
+    "request": 2836,
+    "request_kind": "formalization",
+    "source_digest": "6d2e43de7d5966858879a7c99ae373fcfa048e1b0c4efa8342cce0a11924a193",
+    "state": "preparing",
+    "statement": "For R = F₂[x,y]/(x,y)² and every integer k ≥ 2, ζ_k(R) = 1 − (1+4k)/6^k. This equals 1−2^(−k) precisely for k=2.",
+    "target": null,
+    "title": "[Formalization] For R = F₂[x,y]/(x,y)² and every integer k ≥ 2, ζ_k(R) = 1 − (1+4k)/6^k. This equals 1−2^(−k) precisely for k=2. | DOI:10.48550/arxiv.2608.14618 | Conjecture 4.2, printed p. 9",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2608.14618\n- arXiv: https://arxiv.org/abs/2608.14618v1\n- Public source: https://arxiv.org/pdf/2608.14618v1#page=32\n- Source location: Problem 5, printed p. 32\n- Note location: §2, equation (1)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, equation (1), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a nonzero finite commutative local ring A with identity, n ideals and maximal ideal of nilpotency index h, let c_j count ordered j-tuples of proper ideals with nonzero product,… | DOI:10.48550/arxiv.2608.14618 | Problem 5, printed p. 32” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the local polynomial used in reconstruction.",
+    "references": [
+      "https://arxiv.org/abs/2608.14618v1",
+      "https://arxiv.org/pdf/2608.14618v1#page=32",
+      "https://doi.org/10.48550/arxiv.2608.14618"
+    ],
+    "request": 2837,
+    "request_kind": "formalization",
+    "source_digest": "70c46e53107307eed0e2c125a2d84ad2d446a2923c83a0c365879c55478f3666",
+    "state": "preparing",
+    "statement": "For a nonzero finite commutative local ring A with identity, n ideals and maximal ideal of nilpotency index h, let c_j count ordered j-tuples of proper ideals with nonzero product, c_0=1. Then P_A(X)=Σ_{j=0}^{h−1} c_j binom(X,j) has degree h−1 and 1−ζ_k(A)=P_A(k)/n^k for every k≥2.",
+    "target": null,
+    "title": "[Formalization] For a nonzero finite commutative local ring A with identity, n ideals and maximal ideal of nilpotency index h, let c_j count ordered j-tuples of proper ideals with nonzero product,… | DOI:10.48550/arxiv.2608.14618 | Problem 5, printed p. 32",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2608.14618\n- arXiv: https://arxiv.org/abs/2608.14618v1\n- Public source: https://arxiv.org/pdf/2608.14618v1#page=13\n- Source location: Conjecture 4.11, generalization, printed p. 13\n- Note location: Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Two finite products of nonzero finite commutative local rings with identity agree in ζ_k for infinitely many integers k≥2 iff their multisets of local pairs (… | DOI:10.48550/arxiv.2608.14618 | Conjecture 4.11, generalization, printed p. 13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the local information recoverable beyond principal ideal rings.",
+    "references": [
+      "https://arxiv.org/abs/2608.14618v1",
+      "https://arxiv.org/pdf/2608.14618v1#page=13",
+      "https://doi.org/10.48550/arxiv.2608.14618"
+    ],
+    "request": 2838,
+    "request_kind": "formalization",
+    "source_digest": "74c6bd778234bf94e417ec99df51c7c7206d1d95040c5936eb59cad8a50e5ffc",
+    "state": "preparing",
+    "statement": "Two finite products of nonzero finite commutative local rings with identity agree in ζ_k for infinitely many integers k≥2 iff their multisets of local pairs (number of ideals, polynomial counting nonzero products of k ideals) agree.",
+    "target": null,
+    "title": "[Formalization] Two finite products of nonzero finite commutative local rings with identity agree in ζ_k for infinitely many integers k≥2 iff their multisets of local pairs (… | DOI:10.48550/arxiv.2608.14618 | Conjecture 4.11, generalization, printed p. 13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2608.14618\n- arXiv: https://arxiv.org/abs/2608.14618v1\n- Public source: https://arxiv.org/pdf/2608.14618v1#page=9\n- Source location: Conjecture 4.2, corrected criterion, printed p. 9\n- Note location: Corollary 2, field criterion",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, field criterion, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] A finite commutative ring with identity is a field iff ζ_k=1−2^(−k) for infinitely many integers k≥2. | DOI:10.48550/arxiv.2608.14618 | Conjecture 4.2, corrected criterion, printed p. 9” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives a valid replacement for the single-length implication.",
+    "references": [
+      "https://arxiv.org/abs/2608.14618v1",
+      "https://arxiv.org/pdf/2608.14618v1#page=9",
+      "https://doi.org/10.48550/arxiv.2608.14618"
+    ],
+    "request": 2839,
+    "request_kind": "formalization",
+    "source_digest": "66d5f87889bf0faf86ba0a1f92f5190efebcbd209dc3543a4aeb8b3b2a1dd65f",
+    "state": "preparing",
+    "statement": "A finite commutative ring with identity is a field iff ζ_k=1−2^(−k) for infinitely many integers k≥2.",
+    "target": null,
+    "title": "[Formalization] A finite commutative ring with identity is a field iff ζ_k=1−2^(−k) for infinitely many integers k≥2. | DOI:10.48550/arxiv.2608.14618 | Conjecture 4.2, corrected criterion, printed p. 9",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2608.14618\n- arXiv: https://arxiv.org/abs/2608.14618v1\n- Public source: https://arxiv.org/pdf/2608.14618v1#page=13\n- Source location: Conjecture 4.11, printed p. 13\n- Note location: Corollary 2, chain factors",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, chain factors, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite principal ideal rings presented as products of nonzero finite commutative chain rings, equality of ζ_k for infinitely many k≥2 is equivalent to equality of the mul… | DOI:10.48550/arxiv.2608.14618 | Conjecture 4.11, printed p. 13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Includes the original all-length implication.",
+    "references": [
+      "https://arxiv.org/abs/2608.14618v1",
+      "https://arxiv.org/pdf/2608.14618v1#page=13",
+      "https://doi.org/10.48550/arxiv.2608.14618"
+    ],
+    "request": 2840,
+    "request_kind": "formalization",
+    "source_digest": "b2824747bb33d3e96691ca7fc7e8161d4f5fa72afdca0ef29f71f66f1ff9eff8",
+    "state": "preparing",
+    "statement": "For finite principal ideal rings presented as products of nonzero finite commutative chain rings, equality of ζ_k for infinitely many k≥2 is equivalent to equality of the multisets of component Loewy lengths.",
+    "target": null,
+    "title": "[Formalization] For finite principal ideal rings presented as products of nonzero finite commutative chain rings, equality of ζ_k for infinitely many k≥2 is equivalent to equality of the mul… | DOI:10.48550/arxiv.2608.14618 | Conjecture 4.11, printed p. 13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2608.14618\n- arXiv: https://arxiv.org/abs/2608.14618v1\n- Public source: https://arxiv.org/pdf/2608.14618v1#page=32\n- Source location: Problem 1, printed p. 32\n- Note location: §3, opening paragraph and Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, opening paragraph and Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] A finite commutative unital ring agrees with a finite chain ring of Loewy length h at infinitely many k≥2 iff it is a chain ring of length h. At k=2 the length-two dual numbers ove… | DOI:10.48550/arxiv.2608.14618 | Problem 1, printed p. 32” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates chain recognition from universality.",
+    "references": [
+      "https://arxiv.org/abs/2608.14618v1",
+      "https://arxiv.org/pdf/2608.14618v1#page=32",
+      "https://doi.org/10.48550/arxiv.2608.14618"
+    ],
+    "request": 2841,
+    "request_kind": "formalization",
+    "source_digest": "351ed92fa53f2bb7c5464194877a5a99e2892be9a16b9bdbc9e8e0c9ff48fe4d",
+    "state": "preparing",
+    "statement": "A finite commutative unital ring agrees with a finite chain ring of Loewy length h at infinitely many k≥2 iff it is a chain ring of length h. At k=2 the length-two dual numbers over F₂ and F₂[x,y]/(x,y)² give 2/3 and 3/4, and a field and its square product of length one give 3/4 and 9/16.",
+    "target": null,
+    "title": "[Formalization] A finite commutative unital ring agrees with a finite chain ring of Loewy length h at infinitely many k≥2 iff it is a chain ring of length h. At k=2 the length-two dual numbers ove… | DOI:10.48550/arxiv.2608.14618 | Problem 1, printed p. 32",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2608.14618\n- arXiv: https://arxiv.org/abs/2608.14618v1\n- Public source: https://arxiv.org/pdf/2608.14618v1#page=32\n- Source location: Problem 2, printed p. 32\n- Note location: Corollary 4, bounds",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, bounds, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite nonzero commutative local ring with identity, maximal ideal M and n ideals, k≥2, 1−(1−1/n)^k ≤ ζ_k ≤ 1−(1+k(n−2))/n^k. Left equality holds exactly for fields and right… | DOI:10.48550/arxiv.2608.14618 | Problem 2, printed p. 32” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies both extremal cases.",
+    "references": [
+      "https://arxiv.org/abs/2608.14618v1",
+      "https://arxiv.org/pdf/2608.14618v1#page=32",
+      "https://doi.org/10.48550/arxiv.2608.14618"
+    ],
+    "request": 2842,
+    "request_kind": "formalization",
+    "source_digest": "b54f2c1c63e1a28caa4dfa03c7327db7ab3890b1d114a29246c23c3fc63f5256",
+    "state": "preparing",
+    "statement": "For a finite nonzero commutative local ring with identity, maximal ideal M and n ideals, k≥2, 1−(1−1/n)^k ≤ ζ_k ≤ 1−(1+k(n−2))/n^k. Left equality holds exactly for fields and right equality exactly for M²=0.",
+    "target": null,
+    "title": "[Formalization] For a finite nonzero commutative local ring with identity, maximal ideal M and n ideals, k≥2, 1−(1−1/n)^k ≤ ζ_k ≤ 1−(1+k(n−2))/n^k. Left equality holds exactly for fields and right… | DOI:10.48550/arxiv.2608.14618 | Problem 2, printed p. 32",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2608.14618\n- arXiv: https://arxiv.org/abs/2608.14618v1\n- Public source: https://arxiv.org/pdf/2608.14618v1#page=32\n- Source location: Problem 3, printed p. 32\n- Note location: Corollary 4, completions",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, completions, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In a finite commutative unital ring, the number of zero-product completions of any ordered (k−1)-tuple of ideals with product J, k≥2, equals the number of ideals contained in Ann(J… | DOI:10.48550/arxiv.2608.14618 | Problem 3, printed p. 32” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects ordered edges with annihilator intervals.",
+    "references": [
+      "https://arxiv.org/abs/2608.14618v1",
+      "https://arxiv.org/pdf/2608.14618v1#page=32",
+      "https://doi.org/10.48550/arxiv.2608.14618"
+    ],
+    "request": 2843,
+    "request_kind": "formalization",
+    "source_digest": "5b70a843e33945586ebf53bf8509320c6a17d263f9a5625e0a7ef276449c0a7e",
+    "state": "preparing",
+    "statement": "In a finite commutative unital ring, the number of zero-product completions of any ordered (k−1)-tuple of ideals with product J, k≥2, equals the number of ideals contained in Ann(J).",
+    "target": null,
+    "title": "[Formalization] In a finite commutative unital ring, the number of zero-product completions of any ordered (k−1)-tuple of ideals with product J, k≥2, equals the number of ideals contained in Ann(J… | DOI:10.48550/arxiv.2608.14618 | Problem 3, printed p. 32",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2608.14618\n- arXiv: https://arxiv.org/abs/2608.14618v1\n- Public source: https://arxiv.org/pdf/2608.14618v1#page=32\n- Source location: Problem 5, printed p. 32\n- Note location: Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every nonzero finite commutative unital ring, Σ_{k≥2} ζ_k z^k is rational and ζ_k eventually satisfies a constant-coefficient linear recurrence. For the least local ideal count… | DOI:10.48550/arxiv.2608.14618 | Problem 5, printed p. 32” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends chain asymptotics to arbitrary local products.",
+    "references": [
+      "https://arxiv.org/abs/2608.14618v1",
+      "https://arxiv.org/pdf/2608.14618v1#page=32",
+      "https://doi.org/10.48550/arxiv.2608.14618"
+    ],
+    "request": 2844,
+    "request_kind": "formalization",
+    "source_digest": "b38ad9823c61497b332173ecaa9c7f00b0a4ea7309033469b80d9d4509b0ef21",
+    "state": "preparing",
+    "statement": "For every nonzero finite commutative unital ring, Σ_{k≥2} ζ_k z^k is rational and ζ_k eventually satisfies a constant-coefficient linear recurrence. For the least local ideal count n, largest degree d of the local nonzero-product counting polynomials at n and sum C of leading coefficients at (n,d), 1−ζ_k ∼ C k^d n^(−k).",
+    "target": null,
+    "title": "[Formalization] For every nonzero finite commutative unital ring, Σ_{k≥2} ζ_k z^k is rational and ζ_k eventually satisfies a constant-coefficient linear recurrence. For the least local ideal count… | DOI:10.48550/arxiv.2608.14618 | Problem 5, printed p. 32",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2608.14618\n- arXiv: https://arxiv.org/abs/2608.14618v1\n- Public source: https://arxiv.org/pdf/2608.14618v1#page=25\n- Source location: Theorem 8.5, printed p. 25\n- Note location: §3, after Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, after Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In a finite chain ring of length h, a_k=1−ζ_k with ζ_1=1/(h+1) satisfies a_{k+1}/a_k=(k+h)/((k+1)(h+1)) for k≥1. For k≥2, a_k²>a_{k−1}a_{k+1} iff h>1, with equality for h=1. | DOI:10.48550/arxiv.2608.14618 | Theorem 8.5, printed p. 25” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Records the field boundary case.",
+    "references": [
+      "https://arxiv.org/abs/2608.14618v1",
+      "https://arxiv.org/pdf/2608.14618v1#page=25",
+      "https://doi.org/10.48550/arxiv.2608.14618"
+    ],
+    "request": 2845,
+    "request_kind": "formalization",
+    "source_digest": "e8c79fca45a413765d9cb50414ea596d2d6a62e48f23a68abe6ab16c766aeb16",
+    "state": "preparing",
+    "statement": "In a finite chain ring of length h, a_k=1−ζ_k with ζ_1=1/(h+1) satisfies a_{k+1}/a_k=(k+h)/((k+1)(h+1)) for k≥1. For k≥2, a_k²>a_{k−1}a_{k+1} iff h>1, with equality for h=1.",
+    "target": null,
+    "title": "[Formalization] In a finite chain ring of length h, a_k=1−ζ_k with ζ_1=1/(h+1) satisfies a_{k+1}/a_k=(k+h)/((k+1)(h+1)) for k≥1. For k≥2, a_k²>a_{k−1}a_{k+1} iff h>1, with equality for h=1. | DOI:10.48550/arxiv.2608.14618 | Theorem 8.5, printed p. 25",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2608.14618\n- arXiv: https://arxiv.org/abs/2608.14618v1\n- Public source: https://arxiv.org/pdf/2608.14618v1#page=32\n- Source location: Problem 4, printed p. 32\n- Note location: Proposition 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For γ of degree 2 or 4 in F₁₆, let B_γ=F₂⊕F₁₆⊕F₂² be the unital bilinear algebra with F₂² annihilating the last two summands and uv=(Tr(uv),Tr(γuv)) there for u,v in F₁₆, with abso… | DOI:10.48550/arxiv.2608.14618 | Problem 4, printed p. 32” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Answers the lattice question negatively at every tuple length.",
+    "references": [
+      "https://arxiv.org/abs/2608.14618v1",
+      "https://arxiv.org/pdf/2608.14618v1#page=32",
+      "https://doi.org/10.48550/arxiv.2608.14618"
+    ],
+    "request": 2846,
+    "request_kind": "formalization",
+    "source_digest": "2ff102d044b7cbdab19cfb48d70f23496c7ddc57b889510ab105e400b5c99bcf",
+    "state": "preparing",
+    "statement": "For γ of degree 2 or 4 in F₁₆, let B_γ=F₂⊕F₁₆⊕F₂² be the unital bilinear algebra with F₂² annihilating the last two summands and uv=(Tr(uv),Tr(γuv)) there for u,v in F₁₆, with absolute trace. For α of degree 2 and β of degree 4, B_α and B_β have identical sets of 72 ideals and ζ_k(B_α)−ζ_k(B_β)=5 binom(k,2)/72^k for every k≥2.",
+    "target": null,
+    "title": "[Formalization] For γ of degree 2 or 4 in F₁₆, let B_γ=F₂⊕F₁₆⊕F₂² be the unital bilinear algebra with F₂² annihilating the last two summands and uv=(Tr(uv),Tr(γuv)) there for u,v in F₁₆, with abso… | DOI:10.48550/arxiv.2608.14618 | Problem 4, printed p. 32",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2608.00825\n- arXiv: https://arxiv.org/abs/2608.00825v1\n- Public source: https://arxiv.org/pdf/2608.00825v1\n- Source location: Penev, Stein and Trujillo-Negrete, Small q-kernels in digraphs, arXiv:2608.00825v1, Section 1, p. 3, first paragraph after Theorem 1.6 on p. 2.\n- Note location: Section 2, Theorem 1, pp. 1–2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, Theorem 1, pp. 1–2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For even integers q≥2 and integers r≥2, m≥1, s≥0, take r+s cyclically ordered hubs h_i indexed from 1. J… | DOI:10.48550/arxiv.2608.00825 | Penev, Stein and Trujillo-Negrete, Small q-kernels in digraphs, arXiv:2608.00825v1, Section 1, p. 3,” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives exact minima and directed girth for an infinite family under strong connectivity.",
+    "references": [
+      "https://arxiv.org/abs/2608.00825v1",
+      "https://arxiv.org/pdf/2608.00825v1",
+      "https://doi.org/10.48550/arxiv.2608.00825"
+    ],
+    "request": 2847,
+    "request_kind": "formalization",
+    "source_digest": "4fd24474eaa8a554409eab0a7e746691c0d9f7c1cc0f008c1c3dcb48b62a1f96",
+    "state": "preparing",
+    "statement": "For even integers q≥2 and integers r≥2, m≥1, s≥0, take r+s cyclically ordered hubs h_i indexed from 1. Join h_i to the next hub by m directed paths for i≤r and one otherwise, each with 2q+1 distinct internal vertices, all disjoint off the hubs. On every path from h_i add arcs from its (q+1)st internal vertex to h_j for all i<j≤r. There are no other arcs. The digraph is strongly connected and bipartite, has order r+s+(rm+s)(2q+1), directed girth q+2+(s+1)(2q+2), and minimum q-kernel size 2(rm+s)-m+1.",
+    "target": null,
+    "title": "[Formalization] For even integers q≥2 and integers r≥2, m≥1, s≥0, take r+s cyclically ordered hubs h_i indexed from 1. J… | DOI:10.48550/arxiv.2608.00825 | Penev, Stein and Trujillo-Negrete, Small q-kernels in digraphs, arXiv:2608.00825v1, Section 1, p. 3,",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2608.00825\n- arXiv: https://arxiv.org/abs/2608.00825v1\n- Public source: https://arxiv.org/pdf/2608.00825v1\n- Source location: Section 1, Question 1.1 on p. 1, Question 1.4 on p. 2 and paragraph after Theorem 1.6 on p. 3.\n- Note location: Section 3, Corollary 2 and following paragraph, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, Corollary 2 and following paragraph, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each even integer q≥2 and real 0<α<1 there exists c>0 such that for arbitrarily large n a strongly connect… | DOI:10.48550/arxiv.2608.00825 | Section 1, Question 1.1 on p. 1, Question 1.4 on p. 2 and paragraph after Theorem 1.6 on p. 3.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Combines the bipartite and strongly connected restrictions and makes both gaps linear even at high relative girth.",
+    "references": [
+      "https://arxiv.org/abs/2608.00825v1",
+      "https://arxiv.org/pdf/2608.00825v1",
+      "https://doi.org/10.48550/arxiv.2608.00825"
+    ],
+    "request": 2848,
+    "request_kind": "formalization",
+    "source_digest": "454624954ad076173cf263849d353e002c21c8d77452d5ab561ad49356ee976f",
+    "state": "preparing",
+    "statement": "For each even integer q≥2 and real 0<α<1 there exists c>0 such that for arbitrarily large n a strongly connected bipartite digraph D on n vertices has directed girth >αn and minimum q-kernel size at least cn+n max_{ℓ∈L(D)} ceil(ℓ/(q+1))/ℓ, where L(D) is its set of directed cycle lengths. Consequently for every real K such a D can have minimum greater than n/(q+1)+K, also under the source-free out-branching hypotheses.",
+    "target": null,
+    "title": "[Formalization] For each even integer q≥2 and real 0<α<1 there exists c>0 such that for arbitrarily large n a strongly connect… | DOI:10.48550/arxiv.2608.00825 | Section 1, Question 1.1 on p. 1, Question 1.4 on p. 2 and paragraph after Theorem 1.6 on p. 3.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2608.00825\n- arXiv: https://arxiv.org/abs/2608.00825v1\n- Public source: https://arxiv.org/pdf/2608.00825v1\n- Source location: Section 1, Questions 1.4 and 1.5, p. 2.\n- Note location: Section 3, Corollary 3 and coefficient deduction, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, Corollary 3 and coefficient deduction, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every fixed even integer q≥2 there is a sequence of strongly connected bipartite digraphs of order n tending to infinity with directed girth tending to infinity … | DOI:10.48550/arxiv.2608.00825 | Section 1, Questions 1.4 and 1.5, p. 2.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Quantifies the obstruction between the two proposed coefficients.",
+    "references": [
+      "https://arxiv.org/abs/2608.00825v1",
+      "https://arxiv.org/pdf/2608.00825v1",
+      "https://doi.org/10.48550/arxiv.2608.00825"
+    ],
+    "request": 2849,
+    "request_kind": "formalization",
+    "source_digest": "e45afcac981effb7a1b99d3cc8d7b519d8c518704672a80e25f85672fe0c3d0f",
+    "state": "preparing",
+    "statement": "For every fixed even integer q≥2 there is a sequence of strongly connected bipartite digraphs of order n tending to infinity with directed girth tending to infinity and minimum q-kernel size divided by n tending to 2/(2q+1). Thus every uniform upper bound c_q n+O_q(1) in that class has c_q≥2/(2q+1).",
+    "target": null,
+    "title": "[Formalization] For every fixed even integer q≥2 there is a sequence of strongly connected bipartite digraphs of order n tending to infinity with directed girth tending to infinity … | DOI:10.48550/arxiv.2608.00825 | Section 1, Questions 1.4 and 1.5, p. 2.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2608.00825\n- arXiv: https://arxiv.org/abs/2608.00825v1\n- Public source: https://arxiv.org/pdf/2608.00825v1\n- Source location: Penev, Stein and Trujillo-Negrete, Small q-kernels in digraphs, arXiv:2608.00825v1, Section 1, p. 3, first paragraph after Theorem 1.6 on p. 2.\n- Note location: Section 4, Proposition 4 and radius-four example, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 4, Proposition 4 and radius-four example, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every even integer q>=2 and integer m>=1, let D be formed from a directed (q+2)-cycle C with vertex … | DOI:10.48550/arxiv.2608.00825 | Penev, Stein and Trujillo-Negrete, Small q-kernels in digraphs, arXiv:2608.00825v1, Section 1, p. 3,” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds the attaining set and general formula to the fixed lower bound.",
+    "references": [
+      "https://arxiv.org/abs/2608.00825v1",
+      "https://arxiv.org/pdf/2608.00825v1",
+      "https://doi.org/10.48550/arxiv.2608.00825"
+    ],
+    "request": 2850,
+    "request_kind": "formalization",
+    "source_digest": "f5490057ec9b02f15bd6bfb22f73a385da72f36a94258d7e350684b1a88f5d39",
+    "state": "preparing",
+    "statement": "For every even integer q>=2 and integer m>=1, let D be formed from a directed (q+2)-cycle C with vertex c0, an arc c0->h, a directed path of q arcs starting at h, and m further directed (q+2)-cycles sharing only h; at the predecessor of h on each further cycle attach a directed path of q arcs. All other vertices are distinct and there are no other arcs. Then D is source-free and bipartite, has an out-branching, has 2q+3+m(2q+1) vertices, and its minimum q-kernel size is exactly 3+2m. Its minimum exceeds n/(q+1)+1 by exactly (m-1)/(q+1). For q=4,m=2 in the stated numbering, {0,2,7,11,16,20,25} is a minimum 4-kernel.",
+    "target": null,
+    "title": "[Formalization] For every even integer q>=2 and integer m>=1, let D be formed from a directed (q+2)-cycle C with vertex … | DOI:10.48550/arxiv.2608.00825 | Penev, Stein and Trujillo-Negrete, Small q-kernels in digraphs, arXiv:2608.00825v1, Section 1, p. 3,",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.39857\n- arXiv: https://arxiv.org/abs/2611.39857v1\n- Public source: https://arxiv.org/pdf/2611.39857v1\n- Source location: §2, (1)–(2), p. 2 and §6 after Proposition 9, p. 9. Open direction §9(ii), p. 12.\n- Note location: Theorem 1, §1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, §1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] On a binary ring of length L≥3 at p=1, 0<r<1, every state with some agreeing neighbour pair around a site reaches a constan… | DOI:10.48550/arxiv.2611.39857 | §2, (1)–(2), p. 2 and §6 after Proposition 9, p. 9. Open direction §9(ii), p. 12.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives explicit complexity and the full transient class behind the qualitative reachability theorem.",
+    "references": [
+      "https://arxiv.org/abs/2611.39857v1",
+      "https://arxiv.org/pdf/2611.39857v1",
+      "https://doi.org/10.48550/arxiv.2611.39857"
+    ],
+    "request": 2851,
+    "request_kind": "formalization",
+    "source_digest": "df16d2bad5b0ce0523f3496013d54343500b41afe64b580d24854b2a783d7004",
+    "state": "preparing",
+    "statement": "On a binary ring of length L≥3 at p=1, 0<r<1, every state with some agreeing neighbour pair around a site reaches a constant in at most 4L−11 positive steps with at most two flips per step, and any prescribed state in at most 4L−10 positive steps. When 4 divides L all nonfrozen states form one transient communicating class.",
+    "target": null,
+    "title": "[Formalization] On a binary ring of length L≥3 at p=1, 0<r<1, every state with some agreeing neighbour pair around a site reaches a constan… | DOI:10.48550/arxiv.2611.39857 | §2, (1)–(2), p. 2 and §6 after Proposition 9, p. 9. Open direction §9(ii), p. 12.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.39857\n- arXiv: https://arxiv.org/abs/2611.39857v1\n- Public source: https://arxiv.org/pdf/2611.39857v1\n- Source location: §6, Proposition 9, pp. 8–9 for the frozen word. Fatès et al., LATIN 2006, §6, p. 466 for rule 150.\n- Note location: Corollary 2, §1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, §1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every positive multiple L of four and independent update probability 0<α<1 at each site and time, bina… | DOI:10.48550/arxiv.2611.39857 | §6, Proposition 9, pp. 8–9 for the frozen word. Fatès et al., LATIN 2006, §6, p. 466 for rule 150.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Transfers the classification by XOR with a frozen configuration.",
+    "references": [
+      "https://arxiv.org/abs/2611.39857v1",
+      "https://arxiv.org/pdf/2611.39857v1",
+      "https://doi.org/10.48550/arxiv.2611.39857"
+    ],
+    "request": 2852,
+    "request_kind": "formalization",
+    "source_digest": "62c43d6620f32c944bb0c8114389a54a5a857495c0d6ea5bf7a83dbb3a0e5e12",
+    "state": "preparing",
+    "statement": "For every positive multiple L of four and independent update probability 0<α<1 at each site and time, binary rule 150 (new bit the XOR of the two neighbours and the old bit when selected) on the ring almost surely reaches a constant or an alternating fixed point from every state.",
+    "target": null,
+    "title": "[Formalization] For every positive multiple L of four and independent update probability 0<α<1 at each site and time, bina… | DOI:10.48550/arxiv.2611.39857 | §6, Proposition 9, pp. 8–9 for the frozen word. Fatès et al., LATIN 2006, §6, p. 466 for rule 150.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.39857\n- arXiv: https://arxiv.org/abs/2611.39857v1\n- Public source: https://arxiv.org/pdf/2611.39857v1\n- Source location: §2, (1)–(2), p. 2 and §6 after Proposition 9, p. 9. Open direction §9(ii), p. 12.\n- Note location: Proposition 3, §2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3, §2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] At p=1, 0<r<1 and L=4k+1 with k≥1, any configuration with cyclic differences x_i XOR x_(i+1)=i mod 2 for 0≤i≤4k requires at… | DOI:10.48550/arxiv.2611.39857 | §2, (1)–(2), p. 2 and §6 after Proposition 9, p. 9. Open direction §9(ii), p. 12.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes a linear lower bound even with parallel updates.",
+    "references": [
+      "https://arxiv.org/abs/2611.39857v1",
+      "https://arxiv.org/pdf/2611.39857v1",
+      "https://doi.org/10.48550/arxiv.2611.39857"
+    ],
+    "request": 2853,
+    "request_kind": "formalization",
+    "source_digest": "c1b7c29da040418bf80a9739866d16179711dd94f893842c537bc2a031f452f2",
+    "state": "preparing",
+    "statement": "At p=1, 0<r<1 and L=4k+1 with k≥1, any configuration with cyclic differences x_i XOR x_(i+1)=i mod 2 for 0≤i≤4k requires at least 2k positive steps to reach either constant.",
+    "target": null,
+    "title": "[Formalization] At p=1, 0<r<1 and L=4k+1 with k≥1, any configuration with cyclic differences x_i XOR x_(i+1)=i mod 2 for 0≤i≤4k requires at… | DOI:10.48550/arxiv.2611.39857 | §2, (1)–(2), p. 2 and §6 after Proposition 9, p. 9. Open direction §9(ii), p. 12.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.39857\n- arXiv: https://arxiv.org/abs/2611.39857v1\n- Public source: https://arxiv.org/pdf/2611.39857v1\n- Source location: §3, Proposition 2, (4), p. 3 and §6, pp. 8–9.\n- Note location: Corollary 4, §2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, §2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For L≥3 at p=0 and 0<r<1 the ring is irreducible if 4 does not divide L. Otherwise its only closed classes are two deterministic two-cycles pairing the four ro… | DOI:10.48550/arxiv.2611.39857 | §3, Proposition 2, (4), p. 3 and §6, pp. 8–9.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the classification to deterministic tie flips.",
+    "references": [
+      "https://arxiv.org/abs/2611.39857v1",
+      "https://arxiv.org/pdf/2611.39857v1",
+      "https://doi.org/10.48550/arxiv.2611.39857"
+    ],
+    "request": 2854,
+    "request_kind": "formalization",
+    "source_digest": "0f18ee6f5ef081ee277f7d14328561fdecad8ca10589b0f52df1a240ddafb9fe",
+    "state": "preparing",
+    "statement": "For L≥3 at p=0 and 0<r<1 the ring is irreducible if 4 does not divide L. Otherwise its only closed classes are two deterministic two-cycles pairing the four rotations of repeated 0011 with their complements. Complementing odd times maps positive paths from (1,1−r) bijectively to (0,r), preserving distance to the set of constants.",
+    "target": null,
+    "title": "[Formalization] For L≥3 at p=0 and 0<r<1 the ring is irreducible if 4 does not divide L. Otherwise its only closed classes are two deterministic two-cycles pairing the four ro… | DOI:10.48550/arxiv.2611.39857 | §3, Proposition 2, (4), p. 3 and §6, pp. 8–9.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.39857\n- arXiv: https://arxiv.org/abs/2611.39857v1\n- Public source: https://arxiv.org/pdf/2611.39857v1\n- Source location: §6, p. 9, paragraph on commensurability and Fig. 2(c), p. 11. Compare Proposition 10 for the other edge, p. 9.\n- Note location: Corollary 5, §3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, §3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fix L≥3, 0<r<1. At p=1−ε as ε decreases to zero, the reciprocal absolute spectral gap stays bounded for … | DOI:10.48550/arxiv.2611.39857 | §6, p. 9, paragraph on commensurability and Fig. 2(c), p. 11. Compare Proposition 10 for the other e” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies and proves positivity of the leading relaxation coefficient for fixed length.",
+    "references": [
+      "https://arxiv.org/abs/2611.39857v1",
+      "https://arxiv.org/pdf/2611.39857v1",
+      "https://doi.org/10.48550/arxiv.2611.39857"
+    ],
+    "request": 2855,
+    "request_kind": "formalization",
+    "source_digest": "517a2f3ab9625c69fa9474176930524230eecf63ab83af1264ff4795a3091440",
+    "state": "preparing",
+    "statement": "Fix L≥3, 0<r<1. At p=1−ε as ε decreases to zero, the reciprocal absolute spectral gap stays bounded for 4∤L. For 4|L, label the frozen rotations f_j cyclically and let Q_ij for j≠i sum the p=1 absorption probabilities at f_j from all L one-bit changes of f_i. With zero row sums Q is circulant with first row (−2a−b,a,b,a), a,b>0. Then ε times the reciprocal gap tends to 1/min(4a,2(a+b)). At p=ε the same statement holds with r replaced by 1−r in the coefficient.",
+    "target": null,
+    "title": "[Formalization] Fix L≥3, 0<r<1. At p=1−ε as ε decreases to zero, the reciprocal absolute spectral gap stays bounded for … | DOI:10.48550/arxiv.2611.39857 | §6, p. 9, paragraph on commensurability and Fig. 2(c), p. 11. Compare Proposition 10 for the other e",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.39857\n- arXiv: https://arxiv.org/abs/2611.39857v1\n- Public source: https://arxiv.org/pdf/2611.39857v1\n- Source location: §7.2, Remark 3, pp. 10–11, equation (11), p. 11 and §9(i), p. 12.\n- Note location: Theorem 6, §4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 6, §4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] At r=1, 0<p<1, L=2m+1≥3, if the ones form a cyclic interval of width k in stride-two order, then this property persists. At interior widths… | DOI:10.48550/arxiv.2611.39857 | §7.2, Remark 3, pp. 10–11, equation (11), p. 11 and §9(i), p. 12.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Explains the middle term by a switch of bias at half width and covers every interval.",
+    "references": [
+      "https://arxiv.org/abs/2611.39857v1",
+      "https://arxiv.org/pdf/2611.39857v1",
+      "https://doi.org/10.48550/arxiv.2611.39857"
+    ],
+    "request": 2856,
+    "request_kind": "formalization",
+    "source_digest": "be173cb0c9d489d0dfd672428ae5587f67b0aeab68cdc6517bbb079319020eb4",
+    "state": "preparing",
+    "statement": "At r=1, 0<p<1, L=2m+1≥3, if the ones form a cyclic interval of width k in stride-two order, then this property persists. At interior widths the probabilities of increasing and decreasing by one are u² and (1−u)² with u=1−p for k≤m and u=p otherwise, with holding for the remaining mass. The probability of eventual all ones is the sum of w_j for 0≤j<k divided by the sum for 0≤j<L, where w_j=(p/(1−p))^(2 min(j,2m−j)).",
+    "target": null,
+    "title": "[Formalization] At r=1, 0<p<1, L=2m+1≥3, if the ones form a cyclic interval of width k in stride-two order, then this property persists. At interior widths… | DOI:10.48550/arxiv.2611.39857 | §7.2, Remark 3, pp. 10–11, equation (11), p. 11 and §9(i), p. 12.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.39857\n- arXiv: https://arxiv.org/abs/2611.39857v1\n- Public source: https://arxiv.org/pdf/2611.39857v1\n- Source location: §7.2, Remark 3, pp. 10–11, equation (11), p. 11 and §9(i), p. 12. Proposition 10, p. 9 and §7.2, p. 10.\n- Note location: Corollary 7, §4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 7, §4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For L=2m+1≥3 and 0<p<1, q=1−p, the probability h of all-one absorption from a single one at r=1 equals q… | DOI:10.48550/arxiv.2611.39857 | §7.2, Remark 3, pp. 10–11, equation (11), p. 11 and §9(i), p. 12. Proposition 10, p. 9 and §7.2, p. ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Resolves the odd-size formula and identifies the relaxation rate.",
+    "references": [
+      "https://arxiv.org/abs/2611.39857v1",
+      "https://arxiv.org/pdf/2611.39857v1",
+      "https://doi.org/10.48550/arxiv.2611.39857"
+    ],
+    "request": 2857,
+    "request_kind": "formalization",
+    "source_digest": "5b14550e5c95fb721189e32a257431ad62df730ecfc95277b4724bcd9fd293ff",
+    "state": "preparing",
+    "statement": "For L=2m+1≥3 and 0<p<1, q=1−p, the probability h of all-one absorption from a single one at r=1 equals q^(2m)/(2∑_{j=0}^m q^(2(m−j))p^(2j)−p^(2m)). The absolute spectral gap at r=1−ε divided by ε tends to 2Lh as ε decreases to zero.",
+    "target": null,
+    "title": "[Formalization] For L=2m+1≥3 and 0<p<1, q=1−p, the probability h of all-one absorption from a single one at r=1 equals q… | DOI:10.48550/arxiv.2611.39857 | §7.2, Remark 3, pp. 10–11, equation (11), p. 11 and §9(i), p. 12. Proposition 10, p. 9 and §7.2, p. ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229606\n- Source location: Revision 7, Formula, lines 16–23, columns 1–7\n- Note location: Sections 2 and 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Sections 2 and 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For positive n,k, let a_k(n) count canonical three-colour grids with exactly two equal edges. For the row-class transfer b,M of Section 2 modulo u³, 6a_k(n)=[u²]b M^(n−1)1+3[2nk−n−k=… | No DOI | Revision 7, Formula, lines 16–23, columns 1–7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the reduction including both constant-grid exceptions and the transpose bijection.",
+    "references": [
+      "https://oeis.org/A229606"
+    ],
+    "request": 2858,
+    "request_kind": "formalization",
+    "source_digest": "f26649cd2b5c419903aabf79ce17284d3105e5f41ec4c5e1b6982d2d44c09158",
+    "state": "preparing",
+    "statement": "For positive n,k, let a_k(n) count canonical three-colour grids with exactly two equal edges. For the row-class transfer b,M of Section 2 modulo u³, 6a_k(n)=[u²]b M^(n−1)1+3[2nk−n−k=2], and a_k(n)=a_n(k).",
+    "target": null,
+    "title": "[Formalization] For positive n,k, let a_k(n) count canonical three-colour grids with exactly two equal edges. For the row-class transfer b,M of Section 2 modulo u³, 6a_k(n)=[u²]b M^(n−1)1+3[2nk−n−k=… | No DOI | Revision 7, Formula, lines 16–23, columns 1–7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229606\n- Source location: Revision 7, Formula, lines 16–23, columns 1–7\n- Note location: Section 3, Lemma 2 and following spectral argument",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, Lemma 2 and following spectral argument, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For k≥1 let B count zero-cost transitions on proper row classes, R reverse the classes and x be all ones. For rational polynomials F,T with constant term 1 and degrees p,t put W*(y)=… | No DOI | Revision 7, Formula, lines 16–23, columns 1–7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives a uniform finite proof bound and identifies the boundary factors.",
+    "references": [
+      "https://oeis.org/A229606"
+    ],
+    "request": 2859,
+    "request_kind": "formalization",
+    "source_digest": "6132b8aba267adba3f4c188bed1c0f730ea8a22133c864e9bb5e57fee38266fc",
+    "state": "preparing",
+    "statement": "For k≥1 let B count zero-cost transitions on proper row classes, R reverse the classes and x be all ones. For rational polynomials F,T with constant term 1 and degrees p,t put W*(y)=y^deg(W) W(1/y). If F*(B)x=0 and B T*(B)(I+R)=0, then F²T times the series Σ(n≥1) a_k(n)z^(n−1) is polynomial of degree ≤2p+t+2. If x through B^(p−1)x are independent, the labelled proper series has reduced denominator F.",
+    "target": null,
+    "title": "[Formalization] For k≥1 let B count zero-cost transitions on proper row classes, R reverse the classes and x be all ones. For rational polynomials F,T with constant term 1 and degrees p,t put W*(y)=… | No DOI | Revision 7, Formula, lines 16–23, columns 1–7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229606\n- Source location: Revision 7, Formula, lines 16–23, columns 1–7\n- Note location: Theorem 1 and Section 4, factor list and table",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and Section 4, factor list and table, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For widths k=1,…,7 the explicit F_k and T=F_k G_k in Section 4 satisfy both Lemma 2 identities and rank p. The reduced two-mistake denominators are exactly F_k³G_k. The minimal event… | No DOI | Revision 7, Formula, lines 16–23, columns 1–7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the sharp thresholds, minimality and sibling recurrences beyond the width-six equality.",
+    "references": [
+      "https://oeis.org/A229606"
+    ],
+    "request": 2860,
+    "request_kind": "formalization",
+    "source_digest": "e23cd4328d97e9813c297185792e1e031a1f3b8f1cbe547bacfd493277a3e71f",
+    "state": "preparing",
+    "statement": "For widths k=1,…,7 the explicit F_k and T=F_k G_k in Section 4 satisfy both Lemma 2 identities and rank p. The reduced two-mistake denominators are exactly F_k³G_k. The minimal eventual rational constant-coefficient orders are respectively 3,3,6,9,16,21,46 and the recurrences start permanently at 7,6,8,12,18,24,48, with preceding residuals −4,−2,8,−128,−3072,−672302592,201326592. At width six the residual at 22 is 8331600000.",
+    "target": null,
+    "title": "[Formalization] For widths k=1,…,7 the explicit F_k and T=F_k G_k in Section 4 satisfy both Lemma 2 identities and rank p. The reduced two-mistake denominators are exactly F_k³G_k. The minimal event… | No DOI | Revision 7, Formula, lines 16–23, columns 1–7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229606\n- Source location: Revision 7, cross-reference line 28\n- Note location: Section 5, single column",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 5, single column, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a single column a_1(1),a_1(2),a_1(3)=0,0,1 respectively and a_1(n)=2^(n−4) binomial(n−1,2) for n≥4. | No DOI | Revision 7, cross-reference line 28” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Fixes the exact domain of the shifted identification with A052482.",
+    "references": [
+      "https://oeis.org/A229606"
+    ],
+    "request": 2861,
+    "request_kind": "formalization",
+    "source_digest": "accb8ae4c2230ce7027e226b1c0a161e52e33d03cf898b6568ecc86bef879f4a",
+    "state": "preparing",
+    "statement": "For a single column a_1(1),a_1(2),a_1(3)=0,0,1 respectively and a_1(n)=2^(n−4) binomial(n−1,2) for n≥4.",
+    "target": null,
+    "title": "[Formalization] For a single column a_1(1),a_1(2),a_1(3)=0,0,1 respectively and a_1(n)=2^(n−4) binomial(n−1,2) for n≥4. | No DOI | Revision 7, cross-reference line 28",
+    "translations": {}
   }
 ]
