@@ -4432,10 +4432,398 @@
     "request": 2789,
     "request_kind": "formalization",
     "source_digest": "478cddd003ef900ca2ceee27d360c01b3edfdc333ef9f7557d551a50e0364fc9",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "Classify translation factorizations of K7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Common coordinates and the matching bound for K7 projection factors” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7927830760"
+    ],
+    "request": 2790,
+    "request_kind": "formalization",
+    "source_digest": "2bac2985e0b48c58031ad3eab0e61589164d078c9735588f1a9182088cdd4860",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Common coordinates and the matching bound for K7 projection factors",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2407.10355\n- arXiv: https://arxiv.org/abs/2407.10355v1\n- Public source: https://arxiv.org/pdf/2407.10355v1\n- Source location: Introduction pp. 3–4 and Lemma 1.15 p. 6\n- Note location: §1, paragraph after Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §1, paragraph after Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each finite word w on a nonempty finite alphabet κ(↓w)=|w|+2. For each k≥1 there is a downward closed binary language with 8k+1 quotients whose square root has … | DOI:10.48550/arxiv.2407.10355 | Introduction pp. 3–4 and Lemma 1.15 p. 6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Relates the word length result to the general downward closed question.",
+    "references": [
+      "https://arxiv.org/abs/2407.10355v1",
+      "https://arxiv.org/pdf/2407.10355v1",
+      "https://doi.org/10.48550/arxiv.2407.10355"
+    ],
+    "request": 2791,
+    "request_kind": "formalization",
+    "source_digest": "a946e1c415e755a4a8cd6cdb072a5760056afccc7e88ad4d6978ca9d07af8e81",
+    "state": "preparing",
+    "statement": "For each finite word w on a nonempty finite alphabet κ(↓w)=|w|+2. For each k≥1 there is a downward closed binary language with 8k+1 quotients whose square root has at least 2^k quotients, excluding any uniform quadratic bound in input complexity.",
+    "target": null,
+    "title": "[Formalization] For each finite word w on a nonempty finite alphabet κ(↓w)=|w|+2. For each k≥1 there is a downward closed binary language with 8k+1 quotients whose square root has … | DOI:10.48550/arxiv.2407.10355 | Introduction pp. 3–4 and Lemma 1.15 p. 6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2407.10355\n- arXiv: https://arxiv.org/abs/2407.10355v1\n- Public source: https://arxiv.org/pdf/2407.10355v1\n- Source location: §2.2, Proposition 2.5 p. 8 and Conjecture 2.10 p. 10\n- Note location: Lemma 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m≥4 write V_i=1⋯i, e=m−1, f=m, T=V_m V_m V_(m−2) f e and C the subwords of cyclic rotations of V_m. With L(w)={x : xx ≼ w}, L(V_m³)=C and L(T)=C ∪ {… | DOI:10.48550/arxiv.2407.10355 | §2.2, Proposition 2.5 p. 8 and Conjecture 2.10 p. 10” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies exactly the roots added by the transposition.",
+    "references": [
+      "https://arxiv.org/abs/2407.10355v1",
+      "https://arxiv.org/pdf/2407.10355v1",
+      "https://doi.org/10.48550/arxiv.2407.10355"
+    ],
+    "request": 2792,
+    "request_kind": "formalization",
+    "source_digest": "45cf29d8ee0a03b786d68d57309867d193e4176deb5d896f788ed390d458b2bb",
+    "state": "preparing",
+    "statement": "For m≥4 write V_i=1⋯i, e=m−1, f=m, T=V_m V_m V_(m−2) f e and C the subwords of cyclic rotations of V_m. With L(w)={x : xx ≼ w}, L(V_m³)=C and L(T)=C ∪ {zfe : ε≠z ≼ V_(m−2)}.",
+    "target": null,
+    "title": "[Formalization] For m≥4 write V_i=1⋯i, e=m−1, f=m, T=V_m V_m V_(m−2) f e and C the subwords of cyclic rotations of V_m. With L(w)={x : xx ≼ w}, L(V_m³)=C and L(T)=C ∪ {… | DOI:10.48550/arxiv.2407.10355 | §2.2, Proposition 2.5 p. 8 and Conjecture 2.10 p. 10",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2407.10355\n- arXiv: https://arxiv.org/abs/2407.10355v1\n- Public source: https://arxiv.org/pdf/2407.10355v1\n- Source location: §2.2, Definition 2.7 p. 9 and Conjecture 2.10 p. 10\n- Note location: Theorem 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every m≥4, V_i=1⋯i, T=V_m V_m V_(m−2) m (m−1), L(w)={x : xx ≼ w}, α(3m)≥κ(L(T))=m²>m²−m+3=κ(L(V_m³)), with α the maximum through the indicated length. | DOI:10.48550/arxiv.2407.10355 | §2.2, Definition 2.7 p. 9 and Conjecture 2.10 p. 10” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes failure of extremality and the exact excess m−3 for every m≥4.",
+    "references": [
+      "https://arxiv.org/abs/2407.10355v1",
+      "https://arxiv.org/pdf/2407.10355v1",
+      "https://doi.org/10.48550/arxiv.2407.10355"
+    ],
+    "request": 2793,
+    "request_kind": "formalization",
+    "source_digest": "06bbd8d451a4a46d0c50c9c1810a412373cbd688338911d50657f3155fc54af0",
+    "state": "preparing",
+    "statement": "For every m≥4, V_i=1⋯i, T=V_m V_m V_(m−2) m (m−1), L(w)={x : xx ≼ w}, α(3m)≥κ(L(T))=m²>m²−m+3=κ(L(V_m³)), with α the maximum through the indicated length.",
+    "target": null,
+    "title": "[Formalization] For every m≥4, V_i=1⋯i, T=V_m V_m V_(m−2) m (m−1), L(w)={x : xx ≼ w}, α(3m)≥κ(L(T))=m²>m²−m+3=κ(L(V_m³)), with α the maximum through the indicated length. | DOI:10.48550/arxiv.2407.10355 | §2.2, Definition 2.7 p. 9 and Conjecture 2.10 p. 10",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2407.10355\n- arXiv: https://arxiv.org/abs/2407.10355v1\n- Public source: https://arxiv.org/pdf/2407.10355v1\n- Source location: §2.2, Definition 2.7 p. 9 and Remark 2.11 p. 10\n- Note location: Proposition 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n=1,…,13 the maxima of κ({x : xx ≼ w}) over finite nonempty alphabets and |w|≤n are respectively 2,3,3,4,5,5,7,9,9,12,15,17,20. The final two are attaine… | DOI:10.48550/arxiv.2407.10355 | §2.2, Definition 2.7 p. 9 and Remark 2.11 p. 10” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the experimental range and the first two maxima beyond it.",
+    "references": [
+      "https://arxiv.org/abs/2407.10355v1",
+      "https://arxiv.org/pdf/2407.10355v1",
+      "https://doi.org/10.48550/arxiv.2407.10355"
+    ],
+    "request": 2794,
+    "request_kind": "formalization",
+    "source_digest": "efd6d4c9fe9eb54c2a716c33e05ce1cd6f5e982e666b8f73aecfa6541ad80556",
+    "state": "preparing",
+    "statement": "For n=1,…,13 the maxima of κ({x : xx ≼ w}) over finite nonempty alphabets and |w|≤n are respectively 2,3,3,4,5,5,7,9,9,12,15,17,20. The final two are attained by abcacabcacab and abcadabcadbac respectively.",
+    "target": null,
+    "title": "[Formalization] For n=1,…,13 the maxima of κ({x : xx ≼ w}) over finite nonempty alphabets and |w|≤n are respectively 2,3,3,4,5,5,7,9,9,12,15,17,20. The final two are attaine… | DOI:10.48550/arxiv.2407.10355 | §2.2, Definition 2.7 p. 9 and Remark 2.11 p. 10",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.34245\n- arXiv: https://arxiv.org/abs/2611.34245v1\n- Public source: https://arxiv.org/pdf/2611.34245v1#page=33\n- Source location: §4, pp. 33–34 and (3.4), p. 22\n- Note location: Proposition 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every field F, in UT₃(F) put a=E11, b=E11+E22 and c=b+E13. Select 0,a,c at 0,a,b respectively and the inverse at each unit, leaving other values empty. The g-plus relatio… | DOI:10.48550/arxiv.2611.34245 | §4, pp. 33–34 and (3.4), p. 22” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the binary obstruction to every characteristic.",
+    "references": [
+      "https://arxiv.org/abs/2611.34245v1",
+      "https://arxiv.org/pdf/2611.34245v1#page=33",
+      "https://doi.org/10.48550/arxiv.2611.34245"
+    ],
+    "request": 2795,
+    "request_kind": "formalization",
+    "source_digest": "b5235a8a5bef165491aa2088700d6e94ca2a6b264514e62364762c2347c5ef8b",
+    "state": "preparing",
+    "statement": "For every field F, in UT₃(F) put a=E11, b=E11+E22 and c=b+E13. Select 0,a,c at 0,a,b respectively and the inverse at each unit, leaving other values empty. The g-plus relation on the entire ring is transitive and a ≤G+ b ≤G+ 1 with b≠1 but a is not minus-below c.",
+    "target": null,
+    "title": "[Formalization] For every field F, in UT₃(F) put a=E11, b=E11+E22 and c=b+E13. Select 0,a,c at 0,a,b respectively and the inverse at each unit, leaving other values empty. The g-plus relatio… | DOI:10.48550/arxiv.2611.34245 | §4, pp. 33–34 and (3.4), p. 22",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.34245\n- arXiv: https://arxiv.org/abs/2611.34245v1\n- Public source: https://arxiv.org/pdf/2611.34245v1#page=33\n- Source location: Theorem 3.19, proof pp. 23–24\n- Note location: Lemma 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In a unital associative ring R let bvb=b, vbv=v, p=1−bv, q=1−vb. The additive span of {z−b | vzv=v and b∈zR∩Rz} equals RpRq+pRqR. | DOI:10.48550/arxiv.2611.34245 | Theorem 3.19, proof pp. 23–24” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Computes exactly which increments are available under both factorization constraints.",
+    "references": [
+      "https://arxiv.org/abs/2611.34245v1",
+      "https://arxiv.org/pdf/2611.34245v1#page=33",
+      "https://doi.org/10.48550/arxiv.2611.34245"
+    ],
+    "request": 2796,
+    "request_kind": "formalization",
+    "source_digest": "77a4e06d0ec91b7b7a10d046950a16d6aec8279ee8292666b95c2f36c92f7f9a",
+    "state": "preparing",
+    "statement": "In a unital associative ring R let bvb=b, vbv=v, p=1−bv, q=1−vb. The additive span of {z−b | vzv=v and b∈zR∩Rz} equals RpRq+pRqR.",
+    "target": null,
+    "title": "[Formalization] In a unital associative ring R let bvb=b, vbv=v, p=1−bv, q=1−vb. The additive span of {z−b | vzv=v and b∈zR∩Rz} equals RpRq+pRqR. | DOI:10.48550/arxiv.2611.34245 | Theorem 3.19, proof pp. 23–24",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.34245\n- arXiv: https://arxiv.org/abs/2611.34245v1\n- Public source: https://arxiv.org/pdf/2611.34245v1#page=33\n- Source location: Theorem 3.19 and (3.4), p. 22, §4, pp. 33–34\n- Note location: Theorem 3, (2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, (2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For optional singleton reflexive choices on any unital associative ring R, ambient g-plus transitivity is equivalent to u(RpRq+pRqR)u=0 for every supported a ≤G… | DOI:10.48550/arxiv.2611.34245 | Theorem 3.19 and (3.4), p. 22, §4, pp. 33–34” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Recovers the matrix criterion in a class of rings and replaces it in general.",
+    "references": [
+      "https://arxiv.org/abs/2611.34245v1",
+      "https://arxiv.org/pdf/2611.34245v1#page=33",
+      "https://doi.org/10.48550/arxiv.2611.34245"
+    ],
+    "request": 2797,
+    "request_kind": "formalization",
+    "source_digest": "66a787ec74d5a0661bc4c97eeee82d1c01e82af7ae30a3bb4ec003385442c546",
+    "state": "preparing",
+    "statement": "For optional singleton reflexive choices on any unital associative ring R, ambient g-plus transitivity is equivalent to u(RpRq+pRqR)u=0 for every supported a ≤G+ b with choices u,v and p=1−bv, q=1−vb. Condition (1) suffices in all such rings and is necessary in prime rings.",
+    "target": null,
+    "title": "[Formalization] For optional singleton reflexive choices on any unital associative ring R, ambient g-plus transitivity is equivalent to u(RpRq+pRqR)u=0 for every supported a ≤G… | DOI:10.48550/arxiv.2611.34245 | Theorem 3.19 and (3.4), p. 22, §4, pp. 33–34",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.34245\n- arXiv: https://arxiv.org/abs/2611.34245v1\n- Public source: https://arxiv.org/pdf/2611.34245v1#page=33\n- Source location: §4, p. 34, first further question\n- Note location: Theorem 4, (3)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 4, (3), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a unital associative algebra R over an infinite field with finite sets of reflexive inverses G(x), ambient g-plus transitivity is equivalent to the following. For each… | DOI:10.48550/arxiv.2611.34245 | §4, p. 34, first further question” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Makes one inverse work for all successors associated with a fixed middle inverse.",
+    "references": [
+      "https://arxiv.org/abs/2611.34245v1",
+      "https://arxiv.org/pdf/2611.34245v1#page=33",
+      "https://doi.org/10.48550/arxiv.2611.34245"
+    ],
+    "request": 2798,
+    "request_kind": "formalization",
+    "source_digest": "863403f5b044a5d7294c79b99f6a1b3d9d584a107d5fe395f68e2477e4159f52",
+    "state": "preparing",
+    "statement": "For a unital associative algebra R over an infinite field with finite sets of reflexive inverses G(x), ambient g-plus transitivity is equivalent to the following. For each supported a ≤G+ b and each v∈G(b), there exists u∈G(a) satisfying ubu=u and u(RpRq+pRqR)u=0 where p=1−bv, q=1−vb.",
+    "target": null,
+    "title": "[Formalization] For a unital associative algebra R over an infinite field with finite sets of reflexive inverses G(x), ambient g-plus transitivity is equivalent to the following. For each… | DOI:10.48550/arxiv.2611.34245 | §4, p. 34, first further question",
     "translations": {}
   }
 ]
