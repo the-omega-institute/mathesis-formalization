@@ -2180,7 +2180,7 @@
     "request": 2913,
     "request_kind": "formalization",
     "source_digest": "6c74ac56b652b58aa73e287813b102a23dca46be0dfde6229030eb852fe4e1c9",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Uniform polynomial growth of Thue–Morse period set complexity",
@@ -2407,6 +2407,8 @@
       "https://github.com/the-omega-institute/trureturing/blob/361730882d38824fa9424fe36782f51ef2f734e3/D5/S1/Digit/GoldenBase4DenseInput.lean#L237",
       "https://github.com/the-omega-institute/trureturing/blob/361730882d38824fa9424fe36782f51ef2f734e3/D5/S1/Digit/GoldenBase4IntervalMachine.lean#L297",
       "https://github.com/the-omega-institute/trureturing/blob/361730882d38824fa9424fe36782f51ef2f734e3/Problems/golden-ratio-base4-dfao-minimality.md",
+      "https://github.com/the-omega-institute/trureturing/blob/49ae24057987d8b3b58bb207820fa60881a0d4f8/D5/S0/Automata/BinaryZeckendorfLanguage.lean#L45",
+      "https://github.com/the-omega-institute/trureturing/blob/49ae24057987d8b3b58bb207820fa60881a0d4f8/D5/S0/Automata/TypedPartialDFAOOverBase.lean#L120",
       "https://github.com/the-omega-institute/trureturing/commit/93d99976735349db5944dfc6d470ed4952a92c8d",
       "https://github.com/the-omega-institute/trureturing/pull/11163",
       "https://github.com/the-omega-institute/trureturing/pull/5405",
@@ -2414,11 +2416,287 @@
     ],
     "request": 2917,
     "request_kind": "formalization",
-    "source_digest": "f1e30052bfeaf7c9d2d278721af355d1b597b075d0580d97650e7c932131a5c3",
+    "source_digest": "12e68481000404644a3caab3d44307359d3e980037e0737d56c9c40940fc39d2",
     "state": "preparing",
     "statement": "",
     "target": null,
     "title": "[Formalization] Transport the existing 21-state DFAO to the exact Boolean-list negation of A057",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact finite positive entropy of a planar Boolean OR automaton and the C84C counterexample” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.16746v1#page=31",
+      "https://github.com/lean4human/L4H-20261211-080352-C84C-NoFinitePositiveEntropyForFiniteMonoidCellularAutomata/blob/73adb47e7bce61cf5612eb95ccffe4177b9d0d8e/lean/targets/proposition/Target.lean",
+      "https://github.com/the-omega-institute/trureturing-research/issues/243",
+      "https://github.com/the-omega-institute/trureturing/blob/8d0383e93b0ef5747cbf0b8a176b52bc37f6b5d1/D5/S1/Dynamics/Symbolic/MonoidCADichotomyRefutation.lean",
+      "https://github.com/the-omega-institute/trureturing/issues/32397",
+      "https://zenodo.org/records/25254284"
+    ],
+    "request": 2918,
+    "request_kind": "formalization",
+    "source_digest": "c16c78fe8b38594c96af61bf80711d1e8a1e563dfb56d5a662755b9f6040ab8c",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact finite positive entropy of a planar Boolean OR automaton and the C84C counterexample",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Decide the entropy trichotomy for Boolean OR cellular automata from finite offsets” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.16746v1#page=31",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2184",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2918",
+      "https://github.com/the-omega-institute/trureturing-research/issues/244",
+      "https://github.com/the-omega-institute/trureturing/blob/49ae24057987d8b3b58bb207820fa60881a0d4f8/D5/S1/Dynamics/Symbolic/MonoidCADichotomyRefutation.lean",
+      "https://zenodo.org/records/25254284"
+    ],
+    "request": 2919,
+    "request_kind": "formalization",
+    "source_digest": "9a2ffffb1f03f38976a0cb2c0a6f746b7c3ae62c4f14bece73626767e416f56d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Decide the entropy trichotomy for Boolean OR cellular automata from finite offsets",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Recognize records of quadratic rotation walks for every offset in the quadratic field” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://api.datacite.org/dois/10.5281/zenodo.24804099",
+      "https://arxiv.org/pdf/2612.33655v2#page=10",
+      "https://arxiv.org/pdf/2612.33655v2#page=19",
+      "https://github.com/lefttosolve2/open-math-agents/pull/240590",
+      "https://github.com/the-omega-institute/trureturing-research/issues/245"
+    ],
+    "request": 2920,
+    "request_kind": "formalization",
+    "source_digest": "fcf38847d23a78b02072a4d35b087f0dbeae2ec320252c121592cf718887608f",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Recognize records of quadratic rotation walks for every offset in the quadratic field",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp binary versus exponential ternary lengths of subsequence-minimal resets at threshold two” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1403.3972v4",
+      "https://github.com/the-omega-institute/trureturing-research/issues/246",
+      "https://github.com/the-omega-institute/trureturing/blob/6ea126d05818869191d4276afa30a43510031ec6/D5/S0/Automata/FernauRystsovIntermediateReset.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/6ea126d05818869191d4276afa30a43510031ec6/D5/S0/Automata/FernauRystsovShortestResetPrefix.lean"
+    ],
+    "request": 2921,
+    "request_kind": "formalization",
+    "source_digest": "607e087bc8e8ec9349370f2ff3734eb01ac0554eb789aae52e41520b734d95d5",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp binary versus exponential ternary lengths of subsequence-minimal resets at threshold two",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "[Research #247](https://github.com/the-omega-institute/trureturing-research/issues/247) gives a hand proof addressing Maria Radionova's [question in §6, p. 51, arXiv:2612.36610v1](https://arxiv.org/pdf/2612.36610v1#page=51) about improving the factor 7/6. Her Lemma 13 supplies the reduction to sweeping automata. The sparse accepting set and first-visit proof were developed and reviewed in independent Codex CLI passes. Please formalize the improvement through the full automaton statement.\n\nFor all sufficiently large natural n there is a unary n-state one-way reversible automaton with multiple initial states such that every language-equivalent two-way reversible automaton has at least $4n/3-Cn^{2/3}$ states for an absolute real $C>0$. Preserve quantifier order, exact input size and the definitions on [pp. 4–6](https://arxiv.org/pdf/2612.36610v1#page=4). An infinite computation does not accept. The input machine has existential initial choice. The output machine is direction-determinate with per-symbol injectivity including both markers. Agreement is on every input length.",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Improve the unary MRFA to 2RFA state lower bound from 7/6 to 4/3 with sublinear error” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.36610v1#page=25",
+      "https://arxiv.org/pdf/2612.36610v1#page=4",
+      "https://arxiv.org/pdf/2612.36610v1#page=51",
+      "https://github.com/the-omega-institute/trureturing-research/issues/247"
+    ],
+    "request": 2922,
+    "request_kind": "formalization",
+    "source_digest": "79c91ccf8e1fa1550b7cae15fdd956d0138a048370b3cd799c1a107c5b8e1749",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Improve the unary MRFA to 2RFA state lower bound from 7/6 to 4/3 with sublinear error",
     "translations": {}
   }
 ]
