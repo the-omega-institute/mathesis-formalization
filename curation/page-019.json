@@ -2473,7 +2473,7 @@
     ],
     "request": 2918,
     "request_kind": "formalization",
-    "source_digest": "c16c78fe8b38594c96af61bf80711d1e8a1e563dfb56d5a662755b9f6040ab8c",
+    "source_digest": "40e66217c0e051531c0bad3b951b097b9379e523dd5232c2612d234924074d17",
     "state": "historical",
     "statement": "",
     "target": null,
@@ -2697,6 +2697,505 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Improve the unary MRFA to 2RFA state lower bound from 7/6 to 4/3 with sublinear error",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the single-rank refresh algorithm and improved Word Break bound under explicit primitive costs” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.36971v1#page=19",
+      "https://arxiv.org/pdf/2612.36971v1#page=9",
+      "https://github.com/the-omega-institute/trureturing-research/issues/249"
+    ],
+    "request": 2923,
+    "request_kind": "formalization",
+    "source_digest": "bcba4e5e3db19168579136bac4e4c4d76bf0b5decd9276420341746ffa38d7c2",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the single-rank refresh algorithm and improved Word Break bound under explicit primitive costs",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Prove the strict terminal-mode component hierarchy for cooperating tree automata” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.32231v1#page=23",
+      "https://arxiv.org/pdf/2612.32231v1#page=7",
+      "https://github.com/the-omega-institute/trureturing-research/issues/251"
+    ],
+    "request": 2924,
+    "request_kind": "formalization",
+    "source_digest": "fb934104f1794afa5aad6a6abf20ed217436212925161fd1ef1b8142dd0b4774",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Prove the strict terminal-mode component hierarchy for cooperating tree automata",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "[Research #253](https://github.com/the-omega-institute/trureturing-research/issues/253) develops the prescribed-period question suggested by [Books Appendix S](https://github.com/the-omega-institute/trureturing-books/blob/17e3645449acc0d98a3e025ac88bf35de487ce1c/books/quantum-geometry/en/appendix-s.md#sec-appendix-s-7). [Ville Salo, §6.1](https://arxiv.org/pdf/2209.13373) gives prior decidability of the weak periodic point condition and particular elementary rules. The new target classifies **which exceptional minima occur at each length** and how they change under repetition. The hand proof, finite certificate and independent Codex CLI checks are in Research. [trureturing #46155](https://github.com/the-omega-institute/trureturing/issues/46155) separately tracks Rule 110 finite image counts and certificates.\n\nFor every $f\\in\\{0,\\ldots,255\\}$ let $F_f$ act on $\\mathbb Z\\to\\{0,1\\}$ by bit $4u+2v+z$ of $f$ on the left, central and right bits $u,v,z$ (low bit first). For each word $w$ of length $n>0$ with $w^{\\mathbb Z}\\in\\operatorname{im}F_f$, let $m_f(w)$ be the least positive $j$ admitting a $jn$-periodic predecessor. A prescribed period need not be fundamental. Let $E_f(n)$ consist of all attainable values of $m_f(w)$ strictly greater than 1 at length $n$.",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Classify the minimum period multipliers of predecessors for all 256 elementary cellular automata” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2209.13373",
+      "https://github.com/the-omega-institute/trureturing-books/blob/17e3645449acc0d98a3e025ac88bf35de487ce1c/books/quantum-geometry/en/appendix-s.md#sec-appendix-s-7",
+      "https://github.com/the-omega-institute/trureturing-research/issues/253",
+      "https://github.com/the-omega-institute/trureturing/blob/00d77ccec342bc6fe4802d414075887497af1faf/D5/S3/StatisticalMechanics/CellularAutomata/PeriodicPredecessors.lean#L19",
+      "https://github.com/the-omega-institute/trureturing/issues/32461",
+      "https://github.com/the-omega-institute/trureturing/issues/46155"
+    ],
+    "request": 2925,
+    "request_kind": "formalization",
+    "source_digest": "0a22564ce53864e2d232f9ae143848bf35e0e28890d3135541ced2bb33e10492",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Classify the minimum period multipliers of predecessors for all 256 elementary cellular automata",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Separate every adjacent component level for exact and minimum block modes” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.32231v1#page=23",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2924",
+      "https://github.com/the-omega-institute/trureturing-research/issues/254"
+    ],
+    "request": 2926,
+    "request_kind": "formalization",
+    "source_digest": "dbf797c9e76d1b2991472541503a839ef3ce9752bc30f6a50f8c73a023d20627",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Separate every adjacent component level for exact and minimum block modes",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Prove the two-component membership algorithm and fixed three-component NP-completeness in terminal mode” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.32231v1#page=7",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2924",
+      "https://github.com/the-omega-institute/trureturing-research/issues/256",
+      "https://github.com/the-omega-institute/trureturing/blob/03fd11d71b7cdd3ab0a8812684f460eb63045521/D5/S0/Computability/BinaryMachine/NPCompleteness.lean#L32-L51"
+    ],
+    "request": 2927,
+    "request_kind": "formalization",
+    "source_digest": "0880bdf9db20bf9d7c9d2e56e76afce1a8b7827b69186208f85dbd78b63d4de2",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Prove the two-component membership algorithm and fixed three-component NP-completeness in terminal mode",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Characterize maximal period growth, inverse fibers and extremal density for cellular automata” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books/blob/17e3645449acc0d98a3e025ac88bf35de487ce1c/books/quantum-geometry/en/appendix-s.md#sec-appendix-s-7",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2925",
+      "https://github.com/the-omega-institute/trureturing-research/issues/257",
+      "https://github.com/the-omega-institute/trureturing/blob/7360005857536770f24b1b7a459bd49dab280f7e/D5/S1/Dynamics/Symbolic/PermutativeLifts/ArbitraryBipermutative.lean#L51",
+      "https://github.com/the-omega-institute/trureturing/blob/7360005857536770f24b1b7a459bd49dab280f7e/D5/S1/Dynamics/Symbolic/PermutativeLifts/BipermutativeLift.lean#L59-L157",
+      "https://github.com/the-omega-institute/trureturing/blob/7360005857536770f24b1b7a459bd49dab280f7e/D5/S3/StatisticalMechanics/CellularAutomata/PeriodicPredecessors.lean#L19",
+      "https://github.com/the-omega-institute/trureturing/issues/32461",
+      "https://lucamariot.org/files/papers/mldf_naco_2017_postprint.pdf#page=9"
+    ],
+    "request": 2928,
+    "request_kind": "formalization",
+    "source_digest": "54868076e09c4cb9063c611b3bf8d2780002fec581c8b752328ad7a755b7a69c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Characterize maximal period growth, inverse fibers and extremal density for cellular automata",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Compute full-shift entropy to prescribed accuracy for every Boolean OR cellular automaton” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.16746v1#page=31",
+      "https://github.com/lean4human/L4H-20261211-080352-C84D-FiniteMonoidCellularAutomataEntropyComputability",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2919",
+      "https://github.com/the-omega-institute/trureturing-research/issues/258",
+      "https://github.com/the-omega-institute/trureturing/blob/619e50bfb06312dffb02da4c31b9da7bbe558527/D5/S1/Dynamics/Symbolic/PlanarBooleanOR.lean#L422",
+      "https://zenodo.org/records/25254284"
+    ],
+    "request": 2929,
+    "request_kind": "formalization",
+    "source_digest": "60357e93f6273e769d688d37e0c8a6ede25f141862833d939d864b255206288b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Compute full-shift entropy to prescribed accuracy for every Boolean OR cellular automaton",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "[Lean4Human C84D](https://github.com/lean4human/L4H-20261211-080352-C84D-FiniteMonoidCellularAutomataEntropyComputability) and [Castronuovo, Dennunzio, Kari and Margara §9](https://arxiv.org/pdf/2611.16746v1#page=31) motivate the wider problem. [Ma and Zhang](https://zenodo.org/records/25254284) discuss Boolean rules. Credit the Codex research and independent reviews in #259. [#2919](https://github.com/the-omega-institute/trureturing-requests/issues/2919) and [#2929](https://github.com/the-omega-institute/trureturing-requests/issues/2929) concern Boolean OR only. Here the alphabet, including its non-idempotent part, and local maps are inputs. Computing positive values, separating finite from infinite and extending to arbitrary monoids remain outside this theorem.",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Decide zero entropy for cellular automata on finite commutative aperiodic monoids via idempotents” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.16746v1#page=31",
+      "https://github.com/lean4human/L4H-20261211-080352-C84D-FiniteMonoidCellularAutomataEntropyComputability",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2919",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2929",
+      "https://github.com/the-omega-institute/trureturing-research/issues/259",
+      "https://github.com/the-omega-institute/trureturing/blob/619e50bfb06312dffb02da4c31b9da7bbe558527/D5/S0/Computability/PresburgerDecision.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/619e50bfb06312dffb02da4c31b9da7bbe558527/D5/S1/Dynamics/Symbolic/MonoidCADichotomyRefutation.lean",
+      "https://zenodo.org/records/25254284"
+    ],
+    "request": 2930,
+    "request_kind": "formalization",
+    "source_digest": "385cdd6c694b576b4a6b224d15f28ccfe8fc8d6c1ae114baeb4e9628f6a8321c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Decide zero entropy for cellular automata on finite commutative aperiodic monoids via idempotents",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp periodicity threshold for exact automatic complexity and classification at the last exceptional length” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1902.00812",
+      "https://arxiv.org/abs/2510.07696",
+      "https://arxiv.org/abs/2608.22271",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2916",
+      "https://github.com/the-omega-institute/trureturing-research/issues/240",
+      "https://github.com/the-omega-institute/trureturing-research/issues/260",
+      "https://github.com/the-omega-institute/trureturing/blob/1af06b8d6703f80949d00e1d6cf1c91181ca37a2/D5/S3/Combinatorics/AutomataCircuits/ExactNFACircuitInfrastructure.lean"
+    ],
+    "request": 2931,
+    "request_kind": "formalization",
+    "source_digest": "52f81be5c41bbffc6ad241b15eaa0f0509ea0077caaf9b4a91129457628868f9",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp periodicity threshold for exact automatic complexity and classification at the last exceptional length",
     "translations": {}
   }
 ]
