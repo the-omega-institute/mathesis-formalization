@@ -1,0 +1,269 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Topology/TopologicalGroups/WeakBeatPoints.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:borsich-chocano-2026-weak-beat-points:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Topology/TopologicalGroups/WeakBeatPoints.lean"
+        },
+        "lineage": "collected:borsich-chocano-2026-weak-beat-points:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "borsich-chocano-2026-weak-beat-points",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "A $T_0$ Alexandroff paratopological group $G$ has a weak beat point\nif and only if its topology is nondiscrete. In that case, for every\n$x\\in G$, both the smallest open set containing $x$ and the smallest\nclosed set containing $x$ are contractible after removal of $x$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "An answer to the weak beat point problem of Borsich and Chocano",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "borsich-chocano-2026-weak-beat-points"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:borsich-chocano-2026-weak-beat-points:1:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Topology/TopologicalGroups/WeakBeatPoints.lean"
+        },
+        "lineage": "collected:borsich-chocano-2026-weak-beat-points:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "borsich-chocano-2026-weak-beat-points",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "In a $T_0$ Alexandroff paratopological group, every nonempty upper set\nwith a lower bound is contractible. Every nonempty lower set with an\nupper bound is also contractible. The order is given by $x\\le y$ when\nevery open neighbourhood of $y$ contains $x$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "An answer to the weak beat point problem of Borsich and Chocano",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "borsich-chocano-2026-weak-beat-points"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:borsich-chocano-2026-weak-beat-points:1:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Topology/TopologicalGroups/WeakBeatPoints.lean"
+        },
+        "lineage": "collected:borsich-chocano-2026-weak-beat-points:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "borsich-chocano-2026-weak-beat-points",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $S$ be a nonempty subset of a $T_0$ Alexandroff paratopological group.\nFor each $x\\in S$ let $U_x$ and $F_x$ be the least open and least closed\nsets containing $x$. Each of the following sets is contractible if nonempty.\n\\[\n \\bigcap_{x\\in S}(U_x\\setminus\\{x\\}),\\qquad\n \\bigcap_{x\\in S}(F_x\\setminus\\{x\\}).\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "An answer to the weak beat point problem of Borsich and Chocano",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "borsich-chocano-2026-weak-beat-points"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:borsich-chocano-2026-weak-beat-points:1:s4",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Topology/TopologicalGroups/WeakBeatPoints.lean"
+        },
+        "lineage": "collected:borsich-chocano-2026-weak-beat-points:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "borsich-chocano-2026-weak-beat-points",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $G$ be a nondiscrete $T_0$ Alexandroff paratopological group.\nWrite $x\\le y$ when every open neighbourhood of $y$ contains $x$.\nLet $D\\subseteq G$. In each connected component $C$ meeting $D$, suppose\nthere are $l,h\\in C$ with $l\\le d\\le h$ for all $d\\in D\\cap C$.\nThen the inclusion $G\\setminus D\\hookrightarrow G$ is a homotopy equivalence.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "An answer to the weak beat point problem of Borsich and Chocano",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "borsich-chocano-2026-weak-beat-points"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:borsich-chocano-2026-weak-beat-points:1:s5",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Topology/TopologicalGroups/WeakBeatPoints.lean"
+        },
+        "lineage": "collected:borsich-chocano-2026-weak-beat-points:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "borsich-chocano-2026-weak-beat-points",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Deleting a subset that meets each connected component of a nondiscrete\n$T_0$ Alexandroff paratopological group in finitely many points gives\nan inclusion that is a homotopy equivalence.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "An answer to the weak beat point problem of Borsich and Chocano",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "borsich-chocano-2026-weak-beat-points"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "An answer to the weak beat point problem of Borsich and Chocano",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "borsich-chocano-2026-weak-beat-points"
+}
