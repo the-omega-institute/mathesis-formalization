@@ -1,0 +1,184 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "d62fe655143e32365cbd5eb47a2a5498d5de3931",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/d62fe655143e32365cbd5eb47a2a5498d5de3931/D5/S3/Quantum/Entanglement/MultipartiteMonotones/CarrozzaChevrierLionniConverseRefutation.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:carrozza-chevrier-lionni-2026-corollary-seven-converses:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "d62fe655143e32365cbd5eb47a2a5498d5de3931",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/d62fe655143e32365cbd5eb47a2a5498d5de3931/D5/S3/Quantum/Entanglement/MultipartiteMonotones/CarrozzaChevrierLionniConverseRefutation.lean"
+        },
+        "lineage": "collected:carrozza-chevrier-lionni-2026-corollary-seven-converses:s1",
+        "macros": {
+          "\\ket": "\\lvert #1\\rangle",
+          "\\tr": "\\operatorname{Tr}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "carrozza-chevrier-lionni-2026-corollary-seven-converses",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $\\psi$ have complex amplitudes $c_x$ on the strings obtained by\nrepeating each of $m\\ge2$ bits $x_i$ on $r_i\\ge2$ qubits, and zero\nelsewhere. Suppose $p(x)=|c_x|^2$ is a probability law under which\neach bit takes both values with positive probability. \n\\begin{enumerate}\n\\setlength{\\itemsep}{1pt}\n\\item $\\psi$ is irreducibly entangled exactly when every matrix\n$(c_{x_S,x_{S^c}})$, with rows and columns indexed by the bits on\nopposite sides of a nonempty proper subset $S$ of the $m$ blocks,\nhas rank at least two.\n\\item Let $w_1,\\ldots,w_D$ be the block labels in any ordering $\\sigma$\nof the $D=\\sum_i r_i$ qubits. Put $P_{ij}(u,v)=\\Pr_p(x_i=u,x_j=v)$\nfor bits $u,v$, including $i=j$. The open graph matrix $A_\\sigma$\nof Carrozza, Chevrier and Lionni is zero outside the submatrix on rows and columns $00,11$.\nOn these rows and columns, in input-row convention, it is\n\\begin{equation}\n P_{w_1w_2}P_{w_2w_3}\\cdots P_{w_{D-1}w_D}.\n\\end{equation}\nFor each integer $n\\ge2$ the ordered monotone $R_\\sigma^{(n)}$ is\npositive exactly when every transition between different blocks joins\ndependent bits. Otherwise it is zero. The color average $R^{(n)}$ is\npositive exactly when some ordering has this property.\n\\end{enumerate}",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Negative answers to the entanglement converse questions of Carrozza, Chevrier and Lionni",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "carrozza-chevrier-lionni-2026-corollary-seven-converses"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:carrozza-chevrier-lionni-2026-corollary-seven-converses:2:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "d62fe655143e32365cbd5eb47a2a5498d5de3931",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/d62fe655143e32365cbd5eb47a2a5498d5de3931/D5/S3/Quantum/Entanglement/MultipartiteMonotones/CarrozzaChevrierLionniConverseRefutation.lean"
+        },
+        "lineage": "collected:carrozza-chevrier-lionni-2026-corollary-seven-converses:s2",
+        "macros": {
+          "\\ket": "\\lvert #1\\rangle",
+          "\\tr": "\\operatorname{Tr}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "carrozza-chevrier-lionni-2026-corollary-seven-converses",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $a,b\\ge2$ be integers and $z$ a complex number of modulus one.\nThe state on $D=a+b$ qubits with amplitudes $z^{xy}/2$ on the strings\nof $a$ copies of bit $x$ followed by $b$ copies of bit $y$, and zero\nelsewhere, is irreducibly entangled exactly when $z\\ne1$. For each\nordering $\\sigma$ its open graph matrix is $A_\\sigma=2^{-D}ee^{\\mathsf T}$\nin paired order $00,01,10,11$, with $e=(1,0,0,1)^{\\mathsf T}$.\nBoth monotones of Carrozza, Chevrier and Lionni vanish at every\ninteger order $n\\ge2$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Negative answers to the entanglement converse questions of Carrozza, Chevrier and Lionni",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "carrozza-chevrier-lionni-2026-corollary-seven-converses"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:carrozza-chevrier-lionni-2026-corollary-seven-converses:2:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "d62fe655143e32365cbd5eb47a2a5498d5de3931",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/d62fe655143e32365cbd5eb47a2a5498d5de3931/D5/S3/Quantum/Entanglement/MultipartiteMonotones/CarrozzaChevrierLionniConverseRefutation.lean"
+        },
+        "lineage": "collected:carrozza-chevrier-lionni-2026-corollary-seven-converses:s3",
+        "macros": {
+          "\\ket": "\\lvert #1\\rangle",
+          "\\tr": "\\operatorname{Tr}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "carrozza-chevrier-lionni-2026-corollary-seven-converses",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Given any simple graph on $m\\ge2$ vertices and integers\n$r_i\\ge2$ for its vertices $i$, there is an irreducibly entangled state\nwith $r_i$ qubits at vertex $i$ for which the ordered monotone of Carrozza,\nChevrier and Lionni is positive at any integer order $n\\ge2$ precisely\nwhen each change of vertex in the qubit ordering follows an edge.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Negative answers to the entanglement converse questions of Carrozza, Chevrier and Lionni",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "carrozza-chevrier-lionni-2026-corollary-seven-converses"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Negative answers to the entanglement converse questions of Carrozza, Chevrier and Lionni",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "carrozza-chevrier-lionni-2026-corollary-seven-converses"
+}
