@@ -1,0 +1,222 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "a1253e0780259c461b32a8b95fb3291495a7fc34",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/a1253e0780259c461b32a8b95fb3291495a7fc34/D5/S3/Combinatorics/EdgeLabeling/DDMOGSquareDiagonal.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:aceska-lort-ripperger-wilcher-square-diagonal:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "a1253e0780259c461b32a8b95fb3291495a7fc34",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/a1253e0780259c461b32a8b95fb3291495a7fc34/D5/S3/Combinatorics/EdgeLabeling/DDMOGSquareDiagonal.lean"
+        },
+        "lineage": "collected:aceska-lort-ripperger-wilcher-square-diagonal:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "aceska-lort-ripperger-wilcher-square-diagonal",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Fix a difference distance magic oriented graph of order $n$ with its\nlabeling, and a set $S\\subseteq [n]$ of $s\\ge1$ base labels.\nAn unshifted ornament of $p$ directed squares attached at exactly\n$S$ requires $p\\ge s$. For $p=s$ it exists if and only if\n$\\{1,\\ldots,4s\\}$ can be partitioned into pairs with each difference\nin $S$ occurring exactly twice. In that case the squares can each\nbe made to balance at a single node.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Extending the cycle ornament minima of Aceska, Lort, Ripperger and Wilcher",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "aceska-lort-ripperger-wilcher-square-diagonal"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:aceska-lort-ripperger-wilcher-square-diagonal:2:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "a1253e0780259c461b32a8b95fb3291495a7fc34",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/a1253e0780259c461b32a8b95fb3291495a7fc34/D5/S3/Combinatorics/EdgeLabeling/DDMOGSquareDiagonal.lean"
+        },
+        "lineage": "collected:aceska-lort-ripperger-wilcher-square-diagonal:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "aceska-lort-ripperger-wilcher-square-diagonal",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Suppose $s\\ge1$ directed squares form an unshifted ornament at\n$s$ labels $k_1>\\cdots>k_s$ on a labeled difference distance magic\noriented graph of order $n$. Then\n\\[\n      \\sum_{i=1}^r k_i\\le 2r(2s-r)\\qquad(1\\le r\\le s).\n\\]\nIn particular the total is at most $2s^2$, with equality precisely\nwhen every opposite pair straddles the cut after $n+2s$.\nAll bounds are attained simultaneously on every such base with\n$n\\ge 4s-2$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Extending the cycle ornament minima of Aceska, Lort, Ripperger and Wilcher",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "aceska-lort-ripperger-wilcher-square-diagonal"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:aceska-lort-ripperger-wilcher-square-diagonal:2:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "a1253e0780259c461b32a8b95fb3291495a7fc34",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/a1253e0780259c461b32a8b95fb3291495a7fc34/D5/S3/Combinatorics/EdgeLabeling/DDMOGSquareDiagonal.lean"
+        },
+        "lineage": "collected:aceska-lort-ripperger-wilcher-square-diagonal:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "aceska-lort-ripperger-wilcher-square-diagonal",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $p,s\\ge1$ be integers. On any fixed labeled difference distance\nmagic oriented graph of order $n$, an unshifted ornament of $p$\ndirected squares at $s$ nodes exists exactly when $s\\le\\min\\{n,p\\}$.\nIn every feasible case the attachment labels may be $1,\\ldots,s$.\nIf the base can vary, the least number of squares is $s$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Extending the cycle ornament minima of Aceska, Lort, Ripperger and Wilcher",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "aceska-lort-ripperger-wilcher-square-diagonal"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:aceska-lort-ripperger-wilcher-square-diagonal:2:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "a1253e0780259c461b32a8b95fb3291495a7fc34",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/a1253e0780259c461b32a8b95fb3291495a7fc34/D5/S3/Combinatorics/EdgeLabeling/DDMOGSquareDiagonal.lean"
+        },
+        "lineage": "collected:aceska-lort-ripperger-wilcher-square-diagonal:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "aceska-lort-ripperger-wilcher-square-diagonal",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $s\\ge1$ be an integer. On any labeled difference distance magic\noriented graph of order $n\\ge s$, the least common length $L\\ge3$\nof $s$ directed cycles forming an unshifted $s$-node ornament is four.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Extending the cycle ornament minima of Aceska, Lort, Ripperger and Wilcher",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "aceska-lort-ripperger-wilcher-square-diagonal"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Extending the cycle ornament minima of Aceska, Lort, Ripperger and Wilcher",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "aceska-lort-ripperger-wilcher-square-diagonal"
+}

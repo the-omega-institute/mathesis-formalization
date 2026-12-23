@@ -1,0 +1,175 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "36d08f2647d42bd3aa000dcbd533765ae16f0fcf",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/36d08f2647d42bd3aa000dcbd533765ae16f0fcf/D5/S3/Analytic/ChammamHermiteIndex.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chammam-2026-hermite-positivity-index:3:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "36d08f2647d42bd3aa000dcbd533765ae16f0fcf",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/36d08f2647d42bd3aa000dcbd533765ae16f0fcf/D5/S3/Analytic/ChammamHermiteIndex.lean"
+        },
+        "lineage": "collected:chammam-2026-hermite-positivity-index:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chammam-2026-hermite-positivity-index",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $a,b\\ge0$, let $u_{a,b}$ have ordinary moment series\n$G_{\\mathcal H}^a\\exp(b(G_{\\mathcal H}-1))$, where $\\mathcal H$ has density $e^{-x^2}/\\sqrt\\pi$ on $\\mathbb R$. For $x>0$ define\n\\[\n A=2e^{-x^2}\\int_0^x e^{t^2}\\,dt,\\quad B=\\sqrt\\pi e^{-x^2},\\quad\n \\theta=\\arctan(B/A),\\quad \\Phi=a\\theta+bxB.\n\\]\nThen $u_{a,b}$ is nonnegative on squares exactly when $\\sup_{x>0}\\Phi(x)\\le\\pi$. In that region it is positive on every nonzero square except at $(a,b)=(0,0)$.\n\nIf $\\pi b\\le2a$, the supremum is $a\\pi/2$. Otherwise it is attained at the unique $x\\in(0,1/\\sqrt2]$ satisfying\n\\begin{equation}\n b(1-2x^2)(A^2+B^2)=2a .\n\\end{equation}\nIn particular $u_{2,b}$ is positive exactly for $0\\le b\\le4/\\pi$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Mixed Cauchy powers and Steutel's theorem applied to Chammam's Hermite positivity question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "chammam-2026-hermite-positivity-index"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chammam-2026-hermite-positivity-index:3:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "36d08f2647d42bd3aa000dcbd533765ae16f0fcf",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/36d08f2647d42bd3aa000dcbd533765ae16f0fcf/D5/S3/Analytic/ChammamHermiteIndex.lean"
+        },
+        "lineage": "collected:chammam-2026-hermite-positivity-index:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chammam-2026-hermite-positivity-index",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For the Hermite functional $\\mathcal H$ of density $e^{-x^2}/\\sqrt\\pi$ and $v=\\exp(\\mathcal H-\\delta_0)$, where $\\delta_0$ evaluates at zero, the real Cauchy powers are positive exactly on $[0,2]$ and $[0,\\sqrt{2\\pi e}]$, respectively. Positive-definiteness holds exactly on the same intervals with zero deleted.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Mixed Cauchy powers and Steutel's theorem applied to Chammam's Hermite positivity question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "chammam-2026-hermite-positivity-index"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chammam-2026-hermite-positivity-index:3:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "36d08f2647d42bd3aa000dcbd533765ae16f0fcf",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/36d08f2647d42bd3aa000dcbd533765ae16f0fcf/D5/S3/Analytic/ChammamHermiteIndex.lean"
+        },
+        "lineage": "collected:chammam-2026-hermite-positivity-index:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chammam-2026-hermite-positivity-index",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $\\mathcal H$ be the Gaussian functional of density $e^{-x^2}/\\sqrt\\pi$. For each $s>0$, the continuous density off zero in the signed representation \\eqref{density} of the Cauchy power $\\mathcal H^s$ has $\\lceil s/2\\rceil-1$ sign changes on $(0,\\infty)$. For each integer $n\\ge3$, the normalization constant $c_n$ multiplying $|x|^{n-1}e^{-nx^2}$ in Chammam's weight for $\\mathcal H^n$ \\cite[Theorem 5.1]{c} is\n\\begin{equation}\n c_n=\\pi^{n/2-1}\\sin(n\\pi/2).\n\\end{equation}",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Mixed Cauchy powers and Steutel's theorem applied to Chammam's Hermite positivity question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "chammam-2026-hermite-positivity-index"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Mixed Cauchy powers and Steutel's theorem applied to Chammam's Hermite positivity question",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 3,
+  "work": "chammam-2026-hermite-positivity-index"
+}
