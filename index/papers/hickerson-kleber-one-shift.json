@@ -1,0 +1,175 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "cc79bb363f1a6fb35ea597aa419415430412049b",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/cc79bb363f1a6fb35ea597aa419415430412049b/D5/S3/Combinatorics/PolynomialTrees/HickersonKleberShiftZero.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:hickerson-kleber-one-shift:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "cc79bb363f1a6fb35ea597aa419415430412049b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cc79bb363f1a6fb35ea597aa419415430412049b/D5/S3/Combinatorics/PolynomialTrees/HickersonKleberShiftZero.lean"
+        },
+        "lineage": "collected:hickerson-kleber-one-shift:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "hickerson-kleber-one-shift",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let \\(A\\) be a nonempty finite multiset of integers of size \\(k\\).\nPut \\(B=A-\\min A\\) (subtract the minimum from every entry) and set\n\\[\n D=\\max A-\\min A,\\qquad H=\\lfloor k/2\\rfloor,\\qquad\n T=1+\\bigl(2(D+1)\\bigr)^{2^{\\max(H-1,0)}}.\n\\]\nFor each integer \\(n\\), let \\(r(n+A)\\) be the minimum final value\nwhen pairs \\(u,v\\) in the translated multiset \\(\\{n+a:a\\in A\\}\\) with multiplicities\nare replaced by \\(|u^2-v^2|\\) until one entry remains.\nThen \\(r(n+A)=0\\) for every integer \\(n\\) if and only if \\(k\\) is even\nand some binary tree of these moves on \\(T+B\\) gives zero with\nat most \\(H\\) edges on each root-to-leaf path.\nThe tested shift of \\(A\\) is \\(T-\\min A\\).",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A one-shift test extending Hickerson and Kleber's criterion for translation invariant reductions",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "hickerson-kleber-one-shift"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:hickerson-kleber-one-shift:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "cc79bb363f1a6fb35ea597aa419415430412049b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cc79bb363f1a6fb35ea597aa419415430412049b/D5/S3/Combinatorics/PolynomialTrees/HickersonKleberShiftZero.lean"
+        },
+        "lineage": "collected:hickerson-kleber-one-shift:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "hickerson-kleber-one-shift",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let \\(A\\) be a multiset of one to six integers. Every integer translate\nof \\(A\\) reduces to zero by replacing pairs \\(x,y\\) with \\(|x^2-y^2|\\)\nif and only if all multiplicities are even or\n\\begin{equation}\n A=z+\\left\\{\\pm\\frac{u+d}{2},\\ \\pm\\frac{u-d}{2},\\ \\pm 2d^2u\\right\\},\n\\end{equation}\nwhere \\(z\\) is an integer and \\(u,d\\) are positive integers of the same\nparity. Each sign contributes one occurrence, even for zero.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A one-shift test extending Hickerson and Kleber's criterion for translation invariant reductions",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "hickerson-kleber-one-shift"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:hickerson-kleber-one-shift:1:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "cc79bb363f1a6fb35ea597aa419415430412049b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cc79bb363f1a6fb35ea597aa419415430412049b/D5/S3/Combinatorics/PolynomialTrees/HickersonKleberShiftZero.lean"
+        },
+        "lineage": "collected:hickerson-kleber-one-shift:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "hickerson-kleber-one-shift",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let \\(A\\) be a nonempty finite set of distinct integers. Suppose that\nevery integer translate of \\(A\\) reduces to zero by replacing pairs\n\\(x,y\\) with \\(|x^2-y^2|\\). If no reflection \\(a\\mapsto m-a\\) with\n\\(m\\in\\mathbb Z\\) preserves \\(A\\), then \\(|A|\\ge8\\), and equality occurs.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A one-shift test extending Hickerson and Kleber's criterion for translation invariant reductions",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "hickerson-kleber-one-shift"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "A one-shift test extending Hickerson and Kleber's criterion for translation invariant reductions",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "hickerson-kleber-one-shift"
+}
