@@ -1810,10 +1810,62 @@
     "request": 2906,
     "request_kind": "formalization",
     "source_digest": "6bba60c8b92a43b806beb6777d9883cb742878f174c6609fbaa9c2736eb5ebe7",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Fixed (7,4,2) traces of 7-groups in an eleven-point block design",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Orbit coordinates and exterior weights from the fixed biplane trace” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7979026504"
+    ],
+    "request": 2907,
+    "request_kind": "formalization",
+    "source_digest": "cba2876156f03be35910f5c135a02a91b8b8d2a72090a49c0e077267d8ff146a",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Orbit coordinates and exterior weights from the fixed biplane trace",
     "translations": {}
   }
 ]
