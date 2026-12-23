@@ -1763,5 +1763,57 @@
     "target": null,
     "title": "[Formalization] For integers u,v,t≥0 put d=u+v+t+3. Take any length d+3 pattern with prefix (1,u+2,u+v+4) and suffix (u+v+3,u+v+5,u+v+6). Let a_j count permutations of length jd+3 with this pattern at star… | DOI:10.48550/arxiv.2610.29846 | §7 item 9 p. 49",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fixed (7,4,2) traces of 7-groups in an eleven-point block design” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7976681277"
+    ],
+    "request": 2906,
+    "request_kind": "formalization",
+    "source_digest": "6bba60c8b92a43b806beb6777d9883cb742878f174c6609fbaa9c2736eb5ebe7",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Fixed (7,4,2) traces of 7-groups in an eleven-point block design",
+    "translations": {}
   }
 ]

@@ -7497,7 +7497,7 @@
     "request": 2862,
     "request_kind": "formalization",
     "source_digest": "cc5248094bf081c16055028d8e48caa5f2cff206d2bbb9179751c1df1d0d3d8e",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Exclude four compatible cyclic rows in the seven-point biplane closure",
