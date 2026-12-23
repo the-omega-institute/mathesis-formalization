@@ -3197,5 +3197,116 @@
     "target": null,
     "title": "[Formalization] Sharp periodicity threshold for exact automatic complexity and classification at the last exceptional length",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Landau asymptotics for binary deletion-minimal reset words at every fixed threshold h ≥ 3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2921",
+      "https://github.com/the-omega-institute/trureturing-research/issues/262",
+      "https://github.com/the-omega-institute/trureturing/blob/1af06b8d6703f80949d00e1d6cf1c91181ca37a2/D5/S0/Automata/FernauRystsovIntermediateReset.lean",
+      "https://oeis.org/A000793/a000793.pdf"
+    ],
+    "request": 2932,
+    "request_kind": "formalization",
+    "source_digest": "5ed3e62afe73bfe6de3a9d56187f46700a6b7cde15ecad51e30d61132b0c4edf",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Landau asymptotics for binary deletion-minimal reset words at every fixed threshold h ≥ 3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Dichotomy for a second deletion-minimal reset with any prescribed unique shortest binary word” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2108.00081v1#page=8",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2921",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2932",
+      "https://github.com/the-omega-institute/trureturing-research/issues/263",
+      "https://github.com/the-omega-institute/trureturing/blob/c5c5ec04277ed49eda317cc3ed505446c4a6bcf6/D5/S0/Automata/FernauRystsovIntermediateReset.lean"
+    ],
+    "request": 2933,
+    "request_kind": "formalization",
+    "source_digest": "7c534c78278ac70f07e52e9655c17ab5d17449a6a8fa3a533c844d1a2b98ef6c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Dichotomy for a second deletion-minimal reset with any prescribed unique shortest binary word",
+    "translations": {}
   }
 ]
