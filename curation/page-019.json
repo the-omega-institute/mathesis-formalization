@@ -1232,5 +1232,536 @@
     "target": null,
     "title": "[Formalization] For s∈{1,3/2,2,…}, open H_L perturbed by minus ε times the bond sum of ∑_{j=0}^{2s} t_j P^(j) with real coefficients, both slopes equal the corresponding intermediate-spin slopes at c_j=t_j−t_(2s) shifted by −(… | No DOI | §6.2 (6.4), p. 30",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A281186/internal\n- Source location: OEIS A281186, revision 10 (2017-03-12), sole Comments conjecture, %C on line 6 of the internal sequence record\n- Note location: Theorem 1 and (1)–(2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and (1)–(2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every real t, exactly one G∈1+xℝ[[x]] satisfies G=exp(G⁻¹∫₀ˣ G^t ds), with zero-constant primitive and real powers defined … | No DOI | OEIS A281186, revision 10 (2017-03-12), sole Comments conjecture, %C on line 6 of the internal seque” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The refutation assumes existence from the disputed assertion. This identifies the actual solution.",
+    "references": [
+      "https://oeis.org/A281186/internal"
+    ],
+    "request": 2893,
+    "request_kind": "formalization",
+    "source_digest": "6c2fa2d4662fa9aab86409ad1bb92c5d3d03a7a46717d9299432e152b3c1745a",
+    "state": "preparing",
+    "statement": "For every real t, exactly one G∈1+xℝ[[x]] satisfies G=exp(G⁻¹∫₀ˣ G^t ds), with zero-constant primitive and real powers defined by exp(t log G). It is exp of the compositional inverse of F_t(u)=∫₀ᵘ(1+s)exp((1−t)s)ds.",
+    "target": null,
+    "title": "[Formalization] For every real t, exactly one G∈1+xℝ[[x]] satisfies G=exp(G⁻¹∫₀ˣ G^t ds), with zero-constant primitive and real powers defined … | No DOI | OEIS A281186, revision 10 (2017-03-12), sole Comments conjecture, %C on line 6 of the internal seque",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A281186/internal\n- Source location: OEIS A281186, revision 10 (2017-03-12), sole Comments conjecture, %C on line 6 of the internal sequence record\n- Note location: Theorem 1, sections 1–2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, sections 1–2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] There is exactly one τ>1 with exp(τ−1)=2τ, and 8/3<τ<3. For every real t, the solution G of (1) and every real b>0, log G and G… | No DOI | OEIS A281186, revision 10 (2017-03-12), sole Comments conjecture, %C on line 6 of the internal seque” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Replaces the proposed threshold and proves both directions, including equality and all positive powers.",
+    "references": [
+      "https://oeis.org/A281186/internal"
+    ],
+    "request": 2894,
+    "request_kind": "formalization",
+    "source_digest": "657a4a9afb165092cd70022fad38da2a452b6a56eb042c306847e4437423cda8",
+    "state": "preparing",
+    "statement": "There is exactly one τ>1 with exp(τ−1)=2τ, and 8/3<τ<3. For every real t, the solution G of (1) and every real b>0, log G and G^b each have strictly positive coefficients of every degree n≥1 if t≥τ, and each has infinitely many strictly negative coefficients if t<τ.",
+    "target": null,
+    "title": "[Formalization] There is exactly one τ>1 with exp(τ−1)=2τ, and 8/3<τ<3. For every real t, the solution G of (1) and every real b>0, log G and G… | No DOI | OEIS A281186, revision 10 (2017-03-12), sole Comments conjecture, %C on line 6 of the internal seque",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A281186/internal\n- Source location: OEIS A281186, revision 10 (2017-03-12), sole Comments conjecture, %C on line 6 of the internal sequence record\n- Note location: Section 2, (4)–(5)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, (4)–(5), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For t≥τ, exp(τ−1)=2τ with τ>1, let w(0)=t invert z=t−w exp(t−w) locally. For n≥1 and d(v)=t−exp(t−v cot v)v/sin v, n[z^n]w=t^(−… | No DOI | OEIS A281186, revision 10 (2017-03-12), sole Comments conjecture, %C on line 6 of the internal seque” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the contour calculation controlling the sign at equality.",
+    "references": [
+      "https://oeis.org/A281186/internal"
+    ],
+    "request": 2895,
+    "request_kind": "formalization",
+    "source_digest": "da4bf7be38845d270df11f31a51e82e010148e21a13b3eafa53db8b7237f9233",
+    "state": "preparing",
+    "statement": "For t≥τ, exp(τ−1)=2τ with τ>1, let w(0)=t invert z=t−w exp(t−w) locally. For n≥1 and d(v)=t−exp(t−v cot v)v/sin v, n[z^n]w=t^(−n)+(∫_π^{2π} d(v)^(−n) dv−∫_0^π d(v)^(−n) dv)/π, with improper endpoint limits.",
+    "target": null,
+    "title": "[Formalization] For t≥τ, exp(τ−1)=2τ with τ>1, let w(0)=t invert z=t−w exp(t−w) locally. For n≥1 and d(v)=t−exp(t−v cot v)v/sin v, n[z^n]w=t^(−… | No DOI | OEIS A281186, revision 10 (2017-03-12), sole Comments conjecture, %C on line 6 of the internal seque",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A281186/internal\n- Source location: OEIS A281186, revision 10 (2017-03-12), sole Comments conjecture, %C on line 6 of the internal sequence record\n- Note location: Proposition 2 and (7)–(8)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 2 and (7)–(8), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For G solving (1) at t=8/3, [x^j]G>0 for all integers 0≤j≤719 and [x^720]G<0. For each integer j≥1, j!3^j[x^j]G belongs to 3ℤ. | No DOI | OEIS A281186, revision 10 (2017-03-12), sole Comments conjecture, %C on line 6 of the internal seque” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds minimality and the integer normalization to the formal negative witness.",
+    "references": [
+      "https://oeis.org/A281186/internal"
+    ],
+    "request": 2896,
+    "request_kind": "formalization",
+    "source_digest": "730e2391a0a05fdaf654b8f55ec90420a72ba41842f839306596807287812885",
+    "state": "preparing",
+    "statement": "For G solving (1) at t=8/3, [x^j]G>0 for all integers 0≤j≤719 and [x^720]G<0. For each integer j≥1, j!3^j[x^j]G belongs to 3ℤ.",
+    "target": null,
+    "title": "[Formalization] For G solving (1) at t=8/3, [x^j]G>0 for all integers 0≤j≤719 and [x^720]G<0. For each integer j≥1, j!3^j[x^j]G belongs to 3ℤ. | No DOI | OEIS A281186, revision 10 (2017-03-12), sole Comments conjecture, %C on line 6 of the internal seque",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A232692/internal\n- Source location: OEIS A232692, revision 23, Name and Comments conjecture for G(x,n,k)\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For real m>0 and k, there is exactly one H∈1+xℝ[[x]] satisfying H=exp(H^(−m)∫₀ˣH^k ds) with zero-constant primitive. It equals G(mx)^(1/m) for G solving (1) at… | No DOI | OEIS A232692, revision 23, Name and Comments conjecture for G(x,n,k)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Corrects the two-parameter condition and separates the original series from its rescaled cube.",
+    "references": [
+      "https://oeis.org/A232692/internal"
+    ],
+    "request": 2897,
+    "request_kind": "formalization",
+    "source_digest": "d23e56b48862c76afafad3160b4229d43529cd8adcf250bfbfa361c40694c8bc",
+    "state": "preparing",
+    "statement": "For real m>0 and k, there is exactly one H∈1+xℝ[[x]] satisfying H=exp(H^(−m)∫₀ˣH^k ds) with zero-constant primitive. It equals G(mx)^(1/m) for G solving (1) at t=k/m. All coefficients are strictly positive iff k≥mτ, with τ>1 solving exp(τ−1)=2τ. Otherwise infinitely many are negative.",
+    "target": null,
+    "title": "[Formalization] For real m>0 and k, there is exactly one H∈1+xℝ[[x]] satisfying H=exp(H^(−m)∫₀ˣH^k ds) with zero-constant primitive. It equals G(mx)^(1/m) for G solving (1) at… | No DOI | OEIS A232692, revision 23, Name and Comments conjecture for G(x,n,k)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.00533v1\n- Public source: https://arxiv.org/pdf/2609.00533v1\n- Source location: §8(iv), p. 43 and Lemma 5.2, p. 23\n- Note location: Theorem 1, pp. 1–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, pp. 1–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] There exists a family of matrices of finite arithmetic recipes indexed by n ≥ 0 that over every field K of characteristic two gives bijections Φₙ from upper triangular X²=0 to upper triangular … | No DOI | §8(iv), p. 43 and Lemma 5.2, p. 23” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Links all sizes with a common choice of maps and upgrades rank preservation to equality of all column relations.",
+    "references": [
+      "https://arxiv.org/abs/2609.00533v1",
+      "https://arxiv.org/pdf/2609.00533v1"
+    ],
+    "request": 2898,
+    "request_kind": "formalization",
+    "source_digest": "f6cdeb6c2d4375ddf87f089974051c518ac8b3f1da894dfe04c617b21f1b9848",
+    "state": "preparing",
+    "statement": "There exists a family of matrices of finite arithmetic recipes indexed by n ≥ 0 that over every field K of characteristic two gives bijections Φₙ from upper triangular X²=0 to upper triangular UᵀU=0 with ker Φₙ(X)=ker X. For every field embedding σ:K→L and 0≤m≤n, Φₙ(σX)=σΦₙ(X) and Φₘ(X[1:m,1:m])=Φₙ(X)[1:m,1:m], using inclusive leading blocks.",
+    "target": null,
+    "title": "[Formalization] There exists a family of matrices of finite arithmetic recipes indexed by n ≥ 0 that over every field K of characteristic two gives bijections Φₙ from upper triangular X²=0 to upper triangular … | No DOI | §8(iv), p. 43 and Lemma 5.2, p. 23",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.00533v1\n- Public source: https://arxiv.org/pdf/2609.00533v1\n- Source location: §8(iv), p. 43\n- Note location: Corollary 2, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For 1≤d dividing e and n≥0 the map of Theorem 1 over F_{2^e} restricts to its F_{2^d} map. For every sequence (s₀,…,sₙ) of nonnegative integers it bijects the two strata with leading principal ranks sⱼ for every j,… | No DOI | §8(iv), p. 43” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Makes descent and equivariance on every rank sequence explicit.",
+    "references": [
+      "https://arxiv.org/abs/2609.00533v1",
+      "https://arxiv.org/pdf/2609.00533v1"
+    ],
+    "request": 2899,
+    "request_kind": "formalization",
+    "source_digest": "6f5669f70b7694497cd1e1a96e4477ce4e32a78f56f0cb437d9db3b0fca0fd0b",
+    "state": "preparing",
+    "statement": "For 1≤d dividing e and n≥0 the map of Theorem 1 over F_{2^e} restricts to its F_{2^d} map. For every sequence (s₀,…,sₙ) of nonnegative integers it bijects the two strata with leading principal ranks sⱼ for every j, equivariantly under entrywise squaring.",
+    "target": null,
+    "title": "[Formalization] For 1≤d dividing e and n≥0 the map of Theorem 1 over F_{2^e} restricts to its F_{2^d} map. For every sequence (s₀,…,sₙ) of nonnegative integers it bijects the two strata with leading principal ranks sⱼ for every j,… | No DOI | §8(iv), p. 43",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.00533v1\n- Public source: https://arxiv.org/pdf/2609.00533v1\n- Source location: Theorem 6.2 and Corollary 6.3, pp. 29–32\n- Note location: Corollary 3, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let q=2^e, e≥1, n≥0, H≤F_q^n, Eⱼ the first j coordinate space and rⱼ=j−dim(H∩Eⱼ). Each of the following upper triangular families has size ∏_{1≤j≤n, rⱼ>rⱼ₋₁}(q^{j−1−rⱼ₋₁}−q^{rⱼ₋₁}), with … | No DOI | Theorem 6.2 and Corollary 6.3, pp. 29–32” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Refines rank counts by the actual kernel and involution fixed space.",
+    "references": [
+      "https://arxiv.org/abs/2609.00533v1",
+      "https://arxiv.org/pdf/2609.00533v1"
+    ],
+    "request": 2900,
+    "request_kind": "formalization",
+    "source_digest": "a86ca2717b36a31090e32ddf5cb240265cbce2da4efe6e2014bf514dead50e0c",
+    "state": "preparing",
+    "statement": "Let q=2^e, e≥1, n≥0, H≤F_q^n, Eⱼ the first j coordinate space and rⱼ=j−dim(H∩Eⱼ). Each of the following upper triangular families has size ∏_{1≤j≤n, rⱼ>rⱼ₋₁}(q^{j−1−rⱼ₋₁}−q^{rⱼ₋₁}), with empty product 1: X²=0 with kernel H, UᵀU=0 with kernel H, and Y²=I with ker(Y−I)=H.",
+    "target": null,
+    "title": "[Formalization] Let q=2^e, e≥1, n≥0, H≤F_q^n, Eⱼ the first j coordinate space and rⱼ=j−dim(H∩Eⱼ). Each of the following upper triangular families has size ∏_{1≤j≤n, rⱼ>rⱼ₋₁}(q^{j−1−rⱼ₋₁}−q^{rⱼ₋₁}), with … | No DOI | Theorem 6.2 and Corollary 6.3, pp. 29–32",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.00533v1\n- Public source: https://arxiv.org/pdf/2609.00533v1\n- Source location: §8(v), p. 43\n- Note location: Corollary 4, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over F_q with q=2^e, e≥1, let G be symmetric of size n≥0 with every leading principal minor nonzero. For every H≤F_q^n the upper triangular U satisfying UᵀGU=0 and ker U=H are equinumerous with the upper triangular … | No DOI | §8(v), p. 43” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Transfers the kernel formula to an explicit class of twisted forms.",
+    "references": [
+      "https://arxiv.org/abs/2609.00533v1",
+      "https://arxiv.org/pdf/2609.00533v1"
+    ],
+    "request": 2901,
+    "request_kind": "formalization",
+    "source_digest": "a1c77336ee55eb41e7b330fcbf443a8c3c8419ba0db0001891459ec6c130a0c6",
+    "state": "preparing",
+    "statement": "Over F_q with q=2^e, e≥1, let G be symmetric of size n≥0 with every leading principal minor nonzero. For every H≤F_q^n the upper triangular U satisfying UᵀGU=0 and ker U=H are equinumerous with the upper triangular U satisfying UᵀU=0 and ker U=H, via U↦SU from the latter set for an invertible upper triangular S with SᵀGS=I.",
+    "target": null,
+    "title": "[Formalization] Over F_q with q=2^e, e≥1, let G be symmetric of size n≥0 with every leading principal minor nonzero. For every H≤F_q^n the upper triangular U satisfying UᵀGU=0 and ker U=H are equinumerous with the upper triangular … | No DOI | §8(v), p. 43",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.00533v1\n- Public source: https://arxiv.org/pdf/2609.00533v1\n- Source location: §8(v), p. 43\n- Note location: Corollary 4, binary example, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, binary example, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over F₂ the forms I₂ and [[0,1],[1,1]] are isometric and have respectively one and three rank-one upper triangular matrices U satisfying UᵀGU=0. | No DOI | §8(v), p. 43” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Shows the rank distribution can change within one isometry class when the coordinate flag is fixed.",
+    "references": [
+      "https://arxiv.org/abs/2609.00533v1",
+      "https://arxiv.org/pdf/2609.00533v1"
+    ],
+    "request": 2902,
+    "request_kind": "formalization",
+    "source_digest": "552bbec5c93db3e7c7a76ce1d814857f0a031dec0579c660628a5c950c7fdfa2",
+    "state": "preparing",
+    "statement": "Over F₂ the forms I₂ and [[0,1],[1,1]] are isometric and have respectively one and three rank-one upper triangular matrices U satisfying UᵀGU=0.",
+    "target": null,
+    "title": "[Formalization] Over F₂ the forms I₂ and [[0,1],[1,1]] are isometric and have respectively one and three rank-one upper triangular matrices U satisfying UᵀGU=0. | No DOI | §8(v), p. 43",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.29846\n- arXiv: https://arxiv.org/abs/2610.29846v1\n- Public source: https://arxiv.org/pdf/2610.29846v1\n- Source location: §7 item 3 p. 47 and item 10 p. 49, gap vectors p. 36\n- Note location: Theorem 1, equations (1)–(3)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, equations (1)–(3), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers u,v,t≥0 put d=u+v+t+3. Take any length d+3 pattern with prefix (1,u+2,u+v+4) and suffix (u+v+3,u+v+5,u+v+6). Let a_j count permutations of … | DOI:10.48550/arxiv.2610.29846 | §7 item 3 p. 47 and item 10 p. 49, gap vectors p. 36” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "A uniform shuffle bijection would cover all three gap parameters and all orders of the unused ranks.",
+    "references": [
+      "https://arxiv.org/abs/2610.29846v1",
+      "https://arxiv.org/pdf/2610.29846v1",
+      "https://doi.org/10.48550/arxiv.2610.29846"
+    ],
+    "request": 2903,
+    "request_kind": "formalization",
+    "source_digest": "2b8a19f0882e458a3c52b7eeaf05b9fbd36213c0ee2ba95687dcfdcc4449fadf",
+    "state": "preparing",
+    "statement": "For integers u,v,t≥0 put d=u+v+t+3. Take any length d+3 pattern with prefix (1,u+2,u+v+4) and suffix (u+v+3,u+v+5,u+v+6). Let a_j count permutations of length jd+3 with this pattern at starts 1+id for 0≤i<j, allowing extra occurrences. Then a_1=1, a_2=(u+1) binom(2t+2,t). For every j≥3 and N=(j−2)d+t+1−u, a_j/a_(j−1)=sum_{r=0}^u binom(N+t+1+r,t)=binom(N+t+u+2,t+1)−binom(N+t+1,t+1), a polynomial in j of degree t with leading coefficient (u+1)d^t/t!.",
+    "target": null,
+    "title": "[Formalization] For integers u,v,t≥0 put d=u+v+t+3. Take any length d+3 pattern with prefix (1,u+2,u+v+4) and suffix (u+v+3,u+v+5,u+v+6). Let a_j count permutations of … | DOI:10.48550/arxiv.2610.29846 | §7 item 3 p. 47 and item 10 p. 49, gap vectors p. 36",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.29846\n- arXiv: https://arxiv.org/abs/2610.29846v1\n- Public source: https://arxiv.org/pdf/2610.29846v1\n- Source location: §7 item 10 p. 49\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers u,v,t≥0 put d=u+v+t+3. Take any length d+3 pattern with prefix (1,u+2,u+v+4) and suffix (u+v+3,u+v+5,u+v+6). Let a_j count permutations of length jd+3 with this pattern at sta… | DOI:10.48550/arxiv.2610.29846 | §7 item 10 p. 49” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The exact product includes every v and iteration beyond the fixed recurrence.",
+    "references": [
+      "https://arxiv.org/abs/2610.29846v1",
+      "https://arxiv.org/pdf/2610.29846v1",
+      "https://doi.org/10.48550/arxiv.2610.29846"
+    ],
+    "request": 2904,
+    "request_kind": "formalization",
+    "source_digest": "743f8604acac780bb7b9bacf95b1a43fb779a0f7ff42d5fbb242b17b5ec79d36",
+    "state": "preparing",
+    "statement": "For integers u,v,t≥0 put d=u+v+t+3. Take any length d+3 pattern with prefix (1,u+2,u+v+4) and suffix (u+v+3,u+v+5,u+v+6). Let a_j count permutations of length jd+3 with this pattern at starts 1+id for 0≤i<j, allowing extra occurrences. If u=1 and t=2 then for j≥2, a_j=30 times the product over i=3,…,j of ((i−2)d+5)^2, with empty product 1. This includes a_j=30 times the product of (6i−7)^2 for 135289467.",
+    "target": null,
+    "title": "[Formalization] For integers u,v,t≥0 put d=u+v+t+3. Take any length d+3 pattern with prefix (1,u+2,u+v+4) and suffix (u+v+3,u+v+5,u+v+6). Let a_j count permutations of length jd+3 with this pattern at sta… | DOI:10.48550/arxiv.2610.29846 | §7 item 10 p. 49",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.29846\n- arXiv: https://arxiv.org/abs/2610.29846v1\n- Public source: https://arxiv.org/pdf/2610.29846v1\n- Source location: §7 item 9 p. 49\n- Note location: Corollary 3, power sequences",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, power sequences, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers u,v,t≥0 put d=u+v+t+3. Take any length d+3 pattern with prefix (1,u+2,u+v+4) and suffix (u+v+3,u+v+5,u+v+6). Let a_j count permutations of length jd+3 with this pattern at star… | DOI:10.48550/arxiv.2610.29846 | §7 item 9 p. 49” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This recovers power sequences at overlap three within the crossing family.",
+    "references": [
+      "https://arxiv.org/abs/2610.29846v1",
+      "https://arxiv.org/pdf/2610.29846v1",
+      "https://doi.org/10.48550/arxiv.2610.29846"
+    ],
+    "request": 2905,
+    "request_kind": "formalization",
+    "source_digest": "e94f1cc5c8907c3d476e3b12d2cf11e0c74f3935d31b8ee540ab268d213c27a8",
+    "state": "preparing",
+    "statement": "For integers u,v,t≥0 put d=u+v+t+3. Take any length d+3 pattern with prefix (1,u+2,u+v+4) and suffix (u+v+3,u+v+5,u+v+6). Let a_j count permutations of length jd+3 with this pattern at starts 1+id for 0≤i<j, allowing extra occurrences. If t=0 then a_j=(u+1)^(j−1) for every j≥1. For each k≥1 taking u=k−1 and varying v yields infinitely many distinct patterns with counts k^(j−1).",
+    "target": null,
+    "title": "[Formalization] For integers u,v,t≥0 put d=u+v+t+3. Take any length d+3 pattern with prefix (1,u+2,u+v+4) and suffix (u+v+3,u+v+5,u+v+6). Let a_j count permutations of length jd+3 with this pattern at star… | DOI:10.48550/arxiv.2610.29846 | §7 item 9 p. 49",
+    "translations": {}
   }
 ]
