@@ -2019,7 +2019,7 @@
     "request": 2910,
     "request_kind": "formalization",
     "source_digest": "9b9f0344d75880a219dca9b3a290200a77abf51b1d8f8848a951b8d04f2a3190",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Prove uniform divergence of Thue–Morse period set complexity",
@@ -2073,7 +2073,7 @@
     "request": 2911,
     "request_kind": "formalization",
     "source_digest": "d41a28542bd49d4bb93faa8dad5c3d073480edd4d071ff2fccddc1a37ba91790",
-    "state": "preparing",
+    "state": "historical",
     "statement": "",
     "target": null,
     "title": "[Formalization] Reduce mask-weight rotation to locally constrained stable ternary sorting",
@@ -2130,6 +2130,295 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp silent-round budgets for adversarial half-duplex equality",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Uniform polynomial growth of Thue–Morse period set complexity” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/153#issuecomment-7987015753",
+      "https://github.com/the-omega-institute/trureturing/blob/f6021172dcafdb9041803cf2fe9d7c8371fa9066/D5/S1/Words/ThueMorseDyadic.lean",
+      "https://github.com/the-omega-institute/trureturing/pull/46570"
+    ],
+    "request": 2913,
+    "request_kind": "formalization",
+    "source_digest": "6c74ac56b652b58aa73e287813b102a23dca46be0dfde6229030eb852fe4e1c9",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Uniform polynomial growth of Thue–Morse period set complexity",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact cost of synthesizing finite cellular automata from full-neighborhood lazy gates” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2610.18480v2",
+      "https://arxiv.org/abs/2610.20329",
+      "https://github.com/lean4human/L4H-20261210-041458-821E-alcala-arroyo-2025-lazy-invertible-generation/pull/2",
+      "https://github.com/the-omega-institute/trureturing-research/issues/238",
+      "https://github.com/the-omega-institute/trureturing/blob/d32c95713171997324ee4a949ea92b61498d3dc0/D5/S3/StatisticalMechanics/CellularAutomata/LazyInvertibleGeneration.lean",
+      "https://github.com/the-omega-institute/trureturing/pull/16694"
+    ],
+    "request": 2914,
+    "request_kind": "formalization",
+    "source_digest": "6cf5120817de7f7251cb9f9cc0e704210df0305b95a61ef527288452a87ae8bd",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact cost of synthesizing finite cellular automata from full-neighborhood lazy gates",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Certify abelianness across all compatible group tables from 416n passive products” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/1207.0760v1#page=2",
+      "https://arxiv.org/pdf/2612.23357v1#page=23",
+      "https://arxiv.org/pdf/2612.23357v1#page=4",
+      "https://doi.org/10.1016/j.jalgebra.2005.09.044",
+      "https://github.com/the-omega-institute/trureturing-research/issues/194",
+      "https://github.com/the-omega-institute/trureturing-research/issues/194#issuecomment-7786378025",
+      "https://github.com/the-omega-institute/trureturing-research/issues/194#issuecomment-7794352164",
+      "https://github.com/the-omega-institute/trureturing/issues/45056"
+    ],
+    "request": 2915,
+    "request_kind": "formalization",
+    "source_digest": "2754e7f6b61db1d8f2288f8b481bd3f916f47ee8c80bbc94610eca24b60c014b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Certify abelianness across all compatible group tables from 416n passive products",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] A quadratic cutoff for equality of exact and unique-path automatic complexity” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1902.00812",
+      "https://arxiv.org/abs/2510.07696",
+      "https://arxiv.org/abs/2608.22271",
+      "https://github.com/lean4human/L4H-20261210-041423-F50B-ChenEtAlArbitraryAlphabetCircuitLowerBounds/pull/3",
+      "https://github.com/the-omega-institute/trureturing-research/issues/240",
+      "https://github.com/the-omega-institute/trureturing/blob/361730882d38824fa9424fe36782f51ef2f734e3/D5/S1/Words/Powers/CommonPositivePowers.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/361730882d38824fa9424fe36782f51ef2f734e3/D5/S3/Combinatorics/AutomataCircuits/ExactNFACircuitInfrastructure.lean"
+    ],
+    "request": 2916,
+    "request_kind": "formalization",
+    "source_digest": "d9e487f5d505f8e9a297d980dd7c40804c7e4babffbd91f60bee6ee94de8b791",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] A quadratic cutoff for equality of exact and unique-path automatic complexity",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Transport the existing 21-state DFAO to the exact Boolean-list negation of A057” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2405.02727",
+      "https://github.com/lean4human/L4H-20261211-120342-A057-GoldenRatioBaseFourAutomatonMinimality/blob/3f8f9587e92b1dd32052e6a41b45df67f3eaf325/lean/targets/proposition/Target.lean",
+      "https://github.com/the-omega-institute/trureturing-research/issues/241",
+      "https://github.com/the-omega-institute/trureturing/blob/361730882d38824fa9424fe36782f51ef2f734e3/D5/S1/Digit/GoldenBase4DenseInput.lean#L237",
+      "https://github.com/the-omega-institute/trureturing/blob/361730882d38824fa9424fe36782f51ef2f734e3/D5/S1/Digit/GoldenBase4IntervalMachine.lean#L297",
+      "https://github.com/the-omega-institute/trureturing/blob/361730882d38824fa9424fe36782f51ef2f734e3/Problems/golden-ratio-base4-dfao-minimality.md",
+      "https://github.com/the-omega-institute/trureturing/commit/93d99976735349db5944dfc6d470ed4952a92c8d",
+      "https://github.com/the-omega-institute/trureturing/pull/11163",
+      "https://github.com/the-omega-institute/trureturing/pull/5405",
+      "https://github.com/the-omega-institute/trureturing/pull/7099"
+    ],
+    "request": 2917,
+    "request_kind": "formalization",
+    "source_digest": "f1e30052bfeaf7c9d2d278721af355d1b597b075d0580d97650e7c932131a5c3",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Transport the existing 21-state DFAO to the exact Boolean-list negation of A057",
     "translations": {}
   }
 ]
