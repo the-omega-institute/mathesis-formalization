@@ -1,0 +1,81 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "1fbee3f796a77b77bed2de6f4d21dca8386761c8",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/1fbee3f796a77b77bed2de6f4d21dca8386761c8/D5/S3/Combinatorics/Graph/Kneser/FaultVisibilitySix.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cicerone-2026-kneser-plus-six-mutual:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "1fbee3f796a77b77bed2de6f4d21dca8386761c8",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/1fbee3f796a77b77bed2de6f4d21dca8386761c8/D5/S3/Combinatorics/Graph/Kneser/FaultVisibilitySix.lean"
+        },
+        "lineage": "collected:cicerone-2026-kneser-plus-six-mutual:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cicerone-2026-kneser-plus-six-mutual",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $k\\ge1$ be an integer, $n=k+6$ and $M=\\binom{n-1}{2}$.\nIn the Kneser graph $K(n,2)$ on pairs of $[n]=\\{1,\\dots,n\\}$, adjacent\nwhen disjoint, the maximum size of a $k$-fault-tolerant mutual-visibility set is\n\\[\n f\\mu^{(k)}(K(n,2))=M=\\binom n2-k-5.\n\\]\nThe maximum sets are exactly the families of all pairs avoiding one fixed\npoint of $[n]$. Among $k$-fault-tolerant mutual-visibility sets $X$ with $\\bigcup X=[n]$, the\nmaximum size is $M-2$ if $k=1$ and $M-3$ if $k\\ge2$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Sharp stability for Cicerone's mutual-visibility problem on K(k+6,2)",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "cicerone-2026-kneser-plus-six-mutual"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Sharp stability for Cicerone's mutual-visibility problem on K(k+6,2)",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "cicerone-2026-kneser-plus-six-mutual"
+}
