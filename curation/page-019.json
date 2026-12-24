@@ -4890,5 +4890,333 @@
     "target": null,
     "title": "[Formalization] Tight one-pass tree isomorphism space with a fixed perfect target and the diameter 4/5 threshold",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Optimal multidimensional egg-drop exponent and exact three-egg square depth” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2511.18330v2#page=18",
+      "https://arxiv.org/pdf/2511.18330v2#page=8",
+      "https://github.com/lean4human/L4H-20261210-043623-8257-CaoChenMillerEggDropConjectureOne/pull/2",
+      "https://github.com/the-omega-institute/trureturing-research/issues/302",
+      "https://github.com/the-omega-institute/trureturing/blob/6d2b93ca377a821da8192b7ece493cbc441e5a5e/D5/S3/Observer/Budget/CaoChenMillerEggDropRefutation.lean#L19-L92",
+      "https://github.com/the-omega-institute/trureturing/pull/8533"
+    ],
+    "request": 2963,
+    "request_kind": "formalization",
+    "source_digest": "cee4cca84ec02194019a708476d9406b6e2ed039dc8929e672871dcfa0ac16d4",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Optimal multidimensional egg-drop exponent and exact three-egg square depth",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Universal deterministic rent-or-buy lower bound for every prescribed pattern of rate changes” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.06955v1#page=13",
+      "https://arxiv.org/pdf/2611.06955v1#page=4",
+      "https://doi.org/10.5281/zenodo.25249747",
+      "https://github.com/the-omega-institute/trureturing-research/issues/303",
+      "https://github.com/the-omega-institute/trureturing/blob/40389618f003c3cfec801b006786124c0eb0a1fc/D5/S3/Combinatorics/OnlineAlgorithms/GuardedRentOrBuy.lean#L55-L63"
+    ],
+    "request": 2964,
+    "request_kind": "formalization",
+    "source_digest": "437195673ee28ff390faac75ab75540069d5376129eb736fe2f618e74242ca89",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Universal deterministic rent-or-buy lower bound for every prescribed pattern of rate changes",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Tight randomized online voting distortion for every n ≥ m ≥ 2 under unit-sum utilities” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.25709v1#page=12",
+      "https://arxiv.org/pdf/2611.25709v1#page=13",
+      "https://arxiv.org/pdf/2611.25709v1#page=24",
+      "https://arxiv.org/pdf/2611.25709v1#page=4",
+      "https://github.com/lean4human/L4H-20261209-133648-0BD4-GhasemiSeddighinDeterministicMetricExtension",
+      "https://github.com/the-omega-institute/trureturing-research/issues/304",
+      "https://github.com/the-omega-institute/trureturing/blob/5379bd2a93bea18f923257adca5086cab7fd2084/D5/S3/ConceptDynamics/Aggregation/OnlineVotingFourAlternatives.lean",
+      "https://github.com/the-omega-institute/trureturing/pull/32389"
+    ],
+    "request": 2965,
+    "request_kind": "formalization",
+    "source_digest": "beb0008ae46c28a397859271ad2d496a50d59a22e525a87d722458e47f04dd52",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Tight randomized online voting distortion for every n ≥ m ≥ 2 under unit-sum utilities",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Define the uniform finite construction allowing repeated triples at distinct indices. For $n=|U|$ and $m$ indexed triples, prove the order $22+4n+5m$, edge count $21+4n+8m$, bipartition, connectivity, radius two, diameter four and degeneracy at most three. Give the explicit polynomial-size adjacency encoding.\n- [ ] From any valid partition exclude orders one and two. Prove all supports are in one common part $C$ and every other part must partner it. Prove no private leaf lies in $C$ and siblings occupy different outside parts. For $r$ outside parts derive $r\\ge4$ and $4(r-3)\\le r$ by counting matching occurrences across unions, allowing edge reuse.\n- [ ] Prove $r=4$, $z\\in C$, and that all four occurrences of $z$ go to guards. Each $p_j$ must use $x_j$ once. Each $e_u$ has one nonleaf match. Prove that the indices with $x_j\\in C$ form an exact cover, including both existence and uniqueness per element.\n- [ ] From any exact cover explicitly construct the five nonempty parts and all four perfect matchings. Prove domination, connectivity of the unions, and failure of PD for every individual part (the four guards have only $z$ inside $C$). Conclude the $5/0$ formula and the analogous existence equivalence for the connected variant, whose individual parts need only fail connected PD.\n- [ ] For any finite simple graph $H$, construct the split graph on a clique consisting of $r$ and two labeled copies of the vertices, one private leaf of $r$ and an independent vertex adjacent just to the endpoints of each copied edge. Prove $PC=N-2\\tau(H)$ for $N=2+2|V(H)|+2|E(H)|$ and vertex cover number $\\tau$. Supply a feasible partition independent of finding a minimum cover.\n- [ ] State and prove the resulting decision reductions from X3C to existence and the fixed threshold five, and from Vertex Cover to the variable threshold on feasible split graphs. Account for polynomial construction time under explicit encodings. Separate proved reductions from any external complexity baselines. A claim of machine-checked NP-completeness or optimizer equivalence needs verified complexity bridges, including membership, the source problems' hardness and witness recovery. These reductions do not unconditionally disprove the registered machine-existence proposition.\n- [ ] Deliver compiled Lean declarations and required repository checks without proof gaps or extra axioms, and link the accepted PR and exact statements.\n\nTest the empty universe, uncovered elements, a single triple, repeated copies of the same triple, and the two six-element cases in Research. On those two 56-vertex graphs the replay tested 369,600 representatives each after the structural and size constraints, producing respectively one and zero cover masks with valid partitions. For $H$ empty the split construction gives $K_2$ and value two. Multiplicity formulas and the Rust replay are supporting evidence. The requested graph theorems quantify over all finite inputs.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2402.10842v4#page=2",
+      "https://arxiv.org/pdf/2402.10842v4#page=20",
+      "https://github.com/lean4human/L4H-20261211-185639-4BBD-PolynomialTimeMaximumPairedCoalitionPartition/blob/fd95eb853f175298284af44507fe95381da9b0c0/lean/targets/proposition/Target.lean",
+      "https://github.com/the-omega-institute/trureturing-research/issues/305",
+      "https://github.com/the-omega-institute/trureturing/blob/5379bd2a93bea18f923257adca5086cab7fd2084/D5/S3/Combinatorics/Graph/Domination/SamadzadehMojdehNadimiRefutation.lean#L53-L83",
+      "https://github.com/the-omega-institute/trureturing/pull/19470"
+    ],
+    "request": 2966,
+    "request_kind": "formalization",
+    "source_digest": "30e481167907bc4342671161513b520a54762ea8489e106b43dfc6c16d6e04cc",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Paired coalition partitions on connected bipartite graphs via a 0/5 exact-cover reduction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Define the synchronous kernel and prove the space-time sign transfer for arbitrary initial laws, including zero parameters and the tie case with negative $b$.\n- [ ] Prove the finite potential contraction criterion and its transfer to the full line with the stated prefactor or a stronger bound.\n- [ ] Verify all four closed parameter patches by kernel-checked exact reasoning or prove an equally strong uniform bound. Include $A=B=4/5$, $B=7A/8$, $A=9/10,\\ B=9/40$ and $A=B=0$. A floating-point search or external checker alone is insufficient.\n- [ ] Derive the quantified finite-set TV bound including the fair-reset corollary.\n- [ ] Construct the invariant probability law and prove uniqueness and weak convergence for every initial law.\n- [ ] Prove the discounted residual estimate including $m=k$, $h=1$ and the $j=0$ term, and bound each $\\Delta_m(j)$ by the proved exponential envelope.\n- [ ] Apply the zero-residual bound to stationary Bayesian order-$(k-1)$ Markov extensions of consistent $k$-blocks at every fixed point and every iterate after $H$ steps. Handle zero context mass without assuming closure convergence.\n- [ ] Link the compiled declarations and repository acceptance evidence. Preserve hypotheses and use no proof holes, unproved certificate axioms or external numerical oracles.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/1304.8035v2#page=22",
+      "https://arxiv.org/pdf/2611.39857v1#page=11",
+      "https://arxiv.org/pdf/2611.39857v1#page=12",
+      "https://arxiv.org/pdf/2611.39857v1#page=2",
+      "https://doi.org/10.5281/zenodo.24793263",
+      "https://github.com/lean4human/L4H-20261211-233142-AF69-ErgodicityOfTheProbabilisticCellularAutomatonOnTheIntegerLine",
+      "https://github.com/the-omega-institute/trureturing-research/issues/307",
+      "https://github.com/the-omega-institute/trureturing/blob/cf70d7a40b27b3ed57060e3c8cd9ae1eb0537e9b/D5/S3/StatisticalMechanics/CellularAutomata/MunozNunoEdgeRecurrence.lean"
+    ],
+    "request": 2967,
+    "request_kind": "formalization",
+    "source_digest": "59033117a92da2208fb2de5a29465c3747dd28eff47755c6aca30116045b8049",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Uniform exponential forgetting and local structure error bounds for the Muñoz–Nuño automaton on ℤ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "Use [Ding, Theorem 3](https://arxiv.org/pdf/2612.29266v1#page=11) and the self-contained derivations in the linked proof. For background on palindromes of simple Toeplitz words see [Sell, §4.2](https://arxiv.org/pdf/1801.08778v2#page=22). A central difference must be zero even when a nonzero residue equals its own negative. The additional binary patterns come from centers halfway between consecutive multiples of a scale. Dropping these centers loses two palindromes at some lengths.\n\nSee [GoldenPalindromicFactorComplexity](https://github.com/the-omega-institute/trureturing/blob/af2a03711d85827d6919124c750d013e048141cf/D5/S1/Words/Palindromes/GoldenPalindromicFactorComplexity.lean) for factor-set and palindrome conventions. [LucasCompanion](https://github.com/the-omega-institute/trureturing/blob/af2a03711d85827d6919124c750d013e048141cf/D5/S1/Recurrence/LucasCompanion.lean) concerns a related matrix recurrence with different coordinates. Existing registrations 44075, 44076 and 45359 in trureturing concern ordinary Abelian complexity and residue defects.",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      }
+    ],
+    "known_evidence": "- [ ] Connect the binary four-state substitution to the original recurrence. Prove the complete factor coverage of substituted adjacent pairs, or use an equivalent global argument.\n- [ ] Verify the full $M_1$ table and exclusion for all longer lengths by kernel-checked reasoning. Preserve the two distinct palindromes at lengths 9 and 16.\n- [ ] Connect the nested Lucas rule and its digit formula. Prove the difference characterization with zero central difference and exactly $h$ lifts, including composite bases.\n- [ ] Establish the formula and finite orbit test for $h>2$. Include both the absence of length-three palindromes for $(P,Q)=(0,1)$ and their presence in the Fibonacci case.\n- [ ] Prove the two formulas for $h=2$, including all endpoint inequalities and distinctness of the additional words.\n- [ ] Specialize to $M_2^{(m)}$ for all $m\\ge2$. Check the binary changes at lengths 8, 10, 56 and 58.\n- [ ] Link compiled declarations and repository acceptance evidence. No proof holes or external computation as an axiom.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/1801.08778v2#page=22",
+      "https://arxiv.org/pdf/2612.17056v2#page=1",
+      "https://arxiv.org/pdf/2612.29266v1#page=10",
+      "https://arxiv.org/pdf/2612.29266v1#page=11",
+      "https://arxiv.org/pdf/2612.29266v1#page=15",
+      "https://arxiv.org/pdf/2612.29266v1#page=4",
+      "https://github.com/the-omega-institute/trureturing-research/issues/309",
+      "https://github.com/the-omega-institute/trureturing/blob/af2a03711d85827d6919124c750d013e048141cf/D5/S1/Recurrence/LucasCompanion.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/af2a03711d85827d6919124c750d013e048141cf/D5/S1/Words/Palindromes/GoldenPalindromicFactorComplexity.lean"
+    ],
+    "request": 2968,
+    "request_kind": "formalization",
+    "source_digest": "3a7de14bbfa4a8845ef475bfe1c79d5cb79a747349aac9798a5237ea553ab691",
+    "state": "preparing",
+    "statement": "Formalize the [written proof and replay](https://github.com/the-omega-institute/trureturing-research/issues/309) of the palindromic part of [Yubo Ding, §7 Question 2](https://arxiv.org/pdf/2612.29266v1#page=15). For a one-sided infinite sequence, let $C(n)$ be the cardinality of the set of **distinct contiguous palindromes** of length $n$ over all starting indices. Set $C(0)=1$. All bounds below hold for the entire infinite word. The separate $k$-abelian part of the question is outside this request.\n\n1. For [the binary word $M_1$](https://arxiv.org/pdf/2612.17056v2#page=1), $a(0)=0,\\ a(2j+1)=1-a(2j),\\ a(4j)=a(j),\\ a(4j+2)=a(2j+1-a(j))$ for all $j\\ge0$. The table of $C(1),\\ldots,C(16)$ is $(2,2,2,2,2,2,2,2,2,3,0,3,0,2,0,2)$ and $C(n)=0$ for $n>16$.\n2. Take $m\\ge2$, integers $P,Q,d$ with $\\gcd(Q,m)=1$ and $d\\not\\equiv0\\bmod m$. Use Ding's nested rule [(5.1), p. 10](https://arxiv.org/pdf/2612.29266v1#page=10) for $M_{P,Q,d}^{(m)}$, with the standard residue representative in the index. Equivalently, $a(n)=d\\sum_jw_je_j(n)\\bmod m$ with base-$m$ digits from the right and $w_0=1,w_1=0,w_{j+2}=Pw_{j+1}-Qw_j$. Write $h=m/\\gcd(m,d)$ and $T_k=\\sum_{j=0}^k w_j\\bmod h$.\n3. If $h>2$, then $C(1)=C(2)=h$, $C(3)=2h[\\exists k<h^3,\\ T_k=-1]$, and $C(n)=0$ for $n\\ge4$.\n4. If $h=2$, take $l=3$ for odd $P$ and $l=4$ for even $P$. For every natural $r$,\n$$\nC(2r+1)=2[r<m^2],\\qquad\nC(2r+2)=2+2[\\exists t\\ge1,\\ m^{lt}\\le 2r < (2m^2-1)m^{lt}].\n$$\n\nThe result gives a finite decision for every length, including nonunit steps $d$. The [Fibonacci family (3.1)](https://arxiv.org/pdf/2612.29266v1#page=4) has parameters $(P,Q,d)=(1,-1,1)$.",
+    "target": null,
+    "title": "[Formalization] Palindromic complexity at every length for Ding’s M₁ and the Lucas digit families",
+    "translations": {}
   }
 ]
