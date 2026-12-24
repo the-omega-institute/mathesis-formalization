@@ -4390,5 +4390,505 @@
     "target": null,
     "title": "Formalize exponential lower bounds on pure S tree joins and the exact S4 minimum",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Define the family and DFS order, prove the size identities and give a Hamiltonian cycle, hence L = n−1 from the designated root.\n- [ ] Verify DFS preorder, depth h(q−1) < B², the interval SCC family exactly equal to full blocks including singletons, and all condensation paths visiting at most q components. Check that the source algorithm's early exits do not apply.\n- [ ] For every successful transition prove existence of an eligible path of exactly B edges. A path without a two-edge shortcut in a height-t block has ≤ 3t edges, and 3h ≤ B. This gives d_short = d_min throughout.\n- [ ] Prove the exact rooted score (h−1)B+3. Include the matching chain and terminal distance 3. For j=2 the graph has 65,536 vertices and the score is 51.\n- [ ] Derive the asymptotic loss along the family. The score is B²/m−B+3 with m = log₂ B, so its ratio to B² tends to zero.\n- [ ] Compile using repository checks without placeholders or new axioms. Return merged declarations and acceptance evidence to the Research proof.\n\nThe d_min inequalities are those used in the cited analysis. General deletion orders need not select shortest witnesses. In fact, a transition to the last singleton on a Hamiltonian path can use the entire path. Do not assert an upper bound for arbitrary witnesses. The small pilot q=4,h=2,B=4 falls outside 3h ≤ B and has successful transitions with minimum length 5.\n\nNo matching declaration surfaced in the library search. `DirectedForestPathOrder.component_path_order` assumes an acyclic relation with unique predecessor and successor, and the Jaco directed path count concerns a different graph. Finite directed relations, reachability and list paths with no repeated vertices suffice here.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.39373v1#page=3",
+      "https://github.com/the-omega-institute/trureturing-research/issues/289"
+    ],
+    "request": 2954,
+    "request_kind": "formalization",
+    "source_digest": "3fd32eeae08ea93f43d42d99b2dea68bc506db6c5c75038b08a02790cc04fae5",
+    "state": "preparing",
+    "statement": "For every integer j ≥ 2 let m = 2^j, q = 2^m, h = q/m, B = q and n = q^h = 2^B. Use simple directed paths, measuring length in edges. A height-zero block is one vertex. Each larger block has q ordered equal children A₁,…,A_q with roots rᵢ their first vertices. The only arcs between children go from rᵢ to every vertex of Aⱼ for i < j and from r_q to every vertex of A₁. Start at the root of the height-h block. DFS orders arcs lexicographically by increasing height of the smallest common block of the two endpoints, then increasing head label in recursive order.\n\nUse V and the SCC sets of recursively bisected DFS intervals. At (C,x), maximize the finite BFS eccentricity in C and each successful weight plus score at (D,y). Here D is a proper family subset of C excluding x, and the transition requires a simple path from x to y in C with at least B edges meeting D only at y. For d_min the weight is B. For d_short it is the minimum length of such a path.",
+    "target": null,
+    "title": "Formalize the exact DFS dynamic-program score on a Hamiltonian family for Longest Directed Path",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the sharp upper growth exponent of Thue–Morse period set complexity” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.19321v1#page=7",
+      "https://github.com/the-omega-institute/trureturing-research/issues/290",
+      "https://github.com/the-omega-institute/trureturing/blob/d32c95713171997324ee4a949ea92b61498d3dc0/D5/S1/Words/Complexity/ThueMorsePeriodSets.lean#L26-L38",
+      "https://github.com/the-omega-institute/trureturing/pull/46570",
+      "https://github.com/the-omega-institute/trureturing/pull/46579"
+    ],
+    "request": 2955,
+    "request_kind": "formalization",
+    "source_digest": "5518849cd6628f6d943bb700f0f88a5e16a90945c38d8668d8c24d903ba128de",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp upper growth exponent of Thue–Morse period set complexity",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the sharp three-rate threshold for greedy Bamboo Garden Trimming and the 32-bamboo witness” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.39661v1#page=3",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2944",
+      "https://github.com/the-omega-institute/trureturing-research/issues/276",
+      "https://github.com/the-omega-institute/trureturing-research/issues/292"
+    ],
+    "request": 2956,
+    "request_kind": "formalization",
+    "source_digest": "9256f564b9a9e36113a17b81ebf65fa77bb6dcba16901c81794fd796c4edb90c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp three-rate threshold for greedy Bamboo Garden Trimming and the 32-bamboo witness",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize a strict correction count and prediction variation tradeoff for Minimum Word Break” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.36971v1#page=19",
+      "https://drops.dagstuhl.de/storage/00lipics/lipics-vol173-esa2020/LIPIcs.ESA.2020.29/LIPIcs.ESA.2020.29.pdf#page=12",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2923",
+      "https://github.com/the-omega-institute/trureturing-research/issues/249",
+      "https://github.com/the-omega-institute/trureturing-research/issues/293"
+    ],
+    "request": 2957,
+    "request_kind": "formalization",
+    "source_digest": "d721c10b2ee565047819fe707a6784956de6474c05f1ab8abd33103def5e7b32",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize a strict correction count and prediction variation tradeoff for Minimum Word Break",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize algebraic entropy output and exact comparison for distributive join cellular automata” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.16746v1#page=31",
+      "https://github.com/lean4human/L4H-20261211-080352-C84D-FiniteMonoidCellularAutomataEntropyComputability/blob/b064410988e43835578c87f15076c3537c4e760b/lean/targets/proposition/Target.lean",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2929",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2952",
+      "https://github.com/the-omega-institute/trureturing-research/issues/258",
+      "https://github.com/the-omega-institute/trureturing-research/issues/294",
+      "https://github.com/the-omega-institute/trureturing/blob/a10d5d0c1e7d1255b09481359eafeb619179d5c1/D5/S3/Combinatorics/Graph/Pressure/WeightedWalks.lean",
+      "https://github.com/the-omega-institute/trureturing/pull/46596",
+      "https://github.com/the-omega-institute/trureturing/pull/46629"
+    ],
+    "request": 2958,
+    "request_kind": "formalization",
+    "source_digest": "d9e473a35cee3e2ea08882fc821115ac0e4fa65cea91b019ff14d162623e57ed",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize algebraic entropy output and exact comparison for distributive join cellular automata",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the closed entropy formula for diamond-lattice join automata with free planar direction monoids” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.16746v1#page=31",
+      "https://github.com/lean4human/L4H-20261211-080352-C84D-FiniteMonoidCellularAutomataEntropyComputability",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2958",
+      "https://github.com/the-omega-institute/trureturing-research/issues/294",
+      "https://github.com/the-omega-institute/trureturing-research/issues/295",
+      "https://github.com/the-omega-institute/trureturing/blob/a10d5d0c1e7d1255b09481359eafeb619179d5c1/D5/S3/Combinatorics/Graph/Pressure/WeightedWalks.lean",
+      "https://github.com/the-omega-institute/trureturing/pull/46596"
+    ],
+    "request": 2959,
+    "request_kind": "formalization",
+    "source_digest": "f3f319dadf1d8ffd2ee8d667b361c1510bf77b08fdb91efd52c4ad9c64cd8114",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the closed entropy formula for diamond-lattice join automata with free planar direction monoids",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize a polynomial-period Polyamorous Scheduling approximation tending to one for small normalized rates” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2403.00465v2#page=33",
+      "https://arxiv.org/pdf/2411.06292v1#page=28",
+      "https://arxiv.org/pdf/2612.39425v1#page=11",
+      "https://github.com/the-omega-institute/trureturing-research/issues/297",
+      "https://github.com/the-omega-institute/trureturing/blob/c0655e501767ff0d7de1c8ecc6f4da6a10047164/D5/S3/Combinatorics/Graph/ModularEdgeColoring/Coloring.lean#L200-L233",
+      "https://github.com/the-omega-institute/trureturing/blob/c0655e501767ff0d7de1c8ecc6f4da6a10047164/D5/S3/Combinatorics/PinwheelCovering/PeriodicCalendar.lean#L33-L42"
+    ],
+    "request": 2960,
+    "request_kind": "formalization",
+    "source_digest": "2b21d2266c8d833e1853c0a70f58e070107836e251a868d76a0af903c4c3d324",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize a polynomial-period Polyamorous Scheduling approximation tending to one for small normalized rates",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "[HoffmanLondon.homCount](https://github.com/the-omega-institute/trureturing/blob/430bdeb6fdabcb00b9a4dea852a711ad6671ef0f/D5/S3/Combinatorics/Graph/HoffmanLondon/HomCounts.lean#L27-L30) counts uncolored homomorphisms. The [authors' Lean archive](https://laxarchive.org/lax-119563/) links revision 6ffd991bd803afc5ff04ba8fe4a1799b4cb7e264 under Apache-2.0. Preserve license and attribution on reuse. It targets Lean 4.33.0, while the inspected trureturing revision targets 4.35.0.\n\nInspect [Vs_mul](https://github.com/tseppelt/lax-wl-parity-systems/blob/6ffd991bd803afc5ff04ba8fe4a1799b4cb7e264/proofs/Lax119563Proofs/HomTensors/Part1.lean#L2730-L2736), [extOp_mem](https://github.com/tseppelt/lax-wl-parity-systems/blob/6ffd991bd803afc5ff04ba8fe4a1799b4cb7e264/proofs/Lax119563Proofs/HomTensors/Part1.lean#L2879-L2887), and [witness_from_rounds](https://github.com/tseppelt/lax-wl-parity-systems/blob/6ffd991bd803afc5ff04ba8fe4a1799b4cb7e264/proofs/Lax119563Proofs/HomTensors/WitnessFromRounds.lean). Their spans use ℚ and an interior count. Supply the complex span and the tree-depth invariant. The archive's [matrix_chainBound](https://github.com/tseppelt/lax-wl-parity-systems/blob/6ffd991bd803afc5ff04ba8fe4a1799b4cb7e264/proofs/Lax119563Proofs/Stabilization/Part1.lean#L3180-L3189) gives 10N strict steps, sufficient for the logarithm-free asymptotic conclusion. That intermediate result alone would leave the requested sharper explicit constant to check.\n\nThe linked Rust tests compare C₁₀ versus two C₅ with closed-walk counts 0 and 20, and compare matrix multiplication with replacement on all 453 in-block entries for k = 2,3,4 and host orders 3 and 4.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2609.17364v1#page=12",
+      "https://arxiv.org/pdf/2612.37711v1#page=5",
+      "https://arxiv.org/pdf/2612.37711v1#page=62",
+      "https://github.com/the-omega-institute/trureturing-research/issues/298",
+      "https://github.com/the-omega-institute/trureturing/blob/430bdeb6fdabcb00b9a4dea852a711ad6671ef0f/D5/S3/Combinatorics/Graph/HoffmanLondon/HomCounts.lean#L27-L30",
+      "https://github.com/tseppelt/lax-wl-parity-systems/blob/6ffd991bd803afc5ff04ba8fe4a1799b4cb7e264/proofs/Lax119563Proofs/HomTensors/Part1.lean#L2730-L2736",
+      "https://github.com/tseppelt/lax-wl-parity-systems/blob/6ffd991bd803afc5ff04ba8fe4a1799b4cb7e264/proofs/Lax119563Proofs/HomTensors/Part1.lean#L2879-L2887",
+      "https://github.com/tseppelt/lax-wl-parity-systems/blob/6ffd991bd803afc5ff04ba8fe4a1799b4cb7e264/proofs/Lax119563Proofs/HomTensors/WitnessFromRounds.lean",
+      "https://github.com/tseppelt/lax-wl-parity-systems/blob/6ffd991bd803afc5ff04ba8fe4a1799b4cb7e264/proofs/Lax119563Proofs/Stabilization/Part1.lean#L3180-L3189",
+      "https://laxarchive.org/lax-119563/"
+    ],
+    "request": 2961,
+    "request_kind": "formalization",
+    "source_digest": "0201750cccada03dcef87e38dff935fa7cef19f72fc860eb759f9900529f6671",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the logarithm-free bounded-treewidth homomorphism witness bound for k-WL",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Tight one-pass tree isomorphism space with a fixed perfect target and the diameter 4/5 threshold” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2107.02578v2#page=5",
+      "https://arxiv.org/pdf/2612.18900v1#page=2",
+      "https://github.com/the-omega-institute/trureturing-research/issues/300",
+      "https://github.com/the-omega-institute/trureturing/blob/964f6f59df7d336b455e24699bcb566ebada4bec/D5/S3/Combinatorics/UnorderedTrees/ParentTree.lean#L38",
+      "https://github.com/the-omega-institute/trureturing/blob/964f6f59df7d336b455e24699bcb566ebada4bec/D5/S3/Estimation/FanoSharp.lean#L49"
+    ],
+    "request": 2962,
+    "request_kind": "formalization",
+    "source_digest": "627eb9718f28dcc143ba8f0e2ff84285ebd93cad9c5b83596867e9b8c693c47e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Tight one-pass tree isomorphism space with a fixed perfect target and the diameter 4/5 threshold",
+    "translations": {}
   }
 ]
