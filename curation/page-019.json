@@ -5218,5 +5218,428 @@
     "target": null,
     "title": "[Formalization] Palindromic complexity at every length for Ding’s M₁ and the Lucas digit families",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Prove the word identifications for all stated parameters, including nonunit $d$, composite $m$ and the Fibonacci specialization.\n- [ ] Define occurrence profiles and their class count on the infinite word. Prove both directions of the guarded recurrence and the exact count, including cuts and empty middles.\n- [ ] Prove the discrepancy estimates and stated two-variable bound.\n- [ ] Prove the uniform local multiplicity bound and correctness of the finite tests with a common word witness, including carry domains, projection and first-representative counting.\n- [ ] Exhibit the deterministic algorithm with a proved polynomial cost bound in binary lengths of **both** arguments, charging bit operations or proving a polynomial simulation in an explicit model. Scanning $K$ offsets only establishes the explicit recurrence.\n- [ ] Cover $C(0,k)=1$, $k\\ge n$, $M_1$ at $(4,2)$ giving 7, and $M_2^{(2)}$ at $(6,3)$ giving 12. The optional larger replay gives $C_{M_1}(1000003,3)=124$.\n- [ ] Pass repository Lean and axiom checks on the complete statements with no placeholders or extra hypotheses. Link the accepted PR and declaration names back to the research proof.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2504.13584v2#page=5",
+      "https://arxiv.org/pdf/2612.17056v2#page=1",
+      "https://arxiv.org/pdf/2612.29266v1#page=15",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2968",
+      "https://github.com/the-omega-institute/trureturing-research/issues/310",
+      "https://github.com/the-omega-institute/trureturing/blob/4f1ade3f132dfb7568f8d84353f752941c57b024/D5/S1/Words/Complexity/MorseHedlund.lean",
+      "https://github.com/the-omega-institute/trureturing/issues/44075",
+      "https://github.com/the-omega-institute/trureturing/issues/44076"
+    ],
+    "request": 2969,
+    "request_kind": "formalization",
+    "source_digest": "dbe4990f28d4b7b9db20fda4f4a08241798664d73e8189c3da83808dcb6d2a69",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact k-abelian complexity of Ding’s words in polynomial time for binary n and k",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Use [David Ralston's heavy-point construction](https://arxiv.org/pdf/1106.0577v1#page=2) and [Fokkink §7](https://arxiv.org/pdf/2612.33655v2#page=14) for the continued-fraction maps. The linked Codex Research proof gives the return-block proof, recurrent address criterion, denominator-independent finite carry test and witness construction. In [trureturing at 1eee29d](https://github.com/the-omega-institute/trureturing/blob/1eee29d44490469db4d827db078f32f53393e55e/D5/S1/Phase/HeckeOstrowskiCoboundary.lean), `fract_sub_eq_ite` is useful for fractional-part arithmetic. The coboundary result there treats intervals of length $\\{q\\xi\\}$, which cannot equal $1/2$ here. Verify endpoints separately.\n\nReduce to $x-\\xi\\in\\mathbb Q$ with a recurrent heavy phase $x$. Encode ordinary branches over two passes around the rotation cycle, with common slope $u$ satisfying $0<u<1,\\ u'=u^{-1}$. A field-valued ordinary address is eventually periodic, so use equally long words $P,Q$ representing $PQ^\\omega$, allowing the separate terminal and padding convention. Rationality becomes an exact zero test on three equal-length coefficient blocks. Bound the carries in both embeddings using only the finite coefficient alphabet. Pair states from opposite ends to enforce the reversed track and extract a witness by reachability.\n\n- [ ] Connect the exact floor sum and quantifiers to the heavy phase with the correct first step and endpoint convention, including reduction modulo one of the rotation number.\n- [ ] Prove the return, strict-point and recurrence statements for the ordinary and terminal cases, including the infinitely many translated-branch condition.\n- [ ] Construct the effective preperiod and doubled-cycle maps and prove both directions of the equal-length witness reduction, handling termination before and within the cycle.\n- [ ] Verify the three-block algebra, the input-only finite carry set, and the mirrored graph for both center parities. Derive the length bound $n\\le 2V-1$ for a shortest witness in a nonempty successful graph with $V$ pair vertices, or an equivalent explicit computable bound.\n- [ ] Give a computable decision and extraction procedure on a finite encoding of continued fractions. Prove soundness, completeness and termination with no oracle for the offset, arbitrary real equality, or the initial infinite-walk predicate.\n- [ ] Prove the two discriminating cases. For $\\xi=(15-\\sqrt{15})/42$, the offset $-1/3$ works and no integer offset works. For $\\xi=(\\sqrt5-1)/2$, no rational offset even keeps all sums nonnegative.\n- [ ] Pass repository Lean and axiom checks on the complete result with no placeholders or additional hypotheses. Return accepted declaration names and the merged PR to Research.\n\nThe optional Rust replay checks the arithmetic transformation and a finite walk prefix. The infinite return and exclusion claims rely on the proof.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/1106.0577v1#page=2",
+      "https://arxiv.org/pdf/2612.33655v2#page=14",
+      "https://arxiv.org/pdf/2612.33655v2#page=19",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2920",
+      "https://github.com/the-omega-institute/trureturing-research/issues/312",
+      "https://github.com/the-omega-institute/trureturing/blob/1eee29d44490469db4d827db078f32f53393e55e/D5/S1/Phase/HeckeOstrowskiCoboundary.lean"
+    ],
+    "request": 2970,
+    "request_kind": "formalization",
+    "source_digest": "f81da6fa1a87847360f2b64107972d7f5e2375c2994d5aca58c9b66d6b81573a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Decide Fokkink’s rational-offset question by a finite graph on the continued fraction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "[Erlebach and Spooner, §3.2](https://arxiv.org/pdf/2212.01594v1#page=11) parameterize by vertices required. Here cutting at moves whose edge is used exactly once localizes the search to blocks of at most $k+1$ distinct vertices in a witness. Two local connector restrictions guarantee disjointness for arbitrary recombinations in a promised input. Use the signed two-mask expansion of the lifted Vandermonde construction from [Brand, Dell and Husfeldt, §3.5](https://arxiv.org/pdf/1804.09448v1#page=9) for the local test.\n\n[FiniteVandermondeTomography.lean, lines 42–50](https://github.com/the-omega-institute/trureturing/blob/539930c7e024878d494a22ae55a8a0beca818490/D5/S3/Analytic/GoldenTomography/FiniteVandermondeTomography.lean#L42-L50) provides `vandermonde_det_ne_zero_of_injective` over a field. See also `Matrix.det_vandermonde_eq_zero_iff` in Mathlib. Relate the exact integer test to those facts, accounting for matrix orientation.\n\n- [ ] Prove the trace-tree lemma, the multiplicity bound for repeated edges and the capped decomposition of every successful walk. Permit arbitrarily many singleton edges.\n- [ ] Prove that every compatible concatenation avoiding the adjacent connector edges inside each block and having distinct bounding connector edges has pairwise disjoint block vertex sets. Include zero-move blocks and closed blocks.\n- [ ] Implement the finite local recurrence on paired row masks. Prove that it computes the sum of squared determinants over the same walk and same marked positions in both factors, and that positivity is equivalent to local coverage of at least $j$ vertices.\n- [ ] Implement the outer maximum-weight recurrence on oriented time-labelled moves with source and terminals. Prove termination and the threshold equivalence for all promised inputs, allowing waits, repeated visits and any end vertex.\n- [ ] Prove the deterministic bound in an explicit bit-cost model or via bounds on actual table operations and operand sizes that imply it. Account for the polynomial number of arcs, $4^j$ mask pairs, $j\\le k+1$ and polynomial bit sizes. Derive the all-vertices logarithmic excess corollary.\n- [ ] Check boundary cases including $k=0$, the four-cycle with alternating omissions from Research, and the eight singleton snapshots from consecutive pairs of 012103014 where crossing 01 three times is necessary. Run the repository Lean and axiom checks on the complete theorem with no placeholders or extra assumptions. Return accepted declarations and merged PR to Research.\n\nThe Rust replay is optional supporting evidence. The threshold equivalence is essential because a capped score below threshold may undercount the best walk.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/1804.09448v1#page=9",
+      "https://arxiv.org/pdf/2212.01594v1#page=11",
+      "https://arxiv.org/pdf/2612.39701v1#page=36",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2951",
+      "https://github.com/the-omega-institute/trureturing-research/issues/313",
+      "https://github.com/the-omega-institute/trureturing/blob/539930c7e024878d494a22ae55a8a0beca818490/D5/S3/Analytic/GoldenTomography/FiniteVandermondeTomography.lean#L42-L50"
+    ],
+    "request": 2971,
+    "request_kind": "formalization",
+    "source_digest": "fa1769490c98bd237a53d3deec69dfab72609a6f63e717195206fced56dadd64",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Deterministic 4^k polynomial-factor algorithm for strict Temporal Exploration with no strict temporal cycle",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Construct the free base, prove the subgroup index and normality, establish the required free generators of the kernel or an equivalent explicit model, and construct the invertible substitution on it. Index two suffices for the frozen proposition. The proof works for any prescribed $m\\ge2$.\n- [ ] For the given finite presentation of $Q$, realize each listed pair by a conjugator fixing $X$ and prove closure under products and inverses, hence the normal-closure implication $w=_Q1\\Rightarrow q_0\\sim_D q_0w$.\n- [ ] Construct the homomorphism to $Q$ killing markers, shift letter $a$ and stable letter $t$, with compatibility for every $h\\in H$. Prove the converse for arbitrary conjugators. Match the quotient equivalence to the ambient normal-closure predicate in the frozen statement.\n- [ ] Prove the reduction on the actual word encodings computable. Apply an unconditional checked undecidable word-problem theorem to refute the frozen statement, with no undecidability oracle, extra assumption or new axiom. With three generators and nine relators the displayed construction uses base rank sixteen.\n- [ ] Run repository Lean and axiom checks for the complete result and return the merged PR and declaration names to Research. Preserve the exact source attribution and distinguish local verification from official Lean4Human acceptance.\n\nA small check from the proof uses $Q=\\langle x\\mid x^2\\rangle$. The shifted conjugator takes $q_0$ to $q_0x^2$ while the quotient separates $q_0$ and $q_0x$.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/0712.3104v1#page=24",
+      "https://arxiv.org/pdf/2401.08869v2#page=1",
+      "https://arxiv.org/pdf/2609.10461#page=1",
+      "https://arxiv.org/pdf/2612.18299v2#page=33",
+      "https://github.com/32805433/Adian-Rabin/tree/fb4a401e8fbdba36e7b35c11fde2baa15592e185",
+      "https://github.com/LeanPool/lean-pool/blob/56396d995c038fef7bc1f4bca1ea3bbfb8cde56e/LeanPool/SmallUndecidableGroups.lean",
+      "https://github.com/LeanPool/lean-pool/blob/56396d995c038fef7bc1f4bca1ea3bbfb8cde56e/LeanPool/SmallUndecidableGroups/Presentation.lean",
+      "https://github.com/lean4human/L4H-20261214-190450-2589-DecidabilityOfConjugacyInEqualIndexFreeGroupHnnExtensions/blob/9107fad4c6e18b40e50615d470a02ad474d8f71c/lean/targets/proposition/Target.lean",
+      "https://github.com/lean4human/L4H-20261214-190450-2589-DecidabilityOfConjugacyInEqualIndexFreeGroupHnnExtensions/issues/2",
+      "https://github.com/the-omega-institute/trureturing-research/issues/314",
+      "https://github.com/the-omega-institute/trureturing/blob/539930c7e024878d494a22ae55a8a0beca818490/D5/S3/FiniteGroups/CosetActions/AtesC9Kernel.lean"
+    ],
+    "request": 2972,
+    "request_kind": "formalization",
+    "source_digest": "9a23621aa25c30d99225e8428cf98bdaf715c63a0bb242d518d81b6517b52c31",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Refute conjugacy decidability for equal-index free-group HNN extensions (Ateş 7.4, Lean4Human 2589)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Identify the uniform tail sum in the frozen target with the HB expected hitting time. Prove the wall transitions and gap accounting including the two-wall multiplicities and terminal conventions.\n- [ ] Prove the antiperiodic charge and height identities, the suppressed-jump corrections for unit and double gaps, and the occupation bounds for both types and total walls via the capped concave gap function.\n- [ ] Verify the Fourier drift, centered second-moment estimate, uniform-start second and fourth moments and surviving signal at $\\lfloor c n^3\\log n\\rfloor$ microsteps for some absolute $0<c<1/(16\\pi^2)$. Deduce a uniform-in-size positive probability of still being live there for all sufficiently large odd $n$.\n- [ ] For the upper bound verify the quadratic potential based at each even gap, the cyclic second difference and transfer drift, matching under triple mergers, and the harmonic correction. Prove the all-start bound $O(n^3\\log n)$ without presupposing finite expectation.\n- [ ] Assemble the matching asymptotic bounds and prove the negation of the exact frozen target with its quantifier order and real constants. A large value at one fixed size does not disprove a big-O estimate.\n- [ ] Run the repository Lean and axiom checks for the full result without extra hypotheses or placeholders. Return the accepted declaration names and merged PR to Research, keeping official Lean4Human status separate.\n\nRegression checks in the proof give uniform means $25/2$ and $13475/384$ at $n=5,7$. The Rust replay is supporting evidence only.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2610.14026v1#page=8",
+      "https://github.com/lean4human/L4H-20261211-205153-0C11-CubicAverageTimeForTwoHoffmannParityClassifiers/blob/4c52e6d809f016d3fa0c3702338e8629c4d64c5f/lean/targets/proposition/Target.lean",
+      "https://github.com/the-omega-institute/trureturing-research/issues/315",
+      "https://github.com/the-omega-institute/trureturing/blob/40405eca67221f7c89322e62e6d9df08ce402466/D5/S3/StatisticalMechanics/CellularAutomata/HoffmannAverageTimeRefutation.lean#L32-L87"
+    ],
+    "request": 2973,
+    "request_kind": "formalization",
+    "source_digest": "47f537bf2e3b4ff85e0a5f448f3588b1653c4dd9b7a14885fb809bdedcd6877e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Prove Θ(n³ log n) average time for Hoffmann HB and refute Lean4Human 0C11",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Verify the transition and both clocks, the step-two wall representation with correct multiplicities, and the uniform exponential tail bound for changes to at most one wall per cycle. Prove the required hitting times are finite almost surely and integrable.\n- [ ] For odd sizes prove $\\lim_{n\\to\\infty} n^{-3}\\max_x\\mathbb E_x R=1/16$. Include the all-start upper bound, matching family of lower bounds and Fatès's corollary $\\tau(n)\\sim n^2/16$.\n- [ ] For odd sizes and every real $s\\ge0$ prove $\\mathbb E e^{-sT/n^2}\\to1/\\cosh(\\sqrt{2s}/2)$, convergence in law and convergence of all fixed positive integer moments of $T/n^2$. In particular $\\mathbb E T\\sim n^2/4$ and $\\operatorname{Var}T\\sim n^4/24$.\n- [ ] For even $n=2l$ establish the parity split and uniform entrance on the two lifts of each terminal wall pair given odd weight. Prove the terminal walk description on $\\mathbb Z^2/\\langle(l,l),(l,-l)\\rangle$ and the first-hit estimates for one specified vertex, including the spectral sums and their constants or equivalent bounds.\n- [ ] For even sizes prove $\\pi T/(n^2\\log n)\\Rightarrow\\tfrac12\\delta_0+\\tfrac12\\mathrm{Exp}(1)$ with convergence of the first two moments. Derive $\\mathbb E T\\sim n^2\\log n/(2\\pi)$, $\\operatorname{Var}T\\sim3n^4(\\log n)^2/(4\\pi^2)$ and the ratio of the mean to the preceding odd mean asymptotic to $(2/\\pi)\\log n$.\n- [ ] Run repository Lean and axiom checks with no placeholders or unproved estimates assumed. Return the accepted declarations and merged PR to Research.\n\nThe exact six-site unconditional mean is $2999/240$ and the variance is $16282799/57600$. The linked Rust replay at sizes four through seven provides regression checks only.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.39311v1#page=8",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2945",
+      "https://github.com/the-omega-institute/trureturing-research/issues/316",
+      "https://github.com/the-omega-institute/trureturing/blob/40405eca67221f7c89322e62e6d9df08ce402466/D5/S3/StatisticalMechanics/CellularAutomata/HoffmannAverageTimeRefutation.lean#L32-L87",
+      "https://github.com/the-omega-institute/trureturing/pull/36290",
+      "https://inria.hal.science/hal-03894581/document#page=6"
+    ],
+    "request": 2974,
+    "request_kind": "formalization",
+    "source_digest": "70cc8535318342e9232a994aa6ee1835b841291c114ead1a990db5b6c87faa9b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Prove Fatès Conjecture 1 with sharp constant and the odd and even classification-time laws",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Define the machine and distributions precisely, including the uninterrupted versus stopped streams, finite decision trees, caching of initial reads and abort completion on unused branches. Justify any passage to finite trees needed for the stated scope.\n- [ ] Prove the signed batch lemma for any finite probability space with symmetric reflexive conflicts, neighborhood mass at most $\\delta$, $|f|\\le1$, $\\mathbb E f\\ge c>0$ and $r\\delta\\le c^2/16$. The unconditioned signed product times the no-conflict indicator has expectation at least $(c/2)^r$. Include the deletion argument or an equally strong proof.\n- [ ] Establish the signed version of Theorem 3.1 with $8NLw^C$ expected uninterrupted update budget. For each fixed integer $K\\ge2$ prove mean score $<2/K$ for all sufficiently large $n$ at the exact cap $T^*$ in Research. Score correct fast answers $+1$, wrong fast answers $-1$ and all others zero. Verify tape fixing, epoch choice, exterior selection and the passing-table mass.\n- [ ] Verify the communication and simulation estimates used in that proof. Include product factorization, debiting each requester with only one coefficient multiplier per shared step, cancellation with exhausted budgets, truncation, overflow and a $k$-bit message. Keep the acceptance filter out of the prediction law. Prove the final correlation contradiction without independent-error or nonnegative-score assumptions.\n- [ ] Prove the expected-cost bound and transfer it with the same error guarantee to distinct-insertion dominance, rectangle stabbing parity, prefix selection and lower median. For the latter two include the returned index and its parity, accounting for all initial writes and label maintenance.\n- [ ] Run the repository Lean and axiom checks for the assembled result with no placeholders or unproved imported estimates. Return the accepted declaration names and merged PR to Research.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.39761v1#page=4",
+      "https://github.com/the-omega-institute/trureturing-research/issues/317",
+      "https://github.com/youngkunko/dynamic-range-parity-lean/tree/413e933cc25dc549a969b8733e24c00b35ca7674"
+    ],
+    "request": 2975,
+    "request_kind": "formalization",
+    "source_digest": "b991a1e6aa25e4d4fdbe33d69829b358bcd8be1beb9674ad53e24ec407caa020",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Prove the bounded-error butterfly and dynamic 2D range parity lower bounds via signed disjoint batches",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Define the two checkers or reuse the exact definitions of [NandEvalMerge.Kernel at the inspected revision of PR #46029](https://github.com/the-omega-institute/trureturing/blob/f4af85883fb09265d89887285a3b5b75a1d26c90/D5/S0/Computability/NandEvalMerge/Kernel.lean). Verify the statement encoding, cost and constant-class goal. Coordinate with the checker workstream. The PR was open at inspection.\n- [ ] Prove the unread-update relaxation sound for arbitrary auxiliary gates, internal cuts, multiple pairs, and both checker modes. Derive the support lower bound $W$ by affine inconsistency and prove $W\\ge N/2$.\n- [ ] Construct accepted write-once proofs from any witness of weight sum $w$. Verify the guarded test chain, pending indices, bias, all class invariants, width at most six, exactly $w$ distinct updates read, $2N+2w+1$ calls, auxiliary count at most $20N+40w$ and total cone length at most $30N+100w+4$. Transfer to mask mode.\n- [ ] Conclude minimum distinct reads exactly $W$ and minimum size $\\Theta(W)$ with absolute constants for all eight rules. The call count is for this construction.\n- [ ] For $J=\\{a,b\\}$ with $a<b$, $m=N/\\gcd(N,b-a)$ and first impossible depth $h$, prove $W=m\\sum_{i=0}^{h-1}2^{-\\operatorname{popcount}(i)}=\\Theta(mh^{\\log_2(3/2)})$. Prove occurrence of all heights through $\\min(T,2^{v_2(m)})$ and the exact worst count. Recover $3^k$ for Rule 102 on $N=T=2^k\\ge4$ with all-ones target.\n- [ ] Verify the assembled declarations by repository Lean builds and axiom checks without unproved dependencies or placeholders. Return the merged PR, declaration names and any gaps to Research.\n\nThe Python replay checks 32,640 small instances and dyadic examples through 128 sites. The lower bound concerns the fixed unfolded encoding. Rule 110 and encoding-independent proof-size bounds are outside these claims.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/1111.3275v3#page=10",
+      "https://github.com/the-omega-institute/trureturing-books/blob/5629df8fdbc30a6a6f7fb0eae0fccd1996b1a83a/books/quantum-geometry/en/appendix-s.md#sec-appendix-s-7",
+      "https://github.com/the-omega-institute/trureturing-books/blob/c87750248192d6fbaa0c27e2278c88b0aa18848a/books/quantum-geometry/en/ch38-s49-fractal-homoiconic-unit-cell-automaton-vs-classical-ca-and-rule110.md#sec-ch38-49-4",
+      "https://github.com/the-omega-institute/trureturing-books/issues/11076#issuecomment-7993282479",
+      "https://github.com/the-omega-institute/trureturing-research/issues/318",
+      "https://github.com/the-omega-institute/trureturing/blob/f4af85883fb09265d89887285a3b5b75a1d26c90/D5/S0/Computability/NandEvalMerge/Kernel.lean",
+      "https://github.com/the-omega-institute/trureturing/issues/46155"
+    ],
+    "request": 2976,
+    "request_kind": "formalization",
+    "source_digest": "b227e4b25a35c139f4cb290b71c2a01a1b33c348e1791c13030b22e77d7dee36",
+    "state": "preparing",
+    "statement": "Take $N\\ge3$, $T\\ge1$, $J\\subseteq\\{-1,0,1\\}$ with $|J|\\in\\{2,3\\}$, $\\beta\\in\\mathbb F_2$, and $F(x)_i=\\beta+\\sum_{j\\in J}x_{i+j}$ with cyclic indexing. Write $A$ for the linear part and $D$ for its transpose. Use the specified unfolded NAND statement with separate update gadgets, equality tests and a sequential conjunction. A read means at least one gate of an update occurs in an evaluated cone. Charge auxiliary NANDs plus total cone length. Do not count the fixed input netlist as auxiliary gates.\n\nFor any $z\\notin\\operatorname{im}F^T$ put\n$$\nW=\\min\\left\\{\\sum_{s=0}^{T-1}|D^s y|: D^T y=0,\\ \\langle y,z+F^T(0)\\rangle=1\\right\\}\n$$\nusing iteration and Hamming weights.",
+    "target": null,
+    "title": "[Formalization] Prove sharp six-wire certificate size bounds for affine cellular automata at every predecessor depth",
+    "translations": {}
   }
 ]
