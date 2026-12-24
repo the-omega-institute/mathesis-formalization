@@ -1,0 +1,175 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "2515b7b3f46e7b116c7f02d7a67d2791931e3930",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/2515b7b3f46e7b116c7f02d7a67d2791931e3930/D5/S3/QuadraticForms/EvolutionAlgebras/RepresentationAutomorphismRefutation.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:kmv-q38-representation-automorphism:4:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "2515b7b3f46e7b116c7f02d7a67d2791931e3930",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/2515b7b3f46e7b116c7f02d7a67d2791931e3930/D5/S3/QuadraticForms/EvolutionAlgebras/RepresentationAutomorphismRefutation.lean"
+        },
+        "lineage": "collected:kmv-q38-representation-automorphism:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "kmv-q38-representation-automorphism",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $A$ be a finite-dimensional perfect evolution algebra over a field\n$K$ with algebraic closure $F$. Fix a natural basis and a four-term\nproduct $p$ over $K$. Let $P_F$ be $F^2$ with product $p$ formed from\ncoordinatewise multiplication and the coordinate swap. Then $A$ admits\na faithful $p$-representation if and only if the following conditions hold\nfor the undirected components of the natural basis graph.\n\\begin{enumerate}\n\\item Each component has at most two vertices.\n\\item The span of each two-vertex component becomes isomorphic to $P_F$\nas an $F$-algebra after extension of scalars to $F$.\n\\item If a singleton occurs, $P_F$ has a nonzero idempotent.\n\\end{enumerate}\nWhen these conditions hold, one can take a product of copies of $L^2$,\none per component, with coordinate swaps, for a single finite extension\n$L/K$ inside $F$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Faithful representations and automorphisms of perfect evolution algebras: extending Cardoso Gonçalves et al. to answer the second part of Kaygorodov, Martín González and Viruel's Question 38",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 4,
+        "work": "kmv-q38-representation-automorphism"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:kmv-q38-representation-automorphism:4:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "2515b7b3f46e7b116c7f02d7a67d2791931e3930",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/2515b7b3f46e7b116c7f02d7a67d2791931e3930/D5/S3/QuadraticForms/EvolutionAlgebras/RepresentationAutomorphismRefutation.lean"
+        },
+        "lineage": "collected:kmv-q38-representation-automorphism:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "kmv-q38-representation-automorphism",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Over every field and in every finite dimension at least three, there is\na connected perfect evolution algebra with a nonidentity automorphism\nand no faithful representation for any four-term product.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Faithful representations and automorphisms of perfect evolution algebras: extending Cardoso Gonçalves et al. to answer the second part of Kaygorodov, Martín González and Viruel's Question 38",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 4,
+        "work": "kmv-q38-representation-automorphism"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:kmv-q38-representation-automorphism:4:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "2515b7b3f46e7b116c7f02d7a67d2791931e3930",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/2515b7b3f46e7b116c7f02d7a67d2791931e3930/D5/S3/QuadraticForms/EvolutionAlgebras/RepresentationAutomorphismRefutation.lean"
+        },
+        "lineage": "collected:kmv-q38-representation-automorphism:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "kmv-q38-representation-automorphism",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $A$ be a finite-dimensional perfect evolution algebra of dimension\nat least two over a field $K$. If $A$ has a faithful representation for\nsome four-term product, then its automorphism group scheme has at\nleast two geometric points, that is, the algebra obtained by extending\nscalars to an algebraic closure of $K$ has a nonidentity automorphism.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Faithful representations and automorphisms of perfect evolution algebras: extending Cardoso Gonçalves et al. to answer the second part of Kaygorodov, Martín González and Viruel's Question 38",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 4,
+        "work": "kmv-q38-representation-automorphism"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Faithful representations and automorphisms of perfect evolution algebras: extending Cardoso Gonçalves et al. to answer the second part of Kaygorodov, Martín González and Viruel's Question 38",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 4,
+  "work": "kmv-q38-representation-automorphism"
+}
