@@ -1,0 +1,190 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "0290b2367e7d9a69d8e7f7ef98aa6a0b0aa3d6a0",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/0290b2367e7d9a69d8e7f7ef98aa6a0b0aa3d6a0/D5/S3/Analytic/Probability/SampleCovarianceLogEnergyRefutation.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chafai-dadoun-youssef-sample-covariance-log-energy:3:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "0290b2367e7d9a69d8e7f7ef98aa6a0b0aa3d6a0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/0290b2367e7d9a69d8e7f7ef98aa6a0b0aa3d6a0/D5/S3/Analytic/Probability/SampleCovarianceLogEnergyRefutation.lean"
+        },
+        "lineage": "collected:chafai-dadoun-youssef-sample-covariance-log-energy:s1",
+        "macros": {
+          "\\C": "\\mathbb C",
+          "\\E": "\\mathbb E",
+          "\\R": "\\mathbb R",
+          "\\calE": "\\mathcal E"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chafai-dadoun-youssef-sample-covariance-log-energy",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $B$ have finite support in $\\C$, mean zero and second absolute moment\none. Let $F_n(\\varepsilon)$ be the logarithmic energy plus first moment of\nthe mean spectrum of $X_nX_n^*/n$ for an $n\\times n$ matrix of i.i.d.\\\ncopies of $(B+\\varepsilon G)/\\sqrt{1+\\varepsilon^2}$, where $G$ is an\nindependent standard circular complex Gaussian. For $n\\ge1$ and\n$\\varepsilon>0$ this energy is finite and\n\\begin{equation}\n F_n(\\varepsilon)= L_n\\log(1/\\varepsilon)+O_{n,B}(1)\n \\qquad(\\varepsilon\\downarrow0),\n\\end{equation}\nwhere $L_n$ is the sum of squared atom masses of the mean spectrum at\n$\\varepsilon=0$, counting the squared mass at zero twice.\n\nFor $B=(\\xi-p)/\\sqrt{p(1-p)}$ with $\\xi$ Bernoulli of parameter $0<p<1$,\ndenote this coefficient by $L_n(p)$. For every fixed $M>0$, uniformly\nover $0<n^2p\\le M$ as $n\\to\\infty$,\n\\begin{equation}\n n^2\\bigl(L_{n+1}(p)-L_n(p)\\bigr)=4(1-n^2p)+O_M(n^{-1}).\n\\end{equation}",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sign change in sample-covariance energy and a negative answer to Chafaï, Dadoun and Youssef’s monotonicity question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "chafai-dadoun-youssef-sample-covariance-log-energy"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chafai-dadoun-youssef-sample-covariance-log-energy:3:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "0290b2367e7d9a69d8e7f7ef98aa6a0b0aa3d6a0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/0290b2367e7d9a69d8e7f7ef98aa6a0b0aa3d6a0/D5/S3/Analytic/Probability/SampleCovarianceLogEnergyRefutation.lean"
+        },
+        "lineage": "collected:chafai-dadoun-youssef-sample-covariance-log-energy:s2",
+        "macros": {
+          "\\C": "\\mathbb C",
+          "\\E": "\\mathbb E",
+          "\\R": "\\mathbb R",
+          "\\calE": "\\mathcal E"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chafai-dadoun-youssef-sample-covariance-log-energy",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $0<p<1$, let $F_n(p,\\varepsilon)$ be the log energy plus first\nmoment of the mean spectrum of $X_nX_n^*/n$, where the $n\\times n$\nmatrix $X_n$ has i.i.d.\\ entries\n$((\\xi-p)/\\sqrt{p(1-p)}+\\varepsilon G)/\\sqrt{1+\\varepsilon^2}$\nwith independent Bernoulli$(p)$ and standard circular Gaussian variables\n$\\xi,G$. For $n\\ge2$, if\n\\begin{equation}\n p<T_n:=\\frac{4n^2-2n-3}{4n^2(n+1)^2(n^2+2n-1)},\n\\end{equation}\nthen $F_{n+1}(p,\\varepsilon)>F_n(p,\\varepsilon)$ for all sufficiently\nsmall $\\varepsilon>0$. In particular, $p=1/256$ works for $n=2$.\nFor every $N\\ge3$ one pair $(p,\\varepsilon)$ gives\n$F_2<F_3<\\cdots<F_N$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sign change in sample-covariance energy and a negative answer to Chafaï, Dadoun and Youssef’s monotonicity question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "chafai-dadoun-youssef-sample-covariance-log-energy"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chafai-dadoun-youssef-sample-covariance-log-energy:3:s3",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "0290b2367e7d9a69d8e7f7ef98aa6a0b0aa3d6a0",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/0290b2367e7d9a69d8e7f7ef98aa6a0b0aa3d6a0/D5/S3/Analytic/Probability/SampleCovarianceLogEnergyRefutation.lean"
+        },
+        "lineage": "collected:chafai-dadoun-youssef-sample-covariance-log-energy:s3",
+        "macros": {
+          "\\C": "\\mathbb C",
+          "\\E": "\\mathbb E",
+          "\\R": "\\mathbb R",
+          "\\calE": "\\mathcal E"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chafai-dadoun-youssef-sample-covariance-log-energy",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $Z=(Z_1,\\ldots,Z_m)$ have independent standard real Gaussian\ncoordinates. Let $Q_t$ be complex polynomials in these coordinates, of\ndegree at most $D$ in each coordinate, with coefficients continuous for\n$0\\leq t\\leq t_0$. If $Q_0$ is not the zero polynomial, then, for all\nsufficiently small positive $t$,\n\\[\n \\E\\bigl|\\log|Q_t(Z)|\\bigr|<\\infty,\n \\qquad \\E\\log|Q_t(Z)|=O(1).\n\\]\nHere $O(1)$ is bounded as $t\\downarrow0$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A sign change in sample-covariance energy and a negative answer to Chafaï, Dadoun and Youssef’s monotonicity question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "chafai-dadoun-youssef-sample-covariance-log-energy"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "A sign change in sample-covariance energy and a negative answer to Chafaï, Dadoun and Youssef’s monotonicity question",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 3,
+  "work": "chafai-dadoun-youssef-sample-covariance-log-energy"
+}

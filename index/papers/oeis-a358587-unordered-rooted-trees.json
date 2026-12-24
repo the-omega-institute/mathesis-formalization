@@ -1,0 +1,128 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "cd297835c8f120bd3243a281614c8ea8eb2c141f",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/cd297835c8f120bd3243a281614c8ea8eb2c141f/D5/S3/Combinatorics/UnorderedTrees/A358587.lean#L271"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:oeis-a358587-unordered-rooted-trees:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "cd297835c8f120bd3243a281614c8ea8eb2c141f",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cd297835c8f120bd3243a281614c8ea8eb2c141f/D5/S3/Combinatorics/UnorderedTrees/A358587.lean#L271"
+        },
+        "lineage": "collected:oeis-a358587-unordered-rooted-trees:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "oeis-a358587-unordered-rooted-trees",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Fix an integer $d\\ge0$. Let $b_d(n,k)$ count isomorphism classes of unordered rooted trees on $n$ vertices with $k$ internal vertices and exactly $d$ of them outside a longest root-to-leaf path. Then $F_d(x,y)=\\sum_{n\\ge1,k\\ge0}b_d(n,k)x^ny^k$ is rational. For any fixed real $y>0$, put $\\rho=1/(1+y)$ and $c=\\rho(1-\\rho)$. The only pole of $F_d(x,y)$ in $|x|<1$ is at $\\rho$, of order $d+1$, and\n\\[\n\\lim_{x\\to\\rho}(1-x/\\rho)^{d+1}F_d(x,y)=c^{d+1},\n\\qquad \\sum_{k\\ge0}b_d(n,k)y^k\\sim c^{d+1}\\rho^{-n}\\frac{n^d}{d!}\\quad(n\\to\\infty).\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Counting unordered rooted trees by internal vertices off a longest root-to-leaf path. Extending Ma and Zhang's proof of Wu's conjectures",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "oeis-a358587-unordered-rooted-trees"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:oeis-a358587-unordered-rooted-trees:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "cd297835c8f120bd3243a281614c8ea8eb2c141f",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cd297835c8f120bd3243a281614c8ea8eb2c141f/D5/S3/Combinatorics/UnorderedTrees/A358587.lean#L271"
+        },
+        "lineage": "collected:oeis-a358587-unordered-rooted-trees:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "oeis-a358587-unordered-rooted-trees",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $a(n,k)$ count unordered rooted tree classes on $n$ vertices with $k$ internal vertices and a longest root-to-leaf path of $k$ vertices. Put $a(n)=\\sum_k a(n,k)$, $a(0)=0$ and $z=xy$. Then\n\\begin{align}\n\\sum_{n,k\\ge0}a(n,k)x^ny^k\n&=\\frac{z^3x^2}{(1-x-z)(1-x)(1-x^2)}\n +\\frac{z^4x^2}{(1-x)^2(1-x-z)^2},\\\\\n\\sum_{n\\ge0}a(n)x^n\n&=\\frac{x^5(x^2-x+1)}{(1-x)^2(1+x)(1-2x)^2}.\n\\end{align}\nThe first seven values starting at $n=1$ are $0,0,0,0,1,4,14$. For every integer $n>7$,\n\\[\na(n)=5a(n-1)-7a(n-2)-a(n-3)+8a(n-4)-4a(n-5).\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Counting unordered rooted trees by internal vertices off a longest root-to-leaf path. Extending Ma and Zhang's proof of Wu's conjectures",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "oeis-a358587-unordered-rooted-trees"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Counting unordered rooted trees by internal vertices off a longest root-to-leaf path. Extending Ma and Zhang's proof of Wu's conjectures",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "oeis-a358587-unordered-rooted-trees"
+}
