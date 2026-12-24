@@ -1,0 +1,175 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "94d226ebef4ab4d8c191614dd217ffe6414776b3",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/94d226ebef4ab4d8c191614dd217ffe6414776b3/D5/S1/Recurrence/Periodic/ProvvediEvenFubiniLeastPrimePeriod.lean#L476"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:prov249938:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "94d226ebef4ab4d8c191614dd217ffe6414776b3",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/94d226ebef4ab4d8c191614dd217ffe6414776b3/D5/S1/Recurrence/Periodic/ProvvediEvenFubiniLeastPrimePeriod.lean#L476"
+        },
+        "lineage": "collected:prov249938:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "prov249938",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $M\\ge1$ be an integer. For the Fubini numbers $F_k$ counting ordered\npartitions of a $k$-element set, the least eventual period of\n$(F_{2n}\\bmod M)_{n\\ge1}$ is the least common multiple, with empty value\none, of the following numbers over the exact prime powers $p^e\\parallel M$:\n\\[\n \\begin{cases}\n  2^{\\max(0,e-5)}&p=2,\\\\\n  3^{\\max(0,e-2)}&p=3,\\\\\n  p^{e-1}(p-1)/2&p\\ge5.\n \\end{cases}\n\\]\nThis period holds from $n=1$ exactly when $16\\nmid M$, $243\\nmid M$,\nand $p^3\\nmid M$ for every prime $p\\ge5$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Exact periods of even-indexed Fubini numbers for all moduli, extending Volkopat's proof of Provvedi's conjecture",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "prov249938"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:prov249938:2:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "94d226ebef4ab4d8c191614dd217ffe6414776b3",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/94d226ebef4ab4d8c191614dd217ffe6414776b3/D5/S1/Recurrence/Periodic/ProvvediEvenFubiniLeastPrimePeriod.lean#L476"
+        },
+        "lineage": "collected:prov249938:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "prov249938",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For every prime $p$, the least period of the Fubini numbers $F_{2n}$\nmodulo $p$ for $n\\ge1$ is the number of nonzero squares modulo $p$.\nFor the same ordered partition counts, the greatest common divisor\nof $F_{2n+2}-F_{2n}$ over all $n\\ge2$ is $288$, and $F_{2n}\\equiv3\\bmod72$\nfor every $n\\ge1$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Exact periods of even-indexed Fubini numbers for all moduli, extending Volkopat's proof of Provvedi's conjecture",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "prov249938"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:prov249938:2:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "94d226ebef4ab4d8c191614dd217ffe6414776b3",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/94d226ebef4ab4d8c191614dd217ffe6414776b3/D5/S1/Recurrence/Periodic/ProvvediEvenFubiniLeastPrimePeriod.lean#L476"
+        },
+        "lineage": "collected:prov249938:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "prov249938",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For each integer $t\\ge1$, only finitely many positive moduli give the\neven-indexed Fubini numbers $F_{2n}$ a least eventual period dividing $t$.\nThey are exactly the divisors of\n\\[\n B(t)=2^{5+v_2(t)}3^{2+v_3(t)}\n \\prod_{\\substack{p\\ge5\\ {\\rm prime}\\\\ (p-1)/2\\mid t}}p^{1+v_p(t)},\n\\]\nwhere $v_p(t)$ counts factors of $p$ in $t$. Exactly $152$ moduli have\nleast eventual period six and none has least eventual period seven.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Exact periods of even-indexed Fubini numbers for all moduli, extending Volkopat's proof of Provvedi's conjecture",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "prov249938"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Exact periods of even-indexed Fubini numbers for all moduli, extending Volkopat's proof of Provvedi's conjecture",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "prov249938"
+}
