@@ -2,16 +2,16 @@
 
 This repository is a projection of public Mathesis routes. Mathesis, its MongoDB records and independent verifier receipts remain the authority. A clone can read and compile the projected sources independently of trureturing publication. Repository pull requests and CI confer no verification or credit.
 
-Snapshot: `2026-12-23T20:29:14.023804899Z`. API: https://mathesis-omega-research.apps.chrono-ai.fun.
+Snapshot: `2026-12-23T23:39:43.13832606Z`. API: https://mathesis-omega-research.apps.chrono-ai.fun.
 
 | Category | Count | Scope |
 |---|---:|---|
-| Papers | 501 | Current eligible public CC-BY-4.0 archive works |
-| Statements | 2668 | Current in-scope versioned nodes |
+| Papers | 508 | Current eligible public CC-BY-4.0 archive works |
+| Statements | 2695 | Current in-scope versioned nodes |
 | Covered by existing base | 0 | Matching proved receipt with library_declarations; declarations and library pins retained |
 | Newly formalized | 0 | Matching proved receipt with new_lean; this describes sources, not novelty |
 | Open targets | 0 | Confirmed exact targets without a verified result |
-| No target yet | 2668 | Public statements; reason copied from the API |
+| No target yet | 2695 | Public statements; reason copied from the API |
 | Disproved statements | 0 | Kept separate from proved results |
 | Curated targets | 7 | Curator's elaborated propositions; not open for submission |
 | Proof bundles | 0 | All public verified proof attempts, including also verified |

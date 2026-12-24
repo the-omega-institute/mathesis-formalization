@@ -1,0 +1,284 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S3/Combinatorics/Poset/MitrovicConjectureFiveOneRefutation.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:mitrovic-reversing-listings:1:s1",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S3/Combinatorics/Poset/MitrovicConjectureFiveOneRefutation.lean"
+        },
+        "lineage": "collected:mitrovic-reversing-listings:s1",
+        "macros": {
+          "\\Comp": "\\operatorname{Comp}",
+          "\\Rev": "\\operatorname{Rev}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "mitrovic-reversing-listings",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "A nonempty upward-closed family $\\mathcal A$ of subsets of\n$B=\\{1,\\ldots,n-1\\}$, $n\\ge1$, is the family of compatible border sets\nof some listed poset if and only if the complement in $B$ of each maximal\nset outside $\\mathcal A$ is an interval. One can realize every such\nfamily both by a disjoint union of chains and by a poset with no induced\ndisjoint union of two two-element chains.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A counterexample to Mitrović's conjecture on reversing listings and a test for cancellation",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "mitrovic-reversing-listings"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:mitrovic-reversing-listings:1:s2",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S3/Combinatorics/Poset/MitrovicConjectureFiveOneRefutation.lean"
+        },
+        "lineage": "collected:mitrovic-reversing-listings:s2",
+        "macros": {
+          "\\Comp": "\\operatorname{Comp}",
+          "\\Rev": "\\operatorname{Rev}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "mitrovic-reversing-listings",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $\\omega$ list an $n$-element poset $P$, $n\\ge1$, and let $\\mathcal I$\nbe the inclusion-minimal intervals $[i,j)$ with $i<j$ and $\\omega_j<_P\\omega_i$.\nThe listing is reversing exactly when $\\bigcup\\mathcal I=[n-1]$.\nFor $1\\le k\\le n$ put\n\\[\n a_k=\\max\\bigl(\\{0\\}\\cup\\{i: \\exists j,\\ 1\\le i<j\\le k,\\ \\omega_j<_P\\omega_i\\}\\bigr),\n \\qquad b_{-1}=0,\\quad b_0=1,\\quad b_k=b_{a_k-1}.\n\\]\nThe Euler character of the compatible border sets is\n$(-1)^n(b_n-b_{n-1})$. Thus a reversing listing has character zero\nexactly when $b_n=b_{n-1}$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A counterexample to Mitrović's conjecture on reversing listings and a test for cancellation",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "mitrovic-reversing-listings"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:mitrovic-reversing-listings:1:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S3/Combinatorics/Poset/MitrovicConjectureFiveOneRefutation.lean"
+        },
+        "lineage": "collected:mitrovic-reversing-listings:s3",
+        "macros": {
+          "\\Comp": "\\operatorname{Comp}",
+          "\\Rev": "\\operatorname{Rev}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "mitrovic-reversing-listings",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For any listing $\\omega$ of a finite nonempty poset $P$ and any compatible\nborder set $S$, the local character of Mitrovi\\'{c}~\\cite[p.~8]{M}\n$\\chi_{\\Comp(P,\\omega)}(S)=\\sum_{T\\subseteq S,\\ T\\in\\Comp(P,\\omega)}\n(-1)^{|S|-|T|}$ belongs to $\\{-1,0,1\\}$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A counterexample to Mitrović's conjecture on reversing listings and a test for cancellation",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "mitrovic-reversing-listings"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:mitrovic-reversing-listings:1:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S3/Combinatorics/Poset/MitrovicConjectureFiveOneRefutation.lean"
+        },
+        "lineage": "collected:mitrovic-reversing-listings:s4",
+        "macros": {
+          "\\Comp": "\\operatorname{Comp}",
+          "\\Rev": "\\operatorname{Rev}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "mitrovic-reversing-listings",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For each $n\\ge5$ a poset with a reversing listing of Euler character\nzero exists both among disjoint unions of chains and among posets\nwithout an induced disjoint union of two two-element chains.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A counterexample to Mitrović's conjecture on reversing listings and a test for cancellation",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "mitrovic-reversing-listings"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:mitrovic-reversing-listings:1:s5",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S3/Combinatorics/Poset/MitrovicConjectureFiveOneRefutation.lean"
+        },
+        "lineage": "collected:mitrovic-reversing-listings:s5",
+        "macros": {
+          "\\Comp": "\\operatorname{Comp}",
+          "\\Rev": "\\operatorname{Rev}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "mitrovic-reversing-listings",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $P$ be a poset on $[n]$, $1\\le n\\le5$, listed in numerical order.\nThe listing is reversing with Euler character zero exactly when $n=5$\nand the strict order consists of\n\\[\n 5<_P3,\\quad 3<_P1,\\quad 5<_P1,\\quad 4<_P2\n\\]\nwith the relations $4<_P1$ and $5<_P2$ each optional.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A counterexample to Mitrović's conjecture on reversing listings and a test for cancellation",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "mitrovic-reversing-listings"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "A counterexample to Mitrović's conjecture on reversing listings and a test for cancellation",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "mitrovic-reversing-listings"
+}
