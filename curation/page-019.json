@@ -3680,7 +3680,7 @@
       },
       {
         "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Classical simulation through three adversarial half-duplex rounds for all total functions with at most two labels per line” at exact revisions before choosing a library profile."
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Kuptsov Open Problem 2 on adversarial half-duplex communication through depth three for all finite output alphabets” at exact revisions before choosing a library profile."
       }
     ],
     "known_evidence": "",
@@ -3691,15 +3691,275 @@
       "https://github.com/lean4human/L4H-20261222-110425-9F5D-DepthThreeThresholdForHalfDuplexCommunicationComplexity/blob/01b5350600f43e42418d683886994dd5eb583612/lean/targets/proposition/Target.lean",
       "https://github.com/lean4human/L4H-20261222-110425-9F5D-DepthThreeThresholdForHalfDuplexCommunicationComplexity/issues/2",
       "https://github.com/the-omega-institute/trureturing-requests/issues/2912",
-      "https://github.com/the-omega-institute/trureturing-research/issues/272"
+      "https://github.com/the-omega-institute/trureturing-research/issues/272",
+      "https://github.com/the-omega-institute/trureturing-research/issues/272#issuecomment-8021679265"
     ],
     "request": 2940,
     "request_kind": "formalization",
-    "source_digest": "7e1821dd18e77bdef5b4b4201a4f8b7ae3897437f9ead99042b2f9f9562bcadf",
+    "source_digest": "ac1239b070d4e757b2f9556c4ff7f900c51f9da19dcccd0a03de638180ac2650",
     "state": "preparing",
     "statement": "",
     "target": null,
-    "title": "[Formalization] Classical simulation through three adversarial half-duplex rounds for all total functions with at most two labels per line",
+    "title": "[Formalization] Kuptsov Open Problem 2 on adversarial half-duplex communication through depth three for all finite output alphabets",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Prove the specified result, with one executable or explicitly costed algorithm connecting correctness and complexity. Include the fixed-length consequence. Prove the actual linear total costs including preprocessing and output, with an explicit RAM model or a proved simulation using stated operations. Keep conditional progress on named primitives clearly labeled until discharged or backed by verified dependencies.\n- [ ] Verify all dependencies with the repository Lean and registration checks. Link the accepted declarations and evidence. No proof holes, new axioms or assumed solver, interval oracle or end-to-end cost bound.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.39154v1#page=3",
+      "https://arxiv.org/pdf/2612.39154v1#page=33",
+      "https://doi.org/10.1007/s10618-024-01074-3",
+      "https://github.com/the-omega-institute/trureturing-research/issues/274"
+    ],
+    "request": 2941,
+    "request_kind": "formalization",
+    "source_digest": "d1c500b512104b35f261f5827f7c76c4d6d0ba441fa408ba6c899fb2bc59b58b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize deterministic linear-time MVRS via failure-tree runs and destructive interval reporting",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "[Currier, Moore and Yip](https://arxiv.org/pdf/2404.19233v2) prove the $(3,20)$ baseline. [Leung and Yip](https://arxiv.org/pdf/2611.12360v1) give the circular-gap approach. See the opening for exact links and credits to the Lean4Human CF96, CF98 and CF99 proofs. They concern the coloring criterion and one-interval calculations. They do not alone yield the real two-interval exclusion. Searches of trureturing D5 and Problems and organization issues and PRs found no matching formalization. Reuse existing circle-distance, real interval, norm and finite cover machinery where applicable.",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      }
+    ],
+    "known_evidence": "- [ ] Prove the universal planar obstruction for the stated coloring, including arbitrary real parameters. Realize the two phases using the parallel and perpendicular components of a planar starting point. Treat empty and monochromatic cases, and reduce to disjoint interiors, allowing a single proper arc split into two touching components. Adding a half to the quadratic coefficient can be absorbed into the linear phase. Reflection reverses endpoint conventions. Use open attainable second-difference intervals for the red tests and enlarged **closed** arcs for the blue gaps.\n- [ ] Certify the subdivision exhaustively in Lean. Prove continuous box coverage and the Lipschitz rejection bounds, including $10(u+v)\\ge1$ from the symmetric phase and full width inflations $81r,145r$ after the common translation. Give a kernel-checked certificate or an equivalent complete proof. A grid of sampled real parameters or an external Boolean verdict is insufficient. Only one missing phase witness is needed per rejected box.\n- [ ] Verify the declaration, registration and standard axioms through the repository acceptance checks and link the merged evidence.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2404.19233v2",
+      "https://arxiv.org/pdf/2611.12360v1",
+      "https://github.com/the-omega-institute/trureturing-research/issues/17",
+      "https://github.com/the-omega-institute/trureturing-research/issues/17#issuecomment-7664376962"
+    ],
+    "request": 2942,
+    "request_kind": "formalization",
+    "source_digest": "9484959201073840fef16fbb002e87c8aac3360f8acba6e2a65aca1eb23551c7",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the exact two-interval obstruction for unit (3,19) Euclidean Ramsey progressions",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize finite LP enclosures for the fixed-density burning limit and Yu’s global weighted burning constant” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2612.02839",
+      "https://arxiv.org/pdf/2612.24508v1",
+      "https://arxiv.org/pdf/2612.24508v1#page=10",
+      "https://github.com/the-omega-institute/trureturing-research/issues/209",
+      "https://github.com/the-omega-institute/trureturing-research/issues/209#issuecomment-8022787514",
+      "https://github.com/the-omega-institute/trureturing/pull/45118"
+    ],
+    "request": 2943,
+    "request_kind": "formalization",
+    "source_digest": "f174f392067166f649766f07e7213524e0f0a7047b014008de90f7607ffb89ea",
+    "state": "preparing",
+    "statement": "Let $B(n,W)$ be the maximum burning number for order $n$ and maximum delay $W$ over connected weighted graphs, equivalently over trees of uniform delay $W$. Use the source protocol in the paper. For integers $L\\ge2,J\\ge1$, grid $T=1,1+1/J,\\ldots,256$, let $d(T)$ be the maximum over rooted trees of order $s\\le L$ of the rational optimum in the proof. With $m=\\lfloor T\\rfloor$, cover depths at least $m$ by at most $s$ internal balls. Minimize $z$ over mixtures subject to expected counts at most $sz$ per radius below $m$ and $sz(T-m)$ at radius $m$.\n\n- [ ] Prove both finite comparisons in the Research proof. The hub with $K$ copies forces $d(T)\\le W/(Ks)$ if it finishes by $\\lfloor TW\\rfloor$. Conversely $d(T)\\le W/n$ implies $B(n,W)\\le\\lfloor TW\\rfloor+n/(L+1)+A_L$ with $A_L=1+\\sum_H |H|(|H|+1)^{257}$ over labeled rooted trees of order at most $L$.\n- [ ] Prove convergence of $B(4W,W)/W$. With $q$ the last grid time satisfying $d(q)>1/4$, the limit lies in $[q,q+1/J+4/(L+1)]$. Derive the effective finite-size estimate as in the source.\n- [ ] For $C^*=\\limsup_{n,W\\to\\infty} B(n,W)/\\sqrt{nW}$ in the joint sense, put $R^2=\\max(16/15,\\max_T T^2d(T))$ and $R\\ge0$. Prove $R\\le C^*\\le R+1/J+16/(L+1)$ and construct rational enclosures of arbitrary prescribed positive rational width. Include a terminating rational optimization procedure or verified reduction to one. No exact-value claim.\n- [ ] Verify declarations, registrations and dependencies in the repository acceptance checks. Explicitly separate any conditional milestone using external mathematical premises from full acceptance. Discharge the lower bound and asymptotic tail through proved dependencies for the unconditional theorem. Avoid new axioms, guessed convergence rates and assumption of the desired approximation oracle.",
+    "target": null,
+    "title": "Formalize finite LP enclosures for the fixed-density burning limit and Yu’s global weighted burning constant",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize two-sided worst-case bounds for greedy bamboo trimming and unbounded finite peak counts” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2201.07350v2#page=3",
+      "https://arxiv.org/pdf/2612.39661v1#page=3",
+      "https://arxiv.org/pdf/2612.39661v1#page=5",
+      "https://github.com/the-omega-institute/trureturing-research/issues/276"
+    ],
+    "request": 2944,
+    "request_kind": "formalization",
+    "source_digest": "abdecc25581c20d3c5443812ea671f72e2e6c350532b045a107153e08d6ea070",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize two-sided worst-case bounds for greedy bamboo trimming and unbounded finite peak counts",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize acyclic parity classification time via Pfaffians, coalescing paths and fixed-order moments” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/1507.01843#page=4",
+      "https://arxiv.org/pdf/2612.39311v1#page=12",
+      "https://arxiv.org/pdf/2612.39311v1#page=3",
+      "https://github.com/the-omega-institute/trureturing-research/issues/277",
+      "https://github.com/the-omega-institute/trureturing/blob/89f4dfe5c5103f173d33075f8c95db2f96fb7a3f/D5/S0/Certificates/Combinatorics/NormalizedPfaffian.lean",
+      "https://github.com/the-omega-institute/trureturing/pull/36290"
+    ],
+    "request": 2945,
+    "request_kind": "formalization",
+    "source_digest": "14309587ccec39f2b7d7d493d43ebb977cd81eeda041bda164059eddeffa1918",
+    "state": "preparing",
+    "statement": "Fix $2\\le m\\le n$. Start with an independent fair bit in each of $n$ linearly ordered cells. Each attempt independently and uniformly selects one of the $n-m+1$ nonwrapping contiguous blocks of size $m$. Replace the block by its XOR and $m-1$ zeros. Count only state changes to first reach a row supported on the first cell. Write $T$ for that count, zero on an already classified row. A proof via the embedded chain must justify the distribution of the first active choice and retain multiplicities. The variance includes both the start and the subsequent choices.\n\n- [ ] Prove absorption almost surely, conservation of parity and $T\\le D=n(n-1)/2$. For ML ($m=2$), prove the conditional generating function $\\mathbb E_S z^T=\\operatorname{Pf}(K_S)$ with the even-set encoding of §1 of the Research proof. Use $N=n-1$, $K_{0b}=z^b$, $2K_{ab}=z(K_{a-1,b}+K_{a,b-1})$ for $0<a<b\\le N$, with collision value one. Prove the uniform mixture $2^{-N}\\operatorname{Pf}(M)$ with upper entries $1+(-1)^{j-i-1}K_{ij}$ and the specified padding. Give a verified reduction to $O(n^5)$ rational operations with polynomial bit sizes for the full coefficient vector.\n- [ ] For ML prove $\\mathbb E T=N(2N+1)\\binom{2N}{N}/(3\\cdot4^N)$ and $\\operatorname{Var}T=\\Theta(n^{5/2})$ with positive absolute constants for all sufficiently large $n$. The coalescing system in §2 continues after bit classification. Check the Catalan marginal, the count of late labels and the adjacent insertion coupling for both directions and the sink.\n- [ ] For fixed $m,k$ prove the §3 algorithm for all moments through order $k$ with $O_{m,k}(n^{2k\\lfloor m/2\\rfloor})$ rational operations and $O_{m,k}(n)$-bit operands. Show that the square-free sign representation computes the actual conditional binomial moments, including the constant term and the variance specialization for R3 and R4. This does not require uniform polynomial time for variable $m,k$.\n- [ ] Verify the declarations, registrations and dependency closure through repository acceptance. Preserve the cost model and all quantifiers. No new axioms, external numerical oracles or assumed complexity estimates. Label partial milestones separately.",
+    "target": null,
+    "title": "Formalize acyclic parity classification time via Pfaffians, coalescing paths and fixed-order moments",
     "translations": {}
   }
 ]
