@@ -3961,5 +3961,434 @@
     "target": null,
     "title": "Formalize acyclic parity classification time via Pfaffians, coalescing paths and fixed-order moments",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "Please verify [Research #278, proof and finite test](https://github.com/the-omega-institute/trureturing-research/issues/278). [Sudais Arif, arXiv:2612.39593v1, §§1–11 and Appendices A–D](https://arxiv.org/pdf/2612.39593v1#page=2) proves the exact state cost with $(2n)^{n-1}$ letters and asks about fixed alphabets on [p. 35](https://arxiv.org/pdf/2612.39593v1#page=35). Credit Arif for the original model, witness, traversal, group and crossing methods, controller enumeration and exact bound. The polynomial restriction and new counting argument in #278 are a Codex hand proof with same-model CLI review. They are pending formal verification.",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize polynomial alphabets for the exact 4n−3 two-way DFA complementation and halting bound” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.39593v1#page=2",
+      "https://arxiv.org/pdf/2612.39593v1#page=35",
+      "https://arxiv.org/pdf/2612.39593v1#page=6",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2922",
+      "https://github.com/the-omega-institute/trureturing-research/issues/278",
+      "https://github.com/the-omega-institute/trureturing/blob/db28bc74e8125a7063b57b1b5f8b03b58397b49a/D5/S0/Automata/DFAOStateLowerBound.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/db28bc74e8125a7063b57b1b5f8b03b58397b49a/D5/S0/Automata/TypedPartialDFAO.lean"
+    ],
+    "request": 2946,
+    "request_kind": "formalization",
+    "source_digest": "cf7cc90cb4b60d82961482e3c42336c2238420960a85c7f99a013daadc912ea2",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize polynomial alphabets for the exact 4n−3 two-way DFA complementation and halting bound",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the sharp one-class versus two-matching complexity boundary for signed-state realization” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.18350v1#page=18",
+      "https://arxiv.org/pdf/2612.18350v1#page=8",
+      "https://doi.org/10.1145/322077.322090",
+      "https://github.com/lean4human/L4H-20261215-074034-96B8-VariableFibrePathBlowupSignedStateNPCompleteness/blob/8076fe860faa5f8107d9972400646ee080047248/problem.json",
+      "https://github.com/the-omega-institute/trureturing-research/issues/279",
+      "https://github.com/the-omega-institute/trureturing/blob/db28bc74e8125a7063b57b1b5f8b03b58397b49a/D5/S0/Computability/BinaryMachine/NPCompleteness.lean#L45",
+      "https://github.com/the-omega-institute/trureturing/blob/db28bc74e8125a7063b57b1b5f8b03b58397b49a/D5/S3/Combinatorics/Graph/CayleyGraphs/OpenTwinCutBound.lean#L192",
+      "https://github.com/the-omega-institute/trureturing/pull/44473"
+    ],
+    "request": 2947,
+    "request_kind": "formalization",
+    "source_digest": "7388fd3ea9959db6507028d27f8e34408bd4ec850ec7d5e41568c4ad6c256b2f",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp one-class versus two-matching complexity boundary for signed-state realization",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the strict 11/100 cubic limsup bound for reset thresholds of complete synchronizing automata” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.32328v2",
+      "https://github.com/the-omega-institute/trureturing-research/issues/281",
+      "https://github.com/the-omega-institute/trureturing/tree/5359d94f61428558f9eefeb7f7dc303564bd5deb/D5/S0/Automata"
+    ],
+    "request": 2948,
+    "request_kind": "formalization",
+    "source_digest": "e89a0f1baff20697afafca834d0c7adda62089a91879d1909e8b70b285dca556",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the strict 11/100 cubic limsup bound for reset thresholds of complete synchronizing automata",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the unary versus binary boundary for C-closure of simple picture expressions” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.31190v1#page=21",
+      "https://github.com/the-omega-institute/trureturing-research/issues/282",
+      "https://page-one.springer.com/pdf/preview/10.1007/BFb0023466"
+    ],
+    "request": 2949,
+    "request_kind": "formalization",
+    "source_digest": "d31c0fdee0f0d038f28014158a4a642f12de1f44e0d39dfe8b9a28a3d1569e30",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the unary versus binary boundary for C-closure of simple picture expressions",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Heterogeneous prime-level upper bound for Zhuk universal CSP term criteria” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.39321v1",
+      "https://github.com/the-omega-institute/trureturing-research/issues/283",
+      "https://github.com/the-omega-institute/trureturing/blob/4e25a8302061ee6585eac364f4b6b2f446f570c7/D5/S1/Words/Complexity/PositivePairs/Coefficients/MagnusWordCoefficients.lean#L22-L30"
+    ],
+    "request": 2950,
+    "request_kind": "formalization",
+    "source_digest": "60ade6bfcdc657f20f44e25d2cdaadd1a7cac8c70ed1ff408c67f2e5a8f90886",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Heterogeneous prime-level upper bound for Zhuk universal CSP term criteria",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Define the encoded temporal graph, both path semantics and ordinary temporal cycles, and give an explicit total reduction from the library's 3-CNF language. Handle malformed inputs, empty clauses and formulas, at most three literals, and sparse variable IDs.\n- [ ] Prove grid feasibility iff satisfiability, including row endpoints, horizontal OR and vertical truth constraints.\n- [ ] Prove the graph invariants, unique timestamps per edge, bounded contacts, and a concrete polynomial-time construction in the encoded model.\n- [ ] Prove the forward-segment and phase-switch lemmas and both directions of path correctness for both semantics.\n- [ ] Verify the two-edge deletion certificate against all non-strict cycles, including starts inside segments, two-chain ties and three-chain returns. Deduce the strict bound.\n- [ ] Derive both NP-hardness results with a verified reduction and the range guarantee on all inputs. A mere output-size bound, a conditional hardness transfer, or a reduction to temporal walks is insufficient.\n- [ ] Check a width-two satisfiable instance and its contradictory two-row variant against the definitions. Provide the checked Lean declarations and normal repository acceptance evidence without proof gaps.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2507.05760",
+      "https://arxiv.org/pdf/2612.39701v1#page=36",
+      "https://github.com/the-omega-institute/trureturing-research/issues/286",
+      "https://github.com/the-omega-institute/trureturing/blob/4e25a8302061ee6585eac364f4b6b2f446f570c7/D5/S0/Computability/BinaryMachine/NPCompleteness.lean#L43-L51",
+      "https://github.com/the-omega-institute/trureturing/blob/4e25a8302061ee6585eac364f4b6b2f446f570c7/D5/S0/Computability/BinaryMachine/SAT.lean#L359-L362"
+    ],
+    "request": 2951,
+    "request_kind": "formalization",
+    "source_digest": "bfb0effc0dc698b1db82256e4acaef2f3e86bacc1947ee276e421bdb753bafcb",
+    "state": "preparing",
+    "statement": "Prove NP-hardness of Restless Temporal Path for both strict and non-strict paths, on finite simple undirected graphs with exactly one positive integer timestamp per footprint edge, waiting bound Δ = 1, and feedback connection number ≤ 2. Exhibit a polynomial many-one reduction whose output always satisfies these restrictions, even on no-instances. It supplies two footprint edges whose deletion destroys all non-strict temporal cycles. The path is vertex-simple from s to z. Consecutive timestamp differences belong to {1} or {0,1} respectively. Cycles have length ≥ 3, no repeated vertices except closure, and some start and direction with nondecreasing labels. They have no waiting cap or wraparound comparison. No claim for one deletion.",
+    "target": null,
+    "title": "[Formalization] NP-hard Restless Temporal Path with feedback connection number at most two",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Encode the input and construct the common iterate and commutative invariant alphabets. Verify both entropy directions and ordered product reconstruction for arbitrary finite M.\n- [ ] Prove the quotient construction by principal ideals and supply the effective aperiodic alternative, including the uniform sublinear change bound after sampling. Reuse checked dependencies where available.\n- [ ] For every class, prove the stabilizer action, admissible input submonoids indexed by displacement, forward invariance and the finite-prefix group argument. Include nonregular classes and all paths with coincident displacements.\n- [ ] Show that finite action images give a uniform eventual period over all fixed quotient fibres, and prove the finite-box implication and sublinear lag bound for arbitrary orbits. Derive zero cover entropy and transfer the lag through all iterates.\n- [ ] Decide infinitude of active displacements effectively. Include the regular path tests, signed displacements, path multiplicities with cancellation, rational series sections modulo prime powers, projection and canonical encoding. Bound finite images effectively.\n- [ ] Combine these into the stated terminating procedure in Lean with both proofs of correctness, including the singleton alphabet and empty neighborhood.\n- [ ] Check the two four-element examples in Research, with equal quotient entropy and opposite verdicts. Supply checked declarations and normal acceptance evidence. A theorem parametrized by an unproved quotient test, an oracle for active sites or the desired entropy equivalence leaves this target incomplete.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.16746v1#page=31",
+      "https://doi.org/10.5281/zenodo.25254283",
+      "https://github.com/lean4human/L4H-20261211-080352-C84D-FiniteMonoidCellularAutomataEntropyComputability/blob/b064410988e43835578c87f15076c3537c4e760b/lean/targets/proposition/Target.lean",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2930",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2937",
+      "https://github.com/the-omega-institute/trureturing-research/issues/287",
+      "https://github.com/the-omega-institute/trureturing/blob/13b748061a24eef12ce43d011f429bb80b686cd6/D5/S1/Dynamics/Symbolic/DetectorCompression.lean#L120-L132",
+      "https://github.com/the-omega-institute/trureturing/blob/13b748061a24eef12ce43d011f429bb80b686cd6/D5/S1/Dynamics/Symbolic/MonoidCADichotomyRefutation.lean#L249-L265"
+    ],
+    "request": 2952,
+    "request_kind": "formalization",
+    "source_digest": "f864a86734f4f18cd50f3e1dd7fdbbadd7ce606415cb3d07cd2a4be2ddf249c0",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Decide zero topological entropy for every unital cellular automaton over a finite monoid",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "Use an inductive projection with leaf, application and persistent-redex cases as in the linked proof. The key simulation matches a step inside a duplicated third argument twice and permits zero steps when the marked occurrence itself contracts. A P-free endpoint projects to itself. On the right, every subterm a S has a=S, preserved by all contractions, so each step strictly increases size. In the recursive A family the standalone reduct shapes S S (S P) a and S a ((S P) b) ensure persistence even with independently reduced copies.\n\n[Claude Opus & Fable with N. E. Davis, S4](https://github.com/sigilante/paper-combinators/blob/76292590f19f0df8bb6e859044a101c3e79fa836/s4-word-problem/main.tex#L94-L132) give the original family and conjecture. [External Lean reference](https://github.com/sigilante/lean-ski/blob/73283cce4e639812c0f770d28652b47f9acccd99/Ski/SmallJoin.lean#L465-L610) includes `tk_join`, `uk_join`, `sz_wk` and `family_lower` (3k+10). These do not give the exact minimum or exponential obstruction. The trureturing library and issue search found no matching result. Standard relation closure and exponential domination lemmas may be reused. [Sun, Theorem 1.1](https://arxiv.org/pdf/2612.37850v1#page=1) establishes decidability. Algorithm runtime and compressed representations are outside this target.",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize exponential lower bounds on pure S tree joins and the exact S4 minimum” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.37850v1#page=1",
+      "https://github.com/sigilante/lean-ski/blob/73283cce4e639812c0f770d28652b47f9acccd99/Ski/SmallJoin.lean#L465-L610",
+      "https://github.com/sigilante/paper-combinators/blob/76292590f19f0df8bb6e859044a101c3e79fa836/s4-word-problem/main.tex#L94-L132",
+      "https://github.com/the-omega-institute/trureturing-research/issues/288"
+    ],
+    "request": 2953,
+    "request_kind": "formalization",
+    "source_digest": "d7677c05295646495bfc7991933b27a8b25b6c1262dfd0e9af776ff00e7dc786",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize exponential lower bounds on pure S tree joins and the exact S4 minimum",
+    "translations": {}
   }
 ]
