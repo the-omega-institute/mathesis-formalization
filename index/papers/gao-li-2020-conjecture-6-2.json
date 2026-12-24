@@ -1,0 +1,175 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/StatisticalMechanics/Sandpiles/GaoLiWideExclusion.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:gao-li-2020-conjecture-6-2:3:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/StatisticalMechanics/Sandpiles/GaoLiWideExclusion.lean"
+        },
+        "lineage": "collected:gao-li-2020-conjecture-6-2:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "gao-li-2020-conjecture-6-2",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $G=P_i\\boxtimes P_j$ be the strong product of paths on $i$ and $j$ vertices,\n$3\\le i\\le j$. The exponent $E$ of its sandpile group satisfies\n$E>7ij-6i-6j+5$. The only integer vector $c$ with\n$0\\le c_v<\\deg_G(v)$ at every vertex whose restriction away from each\nsink lies in the corresponding reduced Laplacian's integer image is zero.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of Gao and Li's maximal identity conjecture for strong products of paths",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "gao-li-2020-conjecture-6-2"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:gao-li-2020-conjecture-6-2:3:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/StatisticalMechanics/Sandpiles/GaoLiWideExclusion.lean"
+        },
+        "lineage": "collected:gao-li-2020-conjecture-6-2:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "gao-li-2020-conjecture-6-2",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $G$ be the strong product of paths on $i$ and $j$ vertices with\n$3\\le i\\le j$. Neither $G$ nor any graph obtained from $G$ by adding\none leaf admits a single chip vector giving the recurrent identity\nafter deletion of any sink coordinate.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of Gao and Li's maximal identity conjecture for strong products of paths",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "gao-li-2020-conjecture-6-2"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:gao-li-2020-conjecture-6-2:3:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/StatisticalMechanics/Sandpiles/GaoLiWideExclusion.lean"
+        },
+        "lineage": "collected:gao-li-2020-conjecture-6-2:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "gao-li-2020-conjecture-6-2",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $2\\le i\\le j$, $P_i\\boxtimes P_j$ has the complete maximal identity\nproperty if and only if $i=2$ and either $j=2$ or $j\\equiv1\\pmod3$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of Gao and Li's maximal identity conjecture for strong products of paths",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "gao-li-2020-conjecture-6-2"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Proof of Gao and Li's maximal identity conjecture for strong products of paths",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 3,
+  "work": "gao-li-2020-conjecture-6-2"
+}

@@ -1,0 +1,128 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/Hypergraphs/CuiWanDongProblem1.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cui-wan-dong-2026-problem-1:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/Hypergraphs/CuiWanDongProblem1.lean"
+        },
+        "lineage": "collected:cui-wan-dong-2026-problem-1:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cui-wan-dong-2026-problem-1",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $Q_1,Q_2,Q_3$ be internally disjoint paths from $s$ to $t$, each\nof length at least two, the first two even and the third odd. Enlarge\neach path edge by any number of fresh leaves, all distinct, to form $H$.\nFor an integer $k\\ge2$ write $r_e=|e|$ for each resulting edge and set\n\\[\n W_i=\\prod_{e\\in Q_i}(k^{r_e-1}-1)\\qquad (1\\le i\\le3),\n\\]\nwhere the product runs over the resulting edges on path $i$.\nThe ordinary count $P(H,k)$ and minimum cover count $P_{\\rm DP}(H,k)$ satisfy\n\\[\n P(H,k)-P_{\\rm DP}(H,k)\n   =\\max\\{0,\\,W_3-\\min(W_1,W_2)-k+2\\}.\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A two-leaf counterexample to Cui, Wan and Dong's even-girth DP-coloring problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "cui-wan-dong-2026-problem-1"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cui-wan-dong-2026-problem-1:2:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/Hypergraphs/CuiWanDongProblem1.lean"
+        },
+        "lineage": "collected:cui-wan-dong-2026-problem-1:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cui-wan-dong-2026-problem-1",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Form a hypergraph $H$ from three internally disjoint paths of lengths\n$2,2,3$ with common ends by adding distinct new leaves to any edges\nof the two short paths. For each integer $k\\ge2$, the ordinary count\n$P(H,k)$ minus the minimum cover count $P_{\\rm DP}(H,k)$ is zero if\neach short path receives a leaf, and $k(k-2)^2$ otherwise.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A two-leaf counterexample to Cui, Wan and Dong's even-girth DP-coloring problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "cui-wan-dong-2026-problem-1"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "A two-leaf counterexample to Cui, Wan and Dong's even-girth DP-coloring problem",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "cui-wan-dong-2026-problem-1"
+}

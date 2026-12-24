@@ -1,0 +1,222 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "8000fcd0b5cf526137f5f016fa62aeb690277f08",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/8000fcd0b5cf526137f5f016fa62aeb690277f08/D5/S3/Combinatorics/Graph/SpectralBounds/SchmidtTuraThresholdInertia.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:schmidt-tura-threshold-distance-inertia:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "8000fcd0b5cf526137f5f016fa62aeb690277f08",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8000fcd0b5cf526137f5f016fa62aeb690277f08/D5/S3/Combinatorics/Graph/SpectralBounds/SchmidtTuraThresholdInertia.lean"
+        },
+        "lineage": "collected:schmidt-tura-threshold-distance-inertia:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "schmidt-tura-threshold-distance-inertia",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $D$ be the distance matrix of the threshold graph with word\n$0^a1^b0^c1^d$ for positive integers $a,b,c,d$. Then $D$ has at least\ntwo positive eigenvalues, counted with multiplicity, exactly when\n$(a,b,c,d)$ dominates one of the following tuples coordinatewise.\n\\[\n\\begin{array}{ccccc}\n(1,1,1,9)&(1,1,2,4)&(1,1,3,3)&(1,2,1,7)&(1,3,1,6)\\\\\n(1,5,1,5)&(2,1,1,5)&(3,1,1,3)&(3,3,1,1)&(4,2,1,1)\\\\\n(5,1,1,2)&(5,1,5,1)&(6,1,3,1)&(7,1,2,1)&(9,1,1,1).\n\\end{array}\n\\]\nThese are exactly the minimal signatures with this property.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Singular distance matrices of threshold graphs and a direct proof of He's two-level theorem on Schmidt and Tura's conjecture",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "schmidt-tura-threshold-distance-inertia"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:schmidt-tura-threshold-distance-inertia:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "8000fcd0b5cf526137f5f016fa62aeb690277f08",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8000fcd0b5cf526137f5f016fa62aeb690277f08/D5/S3/Combinatorics/Graph/SpectralBounds/SchmidtTuraThresholdInertia.lean"
+        },
+        "lineage": "collected:schmidt-tura-threshold-distance-inertia:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "schmidt-tura-threshold-distance-inertia",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For each integer $n\\ge4$, among threshold graphs with word $0^a1^b0^c1^d$\nwhere $a,b,c,d$ are positive integers of sum $n$,\nthe maximum number of positive distance eigenvalues counted with\nmultiplicity is $\\min\\{3,\\lfloor(n+4)/6\\rfloor\\}$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Singular distance matrices of threshold graphs and a direct proof of He's two-level theorem on Schmidt and Tura's conjecture",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "schmidt-tura-threshold-distance-inertia"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:schmidt-tura-threshold-distance-inertia:1:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "8000fcd0b5cf526137f5f016fa62aeb690277f08",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8000fcd0b5cf526137f5f016fa62aeb690277f08/D5/S3/Combinatorics/Graph/SpectralBounds/SchmidtTuraThresholdInertia.lean"
+        },
+        "lineage": "collected:schmidt-tura-threshold-distance-inertia:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "schmidt-tura-threshold-distance-inertia",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $D$ be the distance matrix of the threshold graph with word\n$0^a1^b0^c1^d$ for positive integers $a,b,c,d$, and let $i_+(D)$\ncount positive eigenvalues with multiplicity.\nIf $D$ is singular then its nullity is one. Up to reversal the complete list\nwith $i_+(D)=1$ and $D$ singular is\n\\[\n (1,1,1,8),\\quad (1,2,1,6),\\quad (1,4,1,5),\\quad\n (2,b,1,4),\\quad (2,b,2,3)\\qquad(b\\ge1).\n\\]\nThe singular cases with $i_+(D)=2$ are the following sixteen signatures\nand their sixteen reversals.\n\\[\n\\begin{array}{rrrr}\n(3,3,3,4)&(3,3,4,3)&(4,2,3,4)&(4,2,4,3)\\\\\n(5,1,7,4)&(5,1,8,3)&(5,2,2,6)&(6,1,5,4)\\\\\n(6,1,6,3)&(7,1,4,5)&(8,1,4,4)&(8,1,5,3)\\\\\n(9,1,3,12)&(10,1,3,8)&(12,1,3,6)&(16,1,3,5).\n\\end{array}\n\\]\nThere are no other singular cases.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Singular distance matrices of threshold graphs and a direct proof of He's two-level theorem on Schmidt and Tura's conjecture",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "schmidt-tura-threshold-distance-inertia"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:schmidt-tura-threshold-distance-inertia:1:s4",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "8000fcd0b5cf526137f5f016fa62aeb690277f08",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8000fcd0b5cf526137f5f016fa62aeb690277f08/D5/S3/Combinatorics/Graph/SpectralBounds/SchmidtTuraThresholdInertia.lean"
+        },
+        "lineage": "collected:schmidt-tura-threshold-distance-inertia:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "schmidt-tura-threshold-distance-inertia",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Fix an integer $h\\ge2$. For a positive integral signature\n$m=(m_1,\\ldots,m_{2h})$ let $D(m)$ be the distance matrix of the\nthreshold graph with creation word $0^{m_1}1^{m_2}\\cdots\n0^{m_{2h-1}}1^{m_{2h}}$. The signatures with singular $D(m)$ form\na finite disjoint union of families. In each family some coordinates\nare fixed and the others range independently over all positive integers.\nThe largest number of free coordinates is $\\lfloor 2h/3\\rfloor$.\nConsequently, for all sufficiently large $n$, the number of these\nordered signatures with $\\sum_j m_j=n$ is a polynomial in $n$ of\ndegree $\\lfloor 2h/3\\rfloor-1$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Singular distance matrices of threshold graphs and a direct proof of He's two-level theorem on Schmidt and Tura's conjecture",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "schmidt-tura-threshold-distance-inertia"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Singular distance matrices of threshold graphs and a direct proof of He's two-level theorem on Schmidt and Tura's conjecture",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "schmidt-tura-threshold-distance-inertia"
+}

@@ -1,0 +1,269 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/Graph/PowerGraphs/SilveiraContrerasCompletePowerGraph.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:silveira-contreras-2026-complete-powergraph:3:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/Graph/PowerGraphs/SilveiraContrerasCompletePowerGraph.lean"
+        },
+        "lineage": "collected:silveira-contreras-2026-complete-powergraph:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "silveira-contreras-2026-complete-powergraph",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For any group $G$ the following are equivalent.\n\\begin{enumerate}\\setlength{\\itemsep}{0pt}\\setlength{\\parskip}{0pt}\n\\item The full generalized power graph $P_\\bullet(G)$ is complete.\n\\item The proper generalized power graph $P_\\bullet^*(G)$ is complete.\n\\item $G$ has generalized torsion and its normal subgroups form a chain.\n\\end{enumerate}",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Normal subgroup chains and the completeness problem of Silveira and Contreras Rojas for generalized power graphs",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "silveira-contreras-2026-complete-powergraph"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:silveira-contreras-2026-complete-powergraph:3:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/Graph/PowerGraphs/SilveiraContrerasCompletePowerGraph.lean"
+        },
+        "lineage": "collected:silveira-contreras-2026-complete-powergraph:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "silveira-contreras-2026-complete-powergraph",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For a finite group $G$, the generalized power graph $P_\\bullet(G)$ is complete if and only if\nthe normal subgroups of $G$ form a chain. Equivalently, every nontrivial\nquotient of $G$, including $G$ itself when nontrivial, has a unique\nminimal nontrivial normal subgroup.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Normal subgroup chains and the completeness problem of Silveira and Contreras Rojas for generalized power graphs",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "silveira-contreras-2026-complete-powergraph"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:silveira-contreras-2026-complete-powergraph:3:s3",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/Graph/PowerGraphs/SilveiraContrerasCompletePowerGraph.lean"
+        },
+        "lineage": "collected:silveira-contreras-2026-complete-powergraph:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "silveira-contreras-2026-complete-powergraph",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $A,B$ be incomparable normal subgroups of a finite group $G$,\nand set $I=A\\cap B$. The generalized power graph of $G$ has at least\n\\[\n  (|A|-|I|)(|B|-|I|)\n\\]\nmissing edges. Equality holds for a cyclic group of order $pq$ with\ndistinct primes $p,q$ and subgroups $A,B$ of orders $p,q$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Normal subgroup chains and the completeness problem of Silveira and Contreras Rojas for generalized power graphs",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "silveira-contreras-2026-complete-powergraph"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:silveira-contreras-2026-complete-powergraph:3:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/Graph/PowerGraphs/SilveiraContrerasCompletePowerGraph.lean"
+        },
+        "lineage": "collected:silveira-contreras-2026-complete-powergraph:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "silveira-contreras-2026-complete-powergraph",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Every subgroup of a finite group $G$ has complete generalized power\ngraph if and only if no section of $G$ is isomorphic to $C_p\\times C_q$\nfor primes $p,q$, possibly equal.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Normal subgroup chains and the completeness problem of Silveira and Contreras Rojas for generalized power graphs",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "silveira-contreras-2026-complete-powergraph"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:silveira-contreras-2026-complete-powergraph:3:s5",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/Graph/PowerGraphs/SilveiraContrerasCompletePowerGraph.lean"
+        },
+        "lineage": "collected:silveira-contreras-2026-complete-powergraph:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "silveira-contreras-2026-complete-powergraph",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "A finite group $G$ has incomplete generalized power graph but complete\ngeneralized power graphs on all proper subgroups and all quotients by\nnontrivial normal subgroups if and only if $G\\simeq C_p\\times C_q$\nfor primes $p,q$, allowing $p=q$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Normal subgroup chains and the completeness problem of Silveira and Contreras Rojas for generalized power graphs",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "silveira-contreras-2026-complete-powergraph"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Normal subgroup chains and the completeness problem of Silveira and Contreras Rojas for generalized power graphs",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 3,
+  "work": "silveira-contreras-2026-complete-powergraph"
+}
