@@ -1,0 +1,269 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "b65007c10580e5cbb992dd82b4d426577ee2b167",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/b65007c10580e5cbb992dd82b4d426577ee2b167/D5/S3/Combinatorics/Graph/SpanningTree/HaProblem41.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ha-2026-adjacent-degree-spanning-tree:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "b65007c10580e5cbb992dd82b4d426577ee2b167",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/b65007c10580e5cbb992dd82b4d426577ee2b167/D5/S3/Combinatorics/Graph/SpanningTree/HaProblem41.lean"
+        },
+        "lineage": "collected:ha-2026-adjacent-degree-spanning-tree:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ha-2026-adjacent-degree-spanning-tree",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $k,q\\ge2$ be integers and $G$ a connected graph on $kq+2$ vertices.\nSuppose every independent set of $k+1$ vertices has degree sum at least\n$(k+1)q$. Then $G$ has no spanning tree $T$ satisfying\n$d_T(u)+d_T(v)\\le k+2$ on every edge $uv$ of $T$ if and only if\nits vertices split into $q$ vertices and an independent set of\n$(k-1)q+2$ vertices with all edges between the two parts present.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Equality in Saha's bound for Ha's spanning-tree problem on adjacent degree sums",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "ha-2026-adjacent-degree-spanning-tree"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ha-2026-adjacent-degree-spanning-tree:2:s2",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "b65007c10580e5cbb992dd82b4d426577ee2b167",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/b65007c10580e5cbb992dd82b4d426577ee2b167/D5/S3/Combinatorics/Graph/SpanningTree/HaProblem41.lean"
+        },
+        "lineage": "collected:ha-2026-adjacent-degree-spanning-tree:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ha-2026-adjacent-degree-spanning-tree",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $G$ be a connected graph of order $n$ and $k\\ge2$ an integer.\nIf there is no spanning tree $T$ of $G$ with $d_T(u)+d_T(v)\\le k+2$\non every tree edge $uv$, some independent set $I$ of $k+1$ vertices satisfies\n\\[\n \\sum_{u\\in I}d_G(u)\\le n-2+\\left\\lfloor\\frac{n-2}{k}\\right\\rfloor .\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Equality in Saha's bound for Ha's spanning-tree problem on adjacent degree sums",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "ha-2026-adjacent-degree-spanning-tree"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ha-2026-adjacent-degree-spanning-tree:2:s3",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "b65007c10580e5cbb992dd82b4d426577ee2b167",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/b65007c10580e5cbb992dd82b4d426577ee2b167/D5/S3/Combinatorics/Graph/SpanningTree/HaProblem41.lean"
+        },
+        "lineage": "collected:ha-2026-adjacent-degree-spanning-tree:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ha-2026-adjacent-degree-spanning-tree",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $T$ be a maximum-order admissible tree in $G$ with maximum\ndegree at most $k$. For $w\\in V(G)\\setminus V(T)$ put\n$S=N_G(w)\\cap V(T)$. Then $k|S|\\le |V(T)|-1$.\nIn case of equality every vertex of $S$ has tree degree $k$\nand every edge of $T$ has exactly one endpoint in $S$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Equality in Saha's bound for Ha's spanning-tree problem on adjacent degree sums",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "ha-2026-adjacent-degree-spanning-tree"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ha-2026-adjacent-degree-spanning-tree:2:s4",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "b65007c10580e5cbb992dd82b4d426577ee2b167",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/b65007c10580e5cbb992dd82b4d426577ee2b167/D5/S3/Combinatorics/Graph/SpanningTree/HaProblem41.lean"
+        },
+        "lineage": "collected:ha-2026-adjacent-degree-spanning-tree:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ha-2026-adjacent-degree-spanning-tree",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "We have $\\sum_{v\\in C}m(v)\\le k$. Each branch root has $m\\le1$.\nEvery heavy vertex in a branch lies on a tight edge.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Equality in Saha's bound for Ha's spanning-tree problem on adjacent degree sums",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "ha-2026-adjacent-degree-spanning-tree"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ha-2026-adjacent-degree-spanning-tree:2:s5",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "b65007c10580e5cbb992dd82b4d426577ee2b167",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/b65007c10580e5cbb992dd82b4d426577ee2b167/D5/S3/Combinatorics/Graph/SpanningTree/HaProblem41.lean"
+        },
+        "lineage": "collected:ha-2026-adjacent-degree-spanning-tree:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ha-2026-adjacent-degree-spanning-tree",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For every branch $B$ we have $\\sum_{v\\in B}m(v)\\le |B|-1$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Equality in Saha's bound for Ha's spanning-tree problem on adjacent degree sums",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "ha-2026-adjacent-degree-spanning-tree"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Equality in Saha's bound for Ha's spanning-tree problem on adjacent degree sums",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "ha-2026-adjacent-degree-spanning-tree"
+}

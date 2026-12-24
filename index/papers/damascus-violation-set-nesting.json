@@ -1,0 +1,128 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "a474aa717d280dccb1781aed704aa472c8872084",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/a474aa717d280dccb1781aed704aa472c8872084/D5/S3/Analytic/DamascusViolationSetNesting.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:damascus-violation-set-nesting:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "a474aa717d280dccb1781aed704aa472c8872084",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/a474aa717d280dccb1781aed704aa472c8872084/D5/S3/Analytic/DamascusViolationSetNesting.lean"
+        },
+        "lineage": "collected:damascus-violation-set-nesting:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "damascus-violation-set-nesting",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For positive integers $n$ and positive quadruples $x$ of product one, put\n$S_n(x)=\\sum_{j=1}^4(x_j^n-1)/(1+x_j^{n+1})$.\nAlong strict reversals $S_n(x)>0>S_{n+1}(x)$, the possible limits of\n$(nS_n(x),-nS_{n+1}(x))$ as $n\\to\\infty$, allowing $x$ to vary, are exactly\n\\[\n \\{(u,v):u,v\\ge0,\\ u+v\\le C\\},\\qquad\n C=\\frac{z_*}{2\\cosh^2(z_*/2)},\\qquad z_*>0,\\quad z_*\\tanh(z_*/2)=1 .\n\\]\nEach point is attainable along all sufficiently large integers.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Sharp reversal bounds extending Deonarine's answer to Sujsuntinukul and Chesneau's Damascus nesting question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "damascus-violation-set-nesting"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:damascus-violation-set-nesting:2:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "a474aa717d280dccb1781aed704aa472c8872084",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/a474aa717d280dccb1781aed704aa472c8872084/D5/S3/Analytic/DamascusViolationSetNesting.lean"
+        },
+        "lineage": "collected:damascus-violation-set-nesting:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "damascus-violation-set-nesting",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For integer $n\\ge7$, let $M_n$ be the supremum of\n$\\min(S_n(x),-S_{n+1}(x))$ over positive quadruples of product one,\nwhere $S_j(x)=\\sum_{i=1}^4(x_i^j-1)/(1+x_i^{j+1})$.\nThen $nM_n\\to z_*/(4\\cosh^2(z_*/2))$, where $z_*>0$ solves\n$z_*\\tanh(z_*/2)=1$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Sharp reversal bounds extending Deonarine's answer to Sujsuntinukul and Chesneau's Damascus nesting question",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "damascus-violation-set-nesting"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Sharp reversal bounds extending Deonarine's answer to Sujsuntinukul and Chesneau's Damascus nesting question",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "damascus-violation-set-nesting"
+}

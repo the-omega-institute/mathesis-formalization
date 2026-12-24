@@ -1,0 +1,269 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Arith/Lattices/B6CollinearClassification.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:sakunkoo-sakunkoo-paquin-2026-b6-collinear:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Arith/Lattices/B6CollinearClassification.lean"
+        },
+        "lineage": "collected:sakunkoo-sakunkoo-paquin-2026-b6-collinear:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "sakunkoo-sakunkoo-paquin-2026-b6-collinear",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $n\\ge6$. For odd $n$ the only pair $(n,k)$ with $k$ $B_n$-collinear\nis $(9,1)$. For even $n$ take the positive members of\n\\[\n \\{n/2-3,\\ n/2-2,\\ n/2-1\\}.\n\\]\nDelete $3$ for $n=8$ and delete $3,4$ for $n=12$. The remaining integers\nare exactly the $B_n$-collinear integers.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "When boundary counts force collinearity in lattice triangles: The triangle questions of Sakunkoo, Sakunkoo and Paquin",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "sakunkoo-sakunkoo-paquin-2026-b6-collinear"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:sakunkoo-sakunkoo-paquin-2026-b6-collinear:1:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Arith/Lattices/B6CollinearClassification.lean"
+        },
+        "lineage": "collected:sakunkoo-sakunkoo-paquin-2026-b6-collinear:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "sakunkoo-sakunkoo-paquin-2026-b6-collinear",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "A convex lattice polygon with at least three interior lattice points has\nall of them collinear if and only if, in some affine lattice coordinates,\nit lies in $-1\\le y\\le1$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "When boundary counts force collinearity in lattice triangles: The triangle questions of Sakunkoo, Sakunkoo and Paquin",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "sakunkoo-sakunkoo-paquin-2026-b6-collinear"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:sakunkoo-sakunkoo-paquin-2026-b6-collinear:1:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Arith/Lattices/B6CollinearClassification.lean"
+        },
+        "lineage": "collected:sakunkoo-sakunkoo-paquin-2026-b6-collinear:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "sakunkoo-sakunkoo-paquin-2026-b6-collinear",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $n\\ge6$ and $k>0$, suppose at least one triangle with counts\n$(n,k)$ has collinear interior lattice points. Up to affine lattice\nequivalence there is exactly one such collinear example. A noncollinear\nexample exists precisely for $(8,3),(12,4),(12,3)$, and in each of\nthese cases it too is unique up to equivalence.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "When boundary counts force collinearity in lattice triangles: The triangle questions of Sakunkoo, Sakunkoo and Paquin",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "sakunkoo-sakunkoo-paquin-2026-b6-collinear"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:sakunkoo-sakunkoo-paquin-2026-b6-collinear:1:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Arith/Lattices/B6CollinearClassification.lean"
+        },
+        "lineage": "collected:sakunkoo-sakunkoo-paquin-2026-b6-collinear:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "sakunkoo-sakunkoo-paquin-2026-b6-collinear",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $k>0$ a triangle with $(B(T),I(T))=(6,k)$ exists exactly when\n$k$ is even or $k\\equiv1\\pmod3$. Exactly $1$ and $2$ are $B_6$-collinear.\nIn fact every such triangle with $k\\ge3$ has noncollinear interior points.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "When boundary counts force collinearity in lattice triangles: The triangle questions of Sakunkoo, Sakunkoo and Paquin",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "sakunkoo-sakunkoo-paquin-2026-b6-collinear"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:sakunkoo-sakunkoo-paquin-2026-b6-collinear:1:s5",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Arith/Lattices/B6CollinearClassification.lean"
+        },
+        "lineage": "collected:sakunkoo-sakunkoo-paquin-2026-b6-collinear:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "sakunkoo-sakunkoo-paquin-2026-b6-collinear",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For integers $k\\ge3$, a convex lattice polygon with $n$ boundary points and\n$k$ collinear interior lattice points exists exactly for\n$3\\le n\\le2k+6$. In that range, if $n\\ge k+9$, every realization\nhas collinear interiors except that $(12,3)$ and $(15,6)$ also admit\na noncollinear realization. In those two cases the only possible\ntwo-dimensional interior hulls up to lattice equivalence are respectively\n$\\Delta$ and $2\\Delta$, where $\\Delta$ has vertices $(0,0),(1,0),(0,1)$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "When boundary counts force collinearity in lattice triangles: The triangle questions of Sakunkoo, Sakunkoo and Paquin",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "sakunkoo-sakunkoo-paquin-2026-b6-collinear"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "When boundary counts force collinearity in lattice triangles: The triangle questions of Sakunkoo, Sakunkoo and Paquin",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "sakunkoo-sakunkoo-paquin-2026-b6-collinear"
+}

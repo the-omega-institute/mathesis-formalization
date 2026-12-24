@@ -1,0 +1,128 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingDualIndicator/MahlerOrder.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ding-2026-dual-indicator-mahler-order-modulus-two:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingDualIndicator/MahlerOrder.lean"
+        },
+        "lineage": "collected:ding-2026-dual-indicator-mahler-order-modulus-two:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ding-2026-dual-indicator-mahler-order-modulus-two",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $F$ and $S$ be the ordinary generating functions, starting at index zero,\nof Ding's dual mod-$2$ Stern sequence and Stern's diatomic sequence, respectively.\nThen $F$ and $S$ are algebraically independent over $\\mathbb C(x)$.\nFor $k\\ge0$ consider\n\\[\n \\sum_{i=0}^k p_i(x) F(x^{2^i})=u(x)+v(x)S(x),\\qquad\n p_i\\in\\mathbb C[x],\\quad p_k\\ne0,\\quad u,v\\in\\mathbb C(x).\n\\]\nThe least possible order $k$ is five. At order five $u=v=0$ and the least\npossible $\\max_i\\deg p_i$ is $82$. Both minima are attained over $\\mathbb Q[x]$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Mahler order five and algebraic independence in Ding's question on the dual mod-2 Stern sequence",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "ding-2026-dual-indicator-mahler-order-modulus-two"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:ding-2026-dual-indicator-mahler-order-modulus-two:1:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingDualIndicator/MahlerOrder.lean"
+        },
+        "lineage": "collected:ding-2026-dual-indicator-mahler-order-modulus-two:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "ding-2026-dual-indicator-mahler-order-modulus-two",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For each integer $m\\ge1$, the seven entries of $Y(x^m)$ are linearly\nindependent over $\\mathbb C(x)$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Mahler order five and algebraic independence in Ding's question on the dual mod-2 Stern sequence",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "ding-2026-dual-indicator-mahler-order-modulus-two"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Mahler order five and algebraic independence in Ding's question on the dual mod-2 Stern sequence",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "ding-2026-dual-indicator-mahler-order-modulus-two"
+}
