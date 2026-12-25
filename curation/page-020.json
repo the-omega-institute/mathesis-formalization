@@ -6929,5 +6929,444 @@
     "target": null,
     "title": "[Formalization] For all sufficiently large integers n and all integers m≥1, with L=log max(log n, log rad(2m)) and δ=1/L, Σ_{d|2m} d^(−1+δ) ≤ ∏_{q prime dividing… | DOI:10.5281/zenodo.7625101 | Section 3, Conjecture 36, p. 17 (extension of the posed limit)",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.7625101\n- arXiv: https://arxiv.org/abs/2005.12118v6\n- Public source: https://math.colgate.edu/~integers/x13/x13.pdf\n- Source location: Section 3, Conjecture 36, p. 17 (extension of the posed limit)\n- Note location: Corollary 2, p. 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, p. 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For positive integers m=m(n) with L=log max(log n, log rad(2m)) and L log log n=o(log n), H((n!)^m±1) and h((n!)^m±1) tend to 1. For every fixed … | DOI:10.5281/zenodo.7625101 | Section 3, Conjecture 36, p. 17 (extension of the posed limit)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds both signs, abundancy and the rate to the single formalized limit.",
+    "references": [
+      "https://arxiv.org/abs/2005.12118v6",
+      "https://doi.org/10.5281/zenodo.7625101",
+      "https://math.colgate.edu/~integers/x13/x13.pdf"
+    ],
+    "request": 3206,
+    "request_kind": "formalization",
+    "source_digest": "9b96879a2753c8edef87d23417f4eb3a2bcaf12ee6b59e48515ee65d6126e489",
+    "state": "preparing",
+    "statement": "For positive integers m=m(n) with L=log max(log n, log rad(2m)) and L log log n=o(log n), H((n!)^m±1) and h((n!)^m±1) tend to 1. For every fixed A>0 the errors are O_A((log log n)^2/log n) uniformly for integers 1≤m≤n^A.",
+    "target": null,
+    "title": "[Formalization] For positive integers m=m(n) with L=log max(log n, log rad(2m)) and L log log n=o(log n), H((n!)^m±1) and h((n!)^m±1) tend to 1. For every fixed … | DOI:10.5281/zenodo.7625101 | Section 3, Conjecture 36, p. 17 (extension of the posed limit)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.7625101\n- arXiv: https://arxiv.org/abs/2005.12118v6\n- Public source: https://math.colgate.edu/~integers/x13/x13.pdf\n- Source location: Section 3, Theorems 29 and 30, p. 15, and Conjecture 36, p. 17 (combined extension)\n- Note location: Corollary 3, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For fixed positive integers b,c,r and positive integers m=m(n) with L=log max(log n, log rad(2m)) and L log log n=o(log n), … | DOI:10.5281/zenodo.7625101 | Section 3, Theorems 29 and 30, p. 15, and Conjecture 36, p. 17 (combined extension)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends both scaled factorial results to powers.",
+    "references": [
+      "https://arxiv.org/abs/2005.12118v6",
+      "https://doi.org/10.5281/zenodo.7625101",
+      "https://math.colgate.edu/~integers/x13/x13.pdf"
+    ],
+    "request": 3207,
+    "request_kind": "formalization",
+    "source_digest": "fc64a2b94822b7a564e2f0cd573441b1cd2cdf9ec1e9f11f191aaba114516b7a",
+    "state": "preparing",
+    "statement": "For fixed positive integers b,c,r and positive integers m=m(n) with L=log max(log n, log rad(2m)) and L log log n=o(log n), let u_n=c((r n!/(bc))^m±1) for sufficiently large n. For either sign H(u_n)→H(c) and h(u_n)→h(c).",
+    "target": null,
+    "title": "[Formalization] For fixed positive integers b,c,r and positive integers m=m(n) with L=log max(log n, log rad(2m)) and L log log n=o(log n), … | DOI:10.5281/zenodo.7625101 | Section 3, Theorems 29 and 30, p. 15, and Conjecture 36, p. 17 (combined extension)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.7625101\n- arXiv: https://arxiv.org/abs/2005.12118v6\n- Public source: https://math.colgate.edu/~integers/x13/x13.pdf\n- Source location: Section 3, Conjecture 36, p. 17 (minus-sign generalization not posed there)\n- Note location: Section 3, p. 3, boundary example",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, p. 3, boundary example, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers n≥2 and m=(n²)!, log H((n!)^m−1) ≥ Σ_{n<p≤n², p prime} 1/p, and this sum tends to log 2. | DOI:10.5281/zenodo.7625101 | Section 3, Conjecture 36, p. 17 (minus-sign generalization not posed there)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Rules out unrestricted exponents for the minus sign.",
+    "references": [
+      "https://arxiv.org/abs/2005.12118v6",
+      "https://doi.org/10.5281/zenodo.7625101",
+      "https://math.colgate.edu/~integers/x13/x13.pdf"
+    ],
+    "request": 3208,
+    "request_kind": "formalization",
+    "source_digest": "f45c67406aa72f22d182e77469f4a32280abfcaad4d64d8ceba5af1dc69fd130",
+    "state": "preparing",
+    "statement": "For integers n≥2 and m=(n²)!, log H((n!)^m−1) ≥ Σ_{n<p≤n², p prime} 1/p, and this sum tends to log 2.",
+    "target": null,
+    "title": "[Formalization] For integers n≥2 and m=(n²)!, log H((n!)^m−1) ≥ Σ_{n<p≤n², p prime} 1/p, and this sum tends to log 2. | DOI:10.5281/zenodo.7625101 | Section 3, Conjecture 36, p. 17 (minus-sign generalization not posed there)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.03291v1\n- Public source: https://arxiv.org/pdf/2612.03291v1\n- Source location: §7, Proposition 7.2, p. 9 and §8, Charge row by row, p. 11\n- Note location: Proposition 3, pp. 2–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3, pp. 2–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each integer r and natural m, consider finite unit walks with a sole descent from r and exactly m+1 witnessed rises from r+1, the first preceding every descent from … | No DOI | §7, Proposition 7.2, p. 9 and §8, Charge row by row, p. 11” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures attainability and the rigid pattern of equality beyond the formal lower bound.",
+    "references": [
+      "https://arxiv.org/abs/2612.03291v1",
+      "https://arxiv.org/pdf/2612.03291v1"
+    ],
+    "request": 3209,
+    "request_kind": "formalization",
+    "source_digest": "b0270d294e229db622db97932ed37343d5169f203d15fc49bf447bfa74e6dfc3",
+    "state": "preparing",
+    "statement": "For each integer r and natural m, consider finite unit walks with a sole descent from r and exactly m+1 witnessed rises from r+1, the first preceding every descent from r+2. The minimum number of descents from r+1 before that sole descent is 3m. At equality for m>0 the steps from the first such rise up to but excluding the last are (+−)^m.",
+    "target": null,
+    "title": "[Formalization] For each integer r and natural m, consider finite unit walks with a sole descent from r and exactly m+1 witnessed rises from r+1, the first preceding every descent from … | No DOI | §7, Proposition 7.2, p. 9 and §8, Charge row by row, p. 11",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.03291v1\n- Public source: https://arxiv.org/pdf/2612.03291v1\n- Source location: §6, p. 8, stationary walks, and §7, pp. 9–10, Conjecture 7.3 and periodic case\n- Note location: Corollary 4 and its drift consequence, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4 and its drift consequence, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every real c≥1, W≤cD on all finite sign words iff every stationary two-sided sign law satisfies P(witnessed rise at 0)≤cP(descent at 0) iff every… | No DOI | §6, p. 8, stationary walks, and §7, pp. 9–10, Conjecture 7.3 and periodic case” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Relates periodic and finite constants without a uniform lag bound and transfers them to arbitrary stationary laws.",
+    "references": [
+      "https://arxiv.org/abs/2612.03291v1",
+      "https://arxiv.org/pdf/2612.03291v1"
+    ],
+    "request": 3210,
+    "request_kind": "formalization",
+    "source_digest": "1a44c62be3a3eef97f758cc7bf9e7506a26309e8d0749e3fa1487ac93bf61259",
+    "state": "preparing",
+    "statement": "For every real c≥1, W≤cD on all finite sign words iff every stationary two-sided sign law satisfies P(witnessed rise at 0)≤cP(descent at 0) iff every positive-mean periodic sign sequence satisfies W*≤cD* per period with unrestricted past. Under this universal bound, if every rise is witnessed almost surely, drift is at most (c−1)/(c+1), hence at most 1/5 for c=3/2 and 1/11 for c=6/5.",
+    "target": null,
+    "title": "[Formalization] For every real c≥1, W≤cD on all finite sign words iff every stationary two-sided sign law satisfies P(witnessed rise at 0)≤cP(descent at 0) iff every… | No DOI | §6, p. 8, stationary walks, and §7, pp. 9–10, Conjecture 7.3 and periodic case",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.03291v1\n- Public source: https://arxiv.org/pdf/2612.03291v1\n- Source location: §7, Theorem 7.1 and table, p. 9\n- Note location: §4, p. 3, last paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, p. 3, last paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For Chardine’s reach rate ρ and Recamán sequence a, the universal finite-word estimate 2W≤3D implies ρ≤1/5 and limsup a(N)/N²≤1/10. | No DOI | §7, Theorem 7.1 and table, p. 9” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the finite theorem to the two numerical specializations of the transfer theorem.",
+    "references": [
+      "https://arxiv.org/abs/2612.03291v1",
+      "https://arxiv.org/pdf/2612.03291v1"
+    ],
+    "request": 3211,
+    "request_kind": "formalization",
+    "source_digest": "d74091e188060373b6cb236a59d4d72170295d5e76c31389368585f8c11e1aaf",
+    "state": "preparing",
+    "statement": "For Chardine’s reach rate ρ and Recamán sequence a, the universal finite-word estimate 2W≤3D implies ρ≤1/5 and limsup a(N)/N²≤1/10.",
+    "target": null,
+    "title": "[Formalization] For Chardine’s reach rate ρ and Recamán sequence a, the universal finite-word estimate 2W≤3D implies ρ≤1/5 and limsup a(N)/N²≤1/10. | No DOI | §7, Theorem 7.1 and table, p. 9",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.03291v1\n- Public source: https://arxiv.org/pdf/2612.03291v1\n- Source location: §7.1, p. 10, first paragraph\n- Note location: Proposition 5, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 5, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every finite concatenation, including the empty word, of +, -+++ and --++++-+++ has exactly as many witnessed rises as descents. | No DOI | §7.1, p. 10, first paragraph” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The pinned file omits this equality. AFTD §4 Lemma 1 of 8 December 2026 reports recaman_extended_sharp_block_concatenation. Reuse that theorem where compatible.",
+    "references": [
+      "https://arxiv.org/abs/2612.03291v1",
+      "https://arxiv.org/pdf/2612.03291v1"
+    ],
+    "request": 3212,
+    "request_kind": "formalization",
+    "source_digest": "dca45c9d015c508c29024a572d51c979b5671d0d5a14da9d8512162f40d09d46",
+    "state": "preparing",
+    "statement": "Every finite concatenation, including the empty word, of +, -+++ and --++++-+++ has exactly as many witnessed rises as descents.",
+    "target": null,
+    "title": "[Formalization] Every finite concatenation, including the empty word, of +, -+++ and --++++-+++ has exactly as many witnessed rises as descents. | No DOI | §7.1, p. 10, first paragraph",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://djvu.online/file/THHxCV9QO6zmG\n- Source location: Qualitative Theory of Differential Equations, Russian edition, Chapter V, §9, pp. 435–440, equations (12)–(14′)\n- Note location: §1, Earlier counterexamples, p. 2, A. A. Markov",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §1, Earlier counterexamples, p. 2, A. A. Markov, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let f be the even piecewise-linear interpolation of signs at integer knots, with exact returns on expanding central windows alo… | No DOI | Qualitative Theory of Differential Equations, Russian edition, Chapter V, §9, pp. 435–440, equations” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects Markov’s sign example to the uniform separation required for the same return shifts.",
+    "references": [
+      "https://djvu.online/file/THHxCV9QO6zmG"
+    ],
+    "request": 3213,
+    "request_kind": "formalization",
+    "source_digest": "038ba5393561a45248c21ef13711e698dbb118f1587f01917aa98cbb856607d1",
+    "state": "preparing",
+    "statement": "Let f be the even piecewise-linear interpolation of signs at integer knots, with exact returns on expanding central windows along increasing positive integers and divergent forward averages. For each return q there are arbitrarily large integers k with |f(t+q)−f(t)|≥3/2 throughout [k−1/8,k+1/8]. Thus (1+f)/2 is alpha unpredictable and neither ordinary mean exists.",
+    "target": null,
+    "title": "[Formalization] Let f be the even piecewise-linear interpolation of signs at integer knots, with exact returns on expanding central windows alo… | No DOI | Qualitative Theory of Differential Equations, Russian edition, Chapter V, §9, pp. 435–440, equations",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Close the Tang–Sun exact selection gap to 6k comparisons for every fixed rank” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.27009v1#page=16",
+      "https://arxiv.org/pdf/2612.27009v1#page=23",
+      "https://github.com/the-omega-institute/trureturing-research/issues/345"
+    ],
+    "request": 3214,
+    "request_kind": "formalization",
+    "source_digest": "40b653cb63a2e9c7e13af6da3fdb5bca71190c6b0a24f3701963fad94c96c57c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Close the Tang–Sun exact selection gap to 6k comparisons for every fixed rank",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Uniform dyadic savings law and rank bounds for the Qin–Sun matching-count selection problem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.27009v1#page=16",
+      "https://arxiv.org/pdf/2612.41261v1#page=30",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/3214",
+      "https://github.com/the-omega-institute/trureturing-research/issues/346"
+    ],
+    "request": 3215,
+    "request_kind": "formalization",
+    "source_digest": "8221bd36b81e723a8c481f8abc3fdee55bb9af0f04350f28dba2e13a35d8eb67",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Uniform dyadic savings law and rank bounds for the Qin–Sun matching-count selection problem",
+    "translations": {}
   }
 ]
