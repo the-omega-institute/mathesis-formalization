@@ -6290,5 +6290,1476 @@
     "target": null,
     "title": "[Formalization] Index every single-vertex incident replacement for strong connectivity and circuit retention",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "Formalize the [fixed-tensor reduction, quantitative bound and replay](https://github.com/the-omega-institute/trureturing-research/issues/326). [Bui, Question 2](https://arxiv.org/pdf/2110.15060v4#page=4) has a finite rational interpretation in [Lean4Human DE60, pinned Target.lean](https://github.com/lean4human/L4H-20261212-181617-DE60-BuiBilinearGrowthRateInequalityDecidability/blob/4a79226d2f9acf591328ffed1715cebf40cfb64a/lean/targets/proposition/Target.lean). The general negative answer follows from [Bui III §8](https://arxiv.org/pdf/2201.09850v3#page=14) and its constant-one coordinate observation on p. 5. The additional target is that **one fixed tensor** suffices with very few varying seed entries. Give the effective rate enclosure for the same family.",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      }
+    ],
+    "known_evidence": "- [ ] Construct the tensor of dimension $3d+2m+1$ and computable seed map from the five blocks in Research. Prove coefficient independence, nonnegativity, strict seed positivity and dyadic closure. Treat all ordered bracketings. Prove the subconvex selector identity, including zero actions, unintended shapes and all exact $H=m+2$ leaf choices.\n- [ ] Prove ordinary limit existence by leftmost substitution, coordinate comparison and the shifted Fekete argument. For $p_n$ the maximum of the minimum data coordinate, show for every $N\\ge H$ that $\\log\\lambda$ lies between $\\log(p_{N+1})/N$ and $\\log((11/7)p_{N+1})/(N-H+1)$. Prove the width bound and effective approximation by finite maxima.\n- [ ] Prove the strict witness equivalence, including empty words, reversed application order, bounds on every root coordinate in the no case and witness amplification with input padding. Reconcile small tree tests and noncommuting two-letter cases with the mathematical construction.\n- [ ] Give the computable reduction on DE60's exact list and rational codes, including validity, the one-less-than-leaf-count shift, uniqueness of the rate and threshold code $(1,0,0)$. A hypothetical DE60 decider must produce a PFA decider. Keep the reduction theorem reusable with explicit PFA hypotheses.\n- [ ] Discharge the external undecidability inputs by proved Lean results to claim the unconditional specializations and the negation of the frozen DE60 proposition. Report conditional progress separately until these dependencies are discharged. Pass repository checks without new axioms or placeholders. Write back merged PR, declarations, precise dependencies and acceptance evidence. A repository result alone cannot establish Lean4Human acceptance.\n\n[BuiQuestionOneRefutation](https://github.com/the-omega-institute/trureturing/blob/1b2df0919cecb0d346dcf8ae41e4f156a3ff6c46/D5/S3/Combinatorics/OrderedTrees/BuiQuestionOneRefutation.lean#L46-L74), merged in [#43747](https://github.com/the-omega-institute/trureturing/pull/43747), gives a model for tree evaluation in private definitions and refutes a different power-order assertion. [submultiplicative_profile_has_unique_log_rate](https://github.com/the-omega-institute/trureturing/blob/1b2df0919cecb0d346dcf8ae41e4f156a3ff6c46/D5/S3/QuantumChannels/ContractionGeometry/SubmultiplicativeLogRate.lean#L15-L36) illustrates Mathlib's Subadditive.tendsto_lim. Apply the negative-log form to the shifted supermultiplicative profile here.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2110.15060v4#page=4",
+      "https://arxiv.org/pdf/2201.09850v3#page=14",
+      "https://arxiv.org/pdf/2405.03035v2#page=5",
+      "https://arxiv.org/pdf/2412.05198v1#page=4",
+      "https://github.com/lean4human/L4H-20261212-181617-DE60-BuiBilinearGrowthRateInequalityDecidability/blob/4a79226d2f9acf591328ffed1715cebf40cfb64a/lean/targets/proposition/Target.lean",
+      "https://github.com/the-omega-institute/trureturing-research/issues/326",
+      "https://github.com/the-omega-institute/trureturing/blob/1b2df0919cecb0d346dcf8ae41e4f156a3ff6c46/D5/S3/Combinatorics/OrderedTrees/BuiQuestionOneRefutation.lean#L46-L74",
+      "https://github.com/the-omega-institute/trureturing/blob/1b2df0919cecb0d346dcf8ae41e4f156a3ff6c46/D5/S3/QuantumChannels/ContractionGeometry/SubmultiplicativeLogRate.lean#L15-L36",
+      "https://github.com/the-omega-institute/trureturing/pull/43747"
+    ],
+    "request": 2991,
+    "request_kind": "formalization",
+    "source_digest": "a5c10abea0f53530269c07c88a7031504090945bd45c414a07da02280f84df28",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Fixed bilinear growth with variable positive seeds, effective approximation and Bui Question 2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Infinite binary kernel rank and no 2-Mahler equation for V-toothpick growth (84C8, 36E9)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2003.03429v2#page=4",
+      "https://arxiv.org/pdf/2611.23172v1#page=19",
+      "https://arxiv.org/pdf/2611.23172v1#page=21",
+      "https://arxiv.org/pdf/2611.23172v1#page=30",
+      "https://arxiv.org/pdf/2611.23172v1#page=5",
+      "https://arxiv.org/pdf/2611.23172v1#page=7",
+      "https://github.com/lean4human/L4H-20261211-091601-84C8-CloitreVToothpickTwoRegularity/blob/2ce8ed9d2cd11e6f766e4e181ddfbc5f197271b8/lean/targets/proposition/Target.lean",
+      "https://github.com/lean4human/L4H-20261211-091601-84C8-CloitreVToothpickTwoRegularity/issues/2",
+      "https://github.com/lean4human/L4H-20261211-092101-36E9-CloitreVToothpickGeneratingFunctionMahlerEquation/blob/b17b56010cdc919e023d6e1f340bcf0feb7a41ff/lean/targets/proposition/Target.lean",
+      "https://github.com/the-omega-institute/trureturing-research/issues/327",
+      "https://github.com/the-omega-institute/trureturing/blob/cde24a15189e3e12cbbcd68a24be04cb4f561a57/D5/S1/Recurrence/KRegularAffineSubsequence.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/cde24a15189e3e12cbbcd68a24be04cb4f561a57/D5/S1/Recurrence/MetaFibonacci/SobolewskiUlasParityPositions.lean#L108-L113",
+      "https://github.com/the-omega-institute/trureturing/blob/cde24a15189e3e12cbbcd68a24be04cb4f561a57/D5/S3/StatisticalMechanics/CellularAutomata/CloitreVToothpickPrefix.lean#L174-L190",
+      "https://github.com/the-omega-institute/trureturing/blob/cde24a15189e3e12cbbcd68a24be04cb4f561a57/D5/S3/StatisticalMechanics/CellularAutomata/HoneycombFirstTouch.lean#L314-L347",
+      "https://github.com/the-omega-institute/trureturing/pull/32247"
+    ],
+    "request": 2992,
+    "request_kind": "formalization",
+    "source_digest": "d3d5673d57c2ecef9759002e9fa1632ead0ec26e737517db5cec38998bf004ca",
+    "state": "preparing",
+    "statement": "Use the synchronous honeycomb growth of [Definition 3 and Lemma 5](https://arxiv.org/pdf/2611.23172v1#page=5) with [the §3.2 seed orientation](https://arxiv.org/pdf/2611.23172v1#page=7). The seed $A(0,0)$ sends to $B(0,0), B(-1,0)$ only. Other newborns send to all three neighbors once. First touches with exactly one sender give births, multiple senders permanently block. Let $a(n)$ count all births at times $0,\\ldots,n-1$.\n\nUse Cloitre's $\\kappa>0$ from [Theorem 24](https://arxiv.org/pdf/2611.23172v1#page=19), fixed point $(S,C)$ of [(30)](https://arxiv.org/pdf/2611.23172v1#page=21), $\\Psi(u)=12\\kappa S(u)/u^2$ and $\\Phi(v)=\\Psi(2^{v-\\lfloor v\\rfloor})$. Put $\\rho=80^{1/5}$, $\\alpha=2-\\log_2\\rho$, $N=2^k$. For $N\\le n<2N$ write $e(n)=a(n)-n^2\\Psi(n/N)$.\n\n- [ ] Prove $\\alpha$-Hölder continuity and impossibility of every strictly larger exponent for $S,C$ on $[0,2]$, $\\Psi$ on $[1,2]$, and periodic $\\Phi$ on $\\mathbb R$. Check the maximizing word $11110$, the competing length 6 and the seam.\n- [ ] For some $c,K>0$ and **every sufficiently large** $k$, prove $c\\rho^k k^\\alpha\\le -e(\\lfloor60N/31\\rfloor)\\le\\max_{N\\le n<2N}|e(n)|\\le K\\rho^k k^\\alpha$. Preserve the sign, the logarithmic factor and uniformity. Control truncation by mass deficits. For the lower bound retain $Q(T)=16+30T+22T^2+10T^3+2T^4$ with $T$ the backward shift. Check all four offsets in (19), rounding and changes of dyadic scale.\n- [ ] With $n_0=1$, $n_{t+1}=32n_t+29$, show that $((312\\kappa/59)1024^t-a(n_t))/80^t$ is eventually positive of order $t^\\alpha$. Prove no nonzero complex polynomial in forward shift annihilates $a(n_t)$. Deduce complex linear independence of $n\\mapsto a(32^j n+29(32^j-1)/31)$ over all $j\\ge0$ by evaluation at $n_t$. Refute the exact finite integer generating family in 84C8, allowing arbitrary generators.\n- [ ] Refute the exact rational polynomial convolution in 36E9 for every order $m\\ge1$, allowing trailing zeros. Use quadratic growth and the integer height formula with [Adamczewski–Bell–Smertnig, Theorem 1.2(b)](https://arxiv.org/pdf/2003.03429v2#page=4) or prove the needed implication directly. Finite kernel dimension over the algebraic numbers already contradicts the independent family.\n- [ ] Prove the equivalence of both frozen growth encodings with the count above, including seed, permanent collisions, finite box and time-zero indexing. Discharge all external inputs needed for unconditional conclusions, in particular the cumulative identities (19), (28), (29), cone difference and support bounds, mass and profile facts and the Mahler implication. Conditional lemmas with explicit inputs are useful intermediate results. Label any remaining dependencies precisely. No exact degree conjecture, new axioms or proof placeholders. Run repository checks and return the merged PR, declaration names and acceptance evidence. Track any official Lean4Human acceptance separately.",
+    "target": null,
+    "title": "[Formalization] Infinite binary kernel rank and no 2-Mahler equation for V-toothpick growth (84C8, 36E9)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A316470/internal\n- Source location: A316470 definition and prime-index comment, A007562 Wiseman comment of 22 August 2018\n- Note location: Corollary 4 and Corollary 5, first paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4 and Corollary 5, first paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In a finite rooted tree each internal vertex has a leaf child iff at each internal vertex the child-type sets of its children have empty colle… | No DOI | A316470 definition and prime-index comment, A007562 Wiseman comment of 22 August 2018” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the hereditary local condition and its arithmetic encoding.",
+    "references": [
+      "https://oeis.org/A316470/internal"
+    ],
+    "request": 2993,
+    "request_kind": "formalization",
+    "source_digest": "89b168ab63e1828c862fcf3355662d6136205a9702ce62f82dbae1af6295ed70",
+    "state": "preparing",
+    "statement": "In a finite rooted tree each internal vertex has a leaf child iff at each internal vertex the child-type sets of its children have empty collective intersection. For unordered trees this is equivalent to collective gcd one for the Matula–Goebel codes of the branches at every internal vertex. The admissible codes are recursively 1 and even numbers whose prime indices are admissible.",
+    "target": null,
+    "title": "[Formalization] In a finite rooted tree each internal vertex has a leaf child iff at each internal vertex the child-type sets of its children have empty colle… | No DOI | A316470 definition and prime-index comment, A007562 Wiseman comment of 22 August 2018",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A143363/internal\n- Source location: A143363 comments of Callan and Saydam and cubic formula\n- Note location: Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n ≥ 0 plane trees with n edges and at least one leaf child per internal vertex are equinumerous with those with at most one. Their series G satisfies G(1+z−zG)^2=1+2z−z… | No DOI | A143363 comments of Callan and Saydam and cubic formula” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the ordered counts to the polygon interpretation with exact indexing.",
+    "references": [
+      "https://oeis.org/A143363/internal"
+    ],
+    "request": 2994,
+    "request_kind": "formalization",
+    "source_digest": "23261c8bb80b038fa895740e347e4ace8419c521799b0998ab0b3087a6086563",
+    "state": "preparing",
+    "statement": "For n ≥ 0 plane trees with n edges and at least one leaf child per internal vertex are equinumerous with those with at most one. Their series G satisfies G(1+z−zG)^2=1+2z−zG. For n>0 the count also equals that of dissections of a fixed convex (n+3)-gon with no triangular faces and no diagonal incident to a prescribed vertex.",
+    "target": null,
+    "title": "[Formalization] For n ≥ 0 plane trees with n edges and at least one leaf child per internal vertex are equinumerous with those with at most one. Their series G satisfies G(1+z−zG)^2=1+2z−z… | No DOI | A143363 comments of Callan and Saydam and cubic formula",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A143363/internal\n- Source location: A143363 formula block of Saydam, 12 July 2025\n- Note location: Corollary 5, last two paragraphs",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, last two paragraphs, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let R count an edge of weight z or a triangle-free polygon dissection rooted at a base edge by the number of remaining boundary edges. Let Q=1+R and let L count plane trees by vertic… | No DOI | A143363 formula block of Saydam, 12 July 2025” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the three convolution formulas and the initial terms.",
+    "references": [
+      "https://oeis.org/A143363/internal"
+    ],
+    "request": 2995,
+    "request_kind": "formalization",
+    "source_digest": "c8a429b94d3ccfb0b13199854656c10d7beb2c232c4579e3e1a8ad6c65f164c5",
+    "state": "preparing",
+    "statement": "Let R count an edge of weight z or a triangle-free polygon dissection rooted at a base edge by the number of remaining boundary edges. Let Q=1+R and let L count plane trees by vertices imposing at most one leaf child at internal vertices other than the root. For G of Corollary 5, R=z+R^3/(1−R), L=z/(1−zG), zG=RQ, L=Q²−1−z and G=1+LR/z=1+L+z(G−1)².",
+    "target": null,
+    "title": "[Formalization] Let R count an edge of weight z or a triangle-free polygon dissection rooted at a base edge by the number of remaining boundary edges. Let Q=1+R and let L count plane trees by vertic… | No DOI | A143363 formula block of Saydam, 12 July 2025",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "Reuse [FormentiKamilyaRule115.Config, step and zero_period_three](https://github.com/the-omega-institute/trureturing/blob/cde24a15189e3e12cbbcd68a24be04cb4f561a57/D5/S3/StatisticalMechanics/CellularAutomata/FormentiKamilyaRule115.lean#L36-L66) and [RealizesLeastPeriod](https://github.com/the-omega-institute/trureturing/blob/cde24a15189e3e12cbbcd68a24be04cb4f561a57/D5/S3/StatisticalMechanics/CellularAutomata/FormentiKamilyaRule115SquareClosure.lean#L22-L27). [#34864](https://github.com/the-omega-institute/trureturing/pull/34864) and [#34918](https://github.com/the-omega-institute/trureturing/pull/34918) handle the period-nine and squaring obstructions. [Requests #2497](https://github.com/the-omega-institute/trureturing-requests/issues/2497) and [#2524](https://github.com/the-omega-institute/trureturing-requests/issues/2524) treat a bounded range and prescribed-return graphs respectively. The new classification covers all widths and finite-support inputs uniformly.",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      }
+    ],
+    "known_evidence": "- [ ] Prove the factorization $T^3=K_C K_B K_A$ for $B=00,A=01,C=10,X=11$ and invariance of colored separator positions under each gate. Prove the decomposition into independently updating intervals with fixed ends. At times not divisible by three the exterior rules out return.\n- [ ] Prove the tree of allowed internal words $X^r w$ and that each edge is used once. Show a product of the tree-edge swaps in any order is a single cycle. For endpoints $d,e$ with $n$ internal sites get the least three-step period $p_n(d,e)=2^n-1+(2^n+(-1)^n(3[d=e]-1))/3$. Handle empty and one-site intervals. Use integer arithmetic or an equivalent parity split.\n- [ ] Derive the exact least period of any input as three times the lcm over its nonempty intervals, including the all-zero pair. Prove both inclusions of the spectrum formula by constructing equal and unequal endpoint intervals in the zero exterior.\n- [ ] Refute [817C](https://github.com/lean4human/L4H-20261207-135351-817C-RESOCA115NormalizedPeriodsThick/blob/c0ab2e0cc244cf16071d522414f2849f83d28c3f/lean/targets/proposition/Target.lean). No multiple of eight belongs to $H$. This supplies both an omission and a uniform bound on runs.\n- [ ] Refute [817B](https://github.com/lean4human/L4H-20261207-135319-817B-RESOCA115NormalizedPeriodsBoundedGaps/blob/0cd7213690238bfecffc4915fa30ae29df434687/lean/targets/proposition/Target.lean) with arbitrarily long gaps. Prove the quantitative bound $\\#(H\\cap[1,x])\\le\\exp(O((\\log x)^{2/3}))$ from the gcd estimate and dyadic ranges in Research. The elementary $O(\\sqrt x\\log x)$ estimate already suffices for the frozen negative result.\n- [ ] Prove [8176](https://github.com/lean4human/L4H-20261207-135159-8176-RESOCA115OddAlternatingWordPeriods/blob/bc291e496761205b417e38f9ee3f0d7553933c4a/lean/targets/proposition/Target.lean) for a lone past 1 at zero and current alternating word $1(01)^k$ on $[-k,k]$, zero elsewhere. For $k=2i+1$ show $P(k)=4^{2i+3}-1$ via the single width $2k+2$.\n- [ ] Prove [8177](https://github.com/lean4human/L4H-20261207-135214-8177-RESOCA115EvenAlternatingWordPeriods/blob/d265afd599bc1be1d3333ba00658ae096c5db43b/lean/targets/proposition/Target.lean) for the same seed and $k=2i$. Prove $3P(2i)=2\\cdot4^{2i+2}-7\\cdot4^{i+1}+5$ over integers. At $k\\ge2$ use both widths $k,k+1$ and $g_{k+1}=2g_k-1$ for even $k$. Check $P(0)=3$, $P(1)=63$, $P(2)=135$ and the exact Function.minimalPeriod convention.\n- [ ] Verify the exact statements with no additional assumptions, new axioms or placeholders. Record merged PR, declarations and repository acceptance evidence in Research. Keep any official Lean4Human verification separate. The next-twin ordering of 8179 remains outside this request.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2606.13159v1#page=3",
+      "https://arxiv.org/pdf/2606.13159v1#page=4",
+      "https://arxiv.org/pdf/2606.13159v1#page=8",
+      "https://github.com/lean4human/L4H-20261207-135159-8176-RESOCA115OddAlternatingWordPeriods/blob/bc291e496761205b417e38f9ee3f0d7553933c4a/lean/targets/proposition/Target.lean",
+      "https://github.com/lean4human/L4H-20261207-135214-8177-RESOCA115EvenAlternatingWordPeriods/blob/d265afd599bc1be1d3333ba00658ae096c5db43b/lean/targets/proposition/Target.lean",
+      "https://github.com/lean4human/L4H-20261207-135319-817B-RESOCA115NormalizedPeriodsBoundedGaps/blob/0cd7213690238bfecffc4915fa30ae29df434687/lean/targets/proposition/Target.lean",
+      "https://github.com/lean4human/L4H-20261207-135351-817C-RESOCA115NormalizedPeriodsThick/blob/c0ab2e0cc244cf16071d522414f2849f83d28c3f/lean/targets/proposition/Target.lean",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2497",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2524",
+      "https://github.com/the-omega-institute/trureturing-research/issues/328",
+      "https://github.com/the-omega-institute/trureturing/blob/cde24a15189e3e12cbbcd68a24be04cb4f561a57/D5/S3/StatisticalMechanics/CellularAutomata/FormentiKamilyaRule115.lean#L36-L66",
+      "https://github.com/the-omega-institute/trureturing/blob/cde24a15189e3e12cbbcd68a24be04cb4f561a57/D5/S3/StatisticalMechanics/CellularAutomata/FormentiKamilyaRule115SquareClosure.lean#L22-L27",
+      "https://github.com/the-omega-institute/trureturing/pull/34864",
+      "https://github.com/the-omega-institute/trureturing/pull/34918"
+    ],
+    "request": 2996,
+    "request_kind": "formalization",
+    "source_digest": "f84a48ffaf3e43452925d4875aab3ce5a47e820e8d206e77e68a3e5e66d81292",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact finite-support period spectrum of RESOCA 115 and the four Formenti–Kamilya targets 8176, 8177, 817B, 817C",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A006013/internal\n- Source location: A006013 Callan comment of 20 August 2014\n- Note location: Corollary 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m≥1 the number of plane trees with m internal vertices each having exactly one leaf child is binomial(3m−2,m−1)/m. | No DOI | A006013 Callan comment of 20 August 2014” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Accounts for the shift in the exact-one variant.",
+    "references": [
+      "https://oeis.org/A006013/internal"
+    ],
+    "request": 2997,
+    "request_kind": "formalization",
+    "source_digest": "b42bb13b0235d8d5429f28bdd49f1494d310df2c04fd2d2eec0ed5cf162af5ec",
+    "state": "preparing",
+    "statement": "For m≥1 the number of plane trees with m internal vertices each having exactly one leaf child is binomial(3m−2,m−1)/m.",
+    "target": null,
+    "title": "[Formalization] For m≥1 the number of plane trees with m internal vertices each having exactly one leaf child is binomial(3m−2,m−1)/m. | No DOI | A006013 Callan comment of 20 August 2014",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.disc.2020.111995\n- arXiv: https://arxiv.org/abs/1911.03119v2\n- Public source: https://arxiv.org/abs/1911.03119v2\n- Source location: Baril, Genestier and Kirgizov, printed p. 10 after Table 4\n- Note location: Section 3, A finite discrepancy",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, A finite discrepancy, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In the recursively defined class containing the empty word and UαDβ with both subwords in the class and 1+h(α)≥h(β) for maximum height h, the cou… | DOI:10.1016/j.disc.2020.111995 | Baril, Genestier and Kirgizov, printed p. 10 after Table 4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the finite counterexample to the proposed sequence match.",
+    "references": [
+      "https://arxiv.org/abs/1911.03119v2",
+      "https://doi.org/10.1016/j.disc.2020.111995"
+    ],
+    "request": 2998,
+    "request_kind": "formalization",
+    "source_digest": "8ad8285d02814d407be2fd6b0a00387275aabf9f5a07fbf538e5f8970dfa3d19",
+    "state": "preparing",
+    "statement": "In the recursively defined class containing the empty word and UαDβ with both subwords in the class and 1+h(α)≥h(β) for maximum height h, the counts avoiding DUD at semilengths 1 through 11 are 1,1,1,2,3,6,10,20,36,72,136. The normalized planted count at 11 is 137.",
+    "target": null,
+    "title": "[Formalization] In the recursively defined class containing the empty word and UαDβ with both subwords in the class and 1+h(α)≥h(β) for maximum height h, the cou… | DOI:10.1016/j.disc.2020.111995 | Baril, Genestier and Kirgizov, printed p. 10 after Table 4",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.35041v1\n- Public source: https://arxiv.org/pdf/2611.35041v1\n- Source location: §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)\n- Note location: Theorem 1, first assertion, §§1 and 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, first assertion, §§1 and 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For Saki’s order-1280 group G from arXiv:2611.35041v1 §3 and every integer n ≥ 2, there exists a quandle X of size 296n + 2560(n−1) with Aut(X) ≅… | No DOI | §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes realization at every higher power despite failure at exponent one.",
+    "references": [
+      "https://arxiv.org/abs/2611.35041v1",
+      "https://arxiv.org/pdf/2611.35041v1"
+    ],
+    "request": 2999,
+    "request_kind": "formalization",
+    "source_digest": "4edb57d030e532555ff909368074bc185cec5faf90209380f8dc3d9b0f54a312",
+    "state": "preparing",
+    "statement": "For Saki’s order-1280 group G from arXiv:2611.35041v1 §3 and every integer n ≥ 2, there exists a quandle X of size 296n + 2560(n−1) with Aut(X) ≅ Gⁿ.",
+    "target": null,
+    "title": "[Formalization] For Saki’s order-1280 group G from arXiv:2611.35041v1 §3 and every integer n ≥ 2, there exists a quandle X of size 296n + 2560(n−1) with Aut(X) ≅… | No DOI | §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.35041v1\n- Public source: https://arxiv.org/pdf/2611.35041v1\n- Source location: §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)\n- Note location: Theorem 1, second assertion, §§1 and 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, second assertion, §§1 and 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For Saki’s order-1280 group G from arXiv:2611.35041v1 §3 and any centerless group K with no subgroup surjecting onto G, G × K is centerless and n… | No DOI | §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the single-group obstruction to coupled stabilizers.",
+    "references": [
+      "https://arxiv.org/abs/2611.35041v1",
+      "https://arxiv.org/pdf/2611.35041v1"
+    ],
+    "request": 3000,
+    "request_kind": "formalization",
+    "source_digest": "c0e4605de944db50a6966cf56fb9a8591e0341045883480059c32c519cd9e5bc",
+    "state": "preparing",
+    "statement": "For Saki’s order-1280 group G from arXiv:2611.35041v1 §3 and any centerless group K with no subgroup surjecting onto G, G × K is centerless and no rack of any cardinality has full automorphism group G × K.",
+    "target": null,
+    "title": "[Formalization] For Saki’s order-1280 group G from arXiv:2611.35041v1 §3 and any centerless group K with no subgroup surjecting onto G, G × K is centerless and n… | No DOI | §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.35041v2\n- Public source: https://arxiv.org/pdf/2611.35041v2\n- Source location: Proposition 2, pp. 2–3\n- Note location: Lemma 2, construction, §2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, construction, §2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite centerless L, take a set of simultaneous conjugacy classes of (H,s) with H ≤ C_L(s) and N_{C_L(s)}(H)=H. If its setwise stabilizer in Aut(L) is Inn(L) and the conjugates of its labels generate L… | No DOI | Proposition 2, pp. 2–3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides the positive realization criterion.",
+    "references": [
+      "https://arxiv.org/abs/2611.35041v2",
+      "https://arxiv.org/pdf/2611.35041v2"
+    ],
+    "request": 3001,
+    "request_kind": "formalization",
+    "source_digest": "c5d186ee407cea82737991615bb6e10a345b4ddeb5c4bef372eee71043ea86d0",
+    "state": "preparing",
+    "statement": "For finite centerless L, take a set of simultaneous conjugacy classes of (H,s) with H ≤ C_L(s) and N_{C_L(s)}(H)=H. If its setwise stabilizer in Aut(L) is Inn(L) and the conjugates of its labels generate L, the disjoint union of its L/H with right translations given by gsg⁻¹ at gH has full quandle automorphism group L.",
+    "target": null,
+    "title": "[Formalization] For finite centerless L, take a set of simultaneous conjugacy classes of (H,s) with H ≤ C_L(s) and N_{C_L(s)}(H)=H. If its setwise stabilizer in Aut(L) is Inn(L) and the conjugates of its labels generate L… | No DOI | Proposition 2, pp. 2–3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.35041v2\n- Public source: https://arxiv.org/pdf/2611.35041v2\n- Source location: Proposition 2 and its consequence on p. 3 for finite groups\n- Note location: Corollary 3, §2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, §2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every rack with centerless full automorphism group is a quandle, and is finite if this group is finite. | No DOI | Proposition 2 and its consequence on p. 3 for finite groups” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Covers the centerless case of Militaru’s Question 4 and the orbit bound.",
+    "references": [
+      "https://arxiv.org/abs/2611.35041v2",
+      "https://arxiv.org/pdf/2611.35041v2"
+    ],
+    "request": 3002,
+    "request_kind": "formalization",
+    "source_digest": "3d61d912c5c50e1727ff3b9ee1f88f0b89aafbc480ae2eedd1d0948a2d32b852",
+    "state": "preparing",
+    "statement": "Every rack with centerless full automorphism group is a quandle, and is finite if this group is finite.",
+    "target": null,
+    "title": "[Formalization] Every rack with centerless full automorphism group is a quandle, and is finite if this group is finite. | No DOI | Proposition 2 and its consequence on p. 3 for finite groups",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://www.gap-system.org/ForumArchive/Kovacs.1/L.1/Re__Self.1/1.html\n- Source location: GAP Forum, Re: Self-normalized subgroups, paragraph containing ‘U/V must have trivial centre’, 9 October 2002\n- Note location: Lemma 4, §3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 4, §3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] If H is self-normalizing in C × E with projections A,B and axis kernels A₀,B₀, then A/A₀ ≅ B/B₀ has trivial center. If A is a f… | No DOI | GAP Forum, Re: Self-normalized subgroups, paragraph containing ‘U/V must have trivial centre’, 9 Oct” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Allows arbitrary second factors without assuming coprime orders.",
+    "references": [
+      "https://www.gap-system.org/ForumArchive/Kovacs.1/L.1/Re__Self.1/1.html"
+    ],
+    "request": 3003,
+    "request_kind": "formalization",
+    "source_digest": "2f2b8a416b03f87e16e70a9497697a77eee03653c8312949393034e57d488159",
+    "state": "preparing",
+    "statement": "If H is self-normalizing in C × E with projections A,B and axis kernels A₀,B₀, then A/A₀ ≅ B/B₀ has trivial center. If A is a finite p-group, H = A × B and N_C(A)=A.",
+    "target": null,
+    "title": "[Formalization] If H is self-normalizing in C × E with projections A,B and axis kernels A₀,B₀, then A/A₀ ≅ B/B₀ has trivial center. If A is a f… | No DOI | GAP Forum, Re: Self-normalized subgroups, paragraph containing ‘U/V must have trivial centre’, 9 Oct",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.35041v1\n- Public source: https://arxiv.org/pdf/2611.35041v1\n- Source location: §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)\n- Note location: §4, last two paragraphs",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, last two paragraphs, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For Saki’s order-1280 group G from arXiv:2611.35041v1 §3 in coordinates v=x², every nontrivial normal subgroup contains Z={0} × F₁₆ in P. Each su… | No DOI | §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Controls which sections can detect the shear.",
+    "references": [
+      "https://arxiv.org/abs/2611.35041v1",
+      "https://arxiv.org/pdf/2611.35041v1"
+    ],
+    "request": 3004,
+    "request_kind": "formalization",
+    "source_digest": "4e9cb9df6f71b0b528b85484dbfce3058bd5d0e97f1438a9646acdc740f6de68",
+    "state": "preparing",
+    "statement": "For Saki’s order-1280 group G from arXiv:2611.35041v1 §3 in coordinates v=x², every nontrivial normal subgroup contains Z={0} × F₁₆ in P. Each subgroup containing D lies in ZD or equals G.",
+    "target": null,
+    "title": "[Formalization] For Saki’s order-1280 group G from arXiv:2611.35041v1 §3 in coordinates v=x², every nontrivial normal subgroup contains Z={0} × F₁₆ in P. Each su… | No DOI | §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Give an oracle model supporting adaptive early termination, a possibly unqueried output and arbitrary randomized strategies. Prove the lower bound for all such strategies, including the probability transfer from the finite hard family. A budget implication with explicit quantifiers is equivalent to defining a minimax infimum.\n- [ ] Certify the 19 scale triples with exact arithmetic and derive the large-$S$ geometric and leaf estimates. Use the penultimate exponents $350,215,90$ in thousandths. The final entries are only for displacement.\n- [ ] Construct the hard family. Prove existence, uniqueness and derivative bounds for the implicit cutoff, platform nesting, uniform gradient Lipschitz bound, initial gap, and localization with $\\delta_0=1/4096$ or a justified absolute replacement. Include plateau boundaries, the leaf with no children and both exterior time intervals.\n- [ ] Prove the exact miss replies and simulate until each candidate leaf without conditioning on actual arrival. Include the last output. Verify the separate waiting and moving estimates and the counts for skipping a fixed leaf. Derive $\\Omega(S^{1-E})$ and normalize via $f(x)=(c_0/S)g_S(\\sqrt S x)$, $S=(c_0\\delta_0/\\varepsilon)^2$.\n- [ ] Prove the cube guarantee by interpolation, projected descent and choosing a half only after strict clearance of the new dividing face. Prove the normal cone residual and geometric query sum, including boundary minima and early termination.\n- [ ] Derive the strict polynomial gap in each indicated dimension. Verify the final statements with no assumed analytic or oracle lemmas, placeholders or new axioms. Link merged declarations, repository checks and acceptance evidence back to Research.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.39689v1#page=12",
+      "https://arxiv.org/pdf/2612.39689v1#page=4",
+      "https://doi.org/10.1137/21M1397854",
+      "https://github.com/the-omega-institute/trureturing-research/issues/329",
+      "https://github.com/the-omega-institute/trureturing/blob/dffb7833ec0aa83d5b01cd0e7d17438987fc739a/D5/S3/ObserverMemory/ControlledLearning/RepeatedSpectrumPassiveFiber.lean#L41-L70"
+    ],
+    "request": 3005,
+    "request_kind": "formalization",
+    "source_digest": "515fe196d1d1df55e1faa4339264d21edd35a78369d34e3d08f501c32eb5fae0",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Polynomial separation of randomized first-order stationarity queries on the cube and Euclidean space in d = 4, 5, 6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.35041v1\n- Public source: https://arxiv.org/pdf/2611.35041v1\n- Source location: §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)\n- Note location: Lemma 5, §5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 5, §5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For Saki’s order-1280 group G from arXiv:2611.35041v1 §3 in coordinates v=x², every automorphism preserving the classes of d and (1,0) is inner t… | No DOI | §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the possible residual automorphisms.",
+    "references": [
+      "https://arxiv.org/abs/2611.35041v1",
+      "https://arxiv.org/pdf/2611.35041v1"
+    ],
+    "request": 3006,
+    "request_kind": "formalization",
+    "source_digest": "f868a0ff77ebe3922f133972fc04ab1fb2d905f5a3169fd524b48903eb7a8472",
+    "state": "preparing",
+    "statement": "For Saki’s order-1280 group G from arXiv:2611.35041v1 §3 in coordinates v=x², every automorphism preserving the classes of d and (1,0) is inner times a shear S_c fixing d and sending (v,z) to (v,z+cv⁸), c ∈ F₁₆. Every S_c is an automorphism, inner exactly for c=0.",
+    "target": null,
+    "title": "[Formalization] For Saki’s order-1280 group G from arXiv:2611.35041v1 §3 in coordinates v=x², every automorphism preserving the classes of d and (1,0) is inner t… | No DOI | §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.35041v1\n- Public source: https://arxiv.org/pdf/2611.35041v1\n- Source location: §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)\n- Note location: §5, before and after Lemma 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §5, before and after Lemma 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For Saki’s order-1280 group G from arXiv:2611.35041v1 §3 in coordinates v=x², write T_k(v,z)=(kv,k³z), T_k(d)=d. For b of order three in F₁₆ and … | No DOI | §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Eliminates path reversal and simultaneous shears.",
+    "references": [
+      "https://arxiv.org/abs/2611.35041v1",
+      "https://arxiv.org/pdf/2611.35041v1"
+    ],
+    "request": 3007,
+    "request_kind": "formalization",
+    "source_digest": "1133651aca23f17343db633e6b1f43d5b4bcca73336cf1bfb0b49e4fe95458ae",
+    "state": "preparing",
+    "statement": "For Saki’s order-1280 group G from arXiv:2611.35041v1 §3 in coordinates v=x², write T_k(v,z)=(kv,k³z), T_k(d)=d. For b of order three in F₁₆ and n≥2, the pair classes in Gⁿ with labels d_i and (1,0)_i and their full centralizers, together with identity labels on graph subgroups g_{i+1}=T_k(g_i) for k=1,b on each adjacent edge, satisfy (1), generate by conjugate labels and have setwise stabilizer Inn(Gⁿ).",
+    "target": null,
+    "title": "[Formalization] For Saki’s order-1280 group G from arXiv:2611.35041v1 §3 in coordinates v=x², write T_k(v,z)=(kv,k³z), T_k(d)=d. For b of order three in F₁₆ and … | No DOI | §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.35041v1\n- Public source: https://arxiv.org/pdf/2611.35041v1\n- Source location: §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)\n- Note location: Corollary 6, §6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, §6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For Saki’s order-1280 group G from arXiv:2611.35041v1 §3, G² occurs as the full automorphism group of a finite quandle although its direct factor… | No DOI | §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Tests both the positive and negative conclusions.",
+    "references": [
+      "https://arxiv.org/abs/2611.35041v1",
+      "https://arxiv.org/pdf/2611.35041v1"
+    ],
+    "request": 3008,
+    "request_kind": "formalization",
+    "source_digest": "f9ef469a61e30a89836b78137cf1d26639b0bdf94584be0bf5d225b5cafaccab",
+    "state": "preparing",
+    "statement": "For Saki’s order-1280 group G from arXiv:2611.35041v1 §3, G² occurs as the full automorphism group of a finite quandle although its direct factor G cannot occur. For every m≥1 no rack realizes G × S₃ᵐ.",
+    "target": null,
+    "title": "[Formalization] For Saki’s order-1280 group G from arXiv:2611.35041v1 §3, G² occurs as the full automorphism group of a finite quandle although its direct factor… | No DOI | §3, pp. 2–3, definition of G and proof of Theorem 1 (base group for the extension)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.25293217\n- Public source: https://doi.org/10.5281/zenodo.25293217\n- Source location: Open questions, item 3, p. 12\n- Note location: Corollary 7, §6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 7, §6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let K consist of projective semilinear maps Aσⁱ over F₉ with σ cubing and det A square iff i=0 for i=0,1. Then K is centerless of order 720 with simple index-two subgroup N=PSL₂… | DOI:10.5281/zenodo.25293217 | Open questions, item 3, p. 12” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Answers the extension question even for a simple kernel and nonsplit extension.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.25293217"
+    ],
+    "request": 3009,
+    "request_kind": "formalization",
+    "source_digest": "f8e8c4655755bc52c25d05041c7c0ab584bf9fff117ce7d43a3c9865c4d0db48",
+    "state": "preparing",
+    "statement": "Let K consist of projective semilinear maps Aσⁱ over F₉ with σ cubing and det A square iff i=0 for i=0,1. Then K is centerless of order 720 with simple index-two subgroup N=PSL₂(9) and no involution outside N. For Saki’s order-1280 G, the extension G × K by kernel 1 × N over G × C₂ is nonsplit and G × K cannot be a full rack automorphism group.",
+    "target": null,
+    "title": "[Formalization] Let K consist of projective semilinear maps Aσⁱ over F₉ with σ cubing and det A square iff i=0 for i=0,1. Then K is centerless of order 720 with simple index-two subgroup N=PSL₂… | DOI:10.5281/zenodo.25293217 | Open questions, item 3, p. 12",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.02526v1\n- Public source: https://arxiv.org/pdf/2610.02526v1#page=15\n- Source location: Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p. 43 and §9.1, p. 47.\n- Note location: Lemma 1, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 1, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m≥1 and x,y in Nadler’s Ω_m, let L_b be the initial length below b and W_t the legal length-t site words. If 0≤r<m, L_(m−s)… | No DOI | Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This compares actual histories and strengthens the numerical prefix equivalence.",
+    "references": [
+      "https://arxiv.org/abs/2610.02526v1",
+      "https://arxiv.org/pdf/2610.02526v1#page=15"
+    ],
+    "request": 3010,
+    "request_kind": "formalization",
+    "source_digest": "3b1707c7333b6646e35800311ea94eeee51856aa4048e2037626c0335b4de6c2",
+    "state": "preparing",
+    "statement": "For m≥1 and x,y in Nadler’s Ω_m, let L_b be the initial length below b and W_t the legal length-t site words. If 0≤r<m, L_(m−s) agrees for s<r and L_(m−r)(x)≤L_(m−r)(y), then W_t(x)=W_t(y) for t≤r and W_(r+1)(x)⊆W_(r+1)(y), strictly iff the last inequality is strict. Hence the count and descending-threshold length vectors first differ in the same direction at the same coordinate, or tie throughout.",
+    "target": null,
+    "title": "[Formalization] For m≥1 and x,y in Nadler’s Ω_m, let L_b be the initial length below b and W_t the legal length-t site words. If 0≤r<m, L_(m−s)… | No DOI | Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.02526v1\n- Public source: https://arxiv.org/pdf/2610.02526v1#page=15\n- Source location: Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p. 43 and §9.1, p. 47.\n- Note location: Lemma 1, last paragraph, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 1, last paragraph, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] At m=1 the empty profile and (0) belong to Ω_1, both have F_0=1 and their F_1 values are 0 and 1 respectively. | No DOI | Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Completes sharpness at the endpoint outside paper_sharp.",
+    "references": [
+      "https://arxiv.org/abs/2610.02526v1",
+      "https://arxiv.org/pdf/2610.02526v1#page=15"
+    ],
+    "request": 3011,
+    "request_kind": "formalization",
+    "source_digest": "ac274221b6987f73a7c568bd2b02e560877026c5ed230708096dad10ba3657a6",
+    "state": "preparing",
+    "statement": "At m=1 the empty profile and (0) belong to Ω_1, both have F_0=1 and their F_1 values are 0 and 1 respectively.",
+    "target": null,
+    "title": "[Formalization] At m=1 the empty profile and (0) belong to Ω_1, both have F_0=1 and their F_1 values are 0 and 1 respectively. | No DOI | Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.02526v1\n- Public source: https://arxiv.org/pdf/2610.02526v1#page=15\n- Source location: Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p. 43 and §9.1, p. 47.\n- Note location: Theorem 2, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers 1≤k≤m the image of Ω_m under ω ↦ (F_1(ω),…,F_k(ω)) has cardinality (m−k+2)(2^k−1)−k+1. | No DOI | Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Computes the exact profile quotient at every horizon.",
+    "references": [
+      "https://arxiv.org/abs/2610.02526v1",
+      "https://arxiv.org/pdf/2610.02526v1#page=15"
+    ],
+    "request": 3012,
+    "request_kind": "formalization",
+    "source_digest": "64c81f1432e194a63205131fc5a2ae85200001e391ffc85455465ec67353dac0",
+    "state": "preparing",
+    "statement": "For integers 1≤k≤m the image of Ω_m under ω ↦ (F_1(ω),…,F_k(ω)) has cardinality (m−k+2)(2^k−1)−k+1.",
+    "target": null,
+    "title": "[Formalization] For integers 1≤k≤m the image of Ω_m under ω ↦ (F_1(ω),…,F_k(ω)) has cardinality (m−k+2)(2^k−1)−k+1. | No DOI | Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Define the coherent query model including adaptive algorithms with a worst-case budget and final classical strategy labels. Justify the fixed-round pure-state representation, including deferred measurements and inactive rounds.\n- [ ] Construct the group promise and sign game with Walsh tests and shared auxiliary vectors. Prove dimension bounds, padding, negative transpose, security after arbitrary replica aggregation, and the two-query reversible entry simulation on all addresses.\n- [ ] Prove the uniform-promise second moment $L/(4k)$, cancellation via Walsh orthogonality and the value witnesses on at least $63/64$ of inputs. Prove the incorrect-group fraction at most $1/14$ on good successful outputs including ties, and mean group success at least $39/64$ on the **full** input set.\n- [ ] Prove the relation argument for the entire decoded list. Show both endpoint–group marginals are uniform, the mean real overlap drops by at least $1/200$, and per-query progress changes by at most $2\\sqrt H$ for $H=(b-1)(L/2)(L/2+1)$. The Boolean decision theorem alone does not give recovery with errors.\n- [ ] Establish $k\\sqrt H/800$ in the construction range or an equally strong asymptotic bound, the power-of-two rounding and the unique-mark fallback. Cover $L=2$, $M=2$, both transition points and both matrix orientations.\n- [ ] Check the joint lower bound and square consequence without assuming the reduction, an unproved direct sum principle, new axioms or placeholders. Return merged PR, declarations and actual repository acceptance evidence to Research.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.39580v1#page=30",
+      "https://arxiv.org/pdf/2612.39580v1#page=4",
+      "https://arxiv.org/pdf/2612.39580v1#page=6",
+      "https://doi.org/10.1006/jcss.2002.1826",
+      "https://github.com/the-omega-institute/trureturing-research/issues/330",
+      "https://github.com/the-omega-institute/trureturing/blob/dffb7833ec0aa83d5b01cd0e7d17438987fc739a/D5/S3/Quantum/Dynamics/SymmetricHypercubeWalk/Walk.lean#L66-L164"
+    ],
+    "request": 3013,
+    "request_kind": "formalization",
+    "source_digest": "170ca794a5c57f669acf755e0daf824d7dace1d7dcf1a1aeda0f92f2e37ce0fe",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Quantum query lower bound for approximate zero-sum equilibria, including quadratic cost at gap 1/n in square sign games",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.02526v1\n- Public source: https://arxiv.org/pdf/2610.02526v1#page=15\n- Source location: Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p. 43 and §9.1, p. 47.\n- Note location: Theorem 2 proof and Corollary 3, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2 proof and Corollary 3, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For 1≤k≤m set q=m−k+1. The fibres of the first k counts on Ω_m equal the fibres of the list c_i=max(q−1,d_1,…,d_i). For each oc… | No DOI | Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Determines the ambiguity of each observed vector.",
+    "references": [
+      "https://arxiv.org/abs/2610.02526v1",
+      "https://arxiv.org/pdf/2610.02526v1#page=15"
+    ],
+    "request": 3014,
+    "request_kind": "formalization",
+    "source_digest": "bbb8ea9c7ff72e8c7541fdf7ccc668df5db3e15e0fce98a9cf11bcc636f98ff2",
+    "state": "preparing",
+    "statement": "For 1≤k≤m set q=m−k+1. The fibres of the first k counts on Ω_m equal the fibres of the list c_i=max(q−1,d_1,…,d_i). For each occurring list let a count entries equal to q−1 and S be the set of larger entries. Its fibre has size binom(q,a) if S is nonempty, 1 if the list is empty and binom(q+1,a)−1 otherwise.",
+    "target": null,
+    "title": "[Formalization] For 1≤k≤m set q=m−k+1. The fibres of the first k counts on Ω_m equal the fibres of the list c_i=max(q−1,d_1,…,d_i). For each oc… | No DOI | Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.02526v1\n- Public source: https://arxiv.org/pdf/2610.02526v1#page=15\n- Source location: Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p. 43 and §9.1, p. 47.\n- Note location: §3, last paragraph, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, last paragraph, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For 1≤k≤m the least number of labels assigned to Ω_m from which one can recover all F_t for t≤k, or alternatively all legal sit… | No DOI | Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives a matching lower and upper bound for both kinds of information.",
+    "references": [
+      "https://arxiv.org/abs/2610.02526v1",
+      "https://arxiv.org/pdf/2610.02526v1#page=15"
+    ],
+    "request": 3015,
+    "request_kind": "formalization",
+    "source_digest": "f71c45b475d5646e0dbb34099254ddf63654ec4af3a12bd2b91f686ca21f5dfe",
+    "state": "preparing",
+    "statement": "For 1≤k≤m the least number of labels assigned to Ω_m from which one can recover all F_t for t≤k, or alternatively all legal site-word sets W_t for t≤k, is (m−k+2)(2^k−1)−k+1 in either model.",
+    "target": null,
+    "title": "[Formalization] For 1≤k≤m the least number of labels assigned to Ω_m from which one can recover all F_t for t≤k, or alternatively all legal sit… | No DOI | Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.02526v1\n- Public source: https://arxiv.org/pdf/2610.02526v1#page=15\n- Source location: Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p. 43 and §9.1, p. 47.\n- Note location: Corollary 4, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For 1≤k≤m the matrix with rows Ω_m and columns F_0,…,F_k has determinant one on the ordered rows empty,(m−1),…,(m−k). For 1≤r≤k… | No DOI | Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates profile-specific linear dimension from the label count and aggregate scalar realization.",
+    "references": [
+      "https://arxiv.org/abs/2610.02526v1",
+      "https://arxiv.org/pdf/2610.02526v1#page=15"
+    ],
+    "request": 3016,
+    "request_kind": "formalization",
+    "source_digest": "0d9c874c764eec4643d4fddb7b8d6848fee89c51ef496e7e1f5c168f7bdda82d",
+    "state": "preparing",
+    "statement": "For 1≤k≤m the matrix with rows Ω_m and columns F_0,…,F_k has determinant one on the ordered rows empty,(m−1),…,(m−k). For 1≤r≤k row r minus row r−1 vanishes in columns t<r and equals 1 at t=r. The least inner dimension of a factorization of the whole matrix over every field is k+1.",
+    "target": null,
+    "title": "[Formalization] For 1≤k≤m the matrix with rows Ω_m and columns F_0,…,F_k has determinant one on the ordered rows empty,(m−1),…,(m−k). For 1≤r≤k… | No DOI | Definitions 3–4, pp. 9–10, Theorem 2, p. 11, Definition 6, p. 14, Remark 1, p. 15, Definition 19, p.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Prove an array prefix invariant for the frozen fold. Relate the independent maxima and the role swap to the recurrences. Legal lookups never use the default. Preserve the order $s_3=a,s_2=b,s_1=c$ and integer subtraction.\n- [ ] Establish the even and odd block induction, including attainment of a pair maximizing the first coordinate and minimizing the second simultaneously. **Use signed arithmetic** after removing the common baseline. Normalized crossing candidates can be negative.\n- [ ] Cover close gaps, the two-move auxiliary result and the large third move $c\\ge2b$, including all terminal heaps and equality boundaries.\n- [ ] In the intermediate range $a\\le d=c-b<b$ prove comparability of the shifted profiles using the strict width-$a$ sum interval and divisibility of the second coordinate. Check nonpositive translated indices, ties and $r+d=b$. Prove both the upper bound on candidates and attainment of each winning new entry via the crossing $b$ move. The indices $b-id$ describe outcomes and do not enlarge the legal set.\n- [ ] Conclude the exact universal DF16 statement without extra assumptions, placeholders or new axioms. Check the disjunction at $b=2a$, $c=a+b$ and $c=2b$. The control $(6,13,17)$ at heap 76 has $Z=5$ and pair $(40,36)$ and lies outside the hypotheses.\n- [ ] Link merged declarations, actual Lean checks and repository acceptance back to Research. Record any separate official Lean4Human verification only when confirmed.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2510.24280v2#page=12",
+      "https://github.com/lean4human/L4H-20261211-061833-6285-TwoMoveZeroSumScoresEqualAntagonisticPayoffDifferences/pull/3",
+      "https://github.com/lean4human/L4H-20261211-061903-DF16-ZeroSumAndAntagonisticPlayInThreeMoveSubtractionGames/blob/7c44033a91575848a9862e68d048fce8dba7de32/lean/targets/proposition/Target.lean",
+      "https://github.com/the-omega-institute/trureturing-research/issues/331",
+      "https://github.com/the-omega-institute/trureturing/blob/0ff0a4597a22fe55afe4a3ee9f9178e364f824ce/D5/S0/Certificates/SelfInterestConventionDeviationGain.lean#L208-L220",
+      "https://github.com/the-omega-institute/trureturing/blob/0ff0a4597a22fe55afe4a3ee9f9178e364f824ce/D5/S0/Certificates/SelfInterestConventionDeviationGain.lean#L40-L65",
+      "https://github.com/the-omega-institute/trureturing/issues/45795",
+      "https://github.com/the-omega-institute/trureturing/pull/6780",
+      "https://github.com/the-omega-institute/trureturing/pull/8538"
+    ],
+    "request": 3017,
+    "request_kind": "formalization",
+    "source_digest": "c8e815b5153b967ccfacc8e960c9b8fc34300610398e6af034efbbf5f52cb198",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] DF16 — prove Bhagat–Kulkarni–Larsson–Murali Conjecture 16 for all three-move subtraction games in the stated range",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.00906v1\n- Public source: https://arxiv.org/pdf/2612.00906v1#page=3\n- Source location: §1, p. 3, summary (3), first bullet and §6.1, Theorem 6.1, p. 14\n- Note location: Theorem 1 and its proof, pp. 1–2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and its proof, pp. 1–2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For odd prime power q, characteristic-two division ring k and GL₃(F_q) permuting P=PG(2,q), put A_X={f in k^P vanishing on X}. For every nonempty proper X and inva… | No DOI | §1, p. 3, summary (3), first bullet and §6.1, Theorem 6.1, p. 14” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Combines the existing difference and restriction lemmas into the full classification beyond the existential lower bound.",
+    "references": [
+      "https://arxiv.org/abs/2612.00906v1",
+      "https://arxiv.org/pdf/2612.00906v1#page=3"
+    ],
+    "request": 3018,
+    "request_kind": "formalization",
+    "source_digest": "3608dc8d2f48f0a3c08e10edab3083b5bc83bf16098e6cf77e43ce3de9851ff0",
+    "state": "preparing",
+    "statement": "For odd prime power q, characteristic-two division ring k and GL₃(F_q) permuting P=PG(2,q), put A_X={f in k^P vanishing on X}. For every nonempty proper X and invariant W, d(W,A_X) is 0 at W=0, 1 at the constants and |X| otherwise. For a line L precisely zero and constants have d(W,A_L)≤q.",
+    "target": null,
+    "title": "[Formalization] For odd prime power q, characteristic-two division ring k and GL₃(F_q) permuting P=PG(2,q), put A_X={f in k^P vanishing on X}. For every nonempty proper X and inva… | No DOI | §1, p. 3, summary (3), first bullet and §6.1, Theorem 6.1, p. 14",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/jackryan225/almost-invariant-subspaces/blob/0c127b8328bbb5cf8d46bcf3610044418b0bdf51/REMARKS.md\n- Source location: Remark B1, final paragraph on q=2\n- Note location: Proposition 3, pp. 2–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3, pp. 2–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For even prime power q and characteristic-two division ring k, in the GL₃(F_q) permutation module on PG(2,q) let W span all differences of line indicators. For every line L with vanishing space … | No DOI | Remark B1, final paragraph on q=2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Explains failure of this scalar construction at every even order.",
+    "references": [
+      "https://github.com/jackryan225/almost-invariant-subspaces/blob/0c127b8328bbb5cf8d46bcf3610044418b0bdf51/REMARKS.md"
+    ],
+    "request": 3019,
+    "request_kind": "formalization",
+    "source_digest": "ce018bd37ac5984efb5573e03fbcf6c12b39a0f6e2fce5c7b44b0f09919945b6",
+    "state": "preparing",
+    "statement": "For even prime power q and characteristic-two division ring k, in the GL₃(F_q) permutation module on PG(2,q) let W span all differences of line indicators. For every line L with vanishing space A_L, W is invariant, d(W,A_L)=q and d(A_L,W)≤q²−q+1.",
+    "target": null,
+    "title": "[Formalization] For even prime power q and characteristic-two division ring k, in the GL₃(F_q) permutation module on PG(2,q) let W span all differences of line indicators. For every line L with vanishing space … | No DOI | Remark B1, final paragraph on q=2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.00906v1\n- Public source: https://arxiv.org/pdf/2612.00906v1#page=3\n- Source location: §1, p. 3, summary (3), first bullet and §6.1, Theorem 6.1, p. 14\n- Note location: Corollaries 4 and 6, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollaries 4 and 6, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any division ring k, prime power q, q≤r<q²+q and X of size r+1 containing a line of PG(2,q), the GL₃(F_q) orbit of its vanishing space A_X has pairwise directe… | No DOI | §1, p. 3, summary (3), first bullet and §6.1, Theorem 6.1, p. 14” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the even-order lower bound under the finite-sum requirement.",
+    "references": [
+      "https://arxiv.org/abs/2612.00906v1",
+      "https://arxiv.org/pdf/2612.00906v1#page=3"
+    ],
+    "request": 3020,
+    "request_kind": "formalization",
+    "source_digest": "b5a0e4a59934b434a969a651507478aeb2f8ea594ffb8202fb38d7dc1ae03cf9",
+    "state": "preparing",
+    "statement": "For any division ring k, prime power q, q≤r<q²+q and X of size r+1 containing a line of PG(2,q), the GL₃(F_q) orbit of its vanishing space A_X has pairwise directed distance ≤r. Zero is the unique invariant finite sum of nonempty finite intersections of members satisfying d(W,A_X)≤r and d(A_X,0)=q²+q−r.",
+    "target": null,
+    "title": "[Formalization] For any division ring k, prime power q, q≤r<q²+q and X of size r+1 containing a line of PG(2,q), the GL₃(F_q) orbit of its vanishing space A_X has pairwise directe… | No DOI | §1, p. 3, summary (3), first bullet and §6.1, Theorem 6.1, p. 14",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.00906v1\n- Public source: https://arxiv.org/pdf/2612.00906v1#page=3\n- Source location: §1, p. 3, summary (3), first bullet and §6.1, Theorem 6.1, p. 14\n- Note location: Corollaries 5 and 6, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollaries 5 and 6, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For q a prime power, odd if char k=2, k a division ring and q≤r<q²+q, the orbit of the vanishing space A_X of any r+1 points containing a line of PG(2,q) under GL₃… | No DOI | §1, p. 3, summary (3), first bullet and §6.1, Theorem 6.1, p. 14” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives intermediate radii without assuming monotonicity.",
+    "references": [
+      "https://arxiv.org/abs/2612.00906v1",
+      "https://arxiv.org/pdf/2612.00906v1#page=3"
+    ],
+    "request": 3021,
+    "request_kind": "formalization",
+    "source_digest": "3958efe3b159c65b1f4b3fe7ae74a3c0de8c5045b68e101db1674b89d22b53a5",
+    "state": "preparing",
+    "statement": "For q a prime power, odd if char k=2, k a division ring and q≤r<q²+q, the orbit of the vanishing space A_X of any r+1 points containing a line of PG(2,q) under GL₃(F_q), augmented by coordinate signs if char k≠2, has pairwise directed distance ≤r and every invariant W with d(W,A_X)≤r satisfies d(A_X,W)=q²+q−r.",
+    "target": null,
+    "title": "[Formalization] For q a prime power, odd if char k=2, k a division ring and q≤r<q²+q, the orbit of the vanishing space A_X of any r+1 points containing a line of PG(2,q) under GL₃… | No DOI | §1, p. 3, summary (3), first bullet and §6.1, Theorem 6.1, p. 14",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.00906v1\n- Public source: https://arxiv.org/pdf/2612.00906v1#page=11\n- Source location: Theorem 5.2, p. 11 and §1, summary (3), p. 3\n- Note location: Corollaries 5 and 6, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollaries 5 and 6, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each division ring k let B_k(r) be the least uniform b for finite groups acting linearly on finite-dimensional k-spaces and A with d(A,gA)≤r for all g, guaranteeing invariant W wi… | No DOI | Theorem 5.2, p. 11 and §1, summary (3), p. 3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Combines the intermediate examples, prime interval and upper bound into a sharp asymptotic.",
+    "references": [
+      "https://arxiv.org/abs/2612.00906v1",
+      "https://arxiv.org/pdf/2612.00906v1#page=11"
+    ],
+    "request": 3022,
+    "request_kind": "formalization",
+    "source_digest": "4ab8cf1f174d84dcd2deba6c1fac9b1a7450c644b6f5c0f429b9be334adfc06c",
+    "state": "preparing",
+    "statement": "For each division ring k let B_k(r) be the least uniform b for finite groups acting linearly on finite-dimensional k-spaces and A with d(A,gA)≤r for all g, guaranteeing invariant W with d(W,A)≤r and d(A,W)≤b. Then B_k(r)/r² tends to 1 through positive integers.",
+    "target": null,
+    "title": "[Formalization] For each division ring k let B_k(r) be the least uniform b for finite groups acting linearly on finite-dimensional k-spaces and A with d(A,gA)≤r for all g, guaranteeing invariant W wi… | No DOI | Theorem 5.2, p. 11 and §1, summary (3), p. 3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/math14173052\n- Public source: https://doi.org/10.3390/math14173052\n- Source location: Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19\n- Note location: §2, Theorem 1, pp. 2–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Theorem 1, pp. 2–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let σ permute K≥3 indices with all cycle lengths ≥3. Let L be the largest length, O the number of indices in odd cycles, n≥2+max(L,O), N=bi… | DOI:10.3390/math14173052 | Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Proves extremality and the rank lower bound even with labels shared across cycles.",
+    "references": [
+      "https://doi.org/10.3390/math14173052"
+    ],
+    "request": 3023,
+    "request_kind": "formalization",
+    "source_digest": "d4e4615d6845d300eb6f7586018b8bcf120e22a9edaccc424f94c9ae1fed0e7f",
+    "state": "preparing",
+    "statement": "Let σ permute K≥3 indices with all cycle lengths ≥3. Let L be the largest length, O the number of indices in odd cycles, n≥2+max(L,O), N=binom(n,2), m=N+K. Use columns a,b and labels c_i outside them, distinct within each cycle and jointly distinct on odd cycles. Use one row of singletons per unordered column pair, plus rows i with singleton c_i and pairs ((i,a),(σ(i),b)). This simple array attains z(m,n)=2N+K, avoids W1, W2′, W3 and complementary pairs, has exactly the predecessor and successor arcs, and has real bilinear SOS rank 2m.",
+    "target": null,
+    "title": "[Formalization] Let σ permute K≥3 indices with all cycle lengths ≥3. Let L be the largest length, O the number of indices in odd cycles, n≥2+max(L,O), N=bi… | DOI:10.3390/math14173052 | Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/math14173052\n- Public source: https://doi.org/10.3390/math14173052\n- Source location: Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19\n- Note location: §2, Corollary 2, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Corollary 2, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every nonempty finite list of lengths ≥3 occurs as exactly the bidirected cycle components on a simple limited irreducible array avoiding W… | DOI:10.3390/math14173052 | Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives simultaneous realization and a uniform width for bounded even lengths.",
+    "references": [
+      "https://doi.org/10.3390/math14173052"
+    ],
+    "request": 3024,
+    "request_kind": "formalization",
+    "source_digest": "3dedeeb81b65e84c42164890c3bb5885f5540872ed618fb9d144607dbeb9afb4",
+    "state": "preparing",
+    "statement": "Every nonempty finite list of lengths ≥3 occurs as exactly the bidirected cycle components on a simple limited irreducible array avoiding W1, W2′, W3 and complementary pairs. Theorem 1 permits k+2 columns for one length k and L+2 columns for any number of even cycles of lengths at most L.",
+    "target": null,
+    "title": "[Formalization] Every nonempty finite list of lengths ≥3 occurs as exactly the bidirected cycle components on a simple limited irreducible array avoiding W… | DOI:10.3390/math14173052 | Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19",
+    "translations": {}
   }
 ]

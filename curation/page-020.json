@@ -1,0 +1,1828 @@
+[
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/math14173052\n- Public source: https://doi.org/10.3390/math14173052\n- Source location: Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19\n- Note location: §3, Two columns, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Two columns, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For k≥3, in the (k+1) by 2 array with sole singleton (*,a) and pairs e_i=((i,a),(i+1,b)) modulo k, e_i points to e_j if and only if j=i±1 m… | DOI:10.3390/math14173052 | Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Completes the arc classification beyond the existence of an injected cycle.",
+    "references": [
+      "https://doi.org/10.3390/math14173052"
+    ],
+    "request": 3025,
+    "request_kind": "formalization",
+    "source_digest": "0b8bd4be09d60f3aae72202d2b602f9e9d6f2f4eace9fc5a0f9bb12eebf0a35f",
+    "state": "preparing",
+    "statement": "For k≥3, in the (k+1) by 2 array with sole singleton (*,a) and pairs e_i=((i,a),(i+1,b)) modulo k, e_i points to e_j if and only if j=i±1 modulo k.",
+    "target": null,
+    "title": "[Formalization] For k≥3, in the (k+1) by 2 array with sole singleton (*,a) and pairs e_i=((i,a),(i+1,b)) modulo k, e_i points to e_j if and only if j=i±1 m… | DOI:10.3390/math14173052 | Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Define a causal instrument tree or equivalent isometric model with retained classical records, input arrival and delivery cuts. Derive the input-independent history probabilities and the post-call overlap telescope from exactness and the model. Charge preprocessing to round one.\n- [ ] For finite trees derive the symmetric-sector response and prove the positive Choi test with marginal $I/d$ and eigenvalue $b+d-1$. Deduce the per-batch bound $(d-1)(b+d)$. Show the first actual call contributes one additional unit under the design average. Sum the actual costs. Derive the singleton and worst-case corollaries.\n- [ ] Extend to almost-surely terminating trees as in the source, using the unfinished-overlap and prefix replacement estimates or an equivalent proof. Handle infinite mean and avoid assuming a uniform local mean bound. Keep the full oracle correctness quantifier even when measuring cost on a finite design.\n- [ ] Provide a compiling, axiom-audited proof through the repository's normal checks. Derive the query response and cost inequalities internally. No placeholder, unproved physical bound, fixed round budget or condition on a successful postselection.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2209.02907v5#page=2",
+      "https://arxiv.org/pdf/2405.07625v4#page=3",
+      "https://arxiv.org/pdf/2610.12664v1#page=26",
+      "https://arxiv.org/pdf/2612.39346v1#page=1",
+      "https://github.com/the-omega-institute/trureturing-research/issues/333",
+      "https://github.com/the-omega-institute/trureturing/blob/2390a7c0dd5bfb32259d119064e817279cfcd389/D5/S3/Quantum/Foundation/FiniteKrausChannel.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/2390a7c0dd5bfb32259d119064e817279cfcd389/D5/S3/Quantum/Foundation/FiniteKrausRepresentation.lean"
+    ],
+    "request": 3026,
+    "request_kind": "formalization",
+    "source_digest": "1bdb1c18dc9ed8b071be69c7ad65e43e6c978f1500cdac33fafc79d940bbff36",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Expected forward-query lower bound for adaptive online unitary inversion across arbitrary batches",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/math14173052\n- Public source: https://doi.org/10.3390/math14173052\n- Source location: Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19\n- Note location: §3, A single directed cycle, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, A single directed cycle, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every k≥3 the square (k+1)-row array with last row empty, singletons (i,b_i) and pairs ((i,a),(i+1,b_i)) modulo k is simple, avoids W1,… | DOI:10.3390/math14173052 | Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Isolates a cycle with no reverse arcs.",
+    "references": [
+      "https://doi.org/10.3390/math14173052"
+    ],
+    "request": 3027,
+    "request_kind": "formalization",
+    "source_digest": "9b9a48a7da6e86bcbbb69fb77b0966131b8c8cf7a5168a0bdb552693708fa3c5",
+    "state": "preparing",
+    "statement": "For every k≥3 the square (k+1)-row array with last row empty, singletons (i,b_i) and pairs ((i,a),(i+1,b_i)) modulo k is simple, avoids W1, W2′, W3 and complementary pairs, has precisely the forward cycle as its dependency graph, and has real bilinear SOS rank 2k.",
+    "target": null,
+    "title": "[Formalization] For every k≥3 the square (k+1)-row array with last row empty, singletons (i,b_i) and pairs ((i,a),(i+1,b_i)) modulo k is simple, avoids W1,… | DOI:10.3390/math14173052 | Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.11093v1\n- Public source: https://arxiv.org/abs/2609.11093v1\n- Source location: arXiv:2609.11093v1, Fig. 3, p. 9 (16 rows) and Fig. 4, p. 10 (20 rows)\n- Note location: §4, Corollary 3, p. 4, rows 1–2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, Corollary 3, p. 4, rows 1–2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The certified full ranks 43 and 53 imply rank seven for the subfamilies retaining (1,1) and respectively pairs {4,5,15,18,20,21} and {2,7,8,16,24,26}. These … | No DOI | arXiv:2609.11093v1, Fig. 3, p. 9 (16 rows) and Fig. 4, p. 10 (20 rows)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the displayed certified ranks to the dependency question by exact deletion and cell checks.",
+    "references": [
+      "https://arxiv.org/abs/2609.11093v1"
+    ],
+    "request": 3028,
+    "request_kind": "formalization",
+    "source_digest": "9c1f642c0b985bcf6a684ed756d65a527740802f208d8345cbf16c0d8d6bc77f",
+    "state": "preparing",
+    "statement": "The certified full ranks 43 and 53 imply rank seven for the subfamilies retaining (1,1) and respectively pairs {4,5,15,18,20,21} and {2,7,8,16,24,26}. These give cycles (5,20,18) and (7,8,16,24). The extraction is a deduction from the arrays. Each retained array is simple and irreducible, avoids W1, W2′ and W3 and has no complementary pairs.",
+    "target": null,
+    "title": "[Formalization] The certified full ranks 43 and 53 imply rank seven for the subfamilies retaining (1,1) and respectively pairs {4,5,15,18,20,21} and {2,7,8,16,24,26}. These … | No DOI | arXiv:2609.11093v1, Fig. 3, p. 9 (16 rows) and Fig. 4, p. 10 (20 rows)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.20071v1\n- Public source: https://arxiv.org/abs/2609.20071v1\n- Source location: arXiv:2609.20071v1, Fig. 4, p. 12, 14 by 6 panel\n- Note location: §4, Corollary 3, p. 4, row 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, Corollary 3, p. 4, row 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Rank 56 implies rank 33 after retaining all 28 singletons and pairs 1,12,15,20,26. The retained array has a maximum base and cycle (12,26,20), by direct inspection of the retained… | No DOI | arXiv:2609.20071v1, Fig. 4, p. 12, 14 by 6 panel” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the displayed certified ranks to the dependency question by exact deletion and cell checks.",
+    "references": [
+      "https://arxiv.org/abs/2609.20071v1"
+    ],
+    "request": 3029,
+    "request_kind": "formalization",
+    "source_digest": "de9e55b99d1671714bed051df2cf94584ec6b30574c6050c117505b0ab83893c",
+    "state": "preparing",
+    "statement": "Rank 56 implies rank 33 after retaining all 28 singletons and pairs 1,12,15,20,26. The retained array has a maximum base and cycle (12,26,20), by direct inspection of the retained cells. Each retained array is simple and irreducible, avoids W1, W2′ and W3 and has no complementary pairs.",
+    "target": null,
+    "title": "[Formalization] Rank 56 implies rank 33 after retaining all 28 singletons and pairs 1,12,15,20,26. The retained array has a maximum base and cycle (12,26,20), by direct inspection of the retained… | No DOI | arXiv:2609.20071v1, Fig. 4, p. 12, 14 by 6 panel",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.05442v1\n- Public source: https://arxiv.org/abs/2610.05442v1\n- Source location: arXiv:2610.05442v1, Lemma 2.3, p. 5 and Proposition 5.7, p. 15\n- Note location: §4, Corollary 3, p. 4, row 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, Corollary 3, p. 4, row 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Rank 43 and heredity imply rank nine on the singleton (6,3) in one-based coordinates and pairs 4,5,13,14,17,19,20,21 in printed order. These yield the six-cycle (5,2… | No DOI | arXiv:2610.05442v1, Lemma 2.3, p. 5 and Proposition 5.7, p. 15” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the displayed certified ranks to the dependency question by exact deletion and cell checks.",
+    "references": [
+      "https://arxiv.org/abs/2610.05442v1"
+    ],
+    "request": 3030,
+    "request_kind": "formalization",
+    "source_digest": "ff49d6fb171bfdec1cae6d32552247da6e197eafdc031734df69436e603a8a2d",
+    "state": "preparing",
+    "statement": "Rank 43 and heredity imply rank nine on the singleton (6,3) in one-based coordinates and pairs 4,5,13,14,17,19,20,21 in printed order. These yield the six-cycle (5,21,19,20,14,17). Each retained array is simple and irreducible, avoids W1, W2′ and W3 and has no complementary pairs.",
+    "target": null,
+    "title": "[Formalization] Rank 43 and heredity imply rank nine on the singleton (6,3) in one-based coordinates and pairs 4,5,13,14,17,19,20,21 in printed order. These yield the six-cycle (5,2… | No DOI | arXiv:2610.05442v1, Lemma 2.3, p. 5 and Proposition 5.7, p. 15",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.37757v3\n- Public source: https://arxiv.org/pdf/2611.37757v3\n- Source location: §9, Question 9.5, p. 26 (order question motivating the sharper bound)\n- Note location: Theorem 1, p. 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, p. 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer m≥1 the least nonnegative k with χ_P(K_{m,m} ∨ K_k)=k+2 is at most 2m−2. | No DOI | §9, Question 9.5, p. 26 (order question motivating the sharper bound)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Replaces the formal upper bound 42m by 2m−2.",
+    "references": [
+      "https://arxiv.org/abs/2611.37757v3",
+      "https://arxiv.org/pdf/2611.37757v3"
+    ],
+    "request": 3031,
+    "request_kind": "formalization",
+    "source_digest": "5467f1175664f641abe55cbc8d3aba8835a05deca5168615d58ae87ceee11770",
+    "state": "preparing",
+    "statement": "For every integer m≥1 the least nonnegative k with χ_P(K_{m,m} ∨ K_k)=k+2 is at most 2m−2.",
+    "target": null,
+    "title": "[Formalization] For every integer m≥1 the least nonnegative k with χ_P(K_{m,m} ∨ K_k)=k+2 is at most 2m−2. | No DOI | §9, Question 9.5, p. 26 (order question motivating the sharper bound)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.37757v3\n- Public source: https://arxiv.org/pdf/2611.37757v3\n- Source location: §9, Question 9.5, p. 26 (balanced case motivating the extension)\n- Note location: Theorem 2, pp. 1–2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, pp. 1–2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite simple graph G of order n and chromatic number q≥2, every integer k≥(q−1)n−q satisfies χ_P(G ∨ K_k)=k+q. | No DOI | §9, Question 9.5, p. 26 (balanced case motivating the extension)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the weighted strategy to arbitrary optimal colourings and all clique sizes in the stated range.",
+    "references": [
+      "https://arxiv.org/abs/2611.37757v3",
+      "https://arxiv.org/pdf/2611.37757v3"
+    ],
+    "request": 3032,
+    "request_kind": "formalization",
+    "source_digest": "86fd7128a029a714cb4e82528fa9962ed9b99e7658e8e0b399e4938d6b338c44",
+    "state": "preparing",
+    "statement": "For every finite simple graph G of order n and chromatic number q≥2, every integer k≥(q−1)n−q satisfies χ_P(G ∨ K_k)=k+q.",
+    "target": null,
+    "title": "[Formalization] For every finite simple graph G of order n and chromatic number q≥2, every integer k≥(q−1)n−q satisfies χ_P(G ∨ K_k)=k+q. | No DOI | §9, Question 9.5, p. 26 (balanced case motivating the extension)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.37757v3\n- Public source: https://arxiv.org/pdf/2611.37757v3\n- Source location: §9, Question 9.5, p. 26 (balanced case motivating the extension)\n- Note location: Corollary 3, pp. 2–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, pp. 2–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a complete q-partite graph G with q≥2 nonempty parts, order n and second largest part size s counting ties, the least nonnegative k with χ_P(G ∨ K_k)=k+q exist… | No DOI | §9, Question 9.5, p. 26 (balanced case motivating the extension)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Generalizes the two-side obstruction to unequal multipartite graphs and gives the order for fixed q equal parts.",
+    "references": [
+      "https://arxiv.org/abs/2611.37757v3",
+      "https://arxiv.org/pdf/2611.37757v3"
+    ],
+    "request": 3033,
+    "request_kind": "formalization",
+    "source_digest": "30264e0256a9c9a4ff83549a8e3a85b061d394b43c9bc381ebc449908039f09c",
+    "state": "preparing",
+    "statement": "For a complete q-partite graph G with q≥2 nonempty parts, order n and second largest part size s counting ties, the least nonnegative k with χ_P(G ∨ K_k)=k+q exists and lies between max{0,s−q} and (q−1)n−q. For fixed q and all q parts of size m≥1 this minimum is Θ(m) as m tends to infinity.",
+    "target": null,
+    "title": "[Formalization] For a complete q-partite graph G with q≥2 nonempty parts, order n and second largest part size s counting ties, the least nonnegative k with χ_P(G ∨ K_k)=k+q exist… | No DOI | §9, Question 9.5, p. 26 (balanced case motivating the extension)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/72c53dd50967ac7166f7d31bf79be95174ec5bc6/seq/A117/A117187.seq#L8\n- Source location: A117187 revision 9, Formula, line 8\n- Note location: Section 1, paragraph before Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1, paragraph before Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n ≥ 0 and m = ⌊n/2⌋, the parity-selected A117187 binomial sum is ∑_{j=0}^{2m+1} binom(j,m+1) = binom(2m+2,m). | No DOI | A117187 revision 9, Formula, line 8” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the independently printed binomial definition to the formalized series coefficients.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/72c53dd50967ac7166f7d31bf79be95174ec5bc6/seq/A117/A117187.seq#L8"
+    ],
+    "request": 3034,
+    "request_kind": "formalization",
+    "source_digest": "907b3cb9024fc08e9287f413a33107fe857633f47427eea980d54ac0b471bbae",
+    "state": "preparing",
+    "statement": "For n ≥ 0 and m = ⌊n/2⌋, the parity-selected A117187 binomial sum is ∑_{j=0}^{2m+1} binom(j,m+1) = binom(2m+2,m).",
+    "target": null,
+    "title": "[Formalization] For n ≥ 0 and m = ⌊n/2⌋, the parity-selected A117187 binomial sum is ∑_{j=0}^{2m+1} binom(j,m+1) = binom(2m+2,m). | No DOI | A117187 revision 9, Formula, line 8",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Prove singleton success, arbitrary subset success, and the following test are equivalent. Require $c\\in R$, every $P_iR\\subseteq R$, and $W^r=0$ for $W^0=R$, $W^{k+1}=\\sum_i P_iAW^k$. Include singular $B$ and $r=0$. Do not assume fairness, triangularity, a common global target, or commutation.\n- [ ] Derive the unique fixed point per coset and the bound $\\min(2^r,\\binom{n+h}{n})-1$ on every strict run under success, with $h$ the first zero depth. Derive the separate sharp families for each bound as in the proof.\n- [ ] Check the two neighboring three-bit masks in the source, which admit different intermediate results from reversing the order. Cover the all-ones two-bit matrix whose square vanishes but a strict singleton loop exists. Compile and audit the theorem and its dependencies through normal repository checks.\n\nThe key necessity step uses the normal-form projection, then a maximal proper invariant subspace of the stabilized space and a state of minimal remaining strict height outside it. Sufficiency ranks sorted residual depths. Inspect [Newman](https://github.com/the-omega-institute/trureturing/blob/2390a7c0dd5bfb32259d119064e817279cfcd389/D5/S0/Rewriting/Newman.lean) and [NormalFormConfluence](https://github.com/the-omega-institute/trureturing/blob/2390a7c0dd5bfb32259d119064e817279cfcd389/D5/S0/Rewriting/NormalFormConfluence.lean) for the existing relation API. Restrict claims to the selector states. Interleaved execution of selected operators and unrestricted nonlinear rewriting are outside this theorem.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/1104.4039v4#page=9",
+      "https://arxiv.org/pdf/1510.05452v3#page=6",
+      "https://github.com/the-omega-institute/trureturing-books/blob/9248e195df71e457ff7211cb5c5586e5e8f8f3e3/books/quantum-geometry/en/ch38-s49-fractal-homoiconic-unit-cell-automaton-vs-classical-ca-and-rule110.md#L259-L264",
+      "https://github.com/the-omega-institute/trureturing-research/issues/334",
+      "https://github.com/the-omega-institute/trureturing/blob/2390a7c0dd5bfb32259d119064e817279cfcd389/D5/S0/Rewriting/Newman.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/2390a7c0dd5bfb32259d119064e817279cfcd389/D5/S0/Rewriting/NormalFormConfluence.lean",
+      "https://github.com/the-omega-institute/trureturing/issues/46049"
+    ],
+    "request": 3035,
+    "request_kind": "formalization",
+    "source_digest": "4af7639b73a614b227fa1898cc26a760322892eb536f52241480fd074fcb91e3",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Characterize confluence and termination for affine block updates under arbitrary simultaneous schedules",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/72c53dd50967ac7166f7d31bf79be95174ec5bc6/seq/A117/A117187.seq#L5-L9\n- Source location: OEIS A117187 revision 9, lines 5–9, the d=2 sequence and posed relation. The generalization is in Theorem 2 of this note.\n- Note location: Theorem 2, first assertion and equation (4)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, first assertion and equation (4), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers d≥1, r,h≥0 set v_n=binom(2m+2,m) with m=⌊n/d⌋, and V the Q-space of tuples p_0,…,p_r in Q[n] of degree ≤h satisfyi… | No DOI | OEIS A117187 revision 9, lines 5–9, the d=2 sequence and posed relation. The generalization is in Th” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the full dimension formula, including the passage from eventual relations to every legal index.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/72c53dd50967ac7166f7d31bf79be95174ec5bc6/seq/A117/A117187.seq#L5-L9"
+    ],
+    "request": 3036,
+    "request_kind": "formalization",
+    "source_digest": "4de812169472eb8c4b8a9bc58310e6fdaff5a02dae85e067a19a020a4783f27b",
+    "state": "preparing",
+    "statement": "For integers d≥1, r,h≥0 set v_n=binom(2m+2,m) with m=⌊n/d⌋, and V the Q-space of tuples p_0,…,p_r in Q[n] of degree ≤h satisfying ∑_{j=0}^r p_j(n)v_{n−j}=0 for every n≥r. Requiring only eventual vanishing gives the same V. Its dimension is 0 for h=0 and max(0,r−3d+2) for h=1. For h≥2 it is 0 if r<d, k(h−2)+max(0,h−2(d−k)+1) if r=d+k with 0≤k<d, and h(r+1−d)+1−2d if r≥2d.",
+    "target": null,
+    "title": "[Formalization] For integers d≥1, r,h≥0 set v_n=binom(2m+2,m) with m=⌊n/d⌋, and V the Q-space of tuples p_0,…,p_r in Q[n] of degree ≤h satisfyi… | No DOI | OEIS A117187 revision 9, lines 5–9, the d=2 sequence and posed relation. The generalization is in Th",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/72c53dd50967ac7166f7d31bf79be95174ec5bc6/seq/A117/A117187.seq#L5-L9\n- Source location: OEIS A117187 revision 9, lines 5–9, the d=2 sequence and posed relation. The generalization is in Theorem 2 of this note.\n- Note location: Theorem 2, last assertions and following paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, last assertions and following paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For d≥1 and v_n=binom(2⌊n/d⌋+2,⌊n/d⌋), nonzero homogeneous recurrences with coefficients in Q[n] have minimum order d, with lea… | No DOI | OEIS A117187 revision 9, lines 5–9, the d=2 sequence and posed relation. The generalization is in Th” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Distinguishes sharpness and uniqueness from the already formalized existence of one recurrence.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/72c53dd50967ac7166f7d31bf79be95174ec5bc6/seq/A117/A117187.seq#L5-L9"
+    ],
+    "request": 3037,
+    "request_kind": "formalization",
+    "source_digest": "c2bd7913048075a052fcb255a17be4208627c16a2cb432bff8e25c9598b22021",
+    "state": "preparing",
+    "statement": "For d≥1 and v_n=binom(2⌊n/d⌋+2,⌊n/d⌋), nonzero homogeneous recurrences with coefficients in Q[n] have minimum order d, with least degree 2d at that order. At degree bounds 1 and 2 their minimum orders are respectively 3d−1 and 2d−1, each attaining dimension one. At d=2 every recurrence of order ≤3 and degree ≤2 is a rational scalar multiple of Mathar’s line 9 tuple.",
+    "target": null,
+    "title": "[Formalization] For d≥1 and v_n=binom(2⌊n/d⌋+2,⌊n/d⌋), nonzero homogeneous recurrences with coefficients in Q[n] have minimum order d, with lea… | No DOI | OEIS A117187 revision 9, lines 5–9, the d=2 sequence and posed relation. The generalization is in Th",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/72c53dd50967ac7166f7d31bf79be95174ec5bc6/seq/A117/A117187.seq#L6-L7\n- Source location: A117187 revision 9, Comments and first Formula; A117184 and A117186, Comments\n- Note location: Section 3 opening and Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3 opening and Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For T(n,k)=[x^n]g(x)f(x)^k with g=(1+x)C(x²)/√(1−4x²), the root of constant term 1, and f=xC(x²), the row-sum series is g/(1−f), and ∑_{k=0}^n T(n−k,k… | No DOI | A117187 revision 9, Comments and first Formula; A117184 and A117186, Comments” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the array and Bessel descriptions, including the one-row shift, to the formalized quotient.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/72c53dd50967ac7166f7d31bf79be95174ec5bc6/seq/A117/A117187.seq#L6-L7"
+    ],
+    "request": 3038,
+    "request_kind": "formalization",
+    "source_digest": "21ebf8fcbb45ce4ae116a7dee171d74e3a35e3f2df5ffddccd999dcdb3801a37",
+    "state": "preparing",
+    "statement": "For T(n,k)=[x^n]g(x)f(x)^k with g=(1+x)C(x²)/√(1−4x²), the root of constant term 1, and f=xC(x²), the row-sum series is g/(1−f), and ∑_{k=0}^n T(n−k,k)=a_n=T(n+1,1) for every n≥0, with T(0,1)=0. The exponential generating function of a_n is d/dz[I₁(2z)+I₂(2z)+I₃(2z)].",
+    "target": null,
+    "title": "[Formalization] For T(n,k)=[x^n]g(x)f(x)^k with g=(1+x)C(x²)/√(1−4x²), the root of constant term 1, and f=xC(x²), the row-sum series is g/(1−f), and ∑_{k=0}^n T(n−k,k… | No DOI | A117187 revision 9, Comments and first Formula; A117184 and A117186, Comments",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/72c53dd50967ac7166f7d31bf79be95174ec5bc6/seq/A117/A117186.seq#L5-L9\n- Source location: A117186 revision 12, Name and Formula lines 8–9\n- Note location: Corollary 3, equation (5) and proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, equation (5) and proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For all n≥0, q_n=[x^n](1+x)C(x²)/[(1−xC(x²))√(1−4x²)]=(3·2^n−binom(2⌈n/2⌉,⌈n/2⌉))/2=u_n+u_{n+1}, where u_j counts binary words of length j with strictly more ones than zeros. | No DOI | A117186 revision 12, Name and Formula lines 8–9” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the row-series coefficient bridge and the exact 2008 conjecture.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/72c53dd50967ac7166f7d31bf79be95174ec5bc6/seq/A117/A117186.seq#L5-L9"
+    ],
+    "request": 3039,
+    "request_kind": "formalization",
+    "source_digest": "fd986910ec7f0b657f8e324f35bb2d8581c051612e69a83fbd613148f4692e37",
+    "state": "preparing",
+    "statement": "For all n≥0, q_n=[x^n](1+x)C(x²)/[(1−xC(x²))√(1−4x²)]=(3·2^n−binom(2⌈n/2⌉,⌈n/2⌉))/2=u_n+u_{n+1}, where u_j counts binary words of length j with strictly more ones than zeros.",
+    "target": null,
+    "title": "[Formalization] For all n≥0, q_n=[x^n](1+x)C(x²)/[(1−xC(x²))√(1−4x²)]=(3·2^n−binom(2⌈n/2⌉,⌈n/2⌉))/2=u_n+u_{n+1}, where u_j counts binary words of length j with strictly more ones than zeros. | No DOI | A117186 revision 12, Name and Formula lines 8–9",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/72c53dd50967ac7166f7d31bf79be95174ec5bc6/seq/A117/A117186.seq#L10\n- Source location: A117186 revision 12, fourth Formula line, November 15, 2011\n- Note location: Corollary 3, equation (6)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, equation (6), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the offset-zero row sums q_n of Riordan array A117184 and every n≥4, −(n+1)q_n+(n+1)q_{n−1}+2(3n−2)q_{n−2}−4nq_{n−3}+8(3−n)q_{n−4}=0. | No DOI | A117186 revision 12, fourth Formula line, November 15, 2011” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The pinned Lean recurrence is for diagonal sums, not the separately posed row-sum recurrence.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/72c53dd50967ac7166f7d31bf79be95174ec5bc6/seq/A117/A117186.seq#L10"
+    ],
+    "request": 3040,
+    "request_kind": "formalization",
+    "source_digest": "b274c71b503dd0b9398044b9e409c615f5f1464844e6fc6e291a4110bf7b6415",
+    "state": "preparing",
+    "statement": "For the offset-zero row sums q_n of Riordan array A117184 and every n≥4, −(n+1)q_n+(n+1)q_{n−1}+2(3n−2)q_{n−2}−4nq_{n−3}+8(3−n)q_{n−4}=0.",
+    "target": null,
+    "title": "[Formalization] For the offset-zero row sums q_n of Riordan array A117184 and every n≥4, −(n+1)q_n+(n+1)q_{n−1}+2(3n−2)q_{n−2}−4nq_{n−3}+8(3−n)q_{n−4}=0. | No DOI | A117186 revision 12, fourth Formula line, November 15, 2011",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A058622/internal\n- Source location: A058622, Formula, Mathar contribution September 23, 2021\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let u_n count length-n binary words with strictly more ones than zeros. For n≥3, nu_n+2(1−n)u_{n−1}+4(1−n)u_{n−2}+8(n−2)u_{n−3}=0. | No DOI | A058622, Formula, Mathar contribution September 23, 2021” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the separate majority-count recurrence for all admissible indices.",
+    "references": [
+      "https://oeis.org/A058622/internal"
+    ],
+    "request": 3041,
+    "request_kind": "formalization",
+    "source_digest": "89785c5763a1a919bfe66a0cedfb2730e50586854a0de5cfd126ba49c510963d",
+    "state": "preparing",
+    "statement": "Let u_n count length-n binary words with strictly more ones than zeros. For n≥3, nu_n+2(1−n)u_{n−1}+4(1−n)u_{n−2}+8(n−2)u_{n−3}=0.",
+    "target": null,
+    "title": "[Formalization] Let u_n count length-n binary words with strictly more ones than zeros. For n≥3, nu_n+2(1−n)u_{n−1}+4(1−n)u_{n−2}+8(n−2)u_{n−3}=0. | No DOI | A058622, Formula, Mathar contribution September 23, 2021",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A117184/internal\n- Source location: A117184, Formula (binomial triangle and column exponential generating function)\n- Note location: Corollary 5, first proof paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, first proof paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For all n,k≥0, Barry’s T(n,k) is binom(n+1,(n+k)/2+1) if n−k is even and binom(n,(n+k+1)/2) otherwise, with out-of-range binomials zero. Its k-th co… | No DOI | A117184, Formula (binomial triangle and column exponential generating function)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the array-wide identification beyond the diagonal statement.",
+    "references": [
+      "https://oeis.org/A117184/internal"
+    ],
+    "request": 3042,
+    "request_kind": "formalization",
+    "source_digest": "2a400faeddce24e18e92a83766d006b08bfe8da10b634b8d2ed6b858ac5249f2",
+    "state": "preparing",
+    "statement": "For all n,k≥0, Barry’s T(n,k) is binom(n+1,(n+k)/2+1) if n−k is even and binom(n,(n+k+1)/2) otherwise, with out-of-range binomials zero. Its k-th column exponential generating function is I_k(2z)+I_{k+1}(2z)+I_{k+2}(2z).",
+    "target": null,
+    "title": "[Formalization] For all n,k≥0, Barry’s T(n,k) is binom(n+1,(n+k)/2+1) if n−k is even and binom(n,(n+k+1)/2) otherwise, with out-of-range binomials zero. Its k-th co… | No DOI | A117184, Formula (binomial triangle and column exponential generating function)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A117185/internal\n- Source location: A117185, Name and Comments (inverse, row and diagonal sums)\n- Note location: Corollary 5, second proof paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, second proof paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The inverse of the Riordan array ((1+x)C(x²)/√(1−4x²),xC(x²)) is ((1−x²)/[(1+x+x²)(1+x²)],x/(1+x²)); its row and diagonal generating functions are (1−x²)/(1+x²+x⁴) and … | No DOI | A117185, Name and Comments (inverse, row and diagonal sums)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Verifies the stated inverse and both cross-referenced sequence identifications.",
+    "references": [
+      "https://oeis.org/A117185/internal"
+    ],
+    "request": 3043,
+    "request_kind": "formalization",
+    "source_digest": "d88e5ec24e1fe6ca9cc8a2dce69156acfd7a53cdd84baea278dcd33d53db27b3",
+    "state": "preparing",
+    "statement": "The inverse of the Riordan array ((1+x)C(x²)/√(1−4x²),xC(x²)) is ((1−x²)/[(1+x+x²)(1+x²)],x/(1+x²)); its row and diagonal generating functions are (1−x²)/(1+x²+x⁴) and (1−x²)/(1+x+x²), respectively.",
+    "target": null,
+    "title": "[Formalization] The inverse of the Riordan array ((1+x)C(x²)/√(1−4x²),xC(x²)) is ((1−x²)/[(1+x+x²)(1+x²)],x/(1+x²)); its row and diagonal generating functions are (1−x²)/(1+x²+x⁴) and … | No DOI | A117185, Name and Comments (inverse, row and diagonal sums)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Prove the packing equivalence for positive weights $a_i\\le B$ summing to $mB$, $B\\ge2,m\\ge1$. Generate $C_{2B}$ and disjoint paths on $2a_i-1$ vertices with bound $2B(m+1)$. Count the boundary to force degree two and equality at the bound, use translations to fix component size, recover bins by counting vacancies, and construct the converse in the cyclic group with generators $\\pm(m+1)$.\n- [ ] Connect a proved NP-hard source to this construction with polynomially bounded unary weights. The Research proof gives the matching gadget and an eight-digit packing route from the library's positive exact-one language. Handle empty and malformed source inputs. Do not assume strong NP-hardness or existence of a polynomial-time emitter.\n- [ ] Verify the transduction to the frozen unary vertex prefix, full matrix and signed little-endian bound. Prove polynomial running time on the stated machine model, including translation between verifier and transducer definitions where necessary. Transfer the reduction to every frozen NP language and prove the final proposition for all input words.\n- [ ] Supply compiling declarations and axiom reports under normal repository acceptance. A conditional reduction from 3-PARTITION or the graph lemma alone leaves the target pending.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.38607v1#page=15",
+      "https://arxiv.org/pdf/2611.38607v1#page=3",
+      "https://github.com/lean4human/L4H-20261211-142134-CA68-HardnessOfDecidingMinimumAbelianCayleyHostOrder/blob/ba36c36f07f3ec99df94bea7c8db5ad73db05f3d/lean/targets/proposition/Target.lean",
+      "https://github.com/the-omega-institute/trureturing-research/issues/335",
+      "https://github.com/the-omega-institute/trureturing/blob/be866b1c8389c87bb41dc1ec0e8ba23589ab3dd1/D5/S0/Computability/BinaryMachine/Classes.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/be866b1c8389c87bb41dc1ec0e8ba23589ab3dd1/D5/S0/Computability/BinaryMachine/Machine.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/be866b1c8389c87bb41dc1ec0e8ba23589ab3dd1/D5/S0/Computability/BinaryMachine/PositiveExactOne/PositiveExactOneHardness.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/be866b1c8389c87bb41dc1ec0e8ba23589ab3dd1/D5/S3/Combinatorics/Graph/CayleyGraphs/OpenTwinCutBound.lean"
+    ],
+    "request": 3044,
+    "request_kind": "formalization",
+    "source_digest": "28dec18085aeaeee6d95fd8891c422fbad6eefb5162bab3c4d5367e83ee7e4e7",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] CA68 — prove NP-hardness of minimum abelian Cayley host order by a cycle and paths",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/VictorLiwentao/fc-palomar-proofs/blob/3a8fe0d8a06c4f0e3f352f78d86ac3a5d2cc16c7/FCPalomar/OeisA181316/Solution.lean#L785\n- Source location: Solution.lean, lines 785–802, integral_iff_of_exponent, the v=1 antecedent of this extension.\n- Note location: Theorem 1, Sections 1–2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, Sections 1–2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let u,v,c be integers, S_n=Σ_{j=0}^{n−1}u^{n−1−j}v^j, b_n=cS_n^{e(n)} and f_j=[x^j]exp(Σ_{n≥1}b_n x^n/n). Let e(n) be nonnegative inte… | No DOI | Solution.lean, lines 785–802, integral_iff_of_exponent, the v=1 antecedent of this extension.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Quantifies the obstruction in each finite prefix and extends the one-base criterion to two arbitrary bases.",
+    "references": [
+      "https://github.com/VictorLiwentao/fc-palomar-proofs/blob/3a8fe0d8a06c4f0e3f352f78d86ac3a5d2cc16c7/FCPalomar/OeisA181316/Solution.lean#L785"
+    ],
+    "request": 3045,
+    "request_kind": "formalization",
+    "source_digest": "cdfc83d666d0597b545f546b8636cd6aab2a1b3fbeeae13a80ad273bf931c2a5",
+    "state": "preparing",
+    "statement": "Let u,v,c be integers, S_n=Σ_{j=0}^{n−1}u^{n−1−j}v^j, b_n=cS_n^{e(n)} and f_j=[x^j]exp(Σ_{n≥1}b_n x^n/n). Let e(n) be nonnegative integers positive for n≥2 with e(pn)≡e(n) mod (p−1)p^{ν_p(n)} for all primes p and n≥1. Set B={p prime : p|u−v and p∤c}. For every N≥0 the least positive D with D f_j integral for all 0≤j≤N equals ∏_{p∈B,p≤N}p^{ν_p(N!)}. For each p∈B and k≥1, (kp)!f_{kp}≡c^k mod p and the reduced denominator at kp has p-valuation ν_p((kp)!). All f_j are integral iff B is empty, otherwise the first fractional index is min B.",
+    "target": null,
+    "title": "[Formalization] Let u,v,c be integers, S_n=Σ_{j=0}^{n−1}u^{n−1−j}v^j, b_n=cS_n^{e(n)} and f_j=[x^j]exp(Σ_{n≥1}b_n x^n/n). Let e(n) be nonnegative inte… | No DOI | Solution.lean, lines 785–802, integral_iff_of_exponent, the v=1 antecedent of this extension.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/VictorLiwentao/fc-palomar-proofs/blob/3a8fe0d8a06c4f0e3f352f78d86ac3a5d2cc16c7/FCPalomar/OeisA181316/Solution.lean#L785\n- Source location: Solution.lean, lines 785–802, integral_iff_of_exponent, the v=1 antecedent of this extension.\n- Note location: Section 2, equation (2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, equation (2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let u,v,c be integers, S_n=Σ_{j=0}^{n−1}u^{n−1−j}v^j, b_n=cS_n^{e(n)} and f_j=[x^j]exp(Σ_{n≥1}b_n x^n/n). Let e(n) be nonnegative inte… | No DOI | Solution.lean, lines 785–802, integral_iff_of_exponent, the v=1 antecedent of this extension.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides the local congruence even when other primes obstruct integrality.",
+    "references": [
+      "https://github.com/VictorLiwentao/fc-palomar-proofs/blob/3a8fe0d8a06c4f0e3f352f78d86ac3a5d2cc16c7/FCPalomar/OeisA181316/Solution.lean#L785"
+    ],
+    "request": 3046,
+    "request_kind": "formalization",
+    "source_digest": "0301357b7890b23f8235b16b85dc4106f37448f917bee27fcf98ad8abe37eda6",
+    "state": "preparing",
+    "statement": "Let u,v,c be integers, S_n=Σ_{j=0}^{n−1}u^{n−1−j}v^j, b_n=cS_n^{e(n)} and f_j=[x^j]exp(Σ_{n≥1}b_n x^n/n). Let e(n) be nonnegative integers positive for n≥2 with e(pn)≡e(n) mod (p−1)p^{ν_p(n)} for all primes p and n≥1. Set B={p prime : p|u−v and p∤c}. For p outside B and n≥1, p^{1+ν_p(n)} divides b_{pn}−b_n.",
+    "target": null,
+    "title": "[Formalization] Let u,v,c be integers, S_n=Σ_{j=0}^{n−1}u^{n−1−j}v^j, b_n=cS_n^{e(n)} and f_j=[x^j]exp(Σ_{n≥1}b_n x^n/n). Let e(n) be nonnegative inte… | No DOI | Solution.lean, lines 785–802, integral_iff_of_exponent, the v=1 antecedent of this extension.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://arxiv.org/abs/2007.04031v4\n- Source location: Theorem 2.5 and Lemma 2.6, pp. 6–8, general Euler correspondence specialized locally.\n- Note location: Section 2, Primes outside B, final paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, Primes outside B, final paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any integer sequence b_n (n≥1), let h_m=(Σ_{d|m} μ(m/d)b_d)/m. Then exp(Σ b_n x^n/n)=∏_{m≥1}(1−x^m)^(−h_m). For any fixed prime p satisfyi… | No DOI | Theorem 2.5 and Lemma 2.6, pp. 6–8, general Euler correspondence specialized locally.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Allows rational Euler exponents and excludes one prime at a time.",
+    "references": [
+      "https://arxiv.org/abs/2007.04031v4"
+    ],
+    "request": 3047,
+    "request_kind": "formalization",
+    "source_digest": "00857592ce64b6e4973bcb7c0cc92d9602ba0655fae7583ee7245df6f357de94",
+    "state": "preparing",
+    "statement": "For any integer sequence b_n (n≥1), let h_m=(Σ_{d|m} μ(m/d)b_d)/m. Then exp(Σ b_n x^n/n)=∏_{m≥1}(1−x^m)^(−h_m). For any fixed prime p satisfying b_{pn}≡b_n mod p^{1+ν_p(n)} for every n≥1, every h_m and every coefficient of the exponential has denominator prime to p.",
+    "target": null,
+    "title": "[Formalization] For any integer sequence b_n (n≥1), let h_m=(Σ_{d|m} μ(m/d)b_d)/m. Then exp(Σ b_n x^n/n)=∏_{m≥1}(1−x^m)^(−h_m). For any fixed prime p satisfyi… | No DOI | Theorem 2.5 and Lemma 2.6, pp. 6–8, general Euler correspondence specialized locally.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A181316\n- Source location: Comments, sole conjecture, the motivating exponential for the general permutation argument.\n- Note location: Section 2, Primes in B, equation (3)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, Primes in B, equation (3), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any integers b_j, j≥1, T_n=n![x^n]exp(Σ b_j x^j/j) is the sum over permutations on n letters of the product over cycles C of b_{|C|}… | No DOI | Comments, sole conjecture, the motivating exponential for the general permutation argument.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the exact denominator lower bound by a permutation action.",
+    "references": [
+      "https://oeis.org/A181316"
+    ],
+    "request": 3048,
+    "request_kind": "formalization",
+    "source_digest": "d3a037df5f33ef85acc30c347ed4d5d54f8466875549c3b57f17642222a0a14a",
+    "state": "preparing",
+    "statement": "For any integers b_j, j≥1, T_n=n![x^n]exp(Σ b_j x^j/j) is the sum over permutations on n letters of the product over cycles C of b_{|C|}. Thus T_n is integral and T_n≡(b_1−b_p)T_{n−p} mod p for every prime p≤n.",
+    "target": null,
+    "title": "[Formalization] For any integers b_j, j≥1, T_n=n![x^n]exp(Σ b_j x^j/j) is the sum over permutations on n letters of the product over cycles C of b_{|C|}… | No DOI | Comments, sole conjecture, the motivating exponential for the general permutation argument.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A155206\n- Source location: Second Comments paragraph, and A155210 second Comments paragraph for u=4.\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For e(n)=n, c=v=1 and u=3 or 4, the coefficients of exp(Σ S_n(u,1)^n x^n/n) through any N≥0 have least common denominator 2^{ν_2(N!)} or 3^{ν_3(N!)} respe… | No DOI | Second Comments paragraph, and A155210 second Comments paragraph for u=4.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Quantifies both fractional variants.",
+    "references": [
+      "https://oeis.org/A155206"
+    ],
+    "request": 3049,
+    "request_kind": "formalization",
+    "source_digest": "a5a6f9e153481c44578ceed0200473da097e11e80b00c4db9ea02e5ce2cd890e",
+    "state": "preparing",
+    "statement": "For e(n)=n, c=v=1 and u=3 or 4, the coefficients of exp(Σ S_n(u,1)^n x^n/n) through any N≥0 have least common denominator 2^{ν_2(N!)} or 3^{ν_3(N!)} respectively.",
+    "target": null,
+    "title": "[Formalization] For e(n)=n, c=v=1 and u=3 or 4, the coefficients of exp(Σ S_n(u,1)^n x^n/n) through any N≥0 have least common denominator 2^{ν_2(N!)} or 3^{ν_3(N!)} respe… | No DOI | Second Comments paragraph, and A155210 second Comments paragraph for u=4.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A180606\n- Source location: Name and Crossrefs to A180602, with polynomial endpoint extensions of the A181316 Comments family.\n- Note location: Corollary 2, proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For v=1, u=q, c=q−1 and either e(n)=n−1 or n, the polynomial series F equals 1 for q=1 and 1−x for q=0. For q=2 and e(n)=n−1, [x^… | No DOI | Name and Crossrefs to A180602, with polynomial endpoint extensions of the A181316 Comments family.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Records the endpoint identities and the exact index shift to A180602.",
+    "references": [
+      "https://oeis.org/A180606"
+    ],
+    "request": 3050,
+    "request_kind": "formalization",
+    "source_digest": "cf59733df614bca69bc9f926f61a9dadbc4033ecae193d6da43f5305c5482d01",
+    "state": "preparing",
+    "statement": "For v=1, u=q, c=q−1 and either e(n)=n−1 or n, the polynomial series F equals 1 for q=1 and 1−x for q=0. For q=2 and e(n)=n−1, [x^j](F′/F)=(2^(j+1)−1)^j for every j≥0.",
+    "target": null,
+    "title": "[Formalization] For v=1, u=q, c=q−1 and either e(n)=n−1 or n, the polynomial series F equals 1 for q=1 and 1−x for q=0. For q=2 and e(n)=n−1, [x^… | No DOI | Name and Crossrefs to A180602, with polynomial endpoint extensions of the A181316 Comments family.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.41385\n- arXiv: https://arxiv.org/abs/2610.41385v1\n- Public source: https://arxiv.org/abs/2610.41385v1\n- Source location: Definition 1, p. 19 and §6, p. 31, second bullet\n- Note location: Theorem 1, first two sentences",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, first two sentences, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite poset P put Q=P×{0<1} in product order. A linear order meets (y,0) if every point earlier than y is strictly above y in P and meets (y,1) if ev… | DOI:10.48550/arxiv.2610.41385 | Definition 1, p. 19 and §6, p. 31, second bullet” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the exact constraints on single orders and families.",
+    "references": [
+      "https://arxiv.org/abs/2610.41385v1",
+      "https://doi.org/10.48550/arxiv.2610.41385"
+    ],
+    "request": 3051,
+    "request_kind": "formalization",
+    "source_digest": "2b545462e3a1adc3e8c04d875df75a679e1634fed625cfd46e5e607b2e143942",
+    "state": "preparing",
+    "statement": "For a finite poset P put Q=P×{0<1} in product order. A linear order meets (y,0) if every point earlier than y is strictly above y in P and meets (y,1) if every earlier point is strictly below y. A subset of Q is jointly met by one order iff it is a chain. A family is a sweep system iff every member of Q is met by some order.",
+    "target": null,
+    "title": "[Formalization] For a finite poset P put Q=P×{0<1} in product order. A linear order meets (y,0) if every point earlier than y is strictly above y in P and meets (y,1) if ev… | DOI:10.48550/arxiv.2610.41385 | Definition 1, p. 19 and §6, p. 31, second bullet",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.41385\n- arXiv: https://arxiv.org/abs/2610.41385v1\n- Public source: https://arxiv.org/abs/2610.41385v1\n- Source location: §6, p. 31, second bullet\n- Note location: Theorem 1, displayed identity",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, displayed identity, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite poset P the width of P×{0<1} equals the largest cardinality of a subset of P containing no strict three-element chain and equals the sweep dimension of P. | DOI:10.48550/arxiv.2610.41385 | §6, p. 31, second bullet” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the product equality in both directions.",
+    "references": [
+      "https://arxiv.org/abs/2610.41385v1",
+      "https://doi.org/10.48550/arxiv.2610.41385"
+    ],
+    "request": 3052,
+    "request_kind": "formalization",
+    "source_digest": "6eb0110a5592eea9e0b37b1665e87ef7a54f64909d36aa0c6b0609da5fe41572",
+    "state": "preparing",
+    "statement": "For every finite poset P the width of P×{0<1} equals the largest cardinality of a subset of P containing no strict three-element chain and equals the sweep dimension of P.",
+    "target": null,
+    "title": "[Formalization] For every finite poset P the width of P×{0<1} equals the largest cardinality of a subset of P containing no strict three-element chain and equals the sweep dimension of P. | DOI:10.48550/arxiv.2610.41385 | §6, p. 31, second bullet",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.41385\n- arXiv: https://arxiv.org/abs/2610.41385v1\n- Public source: https://arxiv.org/abs/2610.41385v1\n- Source location: §6, p. 31, second bullet\n- Note location: Theorem 1, last sentence",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, last sentence, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite P put Q=P×{0<1}. A family of linear orders is a minimum sweep system iff there is a partition of Q into width(Q) chains indexed bijectively by the family positions, with… | DOI:10.48550/arxiv.2610.41385 | §6, p. 31, second bullet” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Classifies all minimum systems, allowing indexed repetitions.",
+    "references": [
+      "https://arxiv.org/abs/2610.41385v1",
+      "https://doi.org/10.48550/arxiv.2610.41385"
+    ],
+    "request": 3053,
+    "request_kind": "formalization",
+    "source_digest": "11f990293224da4cc94468933f4b2c68c4d14f75e751b40ea926271c31429325",
+    "state": "preparing",
+    "statement": "For finite P put Q=P×{0<1}. A family of linear orders is a minimum sweep system iff there is a partition of Q into width(Q) chains indexed bijectively by the family positions, with each order meeting its assigned chain in the sense of Theorem 1.",
+    "target": null,
+    "title": "[Formalization] For finite P put Q=P×{0<1}. A family of linear orders is a minimum sweep system iff there is a partition of Q into width(Q) chains indexed bijectively by the family positions, with… | DOI:10.48550/arxiv.2610.41385 | §6, p. 31, second bullet",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.41385\n- arXiv: https://arxiv.org/abs/2610.41385v1\n- Public source: https://arxiv.org/abs/2610.41385v1\n- Source location: §6, p. 31, second bullet\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite poset P and nonnegative integers m(y), the minimum number of linear orders with repetitions such that for each convex I and y outside I at least m(y) orders put y befo… | DOI:10.48550/arxiv.2610.41385 | §6, p. 31, second bullet” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends separation to nonuniform demands.",
+    "references": [
+      "https://arxiv.org/abs/2610.41385v1",
+      "https://doi.org/10.48550/arxiv.2610.41385"
+    ],
+    "request": 3054,
+    "request_kind": "formalization",
+    "source_digest": "08aa6ec152c88883266724b87629e20871704f2702e9920c2b12eaeb4cc0aea3",
+    "state": "preparing",
+    "statement": "For a finite poset P and nonnegative integers m(y), the minimum number of linear orders with repetitions such that for each convex I and y outside I at least m(y) orders put y before all of I equals the maximum of the sum of m(y) over subsets with no three-element chain.",
+    "target": null,
+    "title": "[Formalization] For a finite poset P and nonnegative integers m(y), the minimum number of linear orders with repetitions such that for each convex I and y outside I at least m(y) orders put y befo… | DOI:10.48550/arxiv.2610.41385 | §6, p. 31, second bullet",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.41385\n- arXiv: https://arxiv.org/abs/2610.41385v1\n- Public source: https://arxiv.org/abs/2610.41385v1\n- Source location: §6, p. 31, second bullet\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] If every principal ideal of a finite poset is a chain, its sweep dimension is the number of maximal points plus the number of maximal elements of the subposet of nonmaximal points. | DOI:10.48550/arxiv.2610.41385 | §6, p. 31, second bullet” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Answers the ancestry forest case.",
+    "references": [
+      "https://arxiv.org/abs/2610.41385v1",
+      "https://doi.org/10.48550/arxiv.2610.41385"
+    ],
+    "request": 3055,
+    "request_kind": "formalization",
+    "source_digest": "b837691dc0b0fdcb0c286e76d90535ed192af87eda829dd46de29c695f7b31c2",
+    "state": "preparing",
+    "statement": "If every principal ideal of a finite poset is a chain, its sweep dimension is the number of maximal points plus the number of maximal elements of the subposet of nonmaximal points.",
+    "target": null,
+    "title": "[Formalization] If every principal ideal of a finite poset is a chain, its sweep dimension is the number of maximal points plus the number of maximal elements of the subposet of nonmaximal points. | DOI:10.48550/arxiv.2610.41385 | §6, p. 31, second bullet",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.41385\n- arXiv: https://arxiv.org/abs/2610.41385v1\n- Public source: https://arxiv.org/abs/2610.41385v1\n- Source location: Figure 6, p. 21\n- Note location: Corollary 4, Figure 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, Figure 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the poset generated by covers r<u, r<w, u<x, u<y, y<t, w<v and w<z on those eight points the sweep dimension is six. | DOI:10.48550/arxiv.2610.41385 | Figure 6, p. 21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Sharpens the example’s lower bound of five.",
+    "references": [
+      "https://arxiv.org/abs/2610.41385v1",
+      "https://doi.org/10.48550/arxiv.2610.41385"
+    ],
+    "request": 3056,
+    "request_kind": "formalization",
+    "source_digest": "97d82e728e5260247c04f57fbb8a4ab90f4558f6c4807c62721de2f950cbab00",
+    "state": "preparing",
+    "statement": "For the poset generated by covers r<u, r<w, u<x, u<y, y<t, w<v and w<z on those eight points the sweep dimension is six.",
+    "target": null,
+    "title": "[Formalization] For the poset generated by covers r<u, r<w, u<x, u<y, y<t, w<v and w<z on those eight points the sweep dimension is six. | DOI:10.48550/arxiv.2610.41385 | Figure 6, p. 21",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.41385\n- arXiv: https://arxiv.org/abs/2610.41385v1\n- Public source: https://arxiv.org/abs/2610.41385v1\n- Source location: §6, p. 31, second bullet\n- Note location: Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For nonnegative integers d and a₁,…,a_d, the sweep dimension of the componentwise product of the chains {0,…,a_i} is c_j+c_(j+1), where j=floor((sum a_i)/2) and c_h counts points o… | DOI:10.48550/arxiv.2610.41385 | §6, p. 31, second bullet” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives exact values on arbitrary finite grids.",
+    "references": [
+      "https://arxiv.org/abs/2610.41385v1",
+      "https://doi.org/10.48550/arxiv.2610.41385"
+    ],
+    "request": 3057,
+    "request_kind": "formalization",
+    "source_digest": "c069f2673f0bea52a7a58f00668328bbd63932e82b1267c6ac86942d5ef46cf3",
+    "state": "preparing",
+    "statement": "For nonnegative integers d and a₁,…,a_d, the sweep dimension of the componentwise product of the chains {0,…,a_i} is c_j+c_(j+1), where j=floor((sum a_i)/2) and c_h counts points of coordinate sum h, including zero for absent ranks.",
+    "target": null,
+    "title": "[Formalization] For nonnegative integers d and a₁,…,a_d, the sweep dimension of the componentwise product of the chains {0,…,a_i} is c_j+c_(j+1), where j=floor((sum a_i)/2) and c_h counts points o… | DOI:10.48550/arxiv.2610.41385 | §6, p. 31, second bullet",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.41385\n- arXiv: https://arxiv.org/abs/2610.41385v1\n- Public source: https://arxiv.org/abs/2610.41385v1\n- Source location: §6, p. 31, second bullet\n- Note location: Corollary 5, Boolean specialization",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, Boolean specialization, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer d≥0 the sweep dimension of the Boolean lattice on d generators is binomial(d+1,floor((d+1)/2)). | DOI:10.48550/arxiv.2610.41385 | §6, p. 31, second bullet” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Makes the Boolean case explicit.",
+    "references": [
+      "https://arxiv.org/abs/2610.41385v1",
+      "https://doi.org/10.48550/arxiv.2610.41385"
+    ],
+    "request": 3058,
+    "request_kind": "formalization",
+    "source_digest": "acda10843b1f1a4dcbbfcaf6874def1d0540b7b0c1a5740f8fc51d60d6607dde",
+    "state": "preparing",
+    "statement": "For every integer d≥0 the sweep dimension of the Boolean lattice on d generators is binomial(d+1,floor((d+1)/2)).",
+    "target": null,
+    "title": "[Formalization] For every integer d≥0 the sweep dimension of the Boolean lattice on d generators is binomial(d+1,floor((d+1)/2)). | DOI:10.48550/arxiv.2610.41385 | §6, p. 31, second bullet",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.41385\n- arXiv: https://arxiv.org/abs/2610.41385v1\n- Public source: https://arxiv.org/abs/2610.41385v1\n- Source location: Definition 2, p. 22, Theorem 9, p. 23 and §6, p. 31, third bullet\n- Note location: Corollary 6, first sentence",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, first sentence, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a sweep system on a nonempty finite poset with rank vectors φ starting at zero, a grid lower set is generated by the coordinate minima … | DOI:10.48550/arxiv.2610.41385 | Definition 2, p. 22, Theorem 9, p. 23 and §6, p. 31, third bullet” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Decides membership for a fixed system.",
+    "references": [
+      "https://arxiv.org/abs/2610.41385v1",
+      "https://doi.org/10.48550/arxiv.2610.41385"
+    ],
+    "request": 3059,
+    "request_kind": "formalization",
+    "source_digest": "9732b369b630beea4892e46c62fda156d912f184aef24107f758642066410262",
+    "state": "preparing",
+    "statement": "For a sweep system on a nonempty finite poset with rank vectors φ starting at zero, a grid lower set is generated by the coordinate minima of an inclusion antichain of nonempty convex sets iff at each maximal vector t the points with φ(x)≥t form a nonempty convex set with coordinate minimum t.",
+    "target": null,
+    "title": "[Formalization] For a sweep system on a nonempty finite poset with rank vectors φ starting at zero, a grid lower set is generated by the coordinate minima … | DOI:10.48550/arxiv.2610.41385 | Definition 2, p. 22, Theorem 9, p. 23 and §6, p. 31, third bullet",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.41385\n- arXiv: https://arxiv.org/abs/2610.41385v1\n- Public source: https://arxiv.org/abs/2610.41385v1\n- Source location: §6, p. 31, third bullet\n- Note location: Corollary 6, second sentence",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 6, second sentence, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Two ordered sweep systems of equal size on the same nonempty finite poset give identical families of staircase regions in fixed coordinates iff a permutation preserving convexity in… | DOI:10.48550/arxiv.2610.41385 | §6, p. 31, third bullet” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Characterizes when changing the sweeps changes the family.",
+    "references": [
+      "https://arxiv.org/abs/2610.41385v1",
+      "https://doi.org/10.48550/arxiv.2610.41385"
+    ],
+    "request": 3060,
+    "request_kind": "formalization",
+    "source_digest": "17c6e6349b10c1a990c383eebe87a26b1a8a1ab389b34f102d700cac0057671e",
+    "state": "preparing",
+    "statement": "Two ordered sweep systems of equal size on the same nonempty finite poset give identical families of staircase regions in fixed coordinates iff a permutation preserving convexity in both directions carries each order of the first to the corresponding order of the second.",
+    "target": null,
+    "title": "[Formalization] Two ordered sweep systems of equal size on the same nonempty finite poset give identical families of staircase regions in fixed coordinates iff a permutation preserving convexity in… | DOI:10.48550/arxiv.2610.41385 | §6, p. 31, third bullet",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2312.11661v4\n- Public source: https://arxiv.org/pdf/2312.11661v4\n- Source location: §4, p. 18, Question 43, qualitative question\n- Note location: Theorem 1, SP term",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, SP term, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Put z=1/log 2 and δ=1−z+z log z. There are C>0 and x₀≥3 such that for every real x≥x₀ the number of positive n≤x admitting a subset of positive divisors closed under d↦n/d with sum 2n… | No DOI | §4, p. 18, Question 43, qualitative question” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This strengthens the formal density limit to an explicit real-cutoff bound.",
+    "references": [
+      "https://arxiv.org/abs/2312.11661v4",
+      "https://arxiv.org/pdf/2312.11661v4"
+    ],
+    "request": 3061,
+    "request_kind": "formalization",
+    "source_digest": "0ef7149731f3cdc87a4057c0dc6135f88693150ab5a968bdda9a484407c056dd",
+    "state": "preparing",
+    "statement": "Put z=1/log 2 and δ=1−z+z log z. There are C>0 and x₀≥3 such that for every real x≥x₀ the number of positive n≤x admitting a subset of positive divisors closed under d↦n/d with sum 2n is at most Cx/((log x)^δ √(log log x)).",
+    "target": null,
+    "title": "[Formalization] Put z=1/log 2 and δ=1−z+z log z. There are C>0 and x₀≥3 such that for every real x≥x₀ the number of positive n≤x admitting a subset of positive divisors closed under d↦n/d with sum 2n… | No DOI | §4, p. 18, Question 43, qualitative question",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1090/s0025-5718-1974-0347726-9\n- Public source: https://old.renyi.hu/~p_erdos/1974-24.pdf\n- Source location: p. 622, final paragraph after Theorem 5, fixed positive shift\n- Note location: Theorem 1, supremum term",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, supremum term, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Put z=1/log 2 and δ=1−z+z log z. There are C>0 and x₀≥3 such that for every real x≥x₀ and every positive integer t, the number of posit… | DOI:10.1090/s0025-5718-1974-0347726-9 | p. 622, final paragraph after Theorem 5, fixed positive shift” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This proves a uniform rate for the 1974 fixed-shift assertion.",
+    "references": [
+      "https://doi.org/10.1090/s0025-5718-1974-0347726-9",
+      "https://old.renyi.hu/~p_erdos/1974-24.pdf"
+    ],
+    "request": 3062,
+    "request_kind": "formalization",
+    "source_digest": "29c2655e1effa5e98928c7718c8f60418886559554d1e49875edb8c577a78e83",
+    "state": "preparing",
+    "statement": "Put z=1/log 2 and δ=1−z+z log z. There are C>0 and x₀≥3 such that for every real x≥x₀ and every positive integer t, the number of positive n≤x such that n−t is a sum of distinct positive divisors of n, allowing the empty sum, is at most Cx/((log x)^δ √(log log x)).",
+    "target": null,
+    "title": "[Formalization] Put z=1/log 2 and δ=1−z+z log z. There are C>0 and x₀≥3 such that for every real x≥x₀ and every positive integer t, the number of posit… | DOI:10.1090/s0025-5718-1974-0347726-9 | p. 622, final paragraph after Theorem 5, fixed positive shift",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1090/s0025-5718-1974-0347726-9\n- Public source: https://old.renyi.hu/~p_erdos/1974-24.pdf\n- Source location: p. 622, final paragraph after Theorem 5, fixed positive shift\n- Note location: §1, inequality following Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §1, inequality following Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For all real x≥1 and integers T≥1, SP(x) ≤ ∑_{t=1}^T R_t(2x)+x/(2T), where SP counts positive n with a complementary-closed divisor sub… | DOI:10.1090/s0025-5718-1974-0347726-9 | p. 622, final paragraph after Theorem 5, fixed positive shift” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This establishes the reduction to fixed shifts.",
+    "references": [
+      "https://doi.org/10.1090/s0025-5718-1974-0347726-9",
+      "https://old.renyi.hu/~p_erdos/1974-24.pdf"
+    ],
+    "request": 3063,
+    "request_kind": "formalization",
+    "source_digest": "19b09b76c2649021156826a6c41714fd63ba7aa4fadc591ca31ca78a999d495e",
+    "state": "preparing",
+    "statement": "For all real x≥1 and integers T≥1, SP(x) ≤ ∑_{t=1}^T R_t(2x)+x/(2T), where SP counts positive n with a complementary-closed divisor subset summing to 2n, and R_t counts positive n with a divisor subset summing to n−t.",
+    "target": null,
+    "title": "[Formalization] For all real x≥1 and integers T≥1, SP(x) ≤ ∑_{t=1}^T R_t(2x)+x/(2T), where SP counts positive n with a complementary-closed divisor sub… | DOI:10.1090/s0025-5718-1974-0347726-9 | p. 622, final paragraph after Theorem 5, fixed positive shift",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1090/s0025-5718-1974-0347726-9\n- Public source: https://old.renyi.hu/~p_erdos/1974-24.pdf\n- Source location: p. 622, final paragraph after Theorem 5, fixed positive shift\n- Note location: Lemma 2, shifted case",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, shifted case, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For all positive integers m,t there are at most 4^τ(m) primes q not dividing m such that mq−t is a sum of distinct positive divisors of… | DOI:10.1090/s0025-5718-1974-0347726-9 | p. 622, final paragraph after Theorem 5, fixed positive shift” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "A single prime count works for every positive shift.",
+    "references": [
+      "https://doi.org/10.1090/s0025-5718-1974-0347726-9",
+      "https://old.renyi.hu/~p_erdos/1974-24.pdf"
+    ],
+    "request": 3064,
+    "request_kind": "formalization",
+    "source_digest": "6bfcd3db14498cad047e6c5cfbb9131c6da39fa33f82ad34fd3337a5a9a08cb0",
+    "state": "preparing",
+    "statement": "For all positive integers m,t there are at most 4^τ(m) primes q not dividing m such that mq−t is a sum of distinct positive divisors of mq, where τ(m) counts positive divisors.",
+    "target": null,
+    "title": "[Formalization] For all positive integers m,t there are at most 4^τ(m) primes q not dividing m such that mq−t is a sum of distinct positive divisors of… | DOI:10.1090/s0025-5718-1974-0347726-9 | p. 622, final paragraph after Theorem 5, fixed positive shift",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2312.11661v4\n- Public source: https://arxiv.org/pdf/2312.11661v4\n- Source location: §4, p. 18, Question 43, qualitative question\n- Note location: Lemma 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let z=1/log 2, Ω(m) count prime factors with multiplicity, and P(m) be the largest prime factor with P(1)=1. There exist C>0 and H₀>1 such that for all real H≥H₀ and integers k≥0 the … | No DOI | §4, p. 18, Question 43, qualitative question” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This estimate supplies the square-root saving in both counts.",
+    "references": [
+      "https://arxiv.org/abs/2312.11661v4",
+      "https://arxiv.org/pdf/2312.11661v4"
+    ],
+    "request": 3065,
+    "request_kind": "formalization",
+    "source_digest": "f57847c757a19bb8b135b057d16d62a749255da0245130f539f4af4f0a2c924f",
+    "state": "preparing",
+    "statement": "Let z=1/log 2, Ω(m) count prime factors with multiplicity, and P(m) be the largest prime factor with P(1)=1. There exist C>0 and H₀>1 such that for all real H≥H₀ and integers k≥0 the sum of m^(−1+1/H) over positive m with P(m)≤exp(2H) and Ω(m)=k is at most C z^(−k) H^z/√(log H).",
+    "target": null,
+    "title": "[Formalization] Let z=1/log 2, Ω(m) count prime factors with multiplicity, and P(m) be the largest prime factor with P(1)=1. There exist C>0 and H₀>1 such that for all real H≥H₀ and integers k≥0 the … | No DOI | §4, p. 18, Question 43, qualitative question",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2312.11661v4\n- Public source: https://arxiv.org/pdf/2312.11661v4\n- Source location: §4, p. 17, observation following Proposition 36\n- Note location: Consequences, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Consequences, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every fixed integer a≥1 the proportion of positive r≤x for which ar admits a complementary-closed positive divisor subset summing to 2ar tends to zero as real x tends to infini… | No DOI | §4, p. 17, observation following Proposition 36” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This extends the observation on multiples to every multiplier.",
+    "references": [
+      "https://arxiv.org/abs/2312.11661v4",
+      "https://arxiv.org/pdf/2312.11661v4"
+    ],
+    "request": 3066,
+    "request_kind": "formalization",
+    "source_digest": "12b0aae2a297a26abc0f77e197abeeeb986d8c68216dcbbd94ea3f830b720b32",
+    "state": "preparing",
+    "statement": "For every fixed integer a≥1 the proportion of positive r≤x for which ar admits a complementary-closed positive divisor subset summing to 2ar tends to zero as real x tends to infinity.",
+    "target": null,
+    "title": "[Formalization] For every fixed integer a≥1 the proportion of positive r≤x for which ar admits a complementary-closed positive divisor subset summing to 2ar tends to zero as real x tends to infini… | No DOI | §4, p. 17, observation following Proposition 36",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.17288\n- arXiv: https://arxiv.org/abs/2611.17288v1\n- Public source: https://arxiv.org/pdf/2611.17288v1\n- Source location: Sec. V.A, p. 12, Proposition 13, Eqs. (63)–(65), immediately after (65)\n- Note location: Theorem 1, pp. 1–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, pp. 1–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite complex projective t-designs in dimension d ≥ 2 with positive probability weights πᵢ and exact Haar moments through t, eff… | DOI:10.48550/arxiv.2611.17288 | Sec. V.A, p. 12, Proposition 13, Eqs. (63)–(65), immediately after (65)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives a dimension-independent strict improvement at every odd order above three, including a stronger qubit constant.",
+    "references": [
+      "https://arxiv.org/abs/2611.17288v1",
+      "https://arxiv.org/pdf/2611.17288v1",
+      "https://doi.org/10.48550/arxiv.2611.17288"
+    ],
+    "request": 3067,
+    "request_kind": "formalization",
+    "source_digest": "97af3319f18568c6a21984cb21a7fcc022f47c82582808a99884dc960e202a74",
+    "state": "preparing",
+    "statement": "For finite complex projective t-designs in dimension d ≥ 2 with positive probability weights πᵢ and exact Haar moments through t, effects dπᵢφᵢ, pure states ρ, σ, ε=1−tr(ρσ) and H² the unhalved squared Hellinger distance between the two outcome laws, if k ≥ 3 is an integer and t ≥ 2k−1, H² ≥ ε[b + A(1−ε) + Bε] ≥ ε(b + B), where b=(1−(d−2)_{k−1}/(binom(k+2,3)(d+1)_{k−1}))/3 with rising factorials, A=2(d+3)(d+4)/(75(d+1)(d+2)), B=(d+4)³/(72(d+1)(d+2)(d+3)) > 1/72. For d=2, b+B=23/60.",
+    "target": null,
+    "title": "[Formalization] For finite complex projective t-designs in dimension d ≥ 2 with positive probability weights πᵢ and exact Haar moments through t, eff… | DOI:10.48550/arxiv.2611.17288 | Sec. V.A, p. 12, Proposition 13, Eqs. (63)–(65), immediately after (65)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.17288\n- arXiv: https://arxiv.org/abs/2611.17288v1\n- Public source: https://arxiv.org/pdf/2611.17288v1\n- Source location: Sec. V.A, p. 12, Proposition 12 (61)–(62) and Proposition 13 (63)–(65)\n- Note location: Proposition 2, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 2, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite complex projective t-designs in dimension d ≥ 2 with positive probability weights πᵢ and exact Haar moments through t, effe… | DOI:10.48550/arxiv.2611.17288 | Sec. V.A, p. 12, Proposition 12 (61)–(62) and Proposition 13 (63)–(65)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the fourth-moment qubit inequality to arbitrary dimension.",
+    "references": [
+      "https://arxiv.org/abs/2611.17288v1",
+      "https://arxiv.org/pdf/2611.17288v1",
+      "https://doi.org/10.48550/arxiv.2611.17288"
+    ],
+    "request": 3068,
+    "request_kind": "formalization",
+    "source_digest": "f584cd13da69985bd73fe59666e32dd5011ea2c75ed8f57f7c0f3d0781df8159",
+    "state": "preparing",
+    "statement": "For finite complex projective t-designs in dimension d ≥ 2 with positive probability weights πᵢ and exact Haar moments through t, effects dπᵢφᵢ, pure states ρ, σ, ε=1−tr(ρσ) and H² the unhalved squared Hellinger distance between the two outcome laws, if t ≥ 4, H² ≥ ε[(d+2)/(4(d+1)) + dc²m(1−ε)/60 + dmε/320], where c=(d+2)/4 and m=120/[d(d+1)(d+2)(d+3)].",
+    "target": null,
+    "title": "[Formalization] For finite complex projective t-designs in dimension d ≥ 2 with positive probability weights πᵢ and exact Haar moments through t, effe… | DOI:10.48550/arxiv.2611.17288 | Sec. V.A, p. 12, Proposition 12 (61)–(62) and Proposition 13 (63)–(65)",
+    "translations": {}
+  }
+]
