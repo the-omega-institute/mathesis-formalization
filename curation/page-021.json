@@ -7469,5 +7469,125 @@
     "target": null,
     "title": "[Formalization] On 0 < 1 < 2 take minimum and the singleton maximum except 0⋆0 = {0,1}, 0⋆1 = 1⋆0 = {1,2}. This strong join hyperlattice has no… | No DOI | §5, printed p. 20, Birkhoff-order conjecture. Definitions 1.2–1.3, p. 3, Definition 1.10, p. 4, and ",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.10526v1\n- Public source: https://arxiv.org/abs/2611.10526v1\n- Source location: §5, printed p. 20, Birkhoff-order conjecture. Definitions 1.2–1.3, p. 3, Definition 1.10, p. 4, and Proposition 3.1, p. 8.\n- Note location: Lemma 2, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any finite strong join hyperlattice, the meet order is a lattice and the nonempty convex subhyperlattices are precisely int… | No DOI | §5, printed p. 20, Birkhoff-order conjecture. Definitions 1.2–1.3, p. 3, Definition 1.10, p. 4, and ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Reduces all finite cases to an order on endpoint pairs.",
+    "references": [
+      "https://arxiv.org/abs/2611.10526v1"
+    ],
+    "request": 3391,
+    "request_kind": "formalization",
+    "source_digest": "235167d722e423a38ca224e94a4f08282cb735f2f46b74c56f68ffafd7785531",
+    "state": "preparing",
+    "statement": "For any finite strong join hyperlattice, the meet order is a lattice and the nonempty convex subhyperlattices are precisely intervals closed under all hyperjoin outputs. The Birkhoff comparison [p,q] ≤ᵦ [r,s] is equivalent to p ≤ r and q ≤ s.",
+    "target": null,
+    "title": "[Formalization] For any finite strong join hyperlattice, the meet order is a lattice and the nonempty convex subhyperlattices are precisely int… | No DOI | §5, printed p. 20, Birkhoff-order conjecture. Definitions 1.2–1.3, p. 3, Definition 1.10, p. 4, and ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.10526v1\n- Public source: https://arxiv.org/abs/2611.10526v1\n- Source location: §5, printed p. 20, Birkhoff-order conjecture. Definitions 1.2–1.3, p. 3, Definition 1.10, p. 4, and Proposition 3.1, p. 8.\n- Note location: Proposition 3, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite strong join hyperlattice with x⋆x = {x} for every x, if the meet order is a chain or contains no chain of four dis… | No DOI | §5, printed p. 20, Birkhoff-order conjecture. Definitions 1.2–1.3, p. 3, Definition 1.10, p. 4, and ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the small-size lower bound without assuming every hyperjoin output is an upper bound.",
+    "references": [
+      "https://arxiv.org/abs/2611.10526v1"
+    ],
+    "request": 3392,
+    "request_kind": "formalization",
+    "source_digest": "028a974e2b186df4d9bd485ff6cfafbaf1365dfd5ffcbdbe0bc428b48e50fb37",
+    "state": "preparing",
+    "statement": "For a finite strong join hyperlattice with x⋆x = {x} for every x, if the meet order is a chain or contains no chain of four distinct elements then the Birkhoff order on its convex subhyperlattices is a lattice.",
+    "target": null,
+    "title": "[Formalization] For a finite strong join hyperlattice with x⋆x = {x} for every x, if the meet order is a chain or contains no chain of four dis… | No DOI | §5, printed p. 20, Birkhoff-order conjecture. Definitions 1.2–1.3, p. 3, Definition 1.10, p. 4, and ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.10526v1\n- Public source: https://arxiv.org/abs/2611.10526v1\n- Source location: §5, printed p. 20, Birkhoff-order conjecture. Definitions 1.2–1.3, p. 3, Definition 1.10, p. 4, and Proposition 3.1, p. 8.\n- Note location: Theorem 4, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 4, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any finite lattice L with top t, every strong join hyperlattice using its meet and satisfying x⋆x = {x} and x∨y ≤ z for eve… | No DOI | §5, printed p. 20, Birkhoff-order conjecture. Definitions 1.2–1.3, p. 3, Definition 1.10, p. 4, and ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends one witness to a necessary and sufficient condition on finite carriers for this universal guarantee.",
+    "references": [
+      "https://arxiv.org/abs/2611.10526v1"
+    ],
+    "request": 3393,
+    "request_kind": "formalization",
+    "source_digest": "3999758f2ef9479ad60225c7dd6043473085a89f556bf33857ebf5f15b17458b",
+    "state": "preparing",
+    "statement": "For any finite lattice L with top t, every strong join hyperlattice using its meet and satisfying x⋆x = {x} and x∨y ≤ z for every z in x⋆y has a lattice of convex subhyperlattices in Birkhoff order if and only if [0,c] is a chain for every c < t. For incomparable a,b with c = a∨b < t a witnessing operation takes the ordinary join and also t exactly when the inputs differ and their join is at least c. The singleton {c} and L then lack a greatest lower bound.",
+    "target": null,
+    "title": "[Formalization] For any finite lattice L with top t, every strong join hyperlattice using its meet and satisfying x⋆x = {x} and x∨y ≤ z for eve… | No DOI | §5, printed p. 20, Birkhoff-order conjecture. Definitions 1.2–1.3, p. 3, Definition 1.10, p. 4, and ",
+    "translations": {}
   }
 ]
