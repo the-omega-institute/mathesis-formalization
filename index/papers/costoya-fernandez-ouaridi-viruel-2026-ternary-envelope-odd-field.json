@@ -1,0 +1,222 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "eeeb577f770162693b1489ba6ece24ba4cf221fc",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/eeeb577f770162693b1489ba6ece24ba4cf221fc/D5/S3/QuadraticForms/EvolutionAlgebras/TernaryOddFieldEnvelope.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "eeeb577f770162693b1489ba6ece24ba4cf221fc",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/eeeb577f770162693b1489ba6ece24ba4cf221fc/D5/S3/QuadraticForms/EvolutionAlgebras/TernaryOddFieldEnvelope.lean"
+        },
+        "lineage": "collected:costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $A$ be a three-dimensional commutative algebra over a field $F$\nwith $|F|\\ge4$. Extend independent forms $p,q\\in A^*$ to a basis with dual\n$b_1,b_2,b_3$ in $A$. Some five-dimensional evolution envelope of $A$ has first\ntwo coordinates $p,q$ if and only if\n\\[\n b_3^2\\ne 0 \\quad\\text{or}\\quad\n b_1 b_2,\\ b_1 b_3,\\ b_2 b_3\\ \\text{are linearly dependent}.\n\\]\nIf $\\operatorname{char}F\\ne 2$, every nonzero $p\\in A^*$ occurs as the\nfirst coordinate of a five-dimensional evolution envelope of $A$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Prescribing coordinates in five-dimensional evolution envelopes of three-dimensional commutative algebras — A refinement of Liu’s answer to the evolution dimension question of Costoya, Fernández Ouaridi and Viruel",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "eeeb577f770162693b1489ba6ece24ba4cf221fc",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/eeeb577f770162693b1489ba6ece24ba4cf221fc/D5/S3/QuadraticForms/EvolutionAlgebras/TernaryOddFieldEnvelope.lean"
+        },
+        "lineage": "collected:costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $A$ be a three-dimensional commutative algebra over a field $F$\nwith $|F|\\ge4$. An ordered basis of $A^*$ occurs as the first three coordinates\nof a five-dimensional evolution envelope of $A$ if and only if the\nmixed products $b_1b_2,b_1b_3,b_2b_3$ of its dual basis are dependent.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Prescribing coordinates in five-dimensional evolution envelopes of three-dimensional commutative algebras — A refinement of Liu’s answer to the evolution dimension question of Costoya, Fernández Ouaridi and Viruel",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field:1:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "eeeb577f770162693b1489ba6ece24ba4cf221fc",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/eeeb577f770162693b1489ba6ece24ba4cf221fc/D5/S3/QuadraticForms/EvolutionAlgebras/TernaryOddFieldEnvelope.lean"
+        },
+        "lineage": "collected:costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $A$ be a three-dimensional commutative algebra over a field $F$ with\n$|F|\\ge4$. Write $zA=\\{zx:x\\in A\\}$ and $A^2=\\operatorname{span}_F\\{xy:x,y\\in A\\}$.\nEvery independent pair of linear forms on $A$ occurs as\nthe first two coordinates of a five-dimensional evolution envelope\nif and only if $A^2\\ne A$ or $\\dim_F zA\\le1$ for every $z\\in A$\nwith $z^2=0$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Prescribing coordinates in five-dimensional evolution envelopes of three-dimensional commutative algebras — A refinement of Liu’s answer to the evolution dimension question of Costoya, Fernández Ouaridi and Viruel",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field:1:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "eeeb577f770162693b1489ba6ece24ba4cf221fc",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/eeeb577f770162693b1489ba6ece24ba4cf221fc/D5/S3/QuadraticForms/EvolutionAlgebras/TernaryOddFieldEnvelope.lean"
+        },
+        "lineage": "collected:costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Over a field $F$ of characteristic different from two with $|F|\\ge4$,\nthe largest minimal evolution dimension among three-dimensional\ncommutative $F$-algebras is five. For $A=F[t]/(t^3)$ the minimum\nis five even with any two independent linear forms on $A$ prescribed\nas the first two coordinates.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Prescribing coordinates in five-dimensional evolution envelopes of three-dimensional commutative algebras — A refinement of Liu’s answer to the evolution dimension question of Costoya, Fernández Ouaridi and Viruel",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Prescribing coordinates in five-dimensional evolution envelopes of three-dimensional commutative algebras — A refinement of Liu’s answer to the evolution dimension question of Costoya, Fernández Ouaridi and Viruel",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field"
+}
