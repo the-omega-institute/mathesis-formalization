@@ -1,0 +1,175 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "9ee688f4c3402c255d408142b29a91562df0628a",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/9ee688f4c3402c255d408142b29a91562df0628a/D5/S3/Arith/DirichletInverse/SchmidtSignSmoothing.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:schmidt-sign-smoothing:5:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "9ee688f4c3402c255d408142b29a91562df0628a",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/9ee688f4c3402c255d408142b29a91562df0628a/D5/S3/Arith/DirichletInverse/SchmidtSignSmoothing.lean"
+        },
+        "lineage": "collected:schmidt-sign-smoothing:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "schmidt-sign-smoothing",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Fix $b\\in\\{1,-1\\}$ and a function $A$ from the positive integers to the\nnonnegative reals. For each integer $t\\ge1$, let $H_t$ be any nonnegative\nreal sequence on the positive integers.\nThere is a nonconstant completely multiplicative function $f$ on the\npositive integers with values in $\\mathbb Z\\setminus\\{0\\}$, $f(1)=1$, $f(2)=b$ and\n$f$ positive on odd integers. There are odd primes\n$u_1<r_1<u_2<r_2<\\cdots$ with $u_{t+1}>u_t r_t$ such that, for\n$g=f^{-1}$ under Dirichlet convolution and every real sequence $K$\nwith $K(0)=1$ and $|K(m)|\\le H_t(m)$ for $m\\ge1$, the sums\n$C_K(n)=\\sum_{j=1}^n g(j)K(n-j)$ satisfy at stage $t$\n\\[\n C_K(u_t)<-A(u_t),\\qquad C_K(u_t r_t)>A(u_t r_t).\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Counterexamples to Schmidt's sign-smoothing conjecture 1.99 and a sharp threshold for uniform oscillation",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 5,
+        "work": "schmidt-sign-smoothing"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:schmidt-sign-smoothing:5:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "9ee688f4c3402c255d408142b29a91562df0628a",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/9ee688f4c3402c255d408142b29a91562df0628a/D5/S3/Arith/DirichletInverse/SchmidtSignSmoothing.lean"
+        },
+        "lineage": "collected:schmidt-sign-smoothing:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "schmidt-sign-smoothing",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For any countable nonempty family of real sequences $K$ on the nonnegative\nintegers with $K(0)=1$, there is a nonconstant positive completely\nmultiplicative integer function $f$ such that each sum\n$\\sum_{j=1}^n f^{-1}(j)K(n-j)$, using the Dirichlet inverse, is unbounded\nabove and below on odd $n$. The same holds for a single completely\nmultiplicative integer function taking both signs.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Counterexamples to Schmidt's sign-smoothing conjecture 1.99 and a sharp threshold for uniform oscillation",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 5,
+        "work": "schmidt-sign-smoothing"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:schmidt-sign-smoothing:5:s3",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "9ee688f4c3402c255d408142b29a91562df0628a",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/9ee688f4c3402c255d408142b29a91562df0628a/D5/S3/Arith/DirichletInverse/SchmidtSignSmoothing.lean"
+        },
+        "lineage": "collected:schmidt-sign-smoothing:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "schmidt-sign-smoothing",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Fix $\\alpha,\\beta\\ge0$ and $b\\in\\{1,-1\\}$. Consider all real sequences\n$K$ on the nonnegative integers with $K(0)=1$ and $|K(m)|\\le m^\\alpha$\nfor $m\\ge1$. For an arithmetic function $f$ with $f(1)=1$ put\n$C_K(n)=\\sum_{j=1}^n f^{-1}(j)K(n-j)$ using the Dirichlet inverse.\nThere exists a nonconstant completely multiplicative $f$ on the positive\nintegers with values in $\\mathbb Z\\setminus\\{0\\}$, $f(1)=1$, $f(2)=b$, positive on\nodd integers and satisfying $|f(n)|\\le n^\\beta$, such that for every $N$\nthere are odd $u,v>N$ with\n\\[\n C_K(u)<0<C_K(v)\\quad\\text{for every such }K,\n\\]\nif and only if $\\beta>2\\alpha+1$. In that case one can take $u=p$, $v=pr$\nfor odd primes $p<r<2p$, with $C_K(p)/p^\\beta\\to-1$ and\n$C_K(pr)/(pr)^\\beta\\to1$ uniformly in $K$ along the chosen pairs.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Counterexamples to Schmidt's sign-smoothing conjecture 1.99 and a sharp threshold for uniform oscillation",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 5,
+        "work": "schmidt-sign-smoothing"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Counterexamples to Schmidt's sign-smoothing conjecture 1.99 and a sharp threshold for uniform oscillation",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 5,
+  "work": "schmidt-sign-smoothing"
+}

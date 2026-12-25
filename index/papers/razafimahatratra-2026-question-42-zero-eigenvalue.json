@@ -1,0 +1,175 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "1dfcacd008602c26040f1c4eea932550c5b7fc3e",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/1dfcacd008602c26040f1c4eea932550c5b7fc3e/D5/S3/Combinatorics/Graph/CayleyGraphs/RazafimahatratraQuestion42.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:razafimahatratra-2026-question-42-zero-eigenvalue:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "1dfcacd008602c26040f1c4eea932550c5b7fc3e",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/1dfcacd008602c26040f1c4eea932550c5b7fc3e/D5/S3/Combinatorics/Graph/CayleyGraphs/RazafimahatratraQuestion42.lean"
+        },
+        "lineage": "collected:razafimahatratra-2026-question-42-zero-eigenvalue:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "razafimahatratra-2026-question-42-zero-eigenvalue",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let a finite group $G$ act doubly transitively on $n=d+1>1$ points\n$X$. For $r\\ge1$ and any $C\\subseteq G^r$ let\n$Af(g)=\\sum_{c\\in C} f(cg)$ on $\\mathbb C^{G^r}$.\nFor $S\\subseteq [r]=\\{1,\\ldots,r\\}$ let $B_S$ on $\\mathbb C^{X^S}$\nsend $e_u$ to $\\sum_{c\\in C}e_{(c_i u_i)_{i\\in S}}$, retaining\nrepetitions. In particular $B_\\varnothing=(|C|)$.\nLet $U$ be the span of $g\\mapsto\\prod_{i=1}^r\n\\mathbf1_{\\{g_i u_i=v_i\\}}$ for $u,v\\in X^r$.\nThen $U$ is invariant under $A$ and its transpose. For either\n$b(M)=\\dim_{\\mathbb C}(\\ker M\\cap\\ker M^{\\mathsf T})$ or\n$b(M)$ equal to the number of size-one Jordan blocks at zero,\n\\[\n b(A)\\ \\ge\\ b(A|_U)\n =\\sum_{S\\subseteq[r]}d^{|S|}(1-d)^{r-|S|}\\, b(B_S),\n\\]\nwhere the restriction uses a real orthonormal basis and a zeroth power is one.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Counting size-one Jordan blocks at zero to extend the Sniper AI agent's answer to Razafimahatratra's Question 4.2",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "razafimahatratra-2026-question-42-zero-eigenvalue"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:razafimahatratra-2026-question-42-zero-eigenvalue:1:s2",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "1dfcacd008602c26040f1c4eea932550c5b7fc3e",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/1dfcacd008602c26040f1c4eea932550c5b7fc3e/D5/S3/Combinatorics/Graph/CayleyGraphs/RazafimahatratraQuestion42.lean"
+        },
+        "lineage": "collected:razafimahatratra-2026-question-42-zero-eigenvalue:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "razafimahatratra-2026-question-42-zero-eigenvalue",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let a finite group $G$ act doubly transitively on a set $X$ of size $n>1$.\nFor $r\\ge1$ let $C\\subseteq G^r$ be stable under simultaneous conjugation,\nand put $(Af)(g)=\\sum_{c\\in C}f(cg)$ on complex functions on $G^r$.\nSet $g_0=c_0=1$. For $0\\le i<j\\le r$, let $W_{ij}$ be the span over\n$u,v\\in X$ of the functions\n\\[\n g\\longmapsto \\mathbf1_{\\{g_j u=g_i v\\}}-1/n.\n\\]\nThese spaces are mutually orthogonal of dimension $(n-1)^2$ each.\nOn $W_{ij}$ both $A$ and $A^{\\mathsf T}$ act by the scalar\n\\[\n \\lambda_{ij}=\\frac{1}{n-1}\n \\sum_{c\\in C}\\bigl(|\\{x\\in X:c_i x=c_j x\\}|-1\\bigr).\n\\]\nThus each pair contributes $(n-1)^2$ Jordan blocks of size one at\n$\\lambda_{ij}$, additively even when eigenvalues coincide.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Counting size-one Jordan blocks at zero to extend the Sniper AI agent's answer to Razafimahatratra's Question 4.2",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "razafimahatratra-2026-question-42-zero-eigenvalue"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:razafimahatratra-2026-question-42-zero-eigenvalue:1:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "1dfcacd008602c26040f1c4eea932550c5b7fc3e",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/1dfcacd008602c26040f1c4eea932550c5b7fc3e/D5/S3/Combinatorics/Graph/CayleyGraphs/RazafimahatratraQuestion42.lean"
+        },
+        "lineage": "collected:razafimahatratra-2026-question-42-zero-eigenvalue:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "razafimahatratra-2026-question-42-zero-eigenvalue",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $q$ be an odd prime power, $G=\\mathrm{PSL}_2(\\mathbb F_q)$ and\n$X=\\mathbb P^1(\\mathbb F_q)$. Form $C$ from the distinct pairs\n$(x,x^{-1}),(x,x^2),(x^{-2},x^{-1})$ as $x$ ranges over the $G$-conjugates\nof $z\\mapsto z+1$. Let $A$ be adjacency for $g\\to cg$ on $G^2$, $c\\in C$,\nand let $B$ send each basis vector $e_{(u,v)}$ of $\\mathbb C^{X^2}$\nto $\\sum_{(a,b)\\in C} e_{(au,bv)}$.\nLet $b(M)$ count either the dimension of the complex joint kernel of\n$M$ and $M^{\\mathsf T}$ or the size-one Jordan blocks at zero. Then\n\\[\n b(B)\\ge2q+1,\\qquad b(A)\\ge q^2\\bigl(b(B)-2q+2\\bigr)\\ge3q^2.\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Counting size-one Jordan blocks at zero to extend the Sniper AI agent's answer to Razafimahatratra's Question 4.2",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "razafimahatratra-2026-question-42-zero-eigenvalue"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Counting size-one Jordan blocks at zero to extend the Sniper AI agent's answer to Razafimahatratra's Question 4.2",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "razafimahatratra-2026-question-42-zero-eigenvalue"
+}

@@ -1,0 +1,234 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "feadde8997c5bcae9a56bf0d09e71c92247c3d08",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/feadde8997c5bcae9a56bf0d09e71c92247c3d08/D5/S3/Arith/FiniteFields/ChatterjeeSharmaTiwariQuarticRefutation.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chatterjee-sharma-tiwari-2025-quartic:4:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "feadde8997c5bcae9a56bf0d09e71c92247c3d08",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/feadde8997c5bcae9a56bf0d09e71c92247c3d08/D5/S3/Arith/FiniteFields/ChatterjeeSharmaTiwariQuarticRefutation.lean"
+        },
+        "lineage": "collected:chatterjee-sharma-tiwari-2025-quartic:s1",
+        "macros": {
+          "\\F": "\\mathbb F",
+          "\\Tr": "\\operatorname{Tr}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chatterjee-sharma-tiwari-2025-quartic",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $f$ be a monic irreducible quartic over a finite field $\\F_q$ of\nodd order. Let $h$ be minus one quarter of its cubic coefficient and write\n\\[\n f(Y+h)=Y^4+P Y^2+QY+R,\\qquad H=Q^2+2P^3-8PR.\n\\]\nThe dimension over $\\F_q$ of the span of the four roots is\n\\[\n 4-[h=0]-[Q=0]-[H=0],\n\\]\nwhere brackets denote indicators.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Root spans in Church's table and a negative answer to the quartic question of Chatterjee, Sharma and Tiwari",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 4,
+        "work": "chatterjee-sharma-tiwari-2025-quartic"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chatterjee-sharma-tiwari-2025-quartic:4:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "feadde8997c5bcae9a56bf0d09e71c92247c3d08",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/feadde8997c5bcae9a56bf0d09e71c92247c3d08/D5/S3/Arith/FiniteFields/ChatterjeeSharmaTiwariQuarticRefutation.lean"
+        },
+        "lineage": "collected:chatterjee-sharma-tiwari-2025-quartic:s2",
+        "macros": {
+          "\\F": "\\mathbb F",
+          "\\Tr": "\\operatorname{Tr}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chatterjee-sharma-tiwari-2025-quartic",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For an odd prime power $q$, $a\\in\\F_q$ and $b\\in\\F_q^\\times$,\nat most $5(q-1)$ monic irreducible quartics over $\\F_q$ ending in\n$-aX+b$ have roots spanning a space of dimension three over $\\F_q$.\nFor $a=0$ the bound improves to $4(q-1)$. If $q\\equiv3\\pmod4$,\nthe respective bounds are $2(q-1)$ and $q-1$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Root spans in Church's table and a negative answer to the quartic question of Chatterjee, Sharma and Tiwari",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 4,
+        "work": "chatterjee-sharma-tiwari-2025-quartic"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chatterjee-sharma-tiwari-2025-quartic:4:s3",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "feadde8997c5bcae9a56bf0d09e71c92247c3d08",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/feadde8997c5bcae9a56bf0d09e71c92247c3d08/D5/S3/Arith/FiniteFields/ChatterjeeSharmaTiwariQuarticRefutation.lean"
+        },
+        "lineage": "collected:chatterjee-sharma-tiwari-2025-quartic:s3",
+        "macros": {
+          "\\F": "\\mathbb F",
+          "\\Tr": "\\operatorname{Tr}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chatterjee-sharma-tiwari-2025-quartic",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $a\\in\\F_5$, $b\\in\\F_5^\\times$ and $1\\le d\\le4$, let $C_d(a,b)$ count\nmonic irreducible quartics over $\\F_5$ ending in $-aX+b$ whose roots have\norder $208$ and span a space of dimension $d$ over $\\F_5$.\nThe counts for the indicated pairs are\n\\[\n\\begin{array}{c|cc}\n (a,b)& C_3(a,b)& C_4(a,b)\\\\ \\hline\n (0,2)&4&0\\\\\n (a,2),\\ a\\ne0&0&2\\\\\n (a,3),\\ a\\ne0&1&2\n\\end{array}\n\\]\nAll unlisted counts vanish.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Root spans in Church's table and a negative answer to the quartic question of Chatterjee, Sharma and Tiwari",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 4,
+        "work": "chatterjee-sharma-tiwari-2025-quartic"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chatterjee-sharma-tiwari-2025-quartic:4:s4",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "feadde8997c5bcae9a56bf0d09e71c92247c3d08",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/feadde8997c5bcae9a56bf0d09e71c92247c3d08/D5/S3/Arith/FiniteFields/ChatterjeeSharmaTiwariQuarticRefutation.lean"
+        },
+        "lineage": "collected:chatterjee-sharma-tiwari-2025-quartic:s4",
+        "macros": {
+          "\\F": "\\mathbb F",
+          "\\Tr": "\\operatorname{Tr}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chatterjee-sharma-tiwari-2025-quartic",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $q$ be a prime power with $q^4\\equiv1\\pmod3$ and $q\\equiv1\\pmod4$.\nOn monic irreducible quartics $f$ over $\\F_q$ whose roots have order\n$M=(q^4-1)/3$, the group $\\{c\\in\\F_q^\\times:c^4=1\\}$ acts freely by\n$f(X)\\mapsto f(X/c)$. It preserves the dimension of the $\\F_q$-span\nof the roots and sends the last terms $-aX+b$ to $-c^{-1}aX+b$,\nwhere $a\\in\\F_q$ and $b\\in\\F_q^\\times$.\nConsequently, for fixed constant term and span dimension the count with\n$a=0$ is divisible by four, and the count is constant on each orbit of\nnonzero $a$ under these scalars.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Root spans in Church's table and a negative answer to the quartic question of Chatterjee, Sharma and Tiwari",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 4,
+        "work": "chatterjee-sharma-tiwari-2025-quartic"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Root spans in Church's table and a negative answer to the quartic question of Chatterjee, Sharma and Tiwari",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 4,
+  "work": "chatterjee-sharma-tiwari-2025-quartic"
+}

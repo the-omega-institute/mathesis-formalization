@@ -1,0 +1,181 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "76ba9ee0bcf3c228ef32a727185fd5bceef7fa2b",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/76ba9ee0bcf3c228ef32a727185fd5bceef7fa2b/D5/S3/Combinatorics/Graph/ZeroDivisor/AlvirConjectureEleven.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:alvir-2015-conjecture-11:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "76ba9ee0bcf3c228ef32a727185fd5bceef7fa2b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/76ba9ee0bcf3c228ef32a727185fd5bceef7fa2b/D5/S3/Combinatorics/Graph/ZeroDivisor/AlvirConjectureEleven.lean"
+        },
+        "lineage": "collected:alvir-2015-conjecture-11:s1",
+        "macros": {
+          "\\F": "\\mathbb F"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "alvir-2015-conjecture-11",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $t,n$ be positive integers and $r=5t-n$. Among finite reduced\ncommutative rings with identity of order $N=14\\,400^t$ with $4\\,032^t$\nregular elements, the number of isomorphism classes with $2^n-2$\ncompressed zero-divisor vertices is\n\\[\n \\max\\{0,t+1-2|r|\\}.\n\\]\nFor fixed $n$ their compressed graphs are isomorphic. Each ring is\na product of fields with orders and multiplicities as follows, for\none integer $\\max\\{-r,2r\\}\\le h\\le\\min\\{t,t+r\\}$.\n\\[\n\\begin{array}{c|cccccccc}\n \\text{order}&2&4&8&64&3&9&5&25\\\\\n \\text{multiplicity}&h+r&h-2r&h-r&t+r-h&2(t-h)&h&2(t-h)&h\n\\end{array}\n\\]\nExactly $h+r$ ordinary vertices have degree $N/2-1$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Equal-order counterexamples to Alvir's Conjecture 11 on zero-divisor graphs, and degree reconstruction of finite reduced rings extending Anderson, Frazier, Lauve and Livingston's Theorem 4.1",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "alvir-2015-conjecture-11"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:alvir-2015-conjecture-11:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "76ba9ee0bcf3c228ef32a727185fd5bceef7fa2b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/76ba9ee0bcf3c228ef32a727185fd5bceef7fa2b/D5/S3/Combinatorics/Graph/ZeroDivisor/AlvirConjectureEleven.lean"
+        },
+        "lineage": "collected:alvir-2015-conjecture-11:s2",
+        "macros": {
+          "\\F": "\\mathbb F"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "alvir-2015-conjecture-11",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $t\\ge1$ be an integer. For a finite reduced commutative ring with\nidentity of order $N=14\\,400^t$ with $4\\,032^t$ regular elements, the\nordinary zero-divisor degree set is $\\{d-1:d\\mid N,\\ 1<d<N\\}$ if and\nonly if both $\\F_2$ and $\\F_3$ occur as direct factors, where $\\F_q$\ndenotes the field of order $q$. Among these rings with the full degree\nset, exactly $t-1$ isomorphism classes have $2^{5t}-2$ compressed\nvertices, with pairwise nonisomorphic ordinary graphs.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Equal-order counterexamples to Alvir's Conjecture 11 on zero-divisor graphs, and degree reconstruction of finite reduced rings extending Anderson, Frazier, Lauve and Livingston's Theorem 4.1",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "alvir-2015-conjecture-11"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:alvir-2015-conjecture-11:1:s3",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "76ba9ee0bcf3c228ef32a727185fd5bceef7fa2b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/76ba9ee0bcf3c228ef32a727185fd5bceef7fa2b/D5/S3/Combinatorics/Graph/ZeroDivisor/AlvirConjectureEleven.lean"
+        },
+        "lineage": "collected:alvir-2015-conjecture-11:s3",
+        "macros": {
+          "\\F": "\\mathbb F"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "alvir-2015-conjecture-11",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $R$ be a nonzero finite reduced commutative ring with identity\nthat is not a field. Write $\\delta,\\Delta$ for the minimum and maximum\ndegrees of its ordinary zero-divisor graph and $N=(\\delta+1)(\\Delta+1)$.\nThen $N=|R|$, and $\\delta,\\Delta$ together with the multiplicities\nof degrees $N/p^j-1$ for primes $p$ and integers $j\\ge1$ with\n$p^{2j}\\mid N$ determine $R$ up to isomorphism. In particular, two\nsuch rings are isomorphic exactly when their degree multisets agree.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Equal-order counterexamples to Alvir's Conjecture 11 on zero-divisor graphs, and degree reconstruction of finite reduced rings extending Anderson, Frazier, Lauve and Livingston's Theorem 4.1",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "alvir-2015-conjecture-11"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Equal-order counterexamples to Alvir's Conjecture 11 on zero-divisor graphs, and degree reconstruction of finite reduced rings extending Anderson, Frazier, Lauve and Livingston's Theorem 4.1",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "alvir-2015-conjecture-11"
+}

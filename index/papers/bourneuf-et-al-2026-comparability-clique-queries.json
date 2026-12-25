@@ -1,0 +1,128 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "f756fd7a6fd9869b09ad875b9114a42b6a8d663d",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/f756fd7a6fd9869b09ad875b9114a42b6a8d663d/D5/S3/Combinatorics/Graph/Comparability/CliqueQuery.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:bourneuf-et-al-2026-comparability-clique-queries:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "f756fd7a6fd9869b09ad875b9114a42b6a8d663d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f756fd7a6fd9869b09ad875b9114a42b6a8d663d/D5/S3/Combinatorics/Graph/Comparability/CliqueQuery.lean"
+        },
+        "lineage": "collected:bourneuf-et-al-2026-comparability-clique-queries:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "bourneuf-et-al-2026-comparability-clique-queries",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $0<\\varepsilon<1$, let $G$ be a comparability graph on $n\\ge1$\nlabelled vertices with constant-time access to a fixed witnessing order.\nFix either the Section~6 family of Bourneuf and coauthors~\\cite[p.~31]{B}\nwith label-order padding and $k=\\lceil16/\\varepsilon\\rceil$ pieces or the shared-height family of\n\\S1 with $k=\\lceil3/\\varepsilon\\rceil$ pieces.\nGiven $\\min(n,k)$ and any clique $K$, a deterministic algorithm finds\na member $G[X]$ containing $K$ without listing the family, in\n$O(n\\log(n+1))$ time and $O(n)$ extra words of $O(\\log(n+1))$ bits.\nEach vertex in $X$ has at least $(1-\\varepsilon)(|X|-1)$ neighbors in $X$.\nBoth families are $\\varepsilon$-aggregators. The shared-height family has at most $n^{k+1}+n^{2k}$ members.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Near-linear clique queries in comparability graphs, answering a question of Bourneuf, Crane, McKellips, Sullivan and Thomassé",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "bourneuf-et-al-2026-comparability-clique-queries"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:bourneuf-et-al-2026-comparability-clique-queries:1:s2",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "f756fd7a6fd9869b09ad875b9114a42b6a8d663d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f756fd7a6fd9869b09ad875b9114a42b6a8d663d/D5/S3/Combinatorics/Graph/Comparability/CliqueQuery.lean"
+        },
+        "lineage": "collected:bourneuf-et-al-2026-comparability-clique-queries:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "bourneuf-et-al-2026-comparability-clique-queries",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $0<\\varepsilon<1$ and let $q,t$ be positive integers with\n$t<1/\\varepsilon$. Every $\\varepsilon$-aggregator of the complete\n$t$-partite graph with $q$ vertices per part has at least\n$\\bigl(q(1-t\\varepsilon)/(1-\\varepsilon)\\bigr)^t$ members.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Near-linear clique queries in comparability graphs, answering a question of Bourneuf, Crane, McKellips, Sullivan and Thomassé",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "bourneuf-et-al-2026-comparability-clique-queries"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Near-linear clique queries in comparability graphs, answering a question of Bourneuf, Crane, McKellips, Sullivan and Thomassé",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "bourneuf-et-al-2026-comparability-clique-queries"
+}
