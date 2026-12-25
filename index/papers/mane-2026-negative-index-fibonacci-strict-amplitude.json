@@ -1,0 +1,81 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "9727317fd18c7ece01b4a6bc69a8a0af4bf2581d",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/9727317fd18c7ece01b4a6bc69a8a0af4bf2581d/D5/S3/Zeros/NegativeIndexFibonacciStrictAmplitude.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:mane-2026-negative-index-fibonacci-strict-amplitude:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "9727317fd18c7ece01b4a6bc69a8a0af4bf2581d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/9727317fd18c7ece01b4a6bc69a8a0af4bf2581d/D5/S3/Zeros/NegativeIndexFibonacciStrictAmplitude.lean"
+        },
+        "lineage": "collected:mane-2026-negative-index-fibonacci-strict-amplitude:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "mane-2026-negative-index-fibonacci-strict-amplitude",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $k,q,r$ be integers with $k\\ge3$, $1\\le r<k$ and $q>k+r+1$.\nPut $n=1-kq-r$. For the $k$-Fibonacci polynomials defined by\n$F_{1,k}=1$, $F_{2-k,k}=\\cdots=F_{0,k}=0$ and\n$F_{m,k}(x)=F_{m+k,k}(x)-\\sum_{j=1}^{k-1}x^jF_{m+j,k}(x)$\nfor $m<2-k$, every nonzero complex root $x$ of $F_{n,k}$ satisfies\n\\[\n |x|^k<\\frac{q}{r(1+\\delta)},\\qquad\n \\delta=\\min\\left\\{\\frac1{24k},\\,\n \\frac{k}{2r}\\frac{r!\\,r^k}{(r+k)!}\\frac{k!}{(k+1)^k}\\right\\}.\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A uniform gap in Mane's strict amplitude conjecture for negative-index Fibonacci polynomials",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "mane-2026-negative-index-fibonacci-strict-amplitude"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "A uniform gap in Mane's strict amplitude conjecture for negative-index Fibonacci polynomials",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "mane-2026-negative-index-fibonacci-strict-amplitude"
+}
