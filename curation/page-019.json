@@ -5641,5 +5641,654 @@
     "target": null,
     "title": "[Formalization] Prove sharp six-wire certificate size bounds for affine cellular automata at every predecessor depth",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Define the target extension and prove its cardinality for finite $A$, the WNU transfers by absorbing extension and restriction, and the analogous cyclic arity statement.\n- [ ] Formalize bounded Datalog transducers, tuple powers with overlap and input tests, and pp-powers with private witnesses. Prove the forward compiler's pointwise equivalence with one common level, covering repeated placements, nullary flags, head-only variables, guarded Eq and guarded falsehood.\n- [ ] Prove the least-live reduction for arbitrary mixed instances and the reverse compiler's pointwise equivalence. Propagate through Eq and all data positions of live guards. Use activation predicates on full tuple lists even for an overlap triggering falsehood. Select individual coordinates by fresh output symbols for partial equalities.\n- [ ] Prove the uniform width and explicit description generation bounds, preserving polynomial-time generation at fixed width and fixed families. Prove completeness through order $n$ and soundness on all sizes in both directions, including the empty instance. Derive the stated existence equivalence and target size sandwich.\n- [ ] Check the resulting declarations with repository Lean builds and axiom checks, without placeholders or unproved dependencies. Return the merged PR, declarations and exact acceptance evidence to Research.\n\nFor regression tests, the linked Rust replay checks all 4096 subsets of twelve constraints on $G(Z_2)$ and exhibits a three-constraint failure if guard-to-data propagation is dropped. The paper-dependent sharpness witness $(2,3)$ in Research uses Proposition 6, Corollary 14 and Theorem 18(ii). It is separate from this self-contained translation target. Keep its Lean status explicit and do not introduce those results as axioms.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2301.05084v3",
+      "https://arxiv.org/pdf/2509.18434v3#page=13",
+      "https://arxiv.org/pdf/2604.06335v1",
+      "https://arxiv.org/pdf/2612.39370v1#page=8",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2950",
+      "https://github.com/the-omega-institute/trureturing-research/issues/320",
+      "https://github.com/the-omega-institute/trureturing/blob/cbb061c5837e779c18d1b8f427a92c78b2c83a8b/D5/S3/Combinatorics/ConstraintRelations/PrimitivePositive.lean"
+    ],
+    "request": 2977,
+    "request_kind": "formalization",
+    "source_digest": "a0a019b25eddbb6275ccbd38cb4f643ed6b1f2c25518a8934961998ae4d4adfd",
+    "state": "preparing",
+    "statement": "For nonempty templates $A,B$ of finite positive-arity relational signatures, write $B\\le_D A$ and $B\\le_L A$ for Datalog and level pp-sampling respectively. Use the paper's explicit equality and falsehood conventions and finite, possibly empty instances. Form $G(A)$ by adjoining $\\star$, the predicates $T=A$, $F=\\{\\star\\}$, the implication $T(x)\\land T(y)\\Rightarrow T(z)$ and for each $A$-relation and the $A$-diagonal the guard $g=\\star\\lor R^A(\\bar x)$. Ordinary equality stays global.\n\nProve $B\\le_D A\\iff B\\le_L G(A)$ for arbitrary, efficient and fixed descriptions. Preserve success at each order on all finite inputs. Preserve WNU arities $r\\ge3$ exactly. Deduce the upper bound on minimum finite WNU target sizes $d(B)\\le\\ell(B)\\le d(B)+1$ with infinity allowed. This is a single compiler result. Its general statement must cover infinite source domains.",
+    "target": null,
+    "title": "[Formalization] Eliminate Datalog preprocessing in pp-sampling with one extra target element",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Define matching calendars, window recurrence, cyclic gaps and heat and derive the density lower bound including the odd-load correction. Cover unrestricted-degree inputs and all residue classes.\n- [ ] Construct a subset $B$ of slow edges by rounding $h/D$ on alternating cycles and leaf paths. Prove $\\max(0,f_v+s_v-k)\\le b_v\\le m-f_v$ and prune to a tight endpoint for every retained edge. Verify termination, integrality and denominator control.\n- [ ] Construct the first proper edge coloring and the greedy extension with fast edges in identical positions. Prove the forbidden-color bound $h+m-2<k$ for every insertion order, the calendar and approximation conclusions, and polynomial cost in an explicit graph encoding. Do not assume a feasible coloring, a rounded reserve or an optimal schedule as inputs.\n- [ ] Verify the NAE map, bipartite repairs, odd path stretching, final size and distance inequalities, polynomial cost at fixed parameter, four-day extension and decoding of any schedule of heat below six. A parameterized integer bound using $t\\ge N^p$ as in the proof suffices with its exponent implication. State the hardness transfer as an implication from source hardness. [Theorem 26 at $c=2$](https://arxiv.org/pdf/2612.39425v1#page=7) is the cited complexity input. Keep it out of the kernel proof of the reduction.\n- [ ] Pass repository Lean builds and axiom checks without placeholders or new axioms. Return merged PR, declarations, acceptance evidence and any residual scope to Research.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2403.00465v2",
+      "https://arxiv.org/pdf/2411.06292v1#page=28",
+      "https://arxiv.org/pdf/2612.39425v1#page=7",
+      "https://arxiv.org/pdf/2612.39425v1#page=9",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2960",
+      "https://github.com/the-omega-institute/trureturing-research/issues/321",
+      "https://github.com/the-omega-institute/trureturing/blob/12712545d78cf7458043ee94d65dc1c94222620a/D5/S3/Combinatorics/Graph/ModularEdgeColoring/Coloring.lean#L200-L233",
+      "https://github.com/the-omega-institute/trureturing/blob/12712545d78cf7458043ee94d65dc1c94222620a/D5/S3/Combinatorics/PinwheelCovering/PeriodicCalendar.lean#L33-L42"
+    ],
+    "request": 2978,
+    "request_kind": "formalization",
+    "source_digest": "9b450576730dc2f7173fd9ae67abc2c23d972b9d107cdfe94ec4ce7ad70fb217",
+    "state": "preparing",
+    "statement": "Take any finite simple bipartite graph with $f_v$ fast and $s_v$ slow edges incident to $v$. Each day is a matching. Every edge must occur in every window of its recurrence length, including across the seam for periodic calendars. Heat is the maximum of rate times recurrence length. When fast edges exist, set\n\n$$\nD=\\max_v(2 f_v+s_v+\\mathbf{1}_{\\{f_v>0,\\ s_v\\ \\mathrm{odd}\\}}),\\quad m=\\lfloor D/2\\rfloor,\\quad k=\\lfloor3D/4\\rfloor,\\quad h=D-k.\n$$\n\nProve the lower bound $D$ for every finite-heat schedule and construct a schedule with period $2k\\le3\\Delta$ and heat $2k\\le 3D/2$. Give the empty and purely slow cases separately. For each fixed $0<\\varepsilon<1$, construct a polynomial reduction from Boolean NAE triples to simple bipartite graphs with $D=4$, maximum degree three, girth and pairwise distances of degree-three vertices at least $n^{1-\\varepsilon}$ for final vertex count $n$. Prove the optimum is 4 in the satisfiable case and 6 otherwise.",
+    "target": null,
+    "title": "[Formalization] Sharp 3/2 approximation for bipartite Polyamorous Scheduling with rates 1 and 2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Formalize exact state and step accounting, clean halting, padding, finite-stage enumeration and stabilization. Prove the transcript formulas for all five probe rules, the canonical collision exclusions and the exact completion count from the source. Include trailing zero cells in response lengths.\n- [ ] Derive the strict lower coefficient above $19/8$ for the log of the table count after subtracting $n\\log_2 n$ and dividing by $n$ along the block multiples. Justify simultaneous concentration with the conditional B1 exposure, or prove an equally strong bound. Realize rank decoding, probing and clean output with a fixed binary controller independent of data length. Prove the resulting compiler for any fixed partial computable positive-output procedure on $(m,p)$ and all $|p|\\le\\lfloor m\\log_2 m+19m/8\\rfloor$ for large $m$, including divergence. No free tape, symbols, probe oracle or assumed compiler.\n- [ ] Bound the index length of rooted accessible tables through $N$ by $N\\log_2N+uN+O(\\log N)$ for an explicit $u<5.185$. Prove freeness on the accessible subset, the count, the strict numerical margins and the budget comparison including framing. Exact integer inequalities equivalent to the logarithmic bounds are welcome.\n- [ ] Prove the main statement via the bounded-stage printer and the runtime maximizer construction, with the same $M$ throughout. The extra conditional-complexity discussion and the no-action Halt variant in Research are separate consequences outside acceptance.\n- [ ] Pass the repository's actual Lean build and axiom checks without placeholders or new axioms. Return merged PR, theorem names, evidence and any remaining scope to Research.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/1605.04343#page=17",
+      "https://arxiv.org/pdf/2612.38560v1#page=13",
+      "https://doi.org/10.1007/s00224-001-1052-0",
+      "https://doi.org/10.1016/j.tcs.2025.115541",
+      "https://github.com/the-omega-institute/trureturing-research/issues/322",
+      "https://github.com/the-omega-institute/trureturing/blob/12712545d78cf7458043ee94d65dc1c94222620a/D5/S0/Computability/BinaryMachine/BoundedExecution.lean#L70-L120",
+      "https://github.com/the-omega-institute/trureturing/blob/12712545d78cf7458043ee94d65dc1c94222620a/D5/S0/Computability/BinaryMachine/Machine.lean#L128-L234",
+      "https://github.com/the-omega-institute/trureturing/blob/12712545d78cf7458043ee94d65dc1c94222620a/D5/S0/Computability/PhysicalDivider/PhysicalTape.lean#L26-L78",
+      "https://www.scottaaronson.com/papers/bb.pdf#page=15"
+    ],
+    "request": 2979,
+    "request_kind": "formalization",
+    "source_digest": "da0079ce1ee3a029ca914907896038e1ab1fe52170a6aa0765244b164b6be59a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Recover the blank-tape halting vector from one first gap with ⌈2.81 N / log₂ N⌉ extra states",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.29846\n- arXiv: https://arxiv.org/abs/2610.29846v1\n- Public source: https://arxiv.org/pdf/2610.29846v1\n- Source location: §7 item 5 p. 47\n- Note location: Corollary 3, separators",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, separators, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers u,v,t≥0 put d=u+v+t+3. Take any length d+3 pattern with prefix (1,u+2,u+v+4) and suffix (u+v+3,u+v+5,u+v+6). Let a_j count permutations of length jd+3 with this pattern at star… | DOI:10.48550/arxiv.2610.29846 | §7 item 5 p. 47” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This identifies the exact separator condition for the whole family.",
+    "references": [
+      "https://arxiv.org/abs/2610.29846v1",
+      "https://arxiv.org/pdf/2610.29846v1",
+      "https://doi.org/10.48550/arxiv.2610.29846"
+    ],
+    "request": 2980,
+    "request_kind": "formalization",
+    "source_digest": "bf0e8ed1a3c16e05e57a4ceea4fbc9c4d81f70a946f5b36a7cb45c9deeaba099",
+    "state": "preparing",
+    "statement": "For integers u,v,t≥0 put d=u+v+t+3. Take any length d+3 pattern with prefix (1,u+2,u+v+4) and suffix (u+v+3,u+v+5,u+v+6). Let a_j count permutations of length jd+3 with this pattern at starts 1+id for 0≤i<j, allowing extra occurrences. For every j≥3, the poset generated by the prescribed window chains has a vertex comparable to every vertex with nonchains strictly below and above it if and only if u>0.",
+    "target": null,
+    "title": "[Formalization] For integers u,v,t≥0 put d=u+v+t+3. Take any length d+3 pattern with prefix (1,u+2,u+v+4) and suffix (u+v+3,u+v+5,u+v+6). Let a_j count permutations of length jd+3 with this pattern at star… | DOI:10.48550/arxiv.2610.29846 | §7 item 5 p. 47",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.12829\n- arXiv: https://arxiv.org/abs/2611.12829v1\n- Public source: https://arxiv.org/pdf/2611.12829v1\n- Source location: Part II, (1.1) p. 2 and §10 p. 43\n- Note location: Corollary 4 and its proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4 and its proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers u,v,t≥0 put d=u+v+t+3. Take any length d+3 pattern with prefix (1,u+2,u+v+4) and suffix (u+v+3,u+v+5,u+v+6). Let a_j count permutations of length jd+3 with th… | DOI:10.48550/arxiv.2611.12829 | Part II, (1.1) p. 2 and §10 p. 43” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This proves the sharp one-term deletion threshold including failure on the entire real line.",
+    "references": [
+      "https://arxiv.org/abs/2611.12829v1",
+      "https://arxiv.org/pdf/2611.12829v1",
+      "https://doi.org/10.48550/arxiv.2611.12829"
+    ],
+    "request": 2981,
+    "request_kind": "formalization",
+    "source_digest": "9752309e2bac01f924cbfdc031d05c8be4b774c8ddef785d5f568e0c923b4676",
+    "state": "preparing",
+    "statement": "For integers u,v,t≥0 put d=u+v+t+3. Take any length d+3 pattern with prefix (1,u+2,u+v+4) and suffix (u+v+3,u+v+5,u+v+6). Let a_j count permutations of length jd+3 with this pattern at starts 1+id for 0≤i<j, allowing extra occurrences. If u=1 and t=2, no positive Borel measure on the real line has moments a_(n+1) for all n≥0. For every n≥0, a_(n+2)/30 is the nth moment of d²XY for independent unit-rate gamma variables X,Y of shape 1+5/d.",
+    "target": null,
+    "title": "[Formalization] For integers u,v,t≥0 put d=u+v+t+3. Take any length d+3 pattern with prefix (1,u+2,u+v+4) and suffix (u+v+3,u+v+5,u+v+6). Let a_j count permutations of length jd+3 with th… | DOI:10.48550/arxiv.2611.12829 | Part II, (1.1) p. 2 and §10 p. 43",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s00574-022-00322-8\n- arXiv: https://arxiv.org/abs/2011.09187v2\n- Public source: https://arxiv.org/pdf/2011.09187v2#page=12\n- Source location: arXiv:2011.09187v2, §4, p. 12, Question 4.3\n- Note location: Theorem 1, p. 1, proof p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, p. 1, proof p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers N≥2 and v₁=1,v₂,…,v_N, put M=max(1,max_{2≤n≤N}|v_n−v_{n−1}|). There exists a depth-two numerical semigroup with conductor c≤170MN² whose gapset G s… | DOI:10.1007/s00574-022-00322-8 | arXiv:2011.09187v2, §4, p. 12, Question 4.3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This extends support realization to exact signed values, a negative decreasing tail and all sufficiently large conductors.",
+    "references": [
+      "https://arxiv.org/abs/2011.09187v2",
+      "https://arxiv.org/pdf/2011.09187v2#page=12",
+      "https://doi.org/10.1007/s00574-022-00322-8"
+    ],
+    "request": 2982,
+    "request_kind": "formalization",
+    "source_digest": "eeaa9f6ba5704d0bc9f0ad3f9d6a87b98aaa04eb5f49d4a5b8374147cc3bbf48",
+    "state": "preparing",
+    "statement": "For integers N≥2 and v₁=1,v₂,…,v_N, put M=max(1,max_{2≤n≤N}|v_n−v_{n−1}|). There exists a depth-two numerical semigroup with conductor c≤170MN² whose gapset G satisfies β_G(n)=v_n for 1≤n≤N and β_G(n)<min(0,β_G(n−1)) for every n>N. The same depth and excess conditions are attainable for each integer c≥178MN².",
+    "target": null,
+    "title": "[Formalization] For integers N≥2 and v₁=1,v₂,…,v_N, put M=max(1,max_{2≤n≤N}|v_n−v_{n−1}|). There exists a depth-two numerical semigroup with conductor c≤170MN² whose gapset G s… | DOI:10.1007/s00574-022-00322-8 | arXiv:2011.09187v2, §4, p. 12, Question 4.3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Prove that the vacancy gate with outputs $(a\\lor b,0,a\\land b)$ and chronological last-writer equations is in bijection with legal histories. Construct both extrema. Preserve the planar ordering before quotienting, including periods 1 and 2.\n- [ ] Prove finite realization by a one-cell exterior layer, the limit/robustness equivalence and oriented reconstruction within radius three. Occupancy without hand and heading is insufficient.\n- [ ] Verify the periodic decision against unrestricted plane alternatives. Derive stabilization by $2p$ synchronous rounds and linear work/space with explicit operation accounting for the queue. The implementation in Research uses at most $3p$ gate removals per extremum. Prove the radius bounds and the period-$m$ example requiring $m-1$ for $m\\ge3$.\n- [ ] Prove physical realizability and the sandwich for the two boundary trials. Use online conservation of discrepancy labels, conditional omission by all remaining examiners, and a union bound to obtain the stated random-input conclusions. Include the full-occupancy action lower bound $(1-\\delta)^{R+1}$ from Research for $0<\\delta\\le1/2$. No optimal dependence on $\\delta$ is claimed.\n- [ ] Pass repository Lean and axiom checks without new axioms or placeholders. Cite the merged PR, declaration names, acceptance evidence and any remaining scope back in Research.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.35115v1#page=4",
+      "https://github.com/the-omega-institute/trureturing-research/issues/323",
+      "https://github.com/the-omega-institute/trureturing/blob/8b439269b98be3a1885952b89d57e8d99c75fa9d/D5/S3/ConceptDynamics/Control/BuchiAgencyKernel.lean#L123-L153",
+      "https://github.com/the-omega-institute/trureturing/blob/8b439269b98be3a1885952b89d57e8d99c75fa9d/D5/S3/ConceptDynamics/Control/MaximalSafeControllableDomain.lean#L33-L104",
+      "https://github.com/the-omega-institute/trureturing/blob/8b439269b98be3a1885952b89d57e8d99c75fa9d/D5/S3/StatisticalMechanics/CellularAutomata/HoffmannAverageTimeRefutation.lean#L32-L87"
+    ],
+    "request": 2983,
+    "request_kind": "formalization",
+    "source_digest": "98626f8f1f677c9e55d5b540c60875eb1f2e1a71e57387b5950b43905156d0fb",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Decide uniqueness of a reading-order particle sweep and bound dependence on distant boundaries",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s00574-022-00322-8\n- arXiv: https://arxiv.org/abs/2011.09187v2\n- Public source: https://arxiv.org/pdf/2011.09187v2#page=12\n- Source location: arXiv:2011.09187v2, §4, p. 12, Question 4.3\n- Note location: Lemma 3, p. 3, with the construction of §2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 3, p. 3, with the construction of §2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] With N,v,M as in Theorem 1 let u_i=v_i−v_{i−1} for 2≤i≤N, u_{N+1}=0, q_k=3M+u_{N+1−k}−u_{N+2−k} for 1≤k<N. Take integers a≥a₀=(38M+3)N+1, 0≤s≤min(a−a₀,2N−1), e∈… | DOI:10.1007/s00574-022-00322-8 | arXiv:2011.09187v2, §4, p. 12, Question 4.3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The separated-residue count in Fringe.lean does not count these overlapping intervals.",
+    "references": [
+      "https://arxiv.org/abs/2011.09187v2",
+      "https://arxiv.org/pdf/2011.09187v2#page=12",
+      "https://doi.org/10.1007/s00574-022-00322-8"
+    ],
+    "request": 2984,
+    "request_kind": "formalization",
+    "source_digest": "afff7c190817595bd3d723d63a5347f444e67fb9a6340da89ad0d0e58e6b77ff",
+    "state": "preparing",
+    "statement": "With N,v,M as in Theorem 1 let u_i=v_i−v_{i−1} for 2≤i≤N, u_{N+1}=0, q_k=3M+u_{N+1−k}−u_{N+2−k} for 1≤k<N. Take integers a≥a₀=(38M+3)N+1, 0≤s≤min(a−a₀,2N−1), e∈{0,1}. Let F contain exactly 0, a+[0,3], Na+6N+3Nj for 0≤j<6M−1, also Na+6N+1 if e=1, and (N+k)a+6N+3N(6M−1)+4N(h−1)+N−1−#{l:1≤l≤k and h≤q_l} for 1≤h≤5M, 0≤k<N. For H(n)=|nF∩[0,2Na−s−1]| we have H(n)−H(n−1)=18MN+6M+3+e+u_n for 2≤n≤N and H(n)−H(n−1)≤6N−2 for all n>N.",
+    "target": null,
+    "title": "[Formalization] With N,v,M as in Theorem 1 let u_i=v_i−v_{i−1} for 2≤i≤N, u_{N+1}=0, q_k=3M+u_{N+1−k}−u_{N+2−k} for 1≤k<N. Take integers a≥a₀=(38M+3)N+1, 0≤s≤min(a−a₀,2N−1), e∈… | DOI:10.1007/s00574-022-00322-8 | arXiv:2011.09187v2, §4, p. 12, Question 4.3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s00574-022-00322-8\n- arXiv: https://arxiv.org/abs/2011.09187v2\n- Public source: https://arxiv.org/pdf/2011.09187v2#page=12\n- Source location: arXiv:2011.09187v2, §4, p. 12, Question 4.3\n- Note location: Corollary 2, p. 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, p. 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer N≥2 and T⊆[2,N] there is a depth-two numerical semigroup with gapset G, B(G)=T and conductor at most 170N². There is such a realization for ea… | DOI:10.1007/s00574-022-00322-8 | arXiv:2011.09187v2, §4, p. 12, Question 4.3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The existing theorem quantifies over lower bounds on c. These two estimates give an upper bound and a cofinite range of attainable c.",
+    "references": [
+      "https://arxiv.org/abs/2011.09187v2",
+      "https://arxiv.org/pdf/2011.09187v2#page=12",
+      "https://doi.org/10.1007/s00574-022-00322-8"
+    ],
+    "request": 2985,
+    "request_kind": "formalization",
+    "source_digest": "6e31bbbe009b7645893e0838965e8bd033e2caf4c84621b7e09ce6c063b5b99a",
+    "state": "preparing",
+    "statement": "For every integer N≥2 and T⊆[2,N] there is a depth-two numerical semigroup with gapset G, B(G)=T and conductor at most 170N². There is such a realization for each integer conductor at least 178N².",
+    "target": null,
+    "title": "[Formalization] For every integer N≥2 and T⊆[2,N] there is a depth-two numerical semigroup with gapset G, B(G)=T and conductor at most 170N². There is such a realization for ea… | DOI:10.1007/s00574-022-00322-8 | arXiv:2011.09187v2, §4, p. 12, Question 4.3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s00574-022-00322-8\n- arXiv: https://arxiv.org/abs/2011.09187v2\n- Public source: https://arxiv.org/pdf/2011.09187v2#page=12\n- Source location: arXiv:2011.09187v2, §4, p. 12, Questions 4.1 and 4.2\n- Note location: Corollary 4, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each integer c≥2848 there is a depth-two numerical semigroup of conductor c with gapset G satisfying B(G)={2,4} and (β_G(2),β_G(3),β_G(4))=(1,0,1). | DOI:10.1007/s00574-022-00322-8 | arXiv:2011.09187v2, §4, p. 12, Questions 4.1 and 4.2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This gives a simultaneous prescribed-conductor witness to both negative answers.",
+    "references": [
+      "https://arxiv.org/abs/2011.09187v2",
+      "https://arxiv.org/pdf/2011.09187v2#page=12",
+      "https://doi.org/10.1007/s00574-022-00322-8"
+    ],
+    "request": 2986,
+    "request_kind": "formalization",
+    "source_digest": "6ec24c9c1d0bb1ce39a1647e131275efd1907d89a6eeed8b63e615d211f6a7b5",
+    "state": "preparing",
+    "statement": "For each integer c≥2848 there is a depth-two numerical semigroup of conductor c with gapset G satisfying B(G)={2,4} and (β_G(2),β_G(3),β_G(4))=(1,0,1).",
+    "target": null,
+    "title": "[Formalization] For each integer c≥2848 there is a depth-two numerical semigroup of conductor c with gapset G satisfying B(G)={2,4} and (β_G(2),β_G(3),β_G(4))=(1,0,1). | DOI:10.1007/s00574-022-00322-8 | arXiv:2011.09187v2, §4, p. 12, Questions 4.1 and 4.2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A144018/internal\n- Source location: A144018 definition of the column shift, generalized tree interpretation of column two\n- Note location: Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For k,n ≥ 1 the unordered rooted n-vertex trees branching only at depths k−1 modulo k are in bijection with those in which each vertex with a … | No DOI | A144018 definition of the column shift, generalized tree interpretation of column two” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the equivalence from shift two to every positive shift.",
+    "references": [
+      "https://oeis.org/A144018/internal"
+    ],
+    "request": 2987,
+    "request_kind": "formalization",
+    "source_digest": "2b5eb60248ddb3c509c4e62b0fdbcd88dbabbe0829a9c52aeb04937dece8ca80",
+    "state": "preparing",
+    "statement": "For k,n ≥ 1 the unordered rooted n-vertex trees branching only at depths k−1 modulo k are in bijection with those in which each vertex with a non-leaf child has at least k−1 leaf children. Replace each initial path of min(k, available path length in vertices) by a star and recurse on the remaining branches.",
+    "target": null,
+    "title": "[Formalization] For k,n ≥ 1 the unordered rooted n-vertex trees branching only at depths k−1 modulo k are in bijection with those in which each vertex with a … | No DOI | A144018 definition of the column shift, generalized tree interpretation of column two",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A144018/internal\n- Source location: A144018 definition and diagonal, and linked A316074 definition and diagonal\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For k ≥ 1 write t_n and r_n for the size-n counts of the depth-restricted trees of Theorem 1 and their rigid subclass. Their ordinary series equal x+...… | No DOI | A144018 definition and diagonal, and linked A316074 definition and diagonal” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Relates the tree counts to both transforms and their diagonal formulas.",
+    "references": [
+      "https://oeis.org/A144018/internal"
+    ],
+    "request": 2988,
+    "request_kind": "formalization",
+    "source_digest": "1032c3c6da52a4f2b0f3b54538d81ef35413a5c55cda0ebef8b602615eac41cf",
+    "state": "preparing",
+    "statement": "For k ≥ 1 write t_n and r_n for the size-n counts of the depth-restricted trees of Theorem 1 and their rigid subclass. Their ordinary series equal x+...+x^(k−1) (empty for k=1) plus x^k times respectively ∏_{m≥1}(1−x^m)^(−t_m) and ∏_{m≥1}(1+x^m)^(r_m). The first product equals exp(Σ_{j,m≥1} t_m x^(jm)/j). At n=2k the counts are the numbers of partitions of k and of partitions of k into distinct parts.",
+    "target": null,
+    "title": "[Formalization] For k ≥ 1 write t_n and r_n for the size-n counts of the depth-restricted trees of Theorem 1 and their rigid subclass. Their ordinary series equal x+...… | No DOI | A144018 definition and diagonal, and linked A316074 definition and diagonal",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Prove the snapshot bound for the list graph augmented by any exact current terminal edges. Include equal lengths, deletion of the $D$ heaviest snapshot MST edges, $W\\le4M(U_0)\\le8\\mathrm{OPT}(R)$ for undeleted original terminals $U_0$ in the long case, and the separate short case $|R_0|\\le D+1$. Derive the group count, covering radius and approximation under extra edges.\n- [ ] Prove correctness and cost of snapshot capture on first overwrite, bounded preparation including sorting and grouping, two-step replay after each append, and safe cyclic reuse. A generation born at $eb$ covers ages $3b$ through $4b$ inclusively. Prove gap-free coverage including the bootstrap.\n- [ ] Prove cumulative slot bounds, correct head replacement, fresh insertion slots, incident repairs including previously empty pairs, partial installation and frozen retirement. Prove the reference-count projection has exactly the claimed support and no stale endpoints at query boundaries.\n- [ ] Prove rank preservation, the one-exchange bound per elementary edit, total work and metric recourse for each individual toggle, cost and reporting guarantees. Include the Research preprocessing and storage bounds with $P,S$ explicit. A trace bound only on average is insufficient.\n- [ ] Check the boundary examples from Research, including the missing null-pair repair, simultaneous handoff, repeated reinsertion, and $D+2$ initial terminals followed by $D$ deletions. Pass repository Lean and axiom checks without new axioms or placeholders. Return merged PR, declarations, checked hypotheses, evidence and residual dependencies to Research.\n\n[steinerDist_cut](https://github.com/the-omega-institute/trureturing/blob/8de4ea28cfcd159faa89ad31f6df5c880a8ac83a/D5/S3/Combinatorics/Graph/Eccentric/ZhangTianSteinerTreeRadius.lean#L205-L207) counts edges cut by a nonempty terminal set on a fixed unweighted tree. Its private hull lemmas can inform sanity checks for the tree case. The current request concerns weighted graphs and an online algorithm.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/1708.03962v2#page=8",
+      "https://arxiv.org/pdf/1910.08025v2#page=44",
+      "https://arxiv.org/pdf/2612.39409v1#page=17",
+      "https://arxiv.org/pdf/2612.39409v1#page=6",
+      "https://github.com/the-omega-institute/trureturing-research/issues/324",
+      "https://github.com/the-omega-institute/trureturing/blob/8de4ea28cfcd159faa89ad31f6df5c880a8ac83a/D5/S3/Combinatorics/Graph/Eccentric/ZhangTianSteinerTreeRadius.lean#L205-L207",
+      "https://github.com/xinchen-yang/Steiner-Tree-Terminal-Update/blob/9ffa0f7ae5e0dcbe9de93a2d2643477ce23262cf/SteinerLean.zip"
+    ],
+    "request": 2989,
+    "request_kind": "formalization",
+    "source_digest": "ddb5eee0c07988d57b205cabf8f58b70541e0b2707529283b876d5372cd4492e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Deamortize terminal-update Steiner approximation with overlapping representative cliques",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Establish both hit conditions via condensation, including empty sets, unaffected directions and simultaneous replacements. Prove uniqueness of the irredundant positive CNF for one outgoing row over the full Boolean cube. Derive the cycle bound, sharp examples and equality characterization.\n- [ ] For one rooted DFS prove that every nonroot source after removing $u$ equals the loop subtree of a DFS child of $u$. Prove the converse via the external entrance test and the exact minimum/maximum incoming-tail preorder test. Prove the complementary reverse-dominator test for the root source including coexistence and deletion of the root.\n- [ ] Construct the index and prove the record lookup, per-query time, linear preprocessing and retained size. Include the negative cut, the cost of finding it after counting distinct hits and clearing touched marks. Prove the reduction in a costed model. The tree primitives below may be explicit inputs.\n- [ ] Instantiate all-values retention for distinct independent successor variables with nonempty domains in $V$. Prove the linear single-round bound and the $n-1$ productive synchronous rounds example for $n\\ge3$ with the cycle and all but one length-two shortcut. Preserve the distinction from complete Hamiltonian support and total fixpoint running time.\n- [ ] Check boundary examples from Research including a bidirected three-vertex path rooted at an end, two-sided changes and accepted choices absent from the original domain. Pass the repository Lean and axiom checks without new axioms or placeholders. Write back the merged PR, declaration names, acceptance evidence and remaining quantified dependencies.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/1511.02913v2#page=9",
+      "https://arxiv.org/pdf/2005.11188v1#page=8",
+      "https://arxiv.org/pdf/2311.02963v1#page=11",
+      "https://arxiv.org/pdf/2612.38733v1#page=6",
+      "https://github.com/the-omega-institute/trureturing-research/issues/325",
+      "https://github.com/the-omega-institute/trureturing/blob/8de4ea28cfcd159faa89ad31f6df5c880a8ac83a/D5/S0/Automata/TwoStateShortWordSampleBound.lean#L309-L346",
+      "https://github.com/the-omega-institute/trureturing/blob/8de4ea28cfcd159faa89ad31f6df5c880a8ac83a/D5/S3/Observer/ProbabilisticClosure/TrajectoryLaws/FiniteClosedClasses.lean#L20-L79"
+    ],
+    "request": 2990,
+    "request_kind": "formalization",
+    "source_digest": "6b664613bb6a60cb1af556efeb1b971e395dc42d93f9b4e0bb2629faa9c3c6e5",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Index every single-vertex incident replacement for strong connectivity and circuit retention",
+    "translations": {}
   }
 ]
