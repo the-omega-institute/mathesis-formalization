@@ -5474,5 +5474,999 @@
     "target": null,
     "title": "[Prior work] n(AP_F,4;2) = ∞ | William J. Wesley, Integers 25 (2025), #A29, §4.3, p. 16, Conjecture 1, second equality in “Δ(F,3;4) = n(AP_F,4;2) = ∞.”",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.32784v1\n- Public source: https://arxiv.org/pdf/2609.32784v1\n- Source location: §3, Question 3.7, p. 7 (unrestricted problem)\n- Note location: Theorem 1, first assertion, pp. 1–2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, first assertion, pp. 1–2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let A be a three-dimensional commutative algebra over a field F with at least four elements. For independent p,q in A*, complete them to a basis with dual b₁,b₂,b₃ in A. An injective… | No DOI | §3, Question 3.7, p. 7 (unrestricted problem)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Fixes two specified coordinates, including in characteristic two, and proves the obstruction in the converse direction.",
+    "references": [
+      "https://arxiv.org/abs/2609.32784v1",
+      "https://arxiv.org/pdf/2609.32784v1"
+    ],
+    "request": 4072,
+    "request_kind": "formalization",
+    "source_digest": "b9a2c17af70e53097141b8c1f98ab4a6f10cf6c4b6fd545c237f513d41b64a5a",
+    "state": "preparing",
+    "statement": "Let A be a three-dimensional commutative algebra over a field F with at least four elements. For independent p,q in A*, complete them to a basis with dual b₁,b₂,b₃ in A. An injective multiplicative linear map into F⁵ with natural standard basis, all ambient products in its image and first two coordinates p,q exists if and only if b₃² ≠ 0 or b₁b₂,b₁b₃,b₂b₃ are linearly dependent.",
+    "target": null,
+    "title": "[Formalization] Let A be a three-dimensional commutative algebra over a field F with at least four elements. For independent p,q in A*, complete them to a basis with dual b₁,b₂,b₃ in A. An injective… | No DOI | §3, Question 3.7, p. 7 (unrestricted problem)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.23608107\n- Public source: https://doi.org/10.5281/zenodo.23608107\n- Source location: Corollary 4.2, p. 7, Proposition 3.3, pp. 4–5, and proof of Theorem 2.4, p. 3\n- Note location: Theorem 1, last assertion, pp. 1 and 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, last assertion, pp. 1 and 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let F be a field of characteristic different from two with at least four elements. For every three-dimensional commutative F-alge… | DOI:10.5281/zenodo.23608107 | Corollary 4.2, p. 7, Proposition 3.3, pp. 4–5, and proof of Theorem 2.4, p. 3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the deduction from Liu’s argument with one specified nonzero evaluation.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.23608107"
+    ],
+    "request": 4073,
+    "request_kind": "formalization",
+    "source_digest": "d2bc48026233c0b5cbb9e1ba5ef74ecf7122e389dffc136a3970d52275084438",
+    "state": "preparing",
+    "statement": "Let F be a field of characteristic different from two with at least four elements. For every three-dimensional commutative F-algebra A and every nonzero p in A*, there is a five-dimensional evolution envelope of A with first natural coordinate p.",
+    "target": null,
+    "title": "[Formalization] Let F be a field of characteristic different from two with at least four elements. For every three-dimensional commutative F-alge… | DOI:10.5281/zenodo.23608107 | Corollary 4.2, p. 7, Proposition 3.3, pp. 4–5, and proof of Theorem 2.4, p. 3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.23608107\n- Public source: https://doi.org/10.5281/zenodo.23608107\n- Source location: Theorem 2.4, p. 3 and Proposition 3.3, pp. 4–5 (unprescribed evaluations)\n- Note location: §2, Completing the pair, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Completing the pair, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over a field F of size at least four, let Q=aXY+bXZ+cYZ+dZ² with (a,b,c) nonzero. The evaluations at (1,0,0) and (0,1,0) extend by th… | DOI:10.5281/zenodo.23608107 | Theorem 2.4, p. 3 and Proposition 3.3, pp. 4–5 (unprescribed evaluations)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides the interpolation step while retaining both prescribed points.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.23608107"
+    ],
+    "request": 4074,
+    "request_kind": "formalization",
+    "source_digest": "03c530ca36e370dd3d45a935fa6d2251a6b88cb0c124dbccfecea14ddc5137c9",
+    "state": "preparing",
+    "statement": "Over a field F of size at least four, let Q=aXY+bXZ+cYZ+dZ² with (a,b,c) nonzero. The evaluations at (1,0,0) and (0,1,0) extend by three evaluations at zeros of Q to a basis of the annihilator of FQ in the dual of the space of homogeneous ternary quadratics. The five points span F³.",
+    "target": null,
+    "title": "[Formalization] Over a field F of size at least four, let Q=aXY+bXZ+cYZ+dZ² with (a,b,c) nonzero. The evaluations at (1,0,0) and (0,1,0) extend by th… | DOI:10.5281/zenodo.23608107 | Theorem 2.4, p. 3 and Proposition 3.3, pp. 4–5 (unprescribed evaluations)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.32784v1\n- Public source: https://arxiv.org/pdf/2609.32784v1\n- Source location: §3, Definition 3.3, p. 5 and proof of Theorem 3.5, pp. 6–7\n- Note location: Corollary 2, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let A be a three-dimensional commutative algebra over a field F with at least four elements. An ordered basis of A* occurs as the first three coordinates of a five-dimen… | No DOI | §3, Definition 3.3, p. 5 and proof of Theorem 3.5, pp. 6–7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Decides completion of three prescribed independent coordinates.",
+    "references": [
+      "https://arxiv.org/abs/2609.32784v1",
+      "https://arxiv.org/pdf/2609.32784v1"
+    ],
+    "request": 4075,
+    "request_kind": "formalization",
+    "source_digest": "3c1efb3a53196f68a621ab76571c0f441cc525f6ccfc90e9acc1fc8e321d26d9",
+    "state": "preparing",
+    "statement": "Let A be a three-dimensional commutative algebra over a field F with at least four elements. An ordered basis of A* occurs as the first three coordinates of a five-dimensional evolution envelope if and only if the three pairwise mixed products of its dual basis in A are linearly dependent.",
+    "target": null,
+    "title": "[Formalization] Let A be a three-dimensional commutative algebra over a field F with at least four elements. An ordered basis of A* occurs as the first three coordinates of a five-dimen… | No DOI | §3, Definition 3.3, p. 5 and proof of Theorem 3.5, pp. 6–7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.32784v1\n- Public source: https://arxiv.org/pdf/2609.32784v1\n- Source location: §3, Question 3.7, p. 7 (unrestricted problem)\n- Note location: Corollary 3, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let A be a three-dimensional commutative algebra over a field F with at least four elements. Every independent pair in A* occurs as the first two coordinates of some five-dimensional… | No DOI | §3, Question 3.7, p. 7 (unrestricted problem)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Expresses the universal pair condition intrinsically through multiplication ranks.",
+    "references": [
+      "https://arxiv.org/abs/2609.32784v1",
+      "https://arxiv.org/pdf/2609.32784v1"
+    ],
+    "request": 4076,
+    "request_kind": "formalization",
+    "source_digest": "fac1cf9609845a54d0976a4da0ced8780e6e2e0c36bd06230ce5caafd4dfedc9",
+    "state": "preparing",
+    "statement": "Let A be a three-dimensional commutative algebra over a field F with at least four elements. Every independent pair in A* occurs as the first two coordinates of some five-dimensional evolution envelope if and only if the span A² of all products is proper in A or every z with z²=0 satisfies dim(zA)≤1.",
+    "target": null,
+    "title": "[Formalization] Let A be a three-dimensional commutative algebra over a field F with at least four elements. Every independent pair in A* occurs as the first two coordinates of some five-dimensional… | No DOI | §3, Question 3.7, p. 7 (unrestricted problem)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.32784v1\n- Public source: https://arxiv.org/pdf/2609.32784v1\n- Source location: §2, proof of Theorem 2.1, pp. 3–4 (six-coordinate construction) and §3, Question 3.7, p. 7\n- Note location: §3, When five dimensions do not suffice, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, When five dimensions do not suffice, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let A be a three-dimensional commutative algebra over a field F with at least four elements. If a given ordered independent pair or tripl… | No DOI | §2, proof of Theorem 2.1, pp. 3–4 (six-coordinate construction) and §3, Question 3.7, p. 7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Proves exact minimality for excluded lists.",
+    "references": [
+      "https://arxiv.org/abs/2609.32784v1",
+      "https://arxiv.org/pdf/2609.32784v1"
+    ],
+    "request": 4077,
+    "request_kind": "formalization",
+    "source_digest": "9f7ca9320a7e33eb7f08e5a40c29acb09736197912cc6d68ffd7b02a4c0438b3",
+    "state": "preparing",
+    "statement": "Let A be a three-dimensional commutative algebra over a field F with at least four elements. If a given ordered independent pair or triple of linear forms cannot occur as the initial coordinates of a five-dimensional evolution envelope of A, the least dimension of an envelope with those initial coordinates is six.",
+    "target": null,
+    "title": "[Formalization] Let A be a three-dimensional commutative algebra over a field F with at least four elements. If a given ordered independent pair or tripl… | No DOI | §2, proof of Theorem 2.1, pp. 3–4 (six-coordinate construction) and §3, Question 3.7, p. 7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.23608107\n- Public source: https://doi.org/10.5281/zenodo.23608107\n- Source location: Example following Theorem 1.3, p. 2 (the multiplication table in characteristic two)\n- Note location: §4, first two paragraphs, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, first two paragraphs, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let F be a field of characteristic different from two with at least four elements. On the basis b₁,b₂,b₃ let bᵢ²=0 and bᵢb… | DOI:10.5281/zenodo.23608107 | Example following Theorem 1.3, p. 2 (the multiplication table in characteristic two)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Exhibits the cost of prescribed coordinates even for an algebra with a shorter unrestricted decomposition.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.23608107"
+    ],
+    "request": 4078,
+    "request_kind": "formalization",
+    "source_digest": "ee36970e8738fd0c456d64f807a1997b347ead2e606fb24d287721ce39eb123d",
+    "state": "preparing",
+    "statement": "Let F be a field of characteristic different from two with at least four elements. On the basis b₁,b₂,b₃ let bᵢ²=0 and bᵢbⱼ=bₖ for distinct i,j,k, extending bilinearly. This algebra has evolution dimension four, and its least envelope dimension with the first two forms of the dual basis prescribed is six.",
+    "target": null,
+    "title": "[Formalization] Let F be a field of characteristic different from two with at least four elements. On the basis b₁,b₂,b₃ let bᵢ²=0 and bᵢb… | DOI:10.5281/zenodo.23608107 | Example following Theorem 1.3, p. 2 (the multiplication table in characteristic two)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2609.32784v1\n- Public source: https://arxiv.org/pdf/2609.32784v1\n- Source location: §5, Theorem 5.6, p. 14 (unrestricted truncated polynomial case), and §3, Question 3.7, p. 7\n- Note location: Corollary 4, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let F be a field of characteristic different from two with at least four elements. The algebra F[t]/(t³) has evolution dimension five, a… | No DOI | §5, Theorem 5.6, p. 14 (unrestricted truncated polynomial case), and §3, Question 3.7, p. 7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the lower bound and a sharp example with every prescribed pair.",
+    "references": [
+      "https://arxiv.org/abs/2609.32784v1",
+      "https://arxiv.org/pdf/2609.32784v1"
+    ],
+    "request": 4079,
+    "request_kind": "formalization",
+    "source_digest": "2b27784ed895659884f9f268c7e67d1afed89866b70723334500908cf009dac0",
+    "state": "preparing",
+    "statement": "Let F be a field of characteristic different from two with at least four elements. The algebra F[t]/(t³) has evolution dimension five, and admits a five-dimensional evolution envelope with any given independent pair of first coordinates. Consequently the maximum evolution dimension of three-dimensional commutative F-algebras is five.",
+    "target": null,
+    "title": "[Formalization] Let F be a field of characteristic different from two with at least four elements. The algebra F[t]/(t³) has evolution dimension five, a… | No DOI | §5, Theorem 5.6, p. 14 (unrestricted truncated polynomial case), and §3, Question 3.7, p. 7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.23608107\n- Public source: https://doi.org/10.5281/zenodo.23608107\n- Source location: Lemma 2.1, equation (3) and proof, p. 3\n- Note location: §2, equation (1) and its converse, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, equation (1) and its converse, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let A be a finite-dimensional commutative algebra over any field F. For m ≥ 1 and linear forms ℓ₁,…,ℓₘ on A, an m-dimensional evolution envelope with these ordered coo… | DOI:10.5281/zenodo.23608107 | Lemma 2.1, equation (3) and proof, p. 3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Makes the coordinate criterion available in both directions, including for characteristic two and degenerate products.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.23608107"
+    ],
+    "request": 4080,
+    "request_kind": "formalization",
+    "source_digest": "ada9a640aeb2234aad6db625f3228b85031647c82524f0e9fea65f825449892f",
+    "state": "preparing",
+    "statement": "Let A be a finite-dimensional commutative algebra over any field F. For m ≥ 1 and linear forms ℓ₁,…,ℓₘ on A, an m-dimensional evolution envelope with these ordered coordinates exists if and only if the forms span A* and there are v₁,…,vₘ in A with xy = ∑ᵢ ℓᵢ(x)ℓᵢ(y)vᵢ for all x,y in A.",
+    "target": null,
+    "title": "[Formalization] Let A be a finite-dimensional commutative algebra over any field F. For m ≥ 1 and linear forms ℓ₁,…,ℓₘ on A, an m-dimensional evolution envelope with these ordered coo… | DOI:10.5281/zenodo.23608107 | Lemma 2.1, equation (3) and proof, p. 3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.02586\n- arXiv: https://arxiv.org/abs/2611.02586v1\n- Public source: https://arxiv.org/pdf/2611.02586v1#page=112\n- Source location: Chapter 7, Question 7.0.2, p. 104\n- Note location: Corollary 1, last sentence, p. 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 1, last sentence, p. 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite bipartite graph G, T(G) has a minor isomorphic to U(2,4) iff there exist disjoint left sets X,C with |X|=4 and |N(C∪X)|=|C|+2 such that C∪P matches onto N(C∪X… | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.2, p. 104” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Quantifies over the surviving ground set X in the fixed-set equivalence to state the posed criterion directly.",
+    "references": [
+      "https://arxiv.org/abs/2611.02586v1",
+      "https://arxiv.org/pdf/2611.02586v1#page=112",
+      "https://doi.org/10.48550/arxiv.2611.02586"
+    ],
+    "request": 4081,
+    "request_kind": "formalization",
+    "source_digest": "316f6b3b65477ba06321dc709940740c32dc27eb1d8b89b601caccc764f6b3e4",
+    "state": "preparing",
+    "statement": "For a finite bipartite graph G, T(G) has a minor isomorphic to U(2,4) iff there exist disjoint left sets X,C with |X|=4 and |N(C∪X)|=|C|+2 such that C∪P matches onto N(C∪X) for each two-element subset P of X.",
+    "target": null,
+    "title": "[Formalization] For a finite bipartite graph G, T(G) has a minor isomorphic to U(2,4) iff there exist disjoint left sets X,C with |X|=4 and |N(C∪X)|=|C|+2 such that C∪P matches onto N(C∪X… | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.2, p. 104",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.02586\n- arXiv: https://arxiv.org/abs/2611.02586v1\n- Public source: https://arxiv.org/pdf/2611.02586v1#page=112\n- Source location: Chapter 7, Question 7.0.2, p. 104\n- Note location: Theorem 2, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let M=T(G) for a finite bipartite graph with left side L. For disjoint K,X⊆L with K independent put S=K∪X and let Z be the noncoloops of M|S. A maximum matching on S cover… | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.2, p. 104” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies all contractions within K preserving any prescribed minor.",
+    "references": [
+      "https://arxiv.org/abs/2611.02586v1",
+      "https://arxiv.org/pdf/2611.02586v1#page=112",
+      "https://doi.org/10.48550/arxiv.2611.02586"
+    ],
+    "request": 4082,
+    "request_kind": "formalization",
+    "source_digest": "abaf1154cd6717bda8b66ccc06343266912ebda8b6517fe622c8f84bedcd5ea6",
+    "state": "preparing",
+    "statement": "Let M=T(G) for a finite bipartite graph with left side L. For disjoint K,X⊆L with K independent put S=K∪X and let Z be the noncoloops of M|S. A maximum matching on S covering K exists. From any such matching, alternating search from unmatched left vertices reaches exactly Z on the left. Z is the least maximizer of |T|−|N(T)| over T⊆S. For C⊆K, (M/C)|X=(M/K)|X iff K∩Z⊆C.",
+    "target": null,
+    "title": "[Formalization] Let M=T(G) for a finite bipartite graph with left side L. For disjoint K,X⊆L with K independent put S=K∪X and let Z be the noncoloops of M|S. A maximum matching on S cover… | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.2, p. 104",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.02586\n- arXiv: https://arxiv.org/abs/2611.02586v1\n- Public source: https://arxiv.org/pdf/2611.02586v1#page=112\n- Source location: Chapter 7, Question 7.0.2, p. 104\n- Note location: Theorem 2, equation (1), p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, equation (1), p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In a finite bipartite graph let K,X be disjoint left sets, K matchable, F a maximum matching on K∪X covering K, Z the noncoloops of the restriction to K∪X, Y=X∩Z and q=ran… | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.2, p. 104” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates the exact neighborhood condition from preservation.",
+    "references": [
+      "https://arxiv.org/abs/2611.02586v1",
+      "https://arxiv.org/pdf/2611.02586v1#page=112",
+      "https://doi.org/10.48550/arxiv.2611.02586"
+    ],
+    "request": 4083,
+    "request_kind": "formalization",
+    "source_digest": "d31931fb6dcb734c0322e91fc7e8e6dc5c3826c7fbad60678a57b1f275020ce3",
+    "state": "preparing",
+    "statement": "In a finite bipartite graph let K,X be disjoint left sets, K matchable, F a maximum matching on K∪X covering K, Z the noncoloops of the restriction to K∪X, Y=X∩Z and q=rank(K∪Y)−|K|. For C⊆K, |N(C∪Y)|=|C|+q iff every vertex of N(C∪Y) is matched by F into C∪Y. All such C satisfy (T(G)/C)|X=(T(G)/K)|X, have least member K∩Z and are closed under binary unions and intersections.",
+    "target": null,
+    "title": "[Formalization] In a finite bipartite graph let K,X be disjoint left sets, K matchable, F a maximum matching on K∪X covering K, Z the noncoloops of the restriction to K∪X, Y=X∩Z and q=ran… | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.2, p. 104",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.02586\n- arXiv: https://arxiv.org/abs/2611.02586v1\n- Public source: https://arxiv.org/pdf/2611.02586v1#page=112\n- Source location: Chapter 7, Question 7.0.2, p. 104\n- Note location: Corollary 3 and rank boundary, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3 and rank boundary, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite bipartite graph G, X a left n-set and 0≤r<n, T(G) has a U(r,n) minor on X iff a left set C disjoint from X satisfies |N(C∪X)|=|C|+r and C∪P matches onto N(C∪X… | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.2, p. 104” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the fixed four-element equivalence to all uniform minors.",
+    "references": [
+      "https://arxiv.org/abs/2611.02586v1",
+      "https://arxiv.org/pdf/2611.02586v1#page=112",
+      "https://doi.org/10.48550/arxiv.2611.02586"
+    ],
+    "request": 4084,
+    "request_kind": "formalization",
+    "source_digest": "b0fc9f1b2720065ee9185de11bc6154333fd24c7c1299855868946f1720eacd0",
+    "state": "preparing",
+    "statement": "For a finite bipartite graph G, X a left n-set and 0≤r<n, T(G) has a U(r,n) minor on X iff a left set C disjoint from X satisfies |N(C∪X)|=|C|+r and C∪P matches onto N(C∪X) for every r-subset P of X. For independent K disjoint from X with (T(G)/K)|X=U(r,n), the count alone characterizes these witnesses C⊆K. Removing the coloops of T(G)|(K∪X) from K gives the least such A⊆K and every A∪P is a basis of T(G)|(A∪X). At r=n the minor exists iff X is matchable.",
+    "target": null,
+    "title": "[Formalization] For a finite bipartite graph G, X a left n-set and 0≤r<n, T(G) has a U(r,n) minor on X iff a left set C disjoint from X satisfies |N(C∪X)|=|C|+r and C∪P matches onto N(C∪X… | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.2, p. 104",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.02586\n- arXiv: https://arxiv.org/abs/2611.02586v1\n- Public source: https://arxiv.org/pdf/2611.02586v1#page=112\n- Source location: Chapter 7, Question 7.0.2, p. 104\n- Note location: Section 1 and Example 4 with boundary examples, pp. 1, 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1 and Example 4 with boundary examples, pp. 1, 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In complete bipartite graphs K(m,n) with m left vertices, K(4,4) has no U(2,4) minor despite containing K(4,2), and contracting one element of T(K(5,3)) gives U(2,4). For … | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.2, p. 104” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Tests the necessity of the restrictions on witnesses.",
+    "references": [
+      "https://arxiv.org/abs/2611.02586v1",
+      "https://arxiv.org/pdf/2611.02586v1#page=112",
+      "https://doi.org/10.48550/arxiv.2611.02586"
+    ],
+    "request": 4085,
+    "request_kind": "formalization",
+    "source_digest": "57cb4c6a694d37d232cb9cf5d15213736804f95d4d82864db8ac593ec25332ee",
+    "state": "preparing",
+    "statement": "In complete bipartite graphs K(m,n) with m left vertices, K(4,4) has no U(2,4) minor despite containing K(4,2), and contracting one element of T(K(5,3)) gives U(2,4). For a fixed four-set X in K(6,3) exactly the two outside singletons satisfy the full count and all six bijections, and contracting both leaves rank one on X. On left side X∪{u,v}, |X|=4, with each element of X∪{u} adjacent exactly to a,b,c and v exactly to c,d,e (five distinct right vertices), contracting u,v gives U(2,4) on X but only {u} among subsets of {u,v} meets the count and six bijections. A single left vertex with two neighbors supports U(1,1) without an exact-count witness.",
+    "target": null,
+    "title": "[Formalization] In complete bipartite graphs K(m,n) with m left vertices, K(4,4) has no U(2,4) minor despite containing K(4,2), and contracting one element of T(K(5,3)) gives U(2,4). For … | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.2, p. 104",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.02586\n- arXiv: https://arxiv.org/abs/2611.02586v1\n- Public source: https://arxiv.org/pdf/2611.02586v1#page=112\n- Source location: Chapter 7, Question 7.0.3, pp. 104–105\n- Note location: Corollary 5, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite bipartite graph, a nonempty left set W is a circuit iff the graph on W and all its neighbors contains a spanning tree with every right degree two. Equiva… | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.3, pp. 104–105” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the dragon marriage equivalence to the circuit predicate and the acyclic case.",
+    "references": [
+      "https://arxiv.org/abs/2611.02586v1",
+      "https://arxiv.org/pdf/2611.02586v1#page=112",
+      "https://doi.org/10.48550/arxiv.2611.02586"
+    ],
+    "request": 4086,
+    "request_kind": "formalization",
+    "source_digest": "fbfc23a6ee68185d083b40502918bc7feb2816aa787d69b2ceb51fb498f4d0b1",
+    "state": "preparing",
+    "statement": "For a finite bipartite graph, a nonempty left set W is a circuit iff the graph on W and all its neighbors contains a spanning tree with every right degree two. Equivalently |N(W)|=|W|−1 and every one-element deletion matches onto N(W). In an acyclic presentation the tree is that whole induced graph. Under the same count, being a circuit is also equivalent to the restriction to W having no coloops.",
+    "target": null,
+    "title": "[Formalization] For a finite bipartite graph, a nonempty left set W is a circuit iff the graph on W and all its neighbors contains a spanning tree with every right degree two. Equiva… | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.3, pp. 104–105",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.02586\n- arXiv: https://arxiv.org/abs/2611.02586v1\n- Public source: https://arxiv.org/pdf/2611.02586v1#page=113\n- Source location: Chapter 7, Question 7.0.4, p. 105\n- Note location: Proposition 6, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 6, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite bipartite graph G and spanning subgraph H, T(H)=T(G) iff every removed edge xb satisfies rank_H(S_b)=rank_H(S_b minus {x})+1 for S_b the left nonneighbors of … | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.4, p. 105” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the circuit argument of Afzali Borujeni, Law and Müller to arbitrary finite presentations, including those with no matching covering the right side.",
+    "references": [
+      "https://arxiv.org/abs/2611.02586v1",
+      "https://arxiv.org/pdf/2611.02586v1#page=113",
+      "https://doi.org/10.48550/arxiv.2611.02586"
+    ],
+    "request": 4087,
+    "request_kind": "formalization",
+    "source_digest": "24d7779e2e14102673bc0a8cf4a4f05bddae04fdbbf16f3189e08966c3a0d25e",
+    "state": "preparing",
+    "statement": "For a finite bipartite graph G and spanning subgraph H, T(H)=T(G) iff every removed edge xb satisfies rank_H(S_b)=rank_H(S_b minus {x})+1 for S_b the left nonneighbors of b in H. A lone left vertex with two neighbors can lose either edge separately but cannot lose both.",
+    "target": null,
+    "title": "[Formalization] For a finite bipartite graph G and spanning subgraph H, T(H)=T(G) iff every removed edge xb satisfies rank_H(S_b)=rank_H(S_b minus {x})+1 for S_b the left nonneighbors of … | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.4, p. 105",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.02586\n- arXiv: https://arxiv.org/abs/2611.02586v1\n- Public source: https://arxiv.org/pdf/2611.02586v1#page=113\n- Source location: Chapter 7, Question 7.0.5, p. 105\n- Note location: Section 4, final paragraph, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 4, final paragraph, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite bipartite graph on left ground L, the dual hyperplanes of T(G) are the circuit complements. For any circuit family of union W their complementary hyperplanes … | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.5, p. 105” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Computes the intersection ranks directly from neighborhoods.",
+    "references": [
+      "https://arxiv.org/abs/2611.02586v1",
+      "https://arxiv.org/pdf/2611.02586v1#page=113",
+      "https://doi.org/10.48550/arxiv.2611.02586"
+    ],
+    "request": 4088,
+    "request_kind": "formalization",
+    "source_digest": "97da2dc40264874f5f540d4978cdf3f2183797c6ec7626b5ef3a89565d058bc3",
+    "state": "preparing",
+    "statement": "For a finite bipartite graph on left ground L, the dual hyperplanes of T(G) are the circuit complements. For any circuit family of union W their complementary hyperplanes intersect in L minus W with dual corank |W|−|N(W)|. The dual rank of this intersection is |L minus W|−rank_M(L)+rank_M(W), where M=T(G), and rank_M(W)=|N(W)|.",
+    "target": null,
+    "title": "[Formalization] For a finite bipartite graph on left ground L, the dual hyperplanes of T(G) are the circuit complements. For any circuit family of union W their complementary hyperplanes … | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.5, p. 105",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.02586\n- arXiv: https://arxiv.org/abs/2611.02586v1\n- Public source: https://arxiv.org/pdf/2611.02586v1#page=112\n- Source location: Chapter 7, Question 7.0.1, p. 104\n- Note location: Section 5, Random generation, p. 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 5, Random generation, p. 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Given a finite ground set and a nonempty prescribed family of r-subsets, independently include each other r-subset with probability one half, repeating with independent tr… | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.1, p. 104” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Makes the full-support interpretation of freedom precise.",
+    "references": [
+      "https://arxiv.org/abs/2611.02586v1",
+      "https://arxiv.org/pdf/2611.02586v1#page=112",
+      "https://doi.org/10.48550/arxiv.2611.02586"
+    ],
+    "request": 4089,
+    "request_kind": "formalization",
+    "source_digest": "3872a5a0c6a72dd6b9f1ef64499320963eff860bd1e98332c89bf2c0ab3d2af6",
+    "state": "preparing",
+    "statement": "Given a finite ground set and a nonempty prescribed family of r-subsets, independently include each other r-subset with probability one half, repeating with independent trials until basis exchange holds. Termination is almost sure and the accepted family is uniform among rank-r matroid basis families containing the prescribed family. With required pairs 12 and 34 on four points the family of all pairs except 13 has positive probability, whereas closing these required pairs under all possible exchanges gives all six.",
+    "target": null,
+    "title": "[Formalization] Given a finite ground set and a nonempty prescribed family of r-subsets, independently include each other r-subset with probability one half, repeating with independent tr… | DOI:10.48550/arxiv.2611.02586 | Chapter 7, Question 7.0.1, p. 104",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.ffa.2025.102688\n- arXiv: https://arxiv.org/abs/2507.05037v2\n- Public source: https://arxiv.org/pdf/2507.05037v2#page=12\n- Source location: §5, Open question 5.2, p. 12 of v2, with Definitions 2.1 and 3.1 on pp. 4–5. The stated extension is in the note.\n- Note location: Proposition 1, pp. 1–2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 1, pp. 1–2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In every projective plane of finite order q ≥ 3 and for every incident point P and line r, a set consist… | DOI:10.1016/j.ffa.2025.102688 | §5, Open question 5.2, p. 12 of v2, with Definitions 2.1 and 3.1 on pp. 4–5. The stated extension is” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the field result to arbitrary finite planes and proves extension, equality classification and the fixed-flag count.",
+    "references": [
+      "https://arxiv.org/abs/2507.05037v2",
+      "https://arxiv.org/pdf/2507.05037v2#page=12",
+      "https://doi.org/10.1016/j.ffa.2025.102688"
+    ],
+    "request": 4090,
+    "request_kind": "formalization",
+    "source_digest": "e60ec503e56f4541622f56453d47b2f7a472d2042680759f3cd22050343d0f80",
+    "state": "preparing",
+    "statement": "In every projective plane of finite order q ≥ 3 and for every incident point P and line r, a set consisting of P and an affine subset S off r is blocking with unique tangent r at P iff S meets all affine lines and contains no full affine line of direction P. Every such set extends by single points preserving this flag to size M=q²−q+1. This is the maximum, and its complements consist precisely of r minus P and one affine point on each of the other lines through P, with those q points not all collinear. Exactly q^q−q² sets realize the flag at size M. In PG(2,q) with P vertical these omitted affine points are exactly the graphs of nonaffine functions F_q → F_q, including x ↦ x².",
+    "target": null,
+    "title": "[Formalization] In every projective plane of finite order q ≥ 3 and for every incident point P and line r, a set consist… | DOI:10.1016/j.ffa.2025.102688 | §5, Open question 5.2, p. 12 of v2, with Definitions 2.1 and 3.1 on pp. 4–5. The stated extension is",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.ffa.2025.102688\n- arXiv: https://arxiv.org/abs/2507.05037v2\n- Public source: https://arxiv.org/pdf/2507.05037v2#page=12\n- Source location: §5, Open question 5.2, p. 12 of v2, with Definitions 2.1 and 3.1 on pp. 4–5. The stated extension is in the note.\n- Note location: Corollary 2, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every prime power q ≥ 3 and flag (P,r) in PG(2,q), every blocking set with unique tangent r at P has… | DOI:10.1016/j.ffa.2025.102688 | §5, Open question 5.2, p. 12 of v2, with Definitions 2.1 and 3.1 on pp. 4–5. The stated extension is” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the lower bound and one nested family with the point and tangent fixed. For q ≥ 5 it includes q−1 sizes above the interval deduced from Berardi and Eugeni, pp. 167–168. It also covers q=3,4.",
+    "references": [
+      "https://arxiv.org/abs/2507.05037v2",
+      "https://arxiv.org/pdf/2507.05037v2#page=12",
+      "https://doi.org/10.1016/j.ffa.2025.102688"
+    ],
+    "request": 4091,
+    "request_kind": "formalization",
+    "source_digest": "aba517f679666899c78e3dc4f9fb5bae5e4af05d3d818546e43bfc6ba1480f8d",
+    "state": "preparing",
+    "statement": "For every prime power q ≥ 3 and flag (P,r) in PG(2,q), every blocking set with unique tangent r at P has size at least 2q. A nested chain realizing this flag exists with one set of every size 2q through q²−q+1, and no other size occurs. Every strict enlargement along the chain contains a proper blocking subset and hence cannot be a blocking semioval.",
+    "target": null,
+    "title": "[Formalization] For every prime power q ≥ 3 and flag (P,r) in PG(2,q), every blocking set with unique tangent r at P has… | DOI:10.1016/j.ffa.2025.102688 | §5, Open question 5.2, p. 12 of v2, with Definitions 2.1 and 3.1 on pp. 4–5. The stated extension is",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/bf01222841\n- Public source: https://link.springer.com/article/10.1007/BF01222841\n- Source location: Abstract and §1, pp. 167–168. The affine interval and definition are on p. 167. The projective application follows in the note.\n- Note location: Section 1, p. 2, paragraph after Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1, p. 2, paragraph after Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any affine plane of order q ≥ 5, any point P on the line at infinity r of its completion and any integer 2q… | DOI:10.1007/bf01222841 | Abstract and §1, pp. 167–168. The affine interval and definition are on p. 167. The projective appli” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the full projective range implied by Berardi and Eugeni and isolates the additional q−1 sizes and nesting in Corollary 2.",
+    "references": [
+      "https://doi.org/10.1007/bf01222841",
+      "https://link.springer.com/article/10.1007/BF01222841"
+    ],
+    "request": 4092,
+    "request_kind": "formalization",
+    "source_digest": "7d28b50f7fa22ca9920ec4b8ee2add2bda5c0f8f05bfcf66adac8bee0a976820",
+    "state": "preparing",
+    "statement": "For any affine plane of order q ≥ 5, any point P on the line at infinity r of its completion and any integer 2q−1 ≤ k ≤ (q−1)², there exists a k-point affine set S meeting every affine line and containing none. For every such S, S ∪ {P} is a projective blocking set of size k+1 with r its unique tangent at P. Thus all sizes 2q through q²−2q+2 occur for this flag.",
+    "target": null,
+    "title": "[Formalization] For any affine plane of order q ≥ 5, any point P on the line at infinity r of its completion and any integer 2q… | DOI:10.1007/bf01222841 | Abstract and §1, pp. 167–168. The affine interval and definition are on p. 167. The projective appli",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.ffa.2025.102688\n- arXiv: https://arxiv.org/abs/2507.05037v2\n- Public source: https://arxiv.org/pdf/2507.05037v2#page=12\n- Source location: §5, Open question 5.2, p. 12 of v2, with Definitions 2.1 and 3.1 on pp. 4–5. The stated extension is in the note.\n- Note location: Theorem 3 and proof, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3 and proof, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In any finite projective plane of order q ≥ 4, let 0 ≤ d ≤ q−3 be integral and n=q+d. Set A=(1+z)^q−1−z^… | DOI:10.1016/j.ffa.2025.102688 | §5, Open question 5.2, p. 12 of v2, with Definitions 2.1 and 3.1 on pp. 4–5. The stated extension is” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the exact correction for repeated representations at all sizes through the first three-tangent case.",
+    "references": [
+      "https://arxiv.org/abs/2507.05037v2",
+      "https://arxiv.org/pdf/2507.05037v2#page=12",
+      "https://doi.org/10.1016/j.ffa.2025.102688"
+    ],
+    "request": 4093,
+    "request_kind": "formalization",
+    "source_digest": "8822e04889ae378003a136c48ffd5303a7d2a40fdeecd2f5b714bdc0882eaa9f",
+    "state": "preparing",
+    "statement": "In any finite projective plane of order q ≥ 4, let 0 ≤ d ≤ q−3 be integral and n=q+d. Set A=(1+z)^q−1−z^q, B=z(1+z)^(q−1)−z^q, C=(1+z)^(q−1)−1, N=[z^n](A^q−q²B^q), T=q³[z^n](C B^(q−1)), and U=0 for d<q−3 or q²(q²−q)(q−1)(q−2)/2 for d=q−3. The number of blocking sets of size q²−q+1−d having a unique tangent at some member is (q²+q+1)(q+1)(N−T/2+U/3). All tangents have distinct contacts. For a fixed realizing flag the numbers with exactly one, two, three tangents are N−T+U, T−2U, U respectively, and none has more. A set with three tangents exists iff d=q−3.",
+    "target": null,
+    "title": "[Formalization] In any finite projective plane of order q ≥ 4, let 0 ≤ d ≤ q−3 be integral and n=q+d. Set A=(1+z)^q−1−z^… | DOI:10.1016/j.ffa.2025.102688 | §5, Open question 5.2, p. 12 of v2, with Definitions 2.1 and 3.1 on pp. 4–5. The stated extension is",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.ffa.2025.102688\n- arXiv: https://arxiv.org/abs/2507.05037v2\n- Public source: https://arxiv.org/pdf/2507.05037v2#page=12\n- Source location: §5, Open question 5.2, p. 12 of v2, with Definitions 2.1 and 3.1 on pp. 4–5. The stated extension is in the note.\n- Note location: Corollary 4, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any projective plane of order q ≥ 3 the number of size q²−q+1 blocking sets with a unique tangent at… | DOI:10.1016/j.ffa.2025.102688 | §5, Open question 5.2, p. 12 of v2, with Definitions 2.1 and 3.1 on pp. 4–5. The stated extension is” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Includes the exceptional order-three geometry and the count without a fixed flag.",
+    "references": [
+      "https://arxiv.org/abs/2507.05037v2",
+      "https://arxiv.org/pdf/2507.05037v2#page=12",
+      "https://doi.org/10.1016/j.ffa.2025.102688"
+    ],
+    "request": 4094,
+    "request_kind": "formalization",
+    "source_digest": "e5799d403e9461099124632c8e2bbf309c3625aa2d2469c230113f609bbaae89",
+    "state": "preparing",
+    "statement": "For any projective plane of order q ≥ 3 the number of size q²−q+1 blocking sets with a unique tangent at some member is 234 at q=3, when each has four tangents with distinct contacts, and (q²+q+1)(q+1)(q^q−q²−q³(q−1)/2) for q ≥ 4.",
+    "target": null,
+    "title": "[Formalization] For any projective plane of order q ≥ 3 the number of size q²−q+1 blocking sets with a unique tangent at… | DOI:10.1016/j.ffa.2025.102688 | §5, Open question 5.2, p. 12 of v2, with Definitions 2.1 and 3.1 on pp. 4–5. The stated extension is",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2612.05310\n- arXiv: https://arxiv.org/abs/2612.05310v1\n- Public source: https://arxiv.org/pdf/2612.05310v1\n- Source location: §10, (25), p. 25 and Theorem 10.2 (27), p. 26, specialized to r=6\n- Note location: §2, Evaluating Lin’s bound, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Evaluating Lin’s bound, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For P(x)={x}(1−{x}) with {x} the fractional part, T(x)=Σ_{j≥0} 2^(−j) dist(2^j x,ℤ) and h=T/2−P, every integer n≥1 satisfies h(n/6)=0 if 3 … | DOI:10.48550/arxiv.2612.05310 | §10, (25), p. 25 and Theorem 10.2 (27), p. 26, specialized to r=6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This identifies the analytic bound with the integer bound proved by cut comparisons.",
+    "references": [
+      "https://arxiv.org/abs/2612.05310v1",
+      "https://arxiv.org/pdf/2612.05310v1",
+      "https://doi.org/10.48550/arxiv.2612.05310"
+    ],
+    "request": 4095,
+    "request_kind": "formalization",
+    "source_digest": "9a67c2edff66bee05e95f7acd6d1e38b06d16823c7eba8b02cdd30b2355e831e",
+    "state": "preparing",
+    "statement": "For P(x)={x}(1−{x}) with {x} the fractional part, T(x)=Σ_{j≥0} 2^(−j) dist(2^j x,ℤ) and h=T/2−P, every integer n≥1 satisfies h(n/6)=0 if 3 divides n and 1/9 otherwise, and T(1/6)=1/2. For n≥2 the floor of 5n/3−6T(1/6)+12h(n/6)/n is 1 at n=2, 4 at n=4 and floor((5n−9)/3) otherwise.",
+    "target": null,
+    "title": "[Formalization] For P(x)={x}(1−{x}) with {x} the fractional part, T(x)=Σ_{j≥0} 2^(−j) dist(2^j x,ℤ) and h=T/2−P, every integer n≥1 satisfies h(n/6)=0 if 3 … | DOI:10.48550/arxiv.2612.05310 | §10, (25), p. 25 and Theorem 10.2 (27), p. 26, specialized to r=6",
+    "translations": {}
   }
 ]
