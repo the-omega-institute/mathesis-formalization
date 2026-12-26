@@ -6598,5 +6598,1475 @@
     "target": null,
     "title": "[Formalization] For incomparable normal subgroups A and B of a finite group G, the generalized power graph has at least |A ∖ B| |B ∖ A| missing unordered edges. Equality holds in a cyclic group of order pq for distinct primes… | No DOI | Problem 3.14, p. 8",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Refute Hughes No-Gap and prescribe all higher insertion-degree counts with one unary source” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2608.27755v2#page=8",
+      "https://github.com/the-omega-institute/trureturing-research/issues/431",
+      "https://github.com/the-omega-institute/trureturing/blob/146c75705fe8c685a4ee580d04a1af928b4aa041/D5/S1/Words/HughesUnaryInsertion.lean",
+      "https://github.com/the-omega-institute/trureturing/issues/23132"
+    ],
+    "request": 3730,
+    "request_kind": "formalization",
+    "source_digest": "4b862bfb05de8ba563666b88464db19d270027a20920fcb009b247cbdfe26362",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Refute Hughes No-Gap and prescribe all higher insertion-degree counts with one unary source",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Decide circular DFA bandwidth at fixed k, prove NP-completeness for variable k and the sharp binary gap” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/1702.05710v1",
+      "https://arxiv.org/pdf/2608.24246v1#page=12",
+      "https://doi.org/10.1016/0020-0190(92)90234-M",
+      "https://github.com/the-omega-institute/trureturing-research/issues/432",
+      "https://github.com/the-omega-institute/trureturing/blob/146c75705fe8c685a4ee580d04a1af928b4aa041/D5/S0/Automata/TypedPartialDFAO.lean"
+    ],
+    "request": 3731,
+    "request_kind": "formalization",
+    "source_digest": "b4126c666be36227f5cda5cb4d08d5494b0813a962bd4c5cb156f06e0d91e1fd",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Decide circular DFA bandwidth at fixed k, prove NP-completeness for variable k and the sharp binary gap",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.17525v1\n- Public source: https://arxiv.org/pdf/2611.17525v1\n- Source location: Lemma 2.2(2), pp. 3–4 and Proposition 3.11(2), p. 7\n- Note location: Corollary 4, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite group G, every subgroup has complete generalized power graph computed internally if and only if no quotient of a subgroup is isomorphic to C_p × C_q for primes p,q… | No DOI | Lemma 2.2(2), pp. 3–4 and Proposition 3.11(2), p. 7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Characterizes hereditary completeness by forbidden sections.",
+    "references": [
+      "https://arxiv.org/abs/2611.17525v1",
+      "https://arxiv.org/pdf/2611.17525v1"
+    ],
+    "request": 3732,
+    "request_kind": "formalization",
+    "source_digest": "8027fcc2c5197442e8cc4e555e7dfb27bfa5a243c98b7c14074f253ca9f9df51",
+    "state": "preparing",
+    "statement": "For a finite group G, every subgroup has complete generalized power graph computed internally if and only if no quotient of a subgroup is isomorphic to C_p × C_q for primes p,q possibly equal.",
+    "target": null,
+    "title": "[Formalization] For a finite group G, every subgroup has complete generalized power graph computed internally if and only if no quotient of a subgroup is isomorphic to C_p × C_q for primes p,q… | No DOI | Lemma 2.2(2), pp. 3–4 and Proposition 3.11(2), p. 7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.17525v1\n- Public source: https://arxiv.org/pdf/2611.17525v1\n- Source location: Proposition 3.11(2), p. 7\n- Note location: Corollary 5, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] A finite group has incomplete generalized power graph and complete graphs on every proper subgroup and every quotient by a nontrivial normal subgroup iff it is C_p × C_q for primes p,q possibly equal. | No DOI | Proposition 3.11(2), p. 7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the precise minimal obstructions.",
+    "references": [
+      "https://arxiv.org/abs/2611.17525v1",
+      "https://arxiv.org/pdf/2611.17525v1"
+    ],
+    "request": 3733,
+    "request_kind": "formalization",
+    "source_digest": "fa28645b46600f8fb4cff431978ef3bc1fc149ad3df28e6715eb3a40f0407549",
+    "state": "preparing",
+    "statement": "A finite group has incomplete generalized power graph and complete graphs on every proper subgroup and every quotient by a nontrivial normal subgroup iff it is C_p × C_q for primes p,q possibly equal.",
+    "target": null,
+    "title": "[Formalization] A finite group has incomplete generalized power graph and complete graphs on every proper subgroup and every quotient by a nontrivial normal subgroup iff it is C_p × C_q for primes p,q possibly equal. | No DOI | Proposition 3.11(2), p. 7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1515/demo-2018-0021\n- arXiv: https://arxiv.org/abs/1811.02256v1\n- Public source: https://arxiv.org/pdf/1811.02256v1\n- Source location: §2, pp. 2–3, (3) and the Stieltjes and integral formulas for τ and ρ\n- Note location: §2, (3)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, (3), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any convex A on [0,1] with max(x,1−x)≤A(x)≤1, let g=−log A, w=x(1−x) and z=tanh(g/2). For its extreme-value copula C(exp(−x),exp(−y))=e… | DOI:10.1515/demo-2018-0021 | §2, pp. 2–3, (3) and the Stieltjes and integral formulas for τ and ρ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Links the probabilistic rank definitions to the variational argument, including atoms.",
+    "references": [
+      "https://arxiv.org/abs/1811.02256v1",
+      "https://arxiv.org/pdf/1811.02256v1",
+      "https://doi.org/10.1515/demo-2018-0021"
+    ],
+    "request": 3734,
+    "request_kind": "formalization",
+    "source_digest": "2abd31b24d6254ae628d21ced43050a63f1f0dc57583ca72dcf74a001132c01c",
+    "state": "preparing",
+    "statement": "For any convex A on [0,1] with max(x,1−x)≤A(x)≤1, let g=−log A, w=x(1−x) and z=tanh(g/2). For its extreme-value copula C(exp(−x),exp(−y))=exp(−(x+y)A(x/(x+y))) for x,y>0, τ=∫w/A dA′₊=2∫g+∫w(g′)² and ρ=12∫(1+A)⁻²−3=3∫(2z+z²), all integrals on [0,1].",
+    "target": null,
+    "title": "[Formalization] For any convex A on [0,1] with max(x,1−x)≤A(x)≤1, let g=−log A, w=x(1−x) and z=tanh(g/2). For its extreme-value copula C(exp(−x),exp(−y))=e… | DOI:10.1515/demo-2018-0021 | §2, pp. 2–3, (3) and the Stieltjes and integral formulas for τ and ρ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1111/rssb.12181\n- arXiv: https://arxiv.org/abs/1502.04620v2\n- Public source: https://arxiv.org/pdf/1502.04620v2\n- Source location: §6, p. 18, (C2), upper bound for extreme-value copulas\n- Note location: §2, (4)–(5) and Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, (4)–(5) and Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every Lipschitz h on [0,1], Var(h) under Lebesgue probability is at most ∫x(1−x)(h′)²/2. For any bivariate extreme-value copula with Pickands function A … | DOI:10.1111/rssb.12181 | §6, p. 18, (C2), upper bound for extreme-value copulas” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides a universal replacement estimate with a quantitative remainder.",
+    "references": [
+      "https://arxiv.org/abs/1502.04620v2",
+      "https://arxiv.org/pdf/1502.04620v2",
+      "https://doi.org/10.1111/rssb.12181"
+    ],
+    "request": 3735,
+    "request_kind": "formalization",
+    "source_digest": "88813da2db8191c8892e65ab6e6caef7b4cd42e2d87a092f0653fb4476e2c6dc",
+    "state": "preparing",
+    "statement": "For every Lipschitz h on [0,1], Var(h) under Lebesgue probability is at most ∫x(1−x)(h′)²/2. For any bivariate extreme-value copula with Pickands function A and τ=t, 3t/2+3t²/16−ρ ≥ (9/8)∫x(1−x)((log A)′)² ≥ 0.",
+    "target": null,
+    "title": "[Formalization] For every Lipschitz h on [0,1], Var(h) under Lebesgue probability is at most ∫x(1−x)(h′)²/2. For any bivariate extreme-value copula with Pickands function A … | DOI:10.1111/rssb.12181 | §6, p. 18, (C2), upper bound for extreme-value copulas",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1111/rssb.12181\n- arXiv: https://arxiv.org/abs/1502.04620v2\n- Public source: https://arxiv.org/pdf/1502.04620v2\n- Source location: §6, p. 18, (C2), upper bound for extreme-value copulas\n- Note location: Theorem 1, (2), §§1–2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, (2), §§1–2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let S(t) be the supremum of ρ at τ=t over bivariate extreme-value copulas. Then lim as t↓0 of (3t/2+3t²/16−S(t))log(1/t)/t² is 3/4. The same limit holds rest… | DOI:10.1111/rssb.12181 | §6, p. 18, (C2), upper bound for extreme-value copulas” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Determines the sharp asymptotic loss from the endpoints.",
+    "references": [
+      "https://arxiv.org/abs/1502.04620v2",
+      "https://arxiv.org/pdf/1502.04620v2",
+      "https://doi.org/10.1111/rssb.12181"
+    ],
+    "request": 3736,
+    "request_kind": "formalization",
+    "source_digest": "4d9d1b61264edc1defd16b02adbf4b335a562c8d7d2f3f9a83d208775d10de01",
+    "state": "preparing",
+    "statement": "Let S(t) be the supremum of ρ at τ=t over bivariate extreme-value copulas. Then lim as t↓0 of (3t/2+3t²/16−S(t))log(1/t)/t² is 3/4. The same limit holds restricting to symmetric real analytic Pickands functions.",
+    "target": null,
+    "title": "[Formalization] Let S(t) be the supremum of ρ at τ=t over bivariate extreme-value copulas. Then lim as t↓0 of (3t/2+3t²/16−S(t))log(1/t)/t² is 3/4. The same limit holds rest… | DOI:10.1111/rssb.12181 | §6, p. 18, (C2), upper bound for extreme-value copulas",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1111/rssb.12181\n- arXiv: https://arxiv.org/abs/1502.04620v2\n- Public source: https://arxiv.org/pdf/1502.04620v2\n- Source location: §6, p. 18, (C2), upper bound for extreme-value copulas\n- Note location: §2, Attaining the asymptotic bound",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Attaining the asymptotic bound, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For 0<a<1/2, A_a(x)=1−a log(1+x(1−x)/a) is a symmetric analytic Pickands function. Its t=τ varies continuously, covers all sufficiently small positive values… | DOI:10.1111/rssb.12181 | §6, p. 18, (C2), upper bound for extreme-value copulas” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the matching family and its full parameter range.",
+    "references": [
+      "https://arxiv.org/abs/1502.04620v2",
+      "https://arxiv.org/pdf/1502.04620v2",
+      "https://doi.org/10.1111/rssb.12181"
+    ],
+    "request": 3737,
+    "request_kind": "formalization",
+    "source_digest": "c61c4f9dae54966a2a0d75372858938bc791ebdf2498232137b03eb7bf67d9a1",
+    "state": "preparing",
+    "statement": "For 0<a<1/2, A_a(x)=1−a log(1+x(1−x)/a) is a symmetric analytic Pickands function. Its t=τ varies continuously, covers all sufficiently small positive values, and satisfies t∼2a log(1/a) and ∫x(1−x)((log A_a)′)²∼2a² log(1/a) as a↓0.",
+    "target": null,
+    "title": "[Formalization] For 0<a<1/2, A_a(x)=1−a log(1+x(1−x)/a) is a symmetric analytic Pickands function. Its t=τ varies continuously, covers all sufficiently small positive values… | DOI:10.1111/rssb.12181 | §6, p. 18, (C2), upper bound for extreme-value copulas",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1111/rssb.12181\n- arXiv: https://arxiv.org/abs/1502.04620v2\n- Public source: https://arxiv.org/pdf/1502.04620v2\n- Source location: §6, p. 18, (C2), upper bound for extreme-value copulas\n- Note location: Theorem 2, §3, (6)–(7)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, §3, (6)–(7), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For 0≤s≤1 take a=(595,116,24,6,4,5)/750, b its reversal, α=(sa,1−s,0), β=(sb,0,1−s). The copula ∏ min(u^αᵢ,v^βᵢ) on (0,1]² extended by zero on the axes is ex… | DOI:10.1111/rssb.12181 | §6, p. 18, (C2), upper bound for extreme-value copulas” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds symmetry and an interval of counterexamples to the six-clock endpoint.",
+    "references": [
+      "https://arxiv.org/abs/1502.04620v2",
+      "https://arxiv.org/pdf/1502.04620v2",
+      "https://doi.org/10.1111/rssb.12181"
+    ],
+    "request": 3738,
+    "request_kind": "formalization",
+    "source_digest": "c9bb2012ce607ae000e99c252a5d58a6d9032730aebfb02e07ca91e7000664b2",
+    "state": "preparing",
+    "statement": "For 0≤s≤1 take a=(595,116,24,6,4,5)/750, b its reversal, α=(sa,1−s,0), β=(sb,0,1−s). The copula ∏ min(u^αᵢ,v^βᵢ) on (0,1]² extended by zero on the axes is exchangeable and max-stable. Its τ=s(81750−2273s+15s²)/(5(120−s)(75−s)(50−s)) increases continuously from 0 to 334/9065 and ρ=3s(6540000−109800s+586s²−s³)/((240−s)(150−s)(100−s)²) exceeds 3τ/2 for all s>0 in this interval.",
+    "target": null,
+    "title": "[Formalization] For 0≤s≤1 take a=(595,116,24,6,4,5)/750, b its reversal, α=(sa,1−s,0), β=(sb,0,1−s). The copula ∏ min(u^αᵢ,v^βᵢ) on (0,1]² extended by zero on the axes is ex… | DOI:10.1111/rssb.12181 | §6, p. 18, (C2), upper bound for extreme-value copulas",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1111/rssb.12181\n- arXiv: https://arxiv.org/abs/1502.04620v2\n- Public source: https://arxiv.org/pdf/1502.04620v2\n- Source location: §6, p. 18, (C2), upper bound for extreme-value copulas\n- Note location: Corollary 3, §4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, §4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each 0<t≤334/9065 there exist symmetric polynomial Pickands functions at τ=t realizing respectively ρ>3t/2, ρ=3t/2, and ρ=3t/(2+t³)−(1−t)²t⁴/3. | DOI:10.1111/rssb.12181 | §6, p. 18, (C2), upper bound for extreme-value copulas” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Proves smooth failure and interior equalities at exactly prescribed τ.",
+    "references": [
+      "https://arxiv.org/abs/1502.04620v2",
+      "https://arxiv.org/pdf/1502.04620v2",
+      "https://doi.org/10.1111/rssb.12181"
+    ],
+    "request": 3739,
+    "request_kind": "formalization",
+    "source_digest": "4beaac629b883c5dafa7620bc3f140eb31fc225bb5174ddc67f7dbe9991713d3",
+    "state": "preparing",
+    "statement": "For each 0<t≤334/9065 there exist symmetric polynomial Pickands functions at τ=t realizing respectively ρ>3t/2, ρ=3t/2, and ρ=3t/(2+t³)−(1−t)²t⁴/3.",
+    "target": null,
+    "title": "[Formalization] For each 0<t≤334/9065 there exist symmetric polynomial Pickands functions at τ=t realizing respectively ρ>3t/2, ρ=3t/2, and ρ=3t/(2+t³)−(1−t)²t⁴/3. | DOI:10.1111/rssb.12181 | §6, p. 18, (C2), upper bound for extreme-value copulas",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Prove logarithmic random-word DFA separation and a same-length lower bound with preserved factor counts” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2608.28385v1#page=2",
+      "https://github.com/the-omega-institute/trureturing-research/issues/433",
+      "https://github.com/the-omega-institute/trureturing/blob/146c75705fe8c685a4ee580d04a1af928b4aa041/D5/S0/Automata/TwoStateShortWordSampleBound.lean"
+    ],
+    "request": 3740,
+    "request_kind": "formalization",
+    "source_digest": "8b9e75351a42bba14c244f8d70951c449022c679d6110b4ede5d8103f97d1079",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Prove logarithmic random-word DFA separation and a same-length lower bound with preserved factor counts",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Prove Σ⁰₁-completeness for both unary picture closures and the exact first-halting threshold” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2608.24260v1#page=12",
+      "https://github.com/the-omega-institute/trureturing-research/issues/434"
+    ],
+    "request": 3741,
+    "request_kind": "formalization",
+    "source_digest": "05e36d58f571de95cf3f71abe61d64b27d62435156abae4f33d0ecdc4224f1a1",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Prove Σ⁰₁-completeness for both unary picture closures and the exact first-halting threshold",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1515/demo-2018-0021\n- arXiv: https://arxiv.org/abs/1811.02256v1\n- Public source: https://arxiv.org/pdf/1811.02256v1\n- Source location: §1, p. 1, inequality (1), second upper branch\n- Note location: §4, paragraph after Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, paragraph after Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every bivariate extreme-value copula with 0≤τ≤8/19 satisfies ρ≤2τ−τ². | DOI:10.1515/demo-2018-0021 | §1, p. 1, inequality (1), second upper branch” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates the two branches of the Hutchinson–Lai upper inequality.",
+    "references": [
+      "https://arxiv.org/abs/1811.02256v1",
+      "https://arxiv.org/pdf/1811.02256v1",
+      "https://doi.org/10.1515/demo-2018-0021"
+    ],
+    "request": 3742,
+    "request_kind": "formalization",
+    "source_digest": "0b105f4b7de9eb680cd290b4e3bd30ba50a03b61b9df4447672fcc2b3921c17d",
+    "state": "preparing",
+    "statement": "Every bivariate extreme-value copula with 0≤τ≤8/19 satisfies ρ≤2τ−τ².",
+    "target": null,
+    "title": "[Formalization] Every bivariate extreme-value copula with 0≤τ≤8/19 satisfies ρ≤2τ−τ². | DOI:10.1515/demo-2018-0021 | §1, p. 1, inequality (1), second upper branch",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1515/demo-2018-0021\n- arXiv: https://arxiv.org/abs/1811.02256v1\n- Public source: https://arxiv.org/pdf/1811.02256v1\n- Source location: Theorem 3.3, p. 6\n- Note location: §1, lower half of (1), cited theorem",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §1, lower half of (1), cited theorem, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every bivariate extreme-value copula satisfies ρ≥3τ/(2+τ), with equality attainable at each τ in [0,1]. | DOI:10.1515/demo-2018-0021 | Theorem 3.3, p. 6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Completes the companion lower statement proved by Mroz and Trutschnig.",
+    "references": [
+      "https://arxiv.org/abs/1811.02256v1",
+      "https://arxiv.org/pdf/1811.02256v1",
+      "https://doi.org/10.1515/demo-2018-0021"
+    ],
+    "request": 3743,
+    "request_kind": "formalization",
+    "source_digest": "9adc008aa873eb2e26bb8e969eac1d3c149c3c648595717d87a154a95dc23ada",
+    "state": "preparing",
+    "statement": "Every bivariate extreme-value copula satisfies ρ≥3τ/(2+τ), with equality attainable at each τ in [0,1].",
+    "target": null,
+    "title": "[Formalization] Every bivariate extreme-value copula satisfies ρ≥3τ/(2+τ), with equality attainable at each τ in [0,1]. | DOI:10.1515/demo-2018-0021 | Theorem 3.3, p. 6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.jmaa.2018.11.057\n- arXiv: https://arxiv.org/abs/1801.07665v1\n- Public source: https://www.trutschnig.net/p29.pdf\n- Source location: Four-author manuscript, Lemma 3, p. 7 and Appendix B. Three-author preprint, Lemma 3.1, p. 8.\n- Note location: §4, proof of Corollary 3, p. 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, proof of Corollary 3, p. 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For bivariate Pickands functions A and B on [0,1], if A≥B pointwise and A(x)>B(x) at some x, then Kendall’s τ(… | DOI:10.1016/j.jmaa.2018.11.057 | Four-author manuscript, Lemma 3, p. 7 and Appendix B. Three-author preprint, Lemma 3.1, p. 8.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives uniqueness and continuity of the adjustment to fixed Kendall rank.",
+    "references": [
+      "https://arxiv.org/abs/1801.07665v1",
+      "https://doi.org/10.1016/j.jmaa.2018.11.057",
+      "https://www.trutschnig.net/p29.pdf"
+    ],
+    "request": 3744,
+    "request_kind": "formalization",
+    "source_digest": "caf322d483e85c0593a8b418e834cfeece35f952a64ee047639d253b813a9c95",
+    "state": "preparing",
+    "statement": "For bivariate Pickands functions A and B on [0,1], if A≥B pointwise and A(x)>B(x) at some x, then Kendall’s τ(C_A)<τ(C_B) for the corresponding extreme-value copulas.",
+    "target": null,
+    "title": "[Formalization] For bivariate Pickands functions A and B on [0,1], if A≥B pointwise and A(x)>B(x) at some x, then Kendall’s τ(… | DOI:10.1016/j.jmaa.2018.11.057 | Four-author manuscript, Lemma 3, p. 7 and Appendix B. Three-author preprint, Lemma 3.1, p. 8.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1902.00791v2\n- Public source: https://arxiv.org/pdf/1902.00791v2\n- Source location: Equation (17), p. 8 and Proposition 7, p. 11, interior sum for Spearman’s rho\n- Note location: §3 immediately after (7), p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3 immediately after (7), p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For nonnegative rate vectors p,q each of sum one with no zero pair, sort by r_i=p_i/q_i, treating positive over zero as infinity. Put A(x)=Σ max(p_i x… | No DOI | Equation (17), p. 8 and Proposition 7, p. 11, interior sum for Spearman’s rho” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Fixes the normalization in the conversion from knots to sorted ratios.",
+    "references": [
+      "https://arxiv.org/abs/1902.00791v2",
+      "https://arxiv.org/pdf/1902.00791v2"
+    ],
+    "request": 3745,
+    "request_kind": "formalization",
+    "source_digest": "be9c7dde2e95d465d94fb8c3ee578d0923c386fe62737a79fe7c7ecf0bc8d3fe",
+    "state": "preparing",
+    "statement": "For nonnegative rate vectors p,q each of sum one with no zero pair, sort by r_i=p_i/q_i, treating positive over zero as infinity. Put A(x)=Σ max(p_i x,q_i(1−x)). For consecutive finite ratios a=r_k<b=r_(k+1), let P,Q be the respective sums through k and H(r)=2−P+(1+Q)r. Then 12 times the integral of (1+A(x))^(-2) from 1/(1+b) to 1/(1+a) equals 12(b−a)/(H(a)H(b)).",
+    "target": null,
+    "title": "[Formalization] For nonnegative rate vectors p,q each of sum one with no zero pair, sort by r_i=p_i/q_i, treating positive over zero as infinity. Put A(x)=Σ max(p_i x… | No DOI | Equation (17), p. 8 and Proposition 7, p. 11, interior sum for Spearman’s rho",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.00126\n- arXiv: https://arxiv.org/abs/2611.00126v1\n- Public source: https://arxiv.org/pdf/2611.00126v1#page=10\n- Source location: Suil O, arXiv:2611.00126v1, §4, p. 10, last sentence before the declaration\n- Note location: Theorem 1 and §4, pp. 1–4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 and §4, pp. 1–4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every power of two d ≥ 64 there exist n > d+1 and c > 0 with at least 2^(2^(d/2)) pairwise nonisomorphic connected bipartite … | DOI:10.48550/arxiv.2611.00126 | Suil O, arXiv:2611.00126v1, §4, p. 10, last sentence before the declaration” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds uniform diameters, multiplicity of examples and exact metric conclusions to the single existential witness.",
+    "references": [
+      "https://arxiv.org/abs/2611.00126v1",
+      "https://arxiv.org/pdf/2611.00126v1#page=10",
+      "https://doi.org/10.48550/arxiv.2611.00126"
+    ],
+    "request": 3746,
+    "request_kind": "formalization",
+    "source_digest": "3e1edb27ede022552fe1bc150f3a6de71f0aed78d3d740dfc109ac13f82f44fe",
+    "state": "preparing",
+    "statement": "For every power of two d ≥ 64 there exist n > d+1 and c > 0 with at least 2^(2^(d/2)) pairwise nonisomorphic connected bipartite graphs of order n, diameter d and exactly d+1 transmission values, all with distance characteristic polynomial λ^(n−d−1)(λ+c)^d(λ−dc). For d ≥ 128 the lower bound improves to 2^(2^(3d/4)/8).",
+    "target": null,
+    "title": "[Formalization] For every power of two d ≥ 64 there exist n > d+1 and c > 0 with at least 2^(2^(d/2)) pairwise nonisomorphic connected bipartite … | DOI:10.48550/arxiv.2611.00126 | Suil O, arXiv:2611.00126v1, §4, p. 10, last sentence before the declaration",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.00126\n- arXiv: https://arxiv.org/abs/2611.00126v1\n- Public source: https://arxiv.org/pdf/2611.00126v1#page=10\n- Source location: Suil O, arXiv:2611.00126v1, §4, p. 10, last sentence before the declaration\n- Note location: Lemma 2, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a power of two d ≥ 64 and even 0 ≤ w ≤ d, the weight-w zero-sum subsets of F_d have at least ((binom(d,w)+(d−1)(−1)^(w/2)bino… | DOI:10.48550/arxiv.2611.00126 | Suil O, arXiv:2611.00126v1, §4, p. 10, last sentence before the declaration” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the pinned layer computation to all fields in the construction with the sharper cycle bound.",
+    "references": [
+      "https://arxiv.org/abs/2611.00126v1",
+      "https://arxiv.org/pdf/2611.00126v1#page=10",
+      "https://doi.org/10.48550/arxiv.2611.00126"
+    ],
+    "request": 3747,
+    "request_kind": "formalization",
+    "source_digest": "b8a3a7e7613a416cbb22dadb2e60ec89737864a4271c144c729f8a1b752142cb",
+    "state": "preparing",
+    "statement": "For a power of two d ≥ 64 and even 0 ≤ w ≤ d, the weight-w zero-sum subsets of F_d have at least ((binom(d,w)+(d−1)(−1)^(w/2)binom(d/2,w/2))/d − (d(d−1)−1)2^(d/2))/(d(d−1)) free affine orbits.",
+    "target": null,
+    "title": "[Formalization] For a power of two d ≥ 64 and even 0 ≤ w ≤ d, the weight-w zero-sum subsets of F_d have at least ((binom(d,w)+(d−1)(−1)^(w/2)bino… | DOI:10.48550/arxiv.2611.00126 | Suil O, arXiv:2611.00126v1, §4, p. 10, last sentence before the declaration",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.00126\n- arXiv: https://arxiv.org/abs/2611.00126v1\n- Public source: https://arxiv.org/pdf/2611.00126v1#page=10\n- Source location: Suil O, arXiv:2611.00126v1, §4, p. 10, last sentence before the declaration\n- Note location: §§2–4, equations (1)–(3), pp. 2–4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §§2–4, equations (1)–(3), pp. 2–4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For d a power of two ≥64 put b=d−1, L=db, R=d/8. Use (a,z)=(33554176,256) at 64 and (h−L/8,h²/d) with h=2^(d/4) otherwise. Let n=… | DOI:10.48550/arxiv.2611.00126 | Suil O, arXiv:2611.00126v1, §4, p. 10, last sentence before the declaration” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Provides explicit hypotheses for survivingCube_exact without asymptotic rounding.",
+    "references": [
+      "https://arxiv.org/abs/2611.00126v1",
+      "https://arxiv.org/pdf/2611.00126v1#page=10",
+      "https://doi.org/10.48550/arxiv.2611.00126"
+    ],
+    "request": 3748,
+    "request_kind": "formalization",
+    "source_digest": "a9a187cd956f67201d075f768943eea9ceeca41abf1a506b96176d80c71d502b",
+    "state": "preparing",
+    "statement": "For d a power of two ≥64 put b=d−1, L=db, R=d/8. Use (a,z)=(33554176,256) at 64 and (h−L/8,h²/d) with h=2^(d/4) otherwise. Let n=(da²+b²)z, T=(d+1)abz, u=(d+1)b²z, X=(2^d−n)/L, Y=T/(bR), Z=(dX−u)/R². Then k₀=X−Z, k₊=(Z+Y)/2, k₋=(Z−Y)/2 are positive integers with at least twice each count in free affine orbits of zero-sum subsets of weights d/2,(d−R)/2,(d+R)/2 respectively. Deleting those counts gives sign column sums −T and off-diagonal Gram entries u with dT²=((d+1)n−u)u and 0<u<n.",
+    "target": null,
+    "title": "[Formalization] For d a power of two ≥64 put b=d−1, L=db, R=d/8. Use (a,z)=(33554176,256) at 64 and (h−L/8,h²/d) with h=2^(d/4) otherwise. Let n=… | DOI:10.48550/arxiv.2611.00126 | Suil O, arXiv:2611.00126v1, §4, p. 10, last sentence before the declaration",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.00126\n- arXiv: https://arxiv.org/abs/2611.00126v1\n- Public source: https://arxiv.org/pdf/2611.00126v1#page=10\n- Source location: Suil O, arXiv:2611.00126v1, §4, p. 10, last sentence before the declaration\n- Note location: §§2–4 and 6, pp. 2–4, 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §§2–4 and 6, pp. 2–4, 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In dimension d a power of two ≥64, delete free affine orbits of even zero-sum words of three distinct even weights strictly betwe… | DOI:10.48550/arxiv.2611.00126 | Suil O, arXiv:2611.00126v1, §4, p. 10, last sentence before the declaration” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Includes the strengthened properties for the second d=256 choice and the singleton reconstruction argument.",
+    "references": [
+      "https://arxiv.org/abs/2611.00126v1",
+      "https://arxiv.org/pdf/2611.00126v1#page=10",
+      "https://doi.org/10.48550/arxiv.2611.00126"
+    ],
+    "request": 3749,
+    "request_kind": "formalization",
+    "source_digest": "7ee513e4346c10e0f8116f81e37288a4c01684193c6d9ebc93e11108a800ce52",
+    "state": "preparing",
+    "statement": "In dimension d a power of two ≥64, delete free affine orbits of even zero-sum words of three distinct even weights strictly between 0 and d. If every layer used has ≥2k_j available orbits for its k_j deletions and T=(d−1)Σ(d−2w_j)k_j>0, then survivors are bipartite of diameter d with d+1 transmissions. For fixed counts the graphs give at least 2^(Σk_j)/d! isomorphism classes.",
+    "target": null,
+    "title": "[Formalization] In dimension d a power of two ≥64, delete free affine orbits of even zero-sum words of three distinct even weights strictly betwe… | DOI:10.48550/arxiv.2611.00126 | Suil O, arXiv:2611.00126v1, §4, p. 10, last sentence before the declaration",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Prove finite-block nonattainment and interval entropy bounds for two-chain Shellsort” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.40195v1#page=17",
+      "https://github.com/the-omega-institute/trureturing-research/issues/435"
+    ],
+    "request": 3750,
+    "request_kind": "formalization",
+    "source_digest": "ed8a2e01a396738b3f0d635ff0ef90808bcf47b15c7824edf27231b56154afc1",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Prove finite-block nonattainment and interval entropy bounds for two-chain Shellsort",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://airr.science/papers/ARR-2026-50GYXTNMTH87HTDY/ARR-2026-50GYXTNMTH87HTDY-v1.pdf#page=13\n- Source location: Eriksson v1, §5, OP3, p. 13\n- Note location: Lemma 3, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 3, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For d a power of two ≥64, deleting any nonempty subset of the even zero-sum code on F_d from the binary d-cube leaves a connected graph with no Cartesian decomposition into factors of order ≥2. | No DOI | Eriksson v1, §5, OP3, p. 13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes the degree and bipartition obstruction for both constructions.",
+    "references": [
+      "https://airr.science/papers/ARR-2026-50GYXTNMTH87HTDY/ARR-2026-50GYXTNMTH87HTDY-v1.pdf#page=13"
+    ],
+    "request": 3751,
+    "request_kind": "formalization",
+    "source_digest": "ec0daff428030f714ecbe5a2ae769216e612374c4f230f51e6303c029dce6b0c",
+    "state": "preparing",
+    "statement": "For d a power of two ≥64, deleting any nonempty subset of the even zero-sum code on F_d from the binary d-cube leaves a connected graph with no Cartesian decomposition into factors of order ≥2.",
+    "target": null,
+    "title": "[Formalization] For d a power of two ≥64, deleting any nonempty subset of the even zero-sum code on F_d from the binary d-cube leaves a connected graph with no Cartesian decomposition into factors of order ≥2. | No DOI | Eriksson v1, §5, OP3, p. 13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://airr.science/papers/ARR-2026-50GYXTNMTH87HTDY/ARR-2026-50GYXTNMTH87HTDY-v1.pdf#page=12\n- Source location: Eriksson v1, §5, OP1, p. 12\n- Note location: Corollary 4, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every graph in the symmetric orbit construction of Theorem 1, D(e_empty+e_full)=d·1. Thus 1 is orthogonal to ker D despite unequal transmissions, and the graph is Cartesian-indecomposable. | No DOI | Eriksson v1, §5, OP1, p. 12” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Answers the zero kernel projection question affirmatively.",
+    "references": [
+      "https://airr.science/papers/ARR-2026-50GYXTNMTH87HTDY/ARR-2026-50GYXTNMTH87HTDY-v1.pdf#page=12"
+    ],
+    "request": 3752,
+    "request_kind": "formalization",
+    "source_digest": "0a124a33a8391ffcb28d6737054f5e7293be01f47513fc7b1be601c9cfaee27e",
+    "state": "preparing",
+    "statement": "For every graph in the symmetric orbit construction of Theorem 1, D(e_empty+e_full)=d·1. Thus 1 is orthogonal to ker D despite unequal transmissions, and the graph is Cartesian-indecomposable.",
+    "target": null,
+    "title": "[Formalization] For every graph in the symmetric orbit construction of Theorem 1, D(e_empty+e_full)=d·1. Thus 1 is orthogonal to ker D despite unequal transmissions, and the graph is Cartesian-indecomposable. | No DOI | Eriksson v1, §5, OP1, p. 12",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://airr.science/papers/ARR-2026-50GYXTNMTH87HTDY/ARR-2026-50GYXTNMTH87HTDY-v1.pdf#page=13\n- Source location: Eriksson v1, §5, OP3, p. 13\n- Note location: Corollary 5, p. 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, p. 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every power of two d ≥64, deletion of the entire even zero-sum code gives a connected Cartesian-indecomposable transmission-regular graph of order n≥2^(d−1) with distance eigenvalues dn/2, −n/2, 0… | No DOI | Eriksson v1, §5, OP3, p. 13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the full-code construction at 1/2 in addition to the halved cubes at 1/4.",
+    "references": [
+      "https://airr.science/papers/ARR-2026-50GYXTNMTH87HTDY/ARR-2026-50GYXTNMTH87HTDY-v1.pdf#page=13"
+    ],
+    "request": 3753,
+    "request_kind": "formalization",
+    "source_digest": "58f18d442432e3e125fe807a2151403caacfabe9e278f1a0e860359aa4b091e4",
+    "state": "preparing",
+    "statement": "For every power of two d ≥64, deletion of the entire even zero-sum code gives a connected Cartesian-indecomposable transmission-regular graph of order n≥2^(d−1) with distance eigenvalues dn/2, −n/2, 0 of multiplicities 1,d,n−d−1. Hence infinitely many primitive graphs occur at c/n=1/2.",
+    "target": null,
+    "title": "[Formalization] For every power of two d ≥64, deletion of the entire even zero-sum code gives a connected Cartesian-indecomposable transmission-regular graph of order n≥2^(d−1) with distance eigenvalues dn/2, −n/2, 0… | No DOI | Eriksson v1, §5, OP3, p. 13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/1512.04160v3\n- Public source: https://arxiv.org/pdf/1512.04160v3#page=9\n- Source location: Koolen, Hayat and Iqbal, §6, Problem 6.1, p. 9, list of examples\n- Note location: §5, Primitive graphs at two ratios, p. 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §5, Primitive graphs at two ratios, p. 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m ≥ 4 the graph on n=2^(m−1) even binary words of length m adjacent at Hamming distance two is connected, transmission-regular and Cartesian-indecomposable. It… | No DOI | Koolen, Hayat and Iqbal, §6, Problem 6.1, p. 9, list of examples” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Derives the existing infinite alternative at 1/4 from the listed halved cubes, including the local connectivity obstruction to Cartesian decomposition.",
+    "references": [
+      "https://arxiv.org/abs/1512.04160v3",
+      "https://arxiv.org/pdf/1512.04160v3#page=9"
+    ],
+    "request": 3754,
+    "request_kind": "formalization",
+    "source_digest": "858c39fec1c4d97a9df1906b728527f4e5a5d52283374c2c12525d08f233c0ac",
+    "state": "preparing",
+    "statement": "For m ≥ 4 the graph on n=2^(m−1) even binary words of length m adjacent at Hamming distance two is connected, transmission-regular and Cartesian-indecomposable. Its distance eigenvalues mn/4, −n/4, 0 have multiplicities 1, m, n−m−1 respectively.",
+    "target": null,
+    "title": "[Formalization] For m ≥ 4 the graph on n=2^(m−1) even binary words of length m adjacent at Hamming distance two is connected, transmission-regular and Cartesian-indecomposable. It… | No DOI | Koolen, Hayat and Iqbal, §6, Problem 6.1, p. 9, list of examples",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s44007-026-00260-7\n- arXiv: https://arxiv.org/abs/2508.06711v1\n- Public source: https://arxiv.org/pdf/2508.06711v1\n- Source location: arXiv v1, Algorithm 5.10 (p. 15), Example 5.12 (pp. 17–18) and Question 7.5 (p. 21). The bipartite extension is proved in the note.\n- Note location: Theorem 1, Section 1, proved in Section 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, Section 1, proved in Section 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For all positive integers r and k, a k-connected simple bipartite graph with four edge colors has wild … | DOI:10.1007/s44007-026-00260-7 | arXiv v1, Algorithm 5.10 (p. 15), Example 5.12 (pp. 17–18) and Question 7.5 (p. 21). The bipartite e” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would establish the exact order and arbitrarily high vertex connectivity together with bipartiteness, beyond the four-color existence theorem.",
+    "references": [
+      "https://arxiv.org/abs/2508.06711v1",
+      "https://arxiv.org/pdf/2508.06711v1",
+      "https://doi.org/10.1007/s44007-026-00260-7"
+    ],
+    "request": 3755,
+    "request_kind": "formalization",
+    "source_digest": "85008b1112f8f07b878bb83f5ced5765f14feb45d0227f296710bed688220e6a",
+    "state": "preparing",
+    "statement": "For all positive integers r and k, a k-connected simple bipartite graph with four edge colors has wild number 5r and every run of Algorithm 5.10 selects 6r edges. The construction has 2 max(8,k)(7r+1) vertices and admits a terminating run.",
+    "target": null,
+    "title": "[Formalization] For all positive integers r and k, a k-connected simple bipartite graph with four edge colors has wild … | DOI:10.1007/s44007-026-00260-7 | arXiv v1, Algorithm 5.10 (p. 15), Example 5.12 (pp. 17–18) and Question 7.5 (p. 21). The bipartite e",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s44007-026-00260-7\n- arXiv: https://arxiv.org/abs/2508.06711v1\n- Public source: https://arxiv.org/pdf/2508.06711v1\n- Source location: arXiv v1, Proposition 3.4 (p. 7) and Algorithm 5.10 (p. 15). The restriction statement extends this setting.\n- Note location: Lemma 2, Section 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, Section 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any finite nonempty family of finite connected simple edge-colored graphs with the same finite colo… | DOI:10.1007/s44007-026-00260-7 | arXiv v1, Proposition 3.4 (p. 7) and Algorithm 5.10 (p. 15). The restriction statement extends this ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "A variable-vertex-type theorem would extend the pinned same-vertex-type decomposition to heterogeneous summands and justify modular greedy analysis without padding the graphs.",
+    "references": [
+      "https://arxiv.org/abs/2508.06711v1",
+      "https://arxiv.org/pdf/2508.06711v1",
+      "https://doi.org/10.1007/s44007-026-00260-7"
+    ],
+    "request": 3756,
+    "request_kind": "formalization",
+    "source_digest": "9ea1083d1bd0492ea028332d2c18014546be3d7bd7806ee598aa031ca66fb715",
+    "state": "preparing",
+    "statement": "For any finite nonempty family of finite connected simple edge-colored graphs with the same finite color set, amalgamated at one vertex and otherwise vertex-disjoint, every Algorithm 5.10 run restricts in each summand to a local greedy run, and every global terminal output restricts to local terminal outputs; the summands may have different orders.",
+    "target": null,
+    "title": "[Formalization] For any finite nonempty family of finite connected simple edge-colored graphs with the same finite colo… | DOI:10.1007/s44007-026-00260-7 | arXiv v1, Proposition 3.4 (p. 7) and Algorithm 5.10 (p. 15). The restriction statement extends this ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s44007-026-00260-7\n- arXiv: https://arxiv.org/abs/2508.06711v1\n- Public source: https://arxiv.org/pdf/2508.06711v1\n- Source location: arXiv v1, Algorithm 5.10 (p. 15), Example 5.12 (pp. 17–18) and Question 7.5 (p. 21). The bipartite extension is proved in the note.\n- Note location: Lemma 3, Section 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 3, Section 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every ordered finite connected simple graph G with q >= 1 edge colors and integer s >= 2q, replace … | DOI:10.1007/s44007-026-00260-7 | arXiv v1, Algorithm 5.10 (p. 15), Example 5.12 (pp. 17–18) and Question 7.5 (p. 21). The bipartite e” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The projection preserves the full sorted-potential tie rule and transfers greedy examples to bipartite graphs of arbitrarily high connectivity.",
+    "references": [
+      "https://arxiv.org/abs/2508.06711v1",
+      "https://arxiv.org/pdf/2508.06711v1",
+      "https://doi.org/10.1007/s44007-026-00260-7"
+    ],
+    "request": 3757,
+    "request_kind": "formalization",
+    "source_digest": "ce70cc0c1bc947b87169f8f8a1a6fa370d45de99de010a3e1829c6a6c75486c5",
+    "state": "preparing",
+    "statement": "For every ordered finite connected simple graph G with q >= 1 edge colors and integer s >= 2q, replace each vertex by K(s,s), giving color c to shifts 2c and 2c+1 modulo s for 0 <= c < q and zero to other shifts. Replace each edge u<v by the matching from left indices at u to equal right indices at v in its color. The resulting simple bipartite graph is s-vertex-connected or better. For any selected set T and color c, the component count for c with T equals that on G with the represented old edges. Wild numbers coincide and projection maps Algorithm 5.10 runs onto the old runs preserving length, with any representative allowed at each lift.",
+    "target": null,
+    "title": "[Formalization] For every ordered finite connected simple graph G with q >= 1 edge colors and integer s >= 2q, replace … | DOI:10.1007/s44007-026-00260-7 | arXiv v1, Algorithm 5.10 (p. 15), Example 5.12 (pp. 17–18) and Question 7.5 (p. 21). The bipartite e",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.06636v1\n- Public source: https://arxiv.org/pdf/2611.06636v1\n- Source location: Section 1.2, pp. 4–5, Theorem 3.1, p. 10, Proposition 6.3 and Conjecture 6.4, p. 21\n- Note location: Theorem 1, proof, p. 2, A criterion for confinement",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, proof, p. 2, A criterion for confinement, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In finite simple graphs with non-induced copies, for integers L ≥ 0 and 0 ≤ i ≤ L let P be the path s,v_0,…,v_L with roots s,v_i and D obtained … | No DOI | Section 1.2, pp. 4–5, Theorem 3.1, p. 10, Proposition 6.3 and Conjecture 6.4, p. 21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This gives a host characterization for all positions and handles disconnected hosts.",
+    "references": [
+      "https://arxiv.org/abs/2611.06636v1",
+      "https://arxiv.org/pdf/2611.06636v1"
+    ],
+    "request": 3758,
+    "request_kind": "formalization",
+    "source_digest": "88c8ce488c55841da3c3ca6d26749477f3bebbb41c71deca1bb36267ec20da9f",
+    "state": "preparing",
+    "statement": "In finite simple graphs with non-induced copies, for integers L ≥ 0 and 0 ≤ i ≤ L let P be the path s,v_0,…,v_L with roots s,v_i and D obtained by deleting sv_0 while retaining all vertices and roots. For every host G containing D, G confines D iff for every oriented L-edge path Q=(u_0,…,u_L) in G each component of G−V(Q) has order at least two and u_i has neighbors in at least two such components.",
+    "target": null,
+    "title": "[Formalization] In finite simple graphs with non-induced copies, for integers L ≥ 0 and 0 ≤ i ≤ L let P be the path s,v_0,…,v_L with roots s,v_i and D obtained … | No DOI | Section 1.2, pp. 4–5, Theorem 3.1, p. 10, Proposition 6.3 and Conjecture 6.4, p. 21",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Prove improved half-duplex zero bounds for Inner Product and Disjointness and matching template converses” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.36181v1#page=6",
+      "https://arxiv.org/pdf/2612.00305v1#page=12",
+      "https://github.com/the-omega-institute/trureturing-research/issues/436"
+    ],
+    "request": 3759,
+    "request_kind": "formalization",
+    "source_digest": "d948e503715662e1715cf64ffbbb72096c379a300c7e02d2c3af9a895dd3d486",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Prove improved half-duplex zero bounds for Inner Product and Disjointness and matching template converses",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Prove the phase constraint, primitive morphic decision theorem and exponential four-letter fiber for curling transforms” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2608.15670v1#page=9",
+      "https://github.com/the-omega-institute/trureturing-research/issues/437",
+      "https://github.com/the-omega-institute/trureturing/blob/c58f945bf3a75a55eef8aa351199a7b89ade840f/D5/S1/Words/ThueMorseDyadic.lean"
+    ],
+    "request": 3760,
+    "request_kind": "formalization",
+    "source_digest": "29d1c82f20f0e3c5ffa0906ceb5335dbbdc8f10afc950985f544eeb01d94d995",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Prove the phase constraint, primitive morphic decision theorem and exponential four-letter fiber for curling transforms",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Classify Green relations and principal ideals of the generalized word monoid via finite end quotients” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2608.20444v1#page=32",
+      "https://github.com/the-omega-institute/trureturing-research/issues/438"
+    ],
+    "request": 3761,
+    "request_kind": "formalization",
+    "source_digest": "5a579d964747543e92f5f7fd45011b76e297267e0a23f4304b0908ad962fd0e7",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Classify Green relations and principal ideals of the generalized word monoid via finite end quotients",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.06636v1\n- Public source: https://arxiv.org/pdf/2611.06636v1\n- Source location: Section 1.2, pp. 4–5, Theorem 3.1, p. 10, Proposition 6.3 and Conjecture 6.4, p. 21\n- Note location: Theorem 1, first assertion, pp. 1–2, and Section 3, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, first assertion, pp. 1–2, and Section 3, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In finite simple graphs with non-induced copies, for integers L ≥ 0 and 0 ≤ i ≤ L let P be the path s,v_0,…,v_L with roots s,v_i and D obtained … | No DOI | Section 1.2, pp. 4–5, Theorem 3.1, p. 10, Proposition 6.3 and Conjecture 6.4, p. 21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The finite refutation only uses one root position at L=4.",
+    "references": [
+      "https://arxiv.org/abs/2611.06636v1",
+      "https://arxiv.org/pdf/2611.06636v1"
+    ],
+    "request": 3762,
+    "request_kind": "formalization",
+    "source_digest": "4b20194de00a28fd198f62e42cd22bea6c0075428a99feb573db33c83bd2b600",
+    "state": "preparing",
+    "statement": "In finite simple graphs with non-induced copies, for integers L ≥ 0 and 0 ≤ i ≤ L let P be the path s,v_0,…,v_L with roots s,v_i and D obtained by deleting sv_0 while retaining all vertices and roots. P is inherent. D is inherent iff min(i,L−i) ≤ 1. In particular the least order of a path counterexample is six.",
+    "target": null,
+    "title": "[Formalization] In finite simple graphs with non-induced copies, for integers L ≥ 0 and 0 ≤ i ≤ L let P be the path s,v_0,…,v_L with roots s,v_i and D obtained … | No DOI | Section 1.2, pp. 4–5, Theorem 3.1, p. 10, Proposition 6.3 and Conjecture 6.4, p. 21",
+    "translations": {}
   }
 ]

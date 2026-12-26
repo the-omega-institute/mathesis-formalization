@@ -1,0 +1,1761 @@
+[
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/the-omega-institute/trureturing/blob/01851c4782d86d570386db76e7bc4bd5db7d4e39/D5/S3/Arith/NumericalSemigroups/CiolanInfiniteZeros.lean\n- Source location: CiolanInfiniteZeros.lean, polynomial_T at line 119 and exponentT at line 330 define the base polynomial and sequence.\n- Note location: Proposition 4, proof, p. 4, final paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 4, proof, p. 4, final paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For T=⟨3,4,5⟩ with P_T(x)=1−x+x³, let e_m(T) be its cyclotomic exponents. Then lim_{m→∞}|e_m(T)|^(1/m) is the common modulus of… | No DOI | CiolanInfiniteZeros.lean, polynomial_T at line 119 and exponentT at line 330 define the base polynom” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The limit establishes eventual nonvanishing of the base sequence despite a tie in the dominant moduli.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing/blob/01851c4782d86d570386db76e7bc4bd5db7d4e39/D5/S3/Arith/NumericalSemigroups/CiolanInfiniteZeros.lean"
+    ],
+    "request": 3940,
+    "request_kind": "formalization",
+    "source_digest": "0adfe8d38fd0fe365a734e000ed406e9d2c770c622323f2d80a524ff80eea543",
+    "state": "preparing",
+    "statement": "For T=⟨3,4,5⟩ with P_T(x)=1−x+x³, let e_m(T) be its cyclotomic exponents. Then lim_{m→∞}|e_m(T)|^(1/m) is the common modulus of the nonreal roots of z³−z²+1 and exceeds one.",
+    "target": null,
+    "title": "[Formalization] For T=⟨3,4,5⟩ with P_T(x)=1−x+x³, let e_m(T) be its cyclotomic exponents. Then lim_{m→∞}|e_m(T)|^(1/m) is the common modulus of… | No DOI | CiolanInfiniteZeros.lean, polynomial_T at line 119 and exponentT at line 330 define the base polynom",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Binary quantum automata force n² + 1 probabilistic states at any fixed interior cutpoint” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2604.07058v2#page=9",
+      "https://github.com/the-omega-institute/trureturing-research/issues/466"
+    ],
+    "request": 3941,
+    "request_kind": "formalization",
+    "source_digest": "93a0c7d397c9159356a544da02578eb1beb263bab89d96472fbc997e0c8ad89b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Binary quantum automata force n² + 1 probabilistic states at any fixed interior cutpoint",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/the-omega-institute/trureturing/blob/01851c4782d86d570386db76e7bc4bd5db7d4e39/D5/S3/Arith/NumericalSemigroups/CiolanInfiniteZeros.lean\n- Source location: CiolanInfiniteZeros.lean, exponent_formula lines 341–345, exponent_zero_of_not_dvd lines 389–391 and noncyclotomic line 442.\n- Note location: Proposition 4 and the paragraph following it, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 4 and the paragraph following it, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each integer k≥2 coprime to 3, put S_k=⟨3,4k,5k⟩. For all sufficiently large positive integers n, the cyclotomic exponent e… | No DOI | CiolanInfiniteZeros.lean, exponent_formula lines 341–345, exponent_zero_of_not_dvd lines 389–391 and” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The converse on large multiples and the exact density strengthen the pointwise vanishing formula and show the sharpness of the density threshold.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing/blob/01851c4782d86d570386db76e7bc4bd5db7d4e39/D5/S3/Arith/NumericalSemigroups/CiolanInfiniteZeros.lean"
+    ],
+    "request": 3942,
+    "request_kind": "formalization",
+    "source_digest": "a473434ee14846219d9f43fe9708cb4fb14ced4438c5b8ade25aa196f63d59c8",
+    "state": "preparing",
+    "statement": "For each integer k≥2 coprime to 3, put S_k=⟨3,4k,5k⟩. For all sufficiently large positive integers n, the cyclotomic exponent e_n(S_k) vanishes if and only if k does not divide n. The natural density of the zeros is exactly 1−1/k. Thus noncyclotomic numerical semigroups can have a proportion of zero exponents tending to a value arbitrarily close to one.",
+    "target": null,
+    "title": "[Formalization] For each integer k≥2 coprime to 3, put S_k=⟨3,4k,5k⟩. For all sufficiently large positive integers n, the cyclotomic exponent e… | No DOI | CiolanInfiniteZeros.lean, exponent_formula lines 341–345, exponent_zero_of_not_dvd lines 389–391 and",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.disc.2024.114291\n- Public source: https://doi.org/10.1016/j.disc.2024.114291\n- Source location: Theorem 2.1 for the acyclicity equivalence, applied to the remaining graph\n- Note location: §2, p. 1, first paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, p. 1, first paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite simple graph R and D ⊆ E(R), the line graph L(R) is claw-free, D is independent in L(R) exactly when D is a matching… | DOI:10.1016/j.disc.2024.114291 | Theorem 2.1 for the acyclicity equivalence, applied to the remaining graph” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This transfers the two deletion problems to edge deletion with and without a matching constraint.",
+    "references": [
+      "https://doi.org/10.1016/j.disc.2024.114291"
+    ],
+    "request": 3943,
+    "request_kind": "formalization",
+    "source_digest": "02021699ff43c0d037954d8c55274bf79f3a0db602cf647ac5e370cfc4179525",
+    "state": "preparing",
+    "statement": "For a finite simple graph R and D ⊆ E(R), the line graph L(R) is claw-free, D is independent in L(R) exactly when D is a matching in R, and L(R) − D is acyclic exactly when the spanning graph R − D is a disjoint union of paths including isolated vertices.",
+    "target": null,
+    "title": "[Formalization] For a finite simple graph R and D ⊆ E(R), the line graph L(R) is claw-free, D is independent in L(R) exactly when D is a matching… | DOI:10.1016/j.disc.2024.114291 | Theorem 2.1 for the acyclicity equivalence, applied to the remaining graph",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.ejc.2023.103821\n- arXiv: https://arxiv.org/abs/1910.05254v1\n- Public source: https://ndownloader.figshare.com/files/70061724\n- Source location: §5, Open Problem 2, p. 21\n- Note location: §2, Theorem 1, proof and displayed difference, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Theorem 1, proof and displayed difference, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each integer k ≥ 1 take k disjoint copies of the path 0 through 10 with chords {1,10}, {2,7}, {3,9}, {6,10} added in each copy. Join consecutive vertices labelled 0 by edges. … | DOI:10.1016/j.ejc.2023.103821 | §5, Open Problem 2, p. 21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This specifies the actual connected line graphs and exact values for every k beyond the existential fourteen-vertex statement.",
+    "references": [
+      "https://arxiv.org/abs/1910.05254v1",
+      "https://doi.org/10.1016/j.ejc.2023.103821",
+      "https://ndownloader.figshare.com/files/70061724"
+    ],
+    "request": 3944,
+    "request_kind": "formalization",
+    "source_digest": "f90ae39eade930382ff6c3b193e6208e9849ba5aa63aae0ea623371b5bcf6864",
+    "state": "preparing",
+    "statement": "For each integer k ≥ 1 take k disjoint copies of the path 0 through 10 with chords {1,10}, {2,7}, {3,9}, {6,10} added in each copy. Join consecutive vertices labelled 0 by edges. The line graph G of this root is connected, claw-free and near-bipartite, has 15k−1 vertices and maximum degree 4, and has ordinary and independent feedback vertex numbers 4k+floor((k−1)/2) and 5k respectively. Their difference, independent minus ordinary, is floor(k/2)+1 and is unbounded.",
+    "target": null,
+    "title": "[Formalization] For each integer k ≥ 1 take k disjoint copies of the path 0 through 10 with chords {1,10}, {2,7}, {3,9}, {6,10} added in each copy. Join consecutive vertices labelled 0 by edges. … | DOI:10.1016/j.ejc.2023.103821 | §5, Open Problem 2, p. 21",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.ejc.2023.103821\n- arXiv: https://arxiv.org/abs/1910.05254v1\n- Public source: https://ndownloader.figshare.com/files/70061724\n- Source location: Theorem 4, p. 4 and §5, Open Problem 2, p. 21\n- Note location: §2, Corollary 2, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Corollary 2, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every finite simple graph H, every finite simple near-bipartite graph with no induced H has an independent minimum feedback vertex set if and only if H is … | DOI:10.1016/j.ejc.2023.103821 | Theorem 4, p. 4 and §5, Open Problem 2, p. 21” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This combines the classification outside the claw case with the witness for the missing graph.",
+    "references": [
+      "https://arxiv.org/abs/1910.05254v1",
+      "https://doi.org/10.1016/j.ejc.2023.103821",
+      "https://ndownloader.figshare.com/files/70061724"
+    ],
+    "request": 3945,
+    "request_kind": "formalization",
+    "source_digest": "6edb3511c251ff5540e894c05f101f1602b65bef4602cca2fe2132a1b953c6b8",
+    "state": "preparing",
+    "statement": "For every finite simple graph H, every finite simple near-bipartite graph with no induced H has an independent minimum feedback vertex set if and only if H is a not necessarily induced subgraph of the three-vertex path.",
+    "target": null,
+    "title": "[Formalization] For every finite simple graph H, every finite simple near-bipartite graph with no induced H has an independent minimum feedback vertex set if and only if H is … | DOI:10.1016/j.ejc.2023.103821 | Theorem 4, p. 4 and §5, Open Problem 2, p. 21",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.4230/lipics.mfcs.2023.57\n- arXiv: https://arxiv.org/abs/2305.01104v1\n- Public source: https://doi.org/10.4230/LIPIcs.MFCS.2023.57\n- Source location: Theorem 10, p. 57:5, for the connected subcubic equality\n- Note location: §2, paragraph following Corollary 2, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, paragraph following Corollary 2, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Among finite simple claw-free near-bipartite graphs whose independent feedback vertex number strictly exceeds the ordinary feedback vertex number,… | DOI:10.4230/lipics.mfcs.2023.57 | Theorem 10, p. 57:5, for the connected subcubic equality” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The subcubic theorem gives the lower bound and the fourteen-vertex line graph attains it.",
+    "references": [
+      "https://arxiv.org/abs/2305.01104v1",
+      "https://doi.org/10.4230/LIPIcs.MFCS.2023.57",
+      "https://doi.org/10.4230/lipics.mfcs.2023.57"
+    ],
+    "request": 3946,
+    "request_kind": "formalization",
+    "source_digest": "06e8c93e33607712120610e8cfd8b459ef5b74d25f37dc5b59695c9073955fc8",
+    "state": "preparing",
+    "statement": "Among finite simple claw-free near-bipartite graphs whose independent feedback vertex number strictly exceeds the ordinary feedback vertex number, the least possible maximum degree is four.",
+    "target": null,
+    "title": "[Formalization] Among finite simple claw-free near-bipartite graphs whose independent feedback vertex number strictly exceeds the ordinary feedback vertex number,… | DOI:10.4230/lipics.mfcs.2023.57 | Theorem 10, p. 57:5, for the connected subcubic equality",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.ejc.2023.103821\n- arXiv: https://arxiv.org/abs/1910.05254v1\n- Public source: https://ndownloader.figshare.com/files/70061724\n- Source location: Lemma 14, p. 10 and Theorem 16(4), p. 11, for the earlier bound\n- Note location: §3, Theorem 3 and its displayed inequalities, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Theorem 3 and its displayed inequalities, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer r ≥ 3 and finite simple near-bipartite graph G without an induced K_{1,r}, every inclusion-minimal feedback vertex set S sa… | DOI:10.1016/j.ejc.2023.103821 | Lemma 14, p. 10 and Theorem 16(4), p. 11, for the earlier bound” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The cycle-rank bound improves the quadratic factor for induced-star exclusion and also controls nonoptimal minimal sets.",
+    "references": [
+      "https://arxiv.org/abs/1910.05254v1",
+      "https://doi.org/10.1016/j.ejc.2023.103821",
+      "https://ndownloader.figshare.com/files/70061724"
+    ],
+    "request": 3947,
+    "request_kind": "formalization",
+    "source_digest": "093bf7ce51d2c9b9dd84785655a68bdf35e3e0a8dc29aeeb475b1ca0d536799a",
+    "state": "preparing",
+    "statement": "For every integer r ≥ 3 and finite simple near-bipartite graph G without an induced K_{1,r}, every inclusion-minimal feedback vertex set S satisfies |S| ≤ |E(G)| − |V(G)| + c(G) ≤ (2r−3)fvs(G), where c(G) is the number of components and fvs(G) is the least feedback vertex set size. In particular the minimum independent feedback vertex set size is at most (2r−3)fvs(G).",
+    "target": null,
+    "title": "[Formalization] For every integer r ≥ 3 and finite simple near-bipartite graph G without an induced K_{1,r}, every inclusion-minimal feedback vertex set S sa… | DOI:10.1016/j.ejc.2023.103821 | Lemma 14, p. 10 and Theorem 16(4), p. 11, for the earlier bound",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.ejc.2023.103821\n- arXiv: https://arxiv.org/abs/1910.05254v1\n- Public source: https://ndownloader.figshare.com/files/70061724\n- Source location: Theorem 16(4), p. 11, for the excluded-star class\n- Note location: §3, Theorem 3, sharpness construction, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Theorem 3, sharpness construction, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each integer r ≥ 3 put p=r−1 and take p triangles t a_i b_i sharing only t, with one new vertex c_i adjacent exactly to b_i and b_{i+1} for 1 ≤ i < p. … | DOI:10.1016/j.ejc.2023.103821 | Theorem 16(4), p. 11, for the excluded-star class” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The extremal example distinguishes inclusion-minimality from minimum cardinality.",
+    "references": [
+      "https://arxiv.org/abs/1910.05254v1",
+      "https://doi.org/10.1016/j.ejc.2023.103821",
+      "https://ndownloader.figshare.com/files/70061724"
+    ],
+    "request": 3948,
+    "request_kind": "formalization",
+    "source_digest": "e9f3306e1773e28fb8b159ff7a439c8cae3e186f3a6fd003d5e56c5f467df49f",
+    "state": "preparing",
+    "statement": "For each integer r ≥ 3 put p=r−1 and take p triangles t a_i b_i sharing only t, with one new vertex c_i adjacent exactly to b_i and b_{i+1} for 1 ≤ i < p. The resulting graph has no induced K_{1,r}, has ordinary and independent feedback vertex numbers one and has the independent inclusion-minimal feedback vertex set consisting of all a_i and all c_i, of size 2r−3.",
+    "target": null,
+    "title": "[Formalization] For each integer r ≥ 3 put p=r−1 and take p triangles t a_i b_i sharing only t, with one new vertex c_i adjacent exactly to b_i and b_{i+1} for 1 ≤ i < p. … | DOI:10.1016/j.ejc.2023.103821 | Theorem 16(4), p. 11, for the excluded-star class",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1016/j.ejc.2023.103821\n- arXiv: https://arxiv.org/abs/1910.05254v1\n- Public source: https://ndownloader.figshare.com/files/70061724\n- Source location: Theorem 16(4), p. 11 and §5, p. 20, discussion of exact bounds\n- Note location: §3, Corollary 4 and proof, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Corollary 4 and proof, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each integer r ≥ 3, let C_r be the supremum of the ratio of minimum independent to minimum ordinary feedback vertex set size over finite s… | DOI:10.1016/j.ejc.2023.103821 | Theorem 16(4), p. 11 and §5, p. 20, discussion of exact bounds” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This proves linear growth for the optimal ratio, including a separate lower bound at r=3.",
+    "references": [
+      "https://arxiv.org/abs/1910.05254v1",
+      "https://doi.org/10.1016/j.ejc.2023.103821",
+      "https://ndownloader.figshare.com/files/70061724"
+    ],
+    "request": 3949,
+    "request_kind": "formalization",
+    "source_digest": "30bda231c0e2cbee425fe80e6378771cab4208325502be76f88e04e5bfcc0a1a",
+    "state": "preparing",
+    "statement": "For each integer r ≥ 3, let C_r be the supremum of the ratio of minimum independent to minimum ordinary feedback vertex set size over finite simple near-bipartite graphs containing a cycle and no induced K_{1,r}. Then max{5/4,(2r−3)/3} ≤ C_r ≤ 2r−3. A triangle with r−2 further triangles attached at each original vertex, each using two fresh vertices, belongs to this class and has ordinary and independent feedback vertex numbers 3 and 2r−3 respectively.",
+    "target": null,
+    "title": "[Formalization] For each integer r ≥ 3, let C_r be the supremum of the ratio of minimum independent to minimum ordinary feedback vertex set size over finite s… | DOI:10.1016/j.ejc.2023.103821 | Theorem 16(4), p. 11 and §5, p. 20, discussion of exact bounds",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/math/0610601v1\n- Public source: https://cs.uwaterloo.ca/journals/JIS/VOL11/Reznick/reznick4.pdf#page=9\n- Source location: Reznick, JIS 11 (2008), Article 08.4.1, Section 4, pp. 9–10, Lemmas 12 and 13 (residue transitions and paths)\n- Note location: Section 2, Tables 1 and 2 and first paragraph of the proof of Theorem 1, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, Tables 1 and 2 and first paragraph of the proof of Theorem 1, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each modulus d in {22,27,4,5,6,9,11}, multiplying every listed representative in its column of Tables 1–2 by every unit mod… | No DOI | Reznick, JIS 11 (2008), Article 08.4.1, Section 4, pp. 9–10, Lemmas 12 and 13 (residue transitions a” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the finite common partitions and all three tests that make the local bijections possible.",
+    "references": [
+      "https://arxiv.org/abs/math/0610601v1",
+      "https://cs.uwaterloo.ca/journals/JIS/VOL11/Reznick/reznick4.pdf#page=9"
+    ],
+    "request": 3950,
+    "request_kind": "formalization",
+    "source_digest": "bef1104202b224091dde0368b8465050c21a429f2d1651d6bd36393564a96b29",
+    "state": "preparing",
+    "statement": "For each modulus d in {22,27,4,5,6,9,11}, multiplying every listed representative in its column of Tables 1–2 by every unit modulo d yields each pair (a,b) with gcd(a,b,d)=1 exactly once. In each block a=0, b=0 and a+b=0 modulo d are equivalent respectively to row 0, row 1 and the last row. For each pair the sorted row labels of (a,a+b) and (a+b,b) modulo d equal the two child labels printed in that row.",
+    "target": null,
+    "title": "[Formalization] For each modulus d in {22,27,4,5,6,9,11}, multiplying every listed representative in its column of Tables 1–2 by every unit mod… | No DOI | Reznick, JIS 11 (2008), Article 08.4.1, Section 4, pp. 9–10, Lemmas 12 and 13 (residue transitions a",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/math/0610601v1\n- Public source: https://cs.uwaterloo.ca/journals/JIS/VOL11/Reznick/reznick4.pdf#page=3\n- Source location: Reznick, JIS 11 (2008), Article 08.4.1, Section 1, p. 3, (15) and following conjecture (count identities)\n- Note location: Theorem 1, pp. 1–2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, pp. 1–2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers d and e in the same one of {22,27}, {4,5}, {6,9,11}, let s(0)=0, s(1)=1, s(2k)=s(k), s(2k+1)=s(k)+s(k+1). There ex… | No DOI | Reznick, JIS 11 (2008), Article 08.4.1, Section 1, p. 3, (15) and following conjecture (count identi” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Strengthens separate counts to one consistent matching of binary prefixes, including the two other divisibility tests.",
+    "references": [
+      "https://arxiv.org/abs/math/0610601v1",
+      "https://cs.uwaterloo.ca/journals/JIS/VOL11/Reznick/reznick4.pdf#page=3"
+    ],
+    "request": 3951,
+    "request_kind": "formalization",
+    "source_digest": "947aafab853a7ab4bec31b35fec313e4ba1c865ef8ccde14fa7a038403338d7b",
+    "state": "preparing",
+    "statement": "For integers d and e in the same one of {22,27}, {4,5}, {6,9,11}, let s(0)=0, s(1)=1, s(2k)=s(k), s(2k+1)=s(k)+s(k+1). There exists a length- and prefix-preserving bijection F on finite binary words. For each word w with binary value n and image value m (leading zeros allowed, empty value zero), d divides f(n) if and only if e divides f(m) simultaneously for f(k)=s(k), s(k+1), s(k)+s(k+1).",
+    "target": null,
+    "title": "[Formalization] For integers d and e in the same one of {22,27}, {4,5}, {6,9,11}, let s(0)=0, s(1)=1, s(2k)=s(k), s(2k+1)=s(k)+s(k+1). There ex… | No DOI | Reznick, JIS 11 (2008), Article 08.4.1, Section 1, p. 3, (15) and following conjecture (count identi",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/math/0610601v1\n- Public source: https://cs.uwaterloo.ca/journals/JIS/VOL11/Reznick/reznick4.pdf#page=9\n- Source location: Reznick, JIS 11 (2008), Article 08.4.1, Section 4, pp. 9–10, Lemmas 12 and 13 (residue transitions and paths)\n- Note location: Corollary 2, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For either modulus 22 or 27 on each side, start at any primitive pair (a,b) modulo its modulus d, gcd(a,b,d)=1. Give every vert… | No DOI | Reznick, JIS 11 (2008), Article 08.4.1, Section 4, pp. 9–10, Lemmas 12 and 13 (residue transitions a” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Turns a finite descendant count test into an exact classification of infinite marked trees for all primitive starting states.",
+    "references": [
+      "https://arxiv.org/abs/math/0610601v1",
+      "https://cs.uwaterloo.ca/journals/JIS/VOL11/Reznick/reznick4.pdf#page=9"
+    ],
+    "request": 3952,
+    "request_kind": "formalization",
+    "source_digest": "400ccdc504ce222bbecce63f84e66cda01a5707abb9bd6e3729a737724fb5fb6",
+    "state": "preparing",
+    "statement": "For either modulus 22 or 27 on each side, start at any primitive pair (a,b) modulo its modulus d, gcd(a,b,d)=1. Give every vertex (x,y) children (x,x+y),(x+y,y) modulo d and mark it exactly when x=0. Two unfolded trees are isomorphic preserving the root and marks, with child swaps allowed, if and only if their marked counts agree at depths 0 through 8. Eight is least possible. Table 1 rows 2 and 9 agree through 7 but have counts 8 and 12 at depth 8.",
+    "target": null,
+    "title": "[Formalization] For either modulus 22 or 27 on each side, start at any primitive pair (a,b) modulo its modulus d, gcd(a,b,d)=1. Give every vert… | No DOI | Reznick, JIS 11 (2008), Article 08.4.1, Section 4, pp. 9–10, Lemmas 12 and 13 (residue transitions a",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/math/0610601v1\n- Public source: https://cs.uwaterloo.ca/journals/JIS/VOL11/Reznick/reznick4.pdf#page=3\n- Source location: Reznick, JIS 11 (2008), Article 08.4.1, Section 1, p. 3, exhaustion statement following (15)\n- Note location: Corollary 3 and its proof, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3 and its proof, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let s be Stern’s diatomic sequence starting with 0,1 and C_q(r)=#{0 ≤ n < 2^r : q divides s(n)}. For 2 ≤ d < e ≤ 128, equality C_d(r)=C… | No DOI | Reznick, JIS 11 (2008), Article 08.4.1, Section 1, p. 3, exhaustion statement following (15)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Proves the exhaustion statement and the least valid uniform cutoff, including the finite exclusions.",
+    "references": [
+      "https://arxiv.org/abs/math/0610601v1",
+      "https://cs.uwaterloo.ca/journals/JIS/VOL11/Reznick/reznick4.pdf#page=3"
+    ],
+    "request": 3953,
+    "request_kind": "formalization",
+    "source_digest": "cb668ce0cbd886e71778f34e6264e00b999c3cc52ada4d8a176241436ba21669",
+    "state": "preparing",
+    "statement": "Let s be Stern’s diatomic sequence starting with 0,1 and C_q(r)=#{0 ≤ n < 2^r : q divides s(n)}. For 2 ≤ d < e ≤ 128, equality C_d(r)=C_e(r) for all natural r is equivalent to equality for 0 ≤ r ≤ 14 and to membership of both d and e in one of {4,5}, {6,9,11}, {22,27}. At depths 0 through 13 the only extra equal pairs are (90,120),(93,98),(94,121), whose depth-14 counts are respectively (53,49),(113,121),(129,141).",
+    "target": null,
+    "title": "[Formalization] Let s be Stern’s diatomic sequence starting with 0,1 and C_q(r)=#{0 ≤ n < 2^r : q divides s(n)}. For 2 ≤ d < e ≤ 128, equality C_d(r)=C… | No DOI | Reznick, JIS 11 (2008), Article 08.4.1, Section 1, p. 3, exhaustion statement following (15)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.25741\n- arXiv: https://arxiv.org/abs/2611.25741v1\n- Public source: https://arxiv.org/pdf/2611.25741v1\n- Source location: Rossi, §8.4, p. 21, Conjecture 8.7, prescribed labels\n- Note location: §3, p. 3, opening paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, p. 3, opening paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer n ≥ 2 and every integer t with 0 ≤ t ≤ n(n−1)/2, a permutation of n letters has exactly t inversions. Hence every edge labelling pres… | DOI:10.48550/arxiv.2611.25741 | Rossi, §8.4, p. 21, Conjecture 8.7, prescribed labels” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This proves that the alphabet in Theorem 1 is forced by the bottom condition. A finite codomain alone gives no surjectivity.",
+    "references": [
+      "https://arxiv.org/abs/2611.25741v1",
+      "https://arxiv.org/pdf/2611.25741v1",
+      "https://doi.org/10.48550/arxiv.2611.25741"
+    ],
+    "request": 3954,
+    "request_kind": "formalization",
+    "source_digest": "60ef522e8e98ef4407638e3c9675b47a5418bee707f220c24515970fefd296fc",
+    "state": "preparing",
+    "statement": "For every integer n ≥ 2 and every integer t with 0 ≤ t ≤ n(n−1)/2, a permutation of n letters has exactly t inversions. Hence every edge labelling prescribing inversion numbers at the bottom uses at least n(n−1)/2 + 1 distinct labels.",
+    "target": null,
+    "title": "[Formalization] For every integer n ≥ 2 and every integer t with 0 ≤ t ≤ n(n−1)/2, a permutation of n letters has exactly t inversions. Hence every edge labelling pres… | DOI:10.48550/arxiv.2611.25741 | Rossi, §8.4, p. 21, Conjecture 8.7, prescribed labels",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.25741\n- arXiv: https://arxiv.org/abs/2611.25741v1\n- Public source: https://arxiv.org/pdf/2611.25741v1\n- Source location: Rossi, §8.4, p. 21, discussion of labels determined by the removed cut before Conjecture 8.7\n- Note location: Corollary 2, §4, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, §4, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every n ≥ 3 and either strict or weak increase, no EL-labelling of the permutohedron face lattice on n lette… | DOI:10.48550/arxiv.2611.25741 | Rossi, §8.4, p. 21, discussion of labels determined by the removed cut before Conjecture 8.7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This rules out a fixed value per cut for arbitrary alphabet size under the stated prescription.",
+    "references": [
+      "https://arxiv.org/abs/2611.25741v1",
+      "https://arxiv.org/pdf/2611.25741v1",
+      "https://doi.org/10.48550/arxiv.2611.25741"
+    ],
+    "request": 3955,
+    "request_kind": "formalization",
+    "source_digest": "3063969427114f2121d72dcd6e2f0453c9a678425a74c47f97a33591e098d490",
+    "state": "preparing",
+    "statement": "For every n ≥ 3 and either strict or weak increase, no EL-labelling of the permutohedron face lattice on n letters with inversion-number bottom labels in a totally ordered alphabet has all labels of merges from permutations determined solely by the set of entries preceding the deleted bar.",
+    "target": null,
+    "title": "[Formalization] For every n ≥ 3 and either strict or weak increase, no EL-labelling of the permutohedron face lattice on n lette… | DOI:10.48550/arxiv.2611.25741 | Rossi, §8.4, p. 21, discussion of labels determined by the removed cut before Conjecture 8.7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.25741\n- arXiv: https://arxiv.org/abs/2611.25741v1\n- Public source: https://arxiv.org/pdf/2611.25741v1\n- Source location: Rossi, §8.4, p. 21, discussion of labels determined by the merged pair before Conjecture 8.7\n- Note location: Theorem 3, §4, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, §4, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let n ≥ 3. For either strict or weak increase, every EL-labelling of the permutohedron face lattice on n letters… | DOI:10.48550/arxiv.2611.25741 | Rossi, §8.4, p. 21, discussion of labels determined by the merged pair before Conjecture 8.7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This quantifies the extra labels needed even if only the first merges have the locality restriction.",
+    "references": [
+      "https://arxiv.org/abs/2611.25741v1",
+      "https://arxiv.org/pdf/2611.25741v1",
+      "https://doi.org/10.48550/arxiv.2611.25741"
+    ],
+    "request": 3956,
+    "request_kind": "formalization",
+    "source_digest": "132109980a23b06af1f1185bb4a7612af86ead254f9bf22471b9e16c73f940a1",
+    "state": "preparing",
+    "statement": "Let n ≥ 3. For either strict or weak increase, every EL-labelling of the permutohedron face lattice on n letters with inversion-number bottom labels in a totally ordered alphabet, in which every merge from a permutation depends only on the ordered pair of letters merged, uses at least n(n−1)/2 + 2n − 4 distinct labels.",
+    "target": null,
+    "title": "[Formalization] Let n ≥ 3. For either strict or weak increase, every EL-labelling of the permutohedron face lattice on n letters… | DOI:10.48550/arxiv.2611.25741 | Rossi, §8.4, p. 21, discussion of labels determined by the merged pair before Conjecture 8.7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2611.25741\n- arXiv: https://arxiv.org/abs/2611.25741v1\n- Public source: https://arxiv.org/pdf/2611.25741v1\n- Source location: Rossi, §8.4, p. 21, pair experiment at n = 4 before Conjecture 8.7, with the bottom prescription from that conjecture added\n- Note location: Corollary 4 and its table, §5, p. 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4 and its table, §5, p. 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the permutohedron face lattice on four letters with inversion numbers on bottom edges, the minimum t… | DOI:10.48550/arxiv.2611.25741 | Rossi, §8.4, p. 21, pair experiment at n = 4 before Conjecture 8.7, with the bottom prescription fro” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would certify the finite upper bound and common chain directly from the 50-entry table, making the exact optimum a formal consequence of Theorem 3.",
+    "references": [
+      "https://arxiv.org/abs/2611.25741v1",
+      "https://arxiv.org/pdf/2611.25741v1",
+      "https://doi.org/10.48550/arxiv.2611.25741"
+    ],
+    "request": 3957,
+    "request_kind": "formalization",
+    "source_digest": "a944b7a710010d44f86b0df4601941532e906ca49dd771ce7b240a7b23fabe8c",
+    "state": "preparing",
+    "statement": "For the permutohedron face lattice on four letters with inversion numbers on bottom edges, the minimum totally ordered alphabet size when all merge labels depend only on the ordered pair of adjacent blocks is ten under each convention. The §5 table and the table minus one on merges, with unchanged bottom labels, give strict and weak EL-labellings respectively and select the same rising chain in every interval.",
+    "target": null,
+    "title": "[Formalization] For the permutohedron face lattice on four letters with inversion numbers on bottom edges, the minimum t… | DOI:10.48550/arxiv.2611.25741 | Rossi, §8.4, p. 21, pair experiment at n = 4 before Conjecture 8.7, with the bottom prescription fro",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2607.15598v1\n- Public source: https://arxiv.org/pdf/2607.15598v1#page=32\n- Source location: Section 7, p. 32, first question on graph-theoretic characterization. See also arXiv:2606.15475v2, Question 11.2, p. 31.\n- Note location: Corollary 2, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let p and q be distinct odd primes, N=pq and R=Z/NZ. A simple graph G on N vertices with an edge admits a sharp cyclic labeling… | No DOI | Section 7, p. 32, first question on graph-theoretic characterization. See also arXiv:2606.15475v2, Q” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This gives a certificate on the vertex set and an optimal decomposition without cancellation.",
+    "references": [
+      "https://arxiv.org/abs/2607.15598v1",
+      "https://arxiv.org/pdf/2607.15598v1#page=32"
+    ],
+    "request": 3958,
+    "request_kind": "formalization",
+    "source_digest": "51be0b9299d09ecf67acbe852adc4560aaabf2ef7b9553d40006fa1e397dbbfc",
+    "state": "preparing",
+    "statement": "Let p and q be distinct odd primes, N=pq and R=Z/NZ. A simple graph G on N vertices with an edge admits a sharp cyclic labeling iff there exist an N-cycle T on its vertices and a residue a with a²=1 such that G.Adj(u,v) iff G.Adj(Tu,T^a v) for all u,v. In coordinates x ↦ T^x u₀ for any u₀, its directed edges are the disjoint union of d graphs of maps x ↦ ax+z, paired by z ↦ −az, with d the common degree. Any cover of that relation by graphs of functions R → R requires at least d functions.",
+    "target": null,
+    "title": "[Formalization] Let p and q be distinct odd primes, N=pq and R=Z/NZ. A simple graph G on N vertices with an edge admits a sharp cyclic labeling… | No DOI | Section 7, p. 32, first question on graph-theoretic characterization. See also arXiv:2606.15475v2, Q",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.31807\n- arXiv: https://arxiv.org/abs/2610.31807v1\n- Public source: https://arxiv.org/pdf/2610.31807v1#page=37\n- Source location: Question 12.1, p. 37, orders with several distinct prime divisors\n- Note location: Corollary 3, p. 4, multiplier multiplicity",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, p. 4, multiplier multiplicity, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let p and q be distinct odd primes, N=pq and R=Z/NZ. For a simple graph with an edge on R having sharp identity labeling and adjacency M, t… | DOI:10.48550/arxiv.2610.31807 | Question 12.1, p. 37, orders with several distinct prime divisors” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This identifies all failures of uniqueness, beyond existence of a multiplier.",
+    "references": [
+      "https://arxiv.org/abs/2610.31807v1",
+      "https://arxiv.org/pdf/2610.31807v1#page=37",
+      "https://doi.org/10.48550/arxiv.2610.31807"
+    ],
+    "request": 3959,
+    "request_kind": "formalization",
+    "source_digest": "1f10a00860120fea8264ad5e079c00780f6c1252ca55f42f0f1f300b4b4493f9",
+    "state": "preparing",
+    "statement": "Let p and q be distinct odd primes, N=pq and R=Z/NZ. For a simple graph with an edge on R having sharp identity labeling and adjacency M, the set of a in R satisfying a²=1 and M(x,y)=M(0,y−ax) for every x,y has cardinality two if two distinct vertices have identical neighborhoods and one otherwise.",
+    "target": null,
+    "title": "[Formalization] Let p and q be distinct odd primes, N=pq and R=Z/NZ. For a simple graph with an edge on R having sharp identity labeling and adjacency M, t… | DOI:10.48550/arxiv.2610.31807 | Question 12.1, p. 37, orders with several distinct prime divisors",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.31807\n- arXiv: https://arxiv.org/abs/2610.31807v1\n- Public source: https://arxiv.org/pdf/2610.31807v1#page=37\n- Source location: Question 12.1, p. 37, orders with several distinct prime divisors\n- Note location: Corollary 3 and its specialization, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3 and its specialization, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let p and q be distinct odd primes, N=pq and R=Z/NZ. Let C comprise all simple graphs on R with at least one edge and a sharp identity labe… | DOI:10.48550/arxiv.2610.31807 | Question 12.1, p. 37, orders with several distinct prime divisors” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This counts graphs at each degree with labels retained and overlapping families counted once.",
+    "references": [
+      "https://arxiv.org/abs/2610.31807v1",
+      "https://arxiv.org/pdf/2610.31807v1#page=37",
+      "https://doi.org/10.48550/arxiv.2610.31807"
+    ],
+    "request": 3960,
+    "request_kind": "formalization",
+    "source_digest": "c6f88d131dab408ba9ff5a20d4c9f91c09363e86fca63784fd0d9669667d57f4",
+    "state": "preparing",
+    "statement": "Let p and q be distinct odd primes, N=pq and R=Z/NZ. Let C comprise all simple graphs on R with at least one edge and a sharp identity labeling. Each is regular of even degree d(G). For the indeterminate t, ∑_{G∈C} t^(d(G)/2) = (1+t)^((N−1)/2)−1 + ∑_{(r,s)∈{(p,q),(q,p)}} ((1+t)^(s(r−1)/2)−(1+t^s)^((r−1)/2)). In particular |C|=217 at N=15.",
+    "target": null,
+    "title": "[Formalization] Let p and q be distinct odd primes, N=pq and R=Z/NZ. Let C comprise all simple graphs on R with at least one edge and a sharp identity labe… | DOI:10.48550/arxiv.2610.31807 | Question 12.1, p. 37, orders with several distinct prime divisors",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.31807\n- arXiv: https://arxiv.org/abs/2610.31807v1\n- Public source: https://arxiv.org/pdf/2610.31807v1#page=37\n- Source location: Question 12.1, p. 37, orders with several distinct prime divisors\n- Note location: Corollary 4, pp. 4–5, exact minimum",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, pp. 4–5, exact minimum, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let p and q be distinct odd primes, N=pq and R=Z/NZ. Let M be the adjacency matrix of a simple graph on R with s>0 edges. Let D be its mini… | DOI:10.48550/arxiv.2610.31807 | Question 12.1, p. 37, orders with several distinct prime divisors” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This computes distance to the union of the three admissible families, including the cost of retaining an edge.",
+    "references": [
+      "https://arxiv.org/abs/2610.31807v1",
+      "https://arxiv.org/pdf/2610.31807v1#page=37",
+      "https://doi.org/10.48550/arxiv.2610.31807"
+    ],
+    "request": 3961,
+    "request_kind": "formalization",
+    "source_digest": "2e6151df75f357dfe0deb987ff88330155f81ed79ee215a06bbfe43e72e54663",
+    "state": "preparing",
+    "statement": "Let p and q be distinct odd primes, N=pq and R=Z/NZ. Let M be the adjacency matrix of a simple graph on R with s>0 edges. Let D be its minimum undirected edge-edit distance to a nonempty simple graph sharp under the identity labeling. For a²=1, a≠−1 in R, define L_a=(1−a)R, n_z=∑_{x∈R} M(x,ax+z), h_a=½∑_{z∈L_a} n_z, and let P_a select one representative per pair {z,−az} outside L_a. Then D=min_a [h_a+∑_{z∈P_a} min(n_z,N−n_z)+max(0,N−2 max_{z∈P_a} n_z)].",
+    "target": null,
+    "title": "[Formalization] Let p and q be distinct odd primes, N=pq and R=Z/NZ. Let M be the adjacency matrix of a simple graph on R with s>0 edges. Let D be its mini… | DOI:10.48550/arxiv.2610.31807 | Question 12.1, p. 37, orders with several distinct prime divisors",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.31807\n- arXiv: https://arxiv.org/abs/2610.31807v1\n- Public source: https://arxiv.org/pdf/2610.31807v1#page=37\n- Source location: Question 12.3, second sentence, p. 37. Compare Corollary 10.2, p. 31.\n- Note location: Corollary 4 and following paragraph, pp. 4–5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4 and following paragraph, pp. 4–5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let p and q be distinct odd primes, N=pq and R=Z/NZ. Let M be the adjacency matrix of a simple graph on R with s>0 edges. Let D be its … | DOI:10.48550/arxiv.2610.31807 | Question 12.3, second sentence, p. 37. Compare Corollary 10.2, p. 31.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This rounds approximation on a specified Fourier support to a nearby sharp simple graph under a precise condition.",
+    "references": [
+      "https://arxiv.org/abs/2610.31807v1",
+      "https://arxiv.org/pdf/2610.31807v1#page=37",
+      "https://doi.org/10.48550/arxiv.2610.31807"
+    ],
+    "request": 3962,
+    "request_kind": "formalization",
+    "source_digest": "98bdf0a63cd0d49ca920f68be19aae835092e12a3b0661680e7f05a610217f40",
+    "state": "preparing",
+    "statement": "Let p and q be distinct odd primes, N=pq and R=Z/NZ. Let M be the adjacency matrix of a simple graph on R with s>0 edges. Let D be its minimum undirected edge-edit distance to a nonempty simple graph sharp under the identity labeling. For a²=1, a≠−1 in R, define L_a=(1−a)R, n_z=∑_{x∈R} M(x,ax+z), h_a=½∑_{z∈L_a} n_z, and let P_a select one representative per pair {z,−az} outside L_a. For U_{jx}=N^(−1/2) exp(−2πijx/N), W_a=∑_{j,k∈R, j≠ak}|(UMU*)_{jk}|² equals ∑_{z∈R} n_z(1−n_z/N). If h_a+W_a<s, then D≤h_a+W_a. In particular if a matrix supported on j=ak approximates UMU* within squared Frobenius error εs and h_a≤ηs for nonnegative ε,η with ε+η<1 then D≤(ε+η)s.",
+    "target": null,
+    "title": "[Formalization] Let p and q be distinct odd primes, N=pq and R=Z/NZ. Let M be the adjacency matrix of a simple graph on R with s>0 edges. Let D be its … | DOI:10.48550/arxiv.2610.31807 | Question 12.3, second sentence, p. 37. Compare Corollary 10.2, p. 31.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2607.15598v1\n- Public source: https://arxiv.org/pdf/2607.15598v1#page=32\n- Source location: Section 7, final question on spectral projectors, p. 32, and Proposition 2.14, pp. 8–9.\n- Note location: Corollary 5 and consequence, pp. 5–6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5 and consequence, pp. 5–6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a simple graph of any order N with an edge in a sharp cyclic labeling, let M be its adjacency matrix, d its degree, P the orthogonal pro… | No DOI | Section 7, final question on spectral projectors, p. 32, and Proposition 2.14, pp. 8–9.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This quantifies the contribution of every two-dimensional Fourier block at a fixed labeling.",
+    "references": [
+      "https://arxiv.org/abs/2607.15598v1",
+      "https://arxiv.org/pdf/2607.15598v1#page=32"
+    ],
+    "request": 3963,
+    "request_kind": "formalization",
+    "source_digest": "6cbd4fbf57b3012d3721ceb0f9f6fb6bf64bb307ffbe2e4c9d78e8950bf5f021",
+    "state": "preparing",
+    "statement": "For a simple graph of any order N with an edge in a sharp cyclic labeling, let M be its adjacency matrix, d its degree, P the orthogonal projector onto the λ-eigenspace of dI−M of dimension m>0 and U_{jx}=N^(−1/2) exp(−2πijx/N). Let b count unordered distinct pairs {j,k} with |(UMU*)_{jk}|=|d−λ|>0. With entrywise norms, ||UPU||₁/||UPU||₂=(m+b)/√m and ||UPU||₂⁴/||UPU||₄⁴=m²/(m−3b/4). Both lower bounds √m and m are attained iff b=0.",
+    "target": null,
+    "title": "[Formalization] For a simple graph of any order N with an edge in a sharp cyclic labeling, let M be its adjacency matrix, d its degree, P the orthogonal pro… | No DOI | Section 7, final question on spectral projectors, p. 32, and Proposition 2.14, pp. 8–9.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2609.05936\n- arXiv: https://arxiv.org/abs/2609.05936v2\n- Public source: https://arxiv.org/pdf/2609.05936v2\n- Source location: Mizukai, Lemma 9.2 on p. 5 and Proposition 10.1 on p. 7. The application of Gubeladze, Theorem 3.1 and Example 3.6, is in the note.\n- Note location: Section 2, diagonal display and following paragraph, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, diagonal display and following paragraph, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every field F and finite loopless graph X the diagonal of Mizukai's algebra is the quotient of F[x_e… | DOI:10.48550/arxiv.2609.05936 | Mizukai, Lemma 9.2 on p. 5 and Proposition 10.1 on p. 7. The application of Gubeladze, Theorem 3.1 a” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Removes the markings for the graded comparison and isolates the dependence on monomial-ideal rigidity.",
+    "references": [
+      "https://arxiv.org/abs/2609.05936v2",
+      "https://arxiv.org/pdf/2609.05936v2",
+      "https://doi.org/10.48550/arxiv.2609.05936"
+    ],
+    "request": 3964,
+    "request_kind": "formalization",
+    "source_digest": "c81787bb7f31ee15f49801aeea54ed53b86a108421b6c562ba4a2851f0e6f139",
+    "state": "preparing",
+    "statement": "For every field F and finite loopless graph X the diagonal of Mizukai's algebra is the quotient of F[x_e : e in E(X)] by all variable squares and all products of variables indexed by a circuit. An isomorphism of such diagonals implies a forest-preserving edge bijection in both directions.",
+    "target": null,
+    "title": "[Formalization] For every field F and finite loopless graph X the diagonal of Mizukai's algebra is the quotient of F[x_e… | DOI:10.48550/arxiv.2609.05936 | Mizukai, Lemma 9.2 on p. 5 and Proposition 10.1 on p. 7. The application of Gubeladze, Theorem 3.1 a",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2609.05936\n- arXiv: https://arxiv.org/abs/2609.05936v2\n- Public source: https://arxiv.org/pdf/2609.05936v2\n- Source location: Mizukai, Definition 9.1 and Lemma 9.2, p. 5, Theorem 9.4, p. 6 and Proposition 10.1, p. 7. Ungraded recovery extends the marked statement.\n- Note location: Theorem 1, pp. 2–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, pp. 2–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every field F and finite loopless graphs X and Y, the following are equivalent. Their Mizukai algebr… | DOI:10.48550/arxiv.2609.05936 | Mizukai, Definition 9.1 and Lemma 9.2, p. 5, Theorem 9.4, p. 6 and Proposition 10.1, p. 7. Ungraded ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Classifies the algebras without either grading and recovers every parallel multiplicity.",
+    "references": [
+      "https://arxiv.org/abs/2609.05936v2",
+      "https://arxiv.org/pdf/2609.05936v2",
+      "https://doi.org/10.48550/arxiv.2609.05936"
+    ],
+    "request": 3965,
+    "request_kind": "formalization",
+    "source_digest": "8c3c4005823e1daada15d7369689af1026a3f72e09a71fa473fbc3e3331b951f",
+    "state": "preparing",
+    "statement": "For every field F and finite loopless graphs X and Y, the following are equivalent. Their Mizukai algebras are isomorphic as F-algebras, their edge sets admit a bijection preserving forests in both directions, and their algebras are isomorphic preserving rank and edge degree. Parallel edges and disconnected graphs are allowed.",
+    "target": null,
+    "title": "[Formalization] For every field F and finite loopless graphs X and Y, the following are equivalent. Their Mizukai algebr… | DOI:10.48550/arxiv.2609.05936 | Mizukai, Definition 9.1 and Lemma 9.2, p. 5, Theorem 9.4, p. 6 and Proposition 10.1, p. 7. Ungraded ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2609.05936\n- arXiv: https://arxiv.org/abs/2609.05936v2\n- Public source: https://arxiv.org/pdf/2609.05936v2\n- Source location: Mizukai, Lemma 9.2, p. 5 and Theorem 9.4, p. 6. The top multiplication and determinant statements are extensions.\n- Note location: Theorem 1 proof, (2)–(3) and paragraph after the proof, pp. 2–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1 proof, (2)–(3) and paragraph after the proof, pp. 2–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite loopless graph of positive rank r over a field F, let m be the maximal ideal of its Mizukai… | DOI:10.48550/arxiv.2609.05936 | Mizukai, Lemma 9.2, p. 5 and Theorem 9.4, p. 6. The top multiplication and determinant statements ar” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives a characteristic-independent way to extract a basis matching from a given ungraded isomorphism.",
+    "references": [
+      "https://arxiv.org/abs/2609.05936v2",
+      "https://arxiv.org/pdf/2609.05936v2",
+      "https://doi.org/10.48550/arxiv.2609.05936"
+    ],
+    "request": 3966,
+    "request_kind": "formalization",
+    "source_digest": "f79cc8b4fa05287e1017d1503ae31f66cfcf659015bd5537c790da34117ede1f",
+    "state": "preparing",
+    "statement": "For a finite loopless graph of positive rank r over a field F, let m be the maximal ideal of its Mizukai algebra and let U be m modulo the elements annihilating m^(r-1). Then m^(r+1)=0, U has basis indexed by nonempty subsets of individual parallel classes, and the distinct nonzero products of r such basis vectors form a basis of m^r. Each corresponds to one choice of nonempty subset in each class of a maximal forest. The kernel of Sym^r U → m^r is spanned by every other degree-r monomial. For any isomorphism between two such algebras, every nonzero determinant term of the inverse induced matrix on U matches the two families of nonzero r-subsets bijectively.",
+    "target": null,
+    "title": "[Formalization] For a finite loopless graph of positive rank r over a field F, let m be the maximal ideal of its Mizukai… | DOI:10.48550/arxiv.2609.05936 | Mizukai, Lemma 9.2, p. 5 and Theorem 9.4, p. 6. The top multiplication and determinant statements ar",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2609.05936\n- arXiv: https://arxiv.org/abs/2609.05936v2\n- Public source: https://arxiv.org/pdf/2609.05936v2\n- Source location: Mizukai, Lemma 9.2, p. 5 and Section 10, p. 7. The shortest-cycle result extends the fixed comparison.\n- Note location: Theorem 2, (4)–(5), pp. 3–4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2, (4)–(5), pp. 3–4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let X be any finite simple graph of finite girth g over a field F. In its Mizukai algebra the kernel on … | DOI:10.48550/arxiv.2609.05936 | Mizukai, Lemma 9.2, p. 5 and Section 10, p. 7. The shortest-cycle result extends the fixed compariso” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the two triangle certificates to a direct reconstruction from one multiplication map.",
+    "references": [
+      "https://arxiv.org/abs/2609.05936v2",
+      "https://arxiv.org/pdf/2609.05936v2",
+      "https://doi.org/10.48550/arxiv.2609.05936"
+    ],
+    "request": 3967,
+    "request_kind": "formalization",
+    "source_digest": "743bd191dc23204b349eeb72f35aa6fd310c72a2464372058dec06dc3741d351",
+    "state": "preparing",
+    "statement": "Let X be any finite simple graph of finite girth g over a field F. In its Mizukai algebra the kernel on N_(1,1) of multiplication by a nonzero w in N_(g-1,g) is spanned by the edges common to all shortest cycles with nonzero coefficient in w. Dimension g singles out exactly the individual cycle lines. The multiplication map into N_(g,g+1) recovers edge versus shortest-cycle incidence up to relabeling, and the sum of the kernels has dimension the size of the union of all shortest cycles.",
+    "target": null,
+    "title": "[Formalization] Let X be any finite simple graph of finite girth g over a field F. In its Mizukai algebra the kernel on … | DOI:10.48550/arxiv.2609.05936 | Mizukai, Lemma 9.2, p. 5 and Section 10, p. 7. The shortest-cycle result extends the fixed compariso",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2609.05936\n- arXiv: https://arxiv.org/abs/2609.05936v2\n- Public source: https://arxiv.org/pdf/2609.05936v2\n- Source location: Mizukai, Section 10, Open comparison problem, p. 7. Graph pair from de Mier, Figure A.2, p. 102.\n- Note location: Theorem 3, pp. 4–5, ungraded conclusion",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, pp. 4–5, ungraded conclusion, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let D consist of edges 01,02,03,04,06,12,13,15,16,23,24,45 on vertices 0 through 6, where ij joins i and j. … | DOI:10.48550/arxiv.2609.05936 | Mizukai, Section 10, Open comparison problem, p. 7. Graph pair from de Mier, Figure A.2, p. 102.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The pinned formal comparison restricts isomorphisms to those preserving the two gradings.",
+    "references": [
+      "https://arxiv.org/abs/2609.05936v2",
+      "https://arxiv.org/pdf/2609.05936v2",
+      "https://doi.org/10.48550/arxiv.2609.05936"
+    ],
+    "request": 3968,
+    "request_kind": "formalization",
+    "source_digest": "0a5f4d37f41b0214d85b3687545266a4397e84875f3be567958f1fde97a1e87d",
+    "state": "preparing",
+    "statement": "Let D consist of edges 01,02,03,04,06,12,13,15,16,23,24,45 on vertices 0 through 6, where ij joins i and j. The connected simple graphs with edge sets D plus 46 and D plus 35 have nonisomorphic ungraded Mizukai F-algebras over every field F.",
+    "target": null,
+    "title": "[Formalization] Let D consist of edges 01,02,03,04,06,12,13,15,16,23,24,45 on vertices 0 through 6, where ij joins i and j. … | DOI:10.48550/arxiv.2609.05936 | Mizukai, Section 10, Open comparison problem, p. 7. Graph pair from de Mier, Figure A.2, p. 102.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2609.05936\n- arXiv: https://arxiv.org/abs/2609.05936v2\n- Public source: https://arxiv.org/pdf/2609.05936v2\n- Source location: Mizukai, Section 3, (1), p. 2 and Section 10, p. 7. The all-orders extension is in the note.\n- Note location: Corollary 4, p. 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, p. 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer n at least seven there are two connected simple n-vertex graphs with identical Negami polynomi… | DOI:10.48550/arxiv.2609.05936 | Mizukai, Section 3, (1), p. 2 and Section 10, p. 7. The all-orders extension is in the note.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Produces examples of every order from seven onward.",
+    "references": [
+      "https://arxiv.org/abs/2609.05936v2",
+      "https://arxiv.org/pdf/2609.05936v2",
+      "https://doi.org/10.48550/arxiv.2609.05936"
+    ],
+    "request": 3969,
+    "request_kind": "formalization",
+    "source_digest": "fee34a43025e2387d76db3f25a8aafa2d551ab8c7f36b9612f6621af23639a55",
+    "state": "preparing",
+    "statement": "For every integer n at least seven there are two connected simple n-vertex graphs with identical Negami polynomials whose ungraded Mizukai algebras are nonisomorphic over every field. Adding n−7 leaves at vertex 0 in each of the two seven-vertex graphs multiplies each polynomial by (x+ty)^(n−7) and preserves the triangle union sizes 11 and 12.",
+    "target": null,
+    "title": "[Formalization] For every integer n at least seven there are two connected simple n-vertex graphs with identical Negami polynomi… | DOI:10.48550/arxiv.2609.05936 | Mizukai, Section 3, (1), p. 2 and Section 10, p. 7. The all-orders extension is in the note.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2612.29991\n- arXiv: https://arxiv.org/abs/2612.29991v1\n- Public source: https://arxiv.org/pdf/2612.29991v1#page=26\n- Source location: Khan, Hayat and Haidar, The k-metric dimension of joins and lexicographic products of graphs, arXiv:2612.29991v1, §7, Remark 7.4, p. 26 (order question). Theorem 7.2, pp. 23–24, gives the example.\n- Note location: §2, proof of Theorem 1, p. 2, disjoint pairs and the two lower bounds",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, proof of Theorem 1, p. 2, disjoint pairs and the two lower bounds, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let H be a nonempty finite simple graph, J its join with one new universal vertex, and adim₄ the minimum… | DOI:10.48550/arxiv.2612.29991 | Khan, Hayat and Haidar, The k-metric dimension of joins and lexicographic products of graphs, arXiv:” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The pinned dimension estimate and exclusion through eleven do not state this structure for every basis. It supplies the equality case.",
+    "references": [
+      "https://arxiv.org/abs/2612.29991v1",
+      "https://arxiv.org/pdf/2612.29991v1#page=26",
+      "https://doi.org/10.48550/arxiv.2612.29991"
+    ],
+    "request": 3970,
+    "request_kind": "formalization",
+    "source_digest": "d4e09961579910acb0892de46a08f4c0991f6aca60ab6fe9f83329d1aaaf5853",
+    "state": "preparing",
+    "statement": "Let H be a nonempty finite simple graph, J its join with one new universal vertex, and adim₄ the minimum size of a 4-adjacency generator. Suppose J admits such a generator and adim₄(J) > adim₄(H)+4. For every minimum 4-adjacency generator S of H, at least four vertices x have |S ∖ N_H(x)| ≤ 2, where N_H(x) is the open neighbourhood. For all these x the sets S ∖ N_H(x) are pairwise disjoint pairs. Thus |S| ≥ 8 and |V(H) ∖ S| ≥ 4.",
+    "target": null,
+    "title": "[Formalization] Let H be a nonempty finite simple graph, J its join with one new universal vertex, and adim₄ the minimum… | DOI:10.48550/arxiv.2612.29991 | Khan, Hayat and Haidar, The k-metric dimension of joins and lexicographic products of graphs, arXiv:",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2612.29991\n- arXiv: https://arxiv.org/abs/2612.29991v1\n- Public source: https://arxiv.org/pdf/2612.29991v1#page=26\n- Source location: Khan, Hayat and Haidar, The k-metric dimension of joins and lexicographic products of graphs, arXiv:2612.29991v1, §7, Remark 7.4, p. 26 (order question). Theorem 7.2, pp. 23–24, gives the example.\n- Note location: §3, Proposition 2, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Proposition 2, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite simple graph H on twelve vertices let J be its join with one new universal vertex. Write ad… | DOI:10.48550/arxiv.2612.29991 | Khan, Hayat and Haidar, The k-metric dimension of joins and lexicographic products of graphs, arXiv:” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This establishes a converse without an extra feasibility assumption on the partition side and identifies the partition from degrees alone.",
+    "references": [
+      "https://arxiv.org/abs/2612.29991v1",
+      "https://arxiv.org/pdf/2612.29991v1#page=26",
+      "https://doi.org/10.48550/arxiv.2612.29991"
+    ],
+    "request": 3971,
+    "request_kind": "formalization",
+    "source_digest": "6f766bf99c4e09c87532811c8c28b37bb050f702badae22ff53e2c6b5b480d7c",
+    "state": "preparing",
+    "statement": "For a finite simple graph H on twelve vertices let J be its join with one new universal vertex. Write adim₄ for minimum 4-adjacency generator size. Then J admits a 4-adjacency generator and adim₄(J) > adim₄(H)+4 if and only if four vertices x have sets V(H) ∖ N_H(x), using open neighbourhoods, that partition V(H) into triples and H has a 4-adjacency generator meeting each triple in two vertices. In that case adim₄(H)=8, adim₄(J)=13, the four vertices are exactly those of degree nine, the partition is unique, and every minimum 4-adjacency generator of H meets each triple in two vertices.",
+    "target": null,
+    "title": "[Formalization] For a finite simple graph H on twelve vertices let J be its join with one new universal vertex. Write ad… | DOI:10.48550/arxiv.2612.29991 | Khan, Hayat and Haidar, The k-metric dimension of joins and lexicographic products of graphs, arXiv:",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2612.29991\n- arXiv: https://arxiv.org/abs/2612.29991v1\n- Public source: https://arxiv.org/pdf/2612.29991v1#page=26\n- Source location: Khan, Hayat and Haidar, The k-metric dimension of joins and lexicographic products of graphs, arXiv:2612.29991v1, §7, Remark 7.4, p. 26 (order question). Theorem 7.2, pp. 23–24, gives the example.\n- Note location: §3, Corollary 3, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Corollary 3, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let H be a nonempty finite simple graph, J its join with one new universal vertex, and adim₄ the minimum… | DOI:10.48550/arxiv.2612.29991 | Khan, Hayat and Haidar, The k-metric dimension of joins and lexicographic products of graphs, arXiv:” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This justifies counting orbits on the eight remaining vertices and forgetting the chosen basis.",
+    "references": [
+      "https://arxiv.org/abs/2612.29991v1",
+      "https://arxiv.org/pdf/2612.29991v1#page=26",
+      "https://doi.org/10.48550/arxiv.2612.29991"
+    ],
+    "request": 3972,
+    "request_kind": "formalization",
+    "source_digest": "94cb247b9887ae2155c31464af08a4b00fa3cd993c468eb0ebba6e8a3f0dc7bc",
+    "state": "preparing",
+    "statement": "Let H be a nonempty finite simple graph, J its join with one new universal vertex, and adim₄ the minimum size of a 4-adjacency generator. Suppose J admits such a generator and adim₄(J) > adim₄(H)+4. If H has order twelve, the degree-nine vertices form a four-clique and their open neighbourhoods in the complement partition the other eight vertices into four pairs. Two graphs satisfying these hypotheses are isomorphic if and only if their induced graphs on the eight remaining vertices are isomorphic by a map carrying pairs to pairs.",
+    "target": null,
+    "title": "[Formalization] Let H be a nonempty finite simple graph, J its join with one new universal vertex, and adim₄ the minimum… | DOI:10.48550/arxiv.2612.29991 | Khan, Hayat and Haidar, The k-metric dimension of joins and lexicographic products of graphs, arXiv:",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2612.29991\n- arXiv: https://arxiv.org/abs/2612.29991v1\n- Public source: https://arxiv.org/pdf/2612.29991v1#page=26\n- Source location: Khan, Hayat and Haidar, The k-metric dimension of joins and lexicographic products of graphs, arXiv:2612.29991v1, §7, Remark 7.4, p. 26 (order question). Theorem 7.2, pp. 23–24, gives the example.\n- Note location: §4, Theorem 4 and its finite enumeration, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, Theorem 4 and its finite enumeration, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exactly 96 isomorphism classes of finite simple graphs H on twelve vertices have a join J with one new u… | DOI:10.48550/arxiv.2612.29991 | Khan, Hayat and Haidar, The k-metric dimension of joins and lexicographic products of graphs, arXiv:” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The finite count uses executable enumeration and the 384-element group action. Formalization would certify completeness, orbit reduction and basis multiplicities.",
+    "references": [
+      "https://arxiv.org/abs/2612.29991v1",
+      "https://arxiv.org/pdf/2612.29991v1#page=26",
+      "https://doi.org/10.48550/arxiv.2612.29991"
+    ],
+    "request": 3973,
+    "request_kind": "formalization",
+    "source_digest": "1127562add8e2eb8fa9d0a489522ca1f91423e217fa22696d8ae22a12059f423",
+    "state": "preparing",
+    "statement": "Exactly 96 isomorphism classes of finite simple graphs H on twelve vertices have a join J with one new universal vertex admitting a 4-adjacency generator with adim₄(J) > adim₄(H)+4, where adim₄ denotes minimum 4-adjacency generator size. Of these, 94 have one minimum generator in H, one has two and one has five. With four fixed triples, each centre adjacent precisely outside its triple, the numbers of labelled graphs for a fixed prescribed generator selecting two vertices per triple and m centres are respectively 14392, 88, 0, 0, 0 for m=0,1,2,3,4.",
+    "target": null,
+    "title": "[Formalization] Exactly 96 isomorphism classes of finite simple graphs H on twelve vertices have a join J with one new u… | DOI:10.48550/arxiv.2612.29991 | Khan, Hayat and Haidar, The k-metric dimension of joins and lexicographic products of graphs, arXiv:",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2412.06595v3\n- Public source: https://arxiv.org/pdf/2412.06595v3#page=13\n- Source location: Lemma 5.8 and Proposition 5.9, p. 13, applied to the order dual and reflected ranks. See also arXiv:2511.13819v2, p. 34, Question 7.3 for the related labeling question.\n- Note location: §3, Corollary 2, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Corollary 2, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a finite bounded graded UMEL-shellable poset P of rank n and R contained in {0,…,n} with 0,n in R, let P_R be the induced s… | No DOI | Lemma 5.8 and Proposition 5.9, p. 13, applied to the order dual and reflected ranks. See also arXiv:” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This transfers the exact Whitney matrix through rank selection without assuming the selected poset admits a UMEL labeling.",
+    "references": [
+      "https://arxiv.org/abs/2412.06595v3",
+      "https://arxiv.org/pdf/2412.06595v3#page=13"
+    ],
+    "request": 3974,
+    "request_kind": "formalization",
+    "source_digest": "c69d8a1cbf712c4b2ec5fbd847c68250a1e56ae440f74c063469d3fdd806d078",
+    "state": "preparing",
+    "statement": "For a finite bounded graded UMEL-shellable poset P of rank n and R contained in {0,…,n} with 0,n in R, let P_R be the induced subposet on those ranks. The dual of P_R, ranked by the positions of the reflected ranks in increasing order starting at zero, is lower rank uniform. Its lower Whitney matrix is the principal submatrix of the lower Whitney matrix of the dual of P on {n−r : r in R}, and all its increasing minors are nonnegative.",
+    "target": null,
+    "title": "[Formalization] For a finite bounded graded UMEL-shellable poset P of rank n and R contained in {0,…,n} with 0,n in R, let P_R be the induced s… | No DOI | Lemma 5.8 and Proposition 5.9, p. 13, applied to the order dual and reflected ranks. See also arXiv:",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2511.13819v2\n- Public source: https://arxiv.org/pdf/2511.13819v2#page=19\n- Source location: Definitions 3.1–3.2, pp. 15–16 and Definition 3.7, p. 19 for the model of widths and monotone descent cutoffs. The network refinement is given in the note.\n- Note location: §3, A greedy test, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, A greedy test, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Take n≥0, integer heights ℓ₀,…,ℓₙ≥0 with ℓₙ=0 and weakly increasing dᵣ from {1,…,ℓᵣ} to {0,…,ℓᵣ₊₁} for r<n. Column r has vertic… | No DOI | Definitions 3.1–3.2, pp. 15–16 and Definition 3.7, p. 19 for the model of widths and monotone descen” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This characterizes vanishing and yields a canonical disjoint family. A sign bound alone gives neither.",
+    "references": [
+      "https://arxiv.org/abs/2511.13819v2",
+      "https://arxiv.org/pdf/2511.13819v2#page=19"
+    ],
+    "request": 3975,
+    "request_kind": "formalization",
+    "source_digest": "3aff9b3a9ba10730473505c7415c615b816374d1cfa619147b70954df6fa0654",
+    "state": "preparing",
+    "statement": "Take n≥0, integer heights ℓ₀,…,ℓₙ≥0 with ℓₙ=0 and weakly increasing dᵣ from {1,…,ℓᵣ} to {0,…,ℓᵣ₊₁} for r<n. Column r has vertices at heights 0,…,ℓᵣ and upward unit edges. For 1≤i≤ℓᵣ a crossing goes from (r,i−1) to (r+1,dᵣ(i)). A[a,b] sums products of edge weights over paths from (a,0) to (b,ℓ_b). Give every crossing a positive integer weight. For equally long strictly increasing row and column lists a,b in {0,…,n}, the minor of A is positive exactly when this procedure succeeds. Reject any aᵢ>bᵢ. Process i from last to first. At aᵢ start at height zero. At entry h in column r<bᵢ choose the least u with h≤u<ℓᵣ and dᵣ(u+1)>m(r+1), where m is the greatest occupied height of previously completed paths, or −1 in an empty column. Fail if no u exists. Climb to u, cross and continue. Finish at the top of bᵢ. On success each path’s maximum height in every visited column is at most that of its counterpart in any ordered disjoint family.",
+    "target": null,
+    "title": "[Formalization] Take n≥0, integer heights ℓ₀,…,ℓₙ≥0 with ℓₙ=0 and weakly increasing dᵣ from {1,…,ℓᵣ} to {0,…,ℓᵣ₊₁} for r<n. Column r has vertic… | No DOI | Definitions 3.1–3.2, pp. 15–16 and Definition 3.7, p. 19 for the model of widths and monotone descen",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2511.13819v2\n- Public source: https://arxiv.org/pdf/2511.13819v2#page=19\n- Source location: Definitions 3.1–3.2, pp. 15–16 and Definition 3.7, p. 19 for the model of widths and monotone descent cutoffs. The network refinement is given in the note.\n- Note location: §4, Theorem 3, equations (2)–(3) and the determinant formula, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, Theorem 3, equations (2)–(3) and the determinant formula, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Take n≥0, integer heights ℓ₀,…,ℓₙ≥0 with ℓₙ=0 and weakly increasing dᵣ from {1,…,ℓᵣ} to {0,…,ℓᵣ₊₁} for r<n. Column r has vertic… | No DOI | Definitions 3.1–3.2, pp. 15–16 and Definition 3.7, p. 19 for the model of widths and monotone descen” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This identifies every monomial with coefficient one after retaining just the crossing variables. The signed path identity alone does not give this uniqueness.",
+    "references": [
+      "https://arxiv.org/abs/2511.13819v2",
+      "https://arxiv.org/pdf/2511.13819v2#page=19"
+    ],
+    "request": 3976,
+    "request_kind": "formalization",
+    "source_digest": "f5bc274af430d33a3a3a884ef9d8ecc107606ed52842ac9b0396bf7201e17d8d",
+    "state": "preparing",
+    "statement": "Take n≥0, integer heights ℓ₀,…,ℓₙ≥0 with ℓₙ=0 and weakly increasing dᵣ from {1,…,ℓᵣ} to {0,…,ℓᵣ₊₁} for r<n. Column r has vertices at heights 0,…,ℓᵣ and upward unit edges. For 1≤i≤ℓᵣ a crossing goes from (r,i−1) to (r+1,dᵣ(i)). A[a,b] sums products of edge weights over paths from (a,0) to (b,ℓ_b). Give crossing (r,i−1)→(r+1,dᵣ(i)) its own indeterminate xᵣᵢ. Let I,J be equally large increasing rank sets. For a nonnegative real array z on crossings put Fᵣ(h)=Σ_{i≤h} zᵣᵢ, G₀(h)=0 and Gᵣ(h)=Σ_{dᵣ₋₁(i)≤h} zᵣ₋₁,ᵢ for r>0. Let Q consist of these arrays with Fᵣ(h+1)≤1_{r∈I}+Gᵣ(h)≤Fᵣ(h)+1 for 0≤h<ℓᵣ and Fᵣ(ℓᵣ)+1_{r∈J}=1_{r∈I}+Gᵣ(ℓᵣ) in each column. The determinant of A[I,J] over the integer polynomial ring is the sum of x^z over all integer z in Q. Each such z is binary and determines exactly one vertex-disjoint family in the prescribed order.",
+    "target": null,
+    "title": "[Formalization] Take n≥0, integer heights ℓ₀,…,ℓₙ≥0 with ℓₙ=0 and weakly increasing dᵣ from {1,…,ℓᵣ} to {0,…,ℓᵣ₊₁} for r<n. Column r has vertic… | No DOI | Definitions 3.1–3.2, pp. 15–16 and Definition 3.7, p. 19 for the model of widths and monotone descen",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/math/0501246v2\n- Public source: https://arxiv.org/pdf/math/0501246v2#page=8\n- Source location: Lam and Postnikov, §§2.2 and 3.1, pp. 3 and 8–9, for odd/even sorting and prefix inequalities. The specific network inequalities and common-shift construction appear in Theorem 3 of the note.\n- Note location: §4, Theorem 3, convex hull and integer decomposition, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, Theorem 3, convex hull and integer decomposition, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Take n≥0, integer heights ℓ₀,…,ℓₙ≥0 with ℓₙ=0 and weakly increasing dᵣ from {1,…,ℓᵣ} to {0,…,ℓᵣ₊₁} for r<n. Column r has vertic… | No DOI | Lam and Postnikov, §§2.2 and 3.1, pp. 3 and 8–9, for odd/even sorting and prefix inequalities. The s” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This gives an explicit decomposition in every dilation, including lower-dimensional cases, and identifies the real feasible region with the convex hull of the support.",
+    "references": [
+      "https://arxiv.org/abs/math/0501246v2",
+      "https://arxiv.org/pdf/math/0501246v2#page=8"
+    ],
+    "request": 3977,
+    "request_kind": "formalization",
+    "source_digest": "61faa33660e492e7c59a5b36a370ad56dfbde898cf9ae3c2650adc89db23c0f8",
+    "state": "preparing",
+    "statement": "Take n≥0, integer heights ℓ₀,…,ℓₙ≥0 with ℓₙ=0 and weakly increasing dᵣ from {1,…,ℓᵣ} to {0,…,ℓᵣ₊₁} for r<n. Column r has vertices at heights 0,…,ℓᵣ and upward unit edges. For 1≤i≤ℓᵣ a crossing goes from (r,i−1) to (r+1,dᵣ(i)). A[a,b] sums products of edge weights over paths from (a,0) to (b,ℓ_b). Give crossing (r,i−1)→(r+1,dᵣ(i)) its own indeterminate xᵣᵢ. Let I,J be equally large increasing rank sets. For a nonnegative real array z on crossings put Fᵣ(h)=Σ_{i≤h} zᵣᵢ, G₀(h)=0 and Gᵣ(h)=Σ_{dᵣ₋₁(i)≤h} zᵣ₋₁,ᵢ for r>0. Let Q consist of these arrays with Fᵣ(h+1)≤1_{r∈I}+Gᵣ(h)≤Fᵣ(h)+1 for 0≤h<ℓᵣ and Fᵣ(ℓᵣ)+1_{r∈J}=1_{r∈I}+Gᵣ(ℓᵣ) in each column. If det A[I,J] is nonzero, its Newton polytope equals Q. For every positive integer q the lattice points in qQ are exactly the sums of q exponent vectors of this determinant with repetition. For an integral z in qQ a decomposition is given by taking successive differences in h of floor((Fᵣ(h)+a)/q) for each common shift a=0,…,q−1.",
+    "target": null,
+    "title": "[Formalization] Take n≥0, integer heights ℓ₀,…,ℓₙ≥0 with ℓₙ=0 and weakly increasing dᵣ from {1,…,ℓᵣ} to {0,…,ℓᵣ₊₁} for r<n. Column r has vertic… | No DOI | Lam and Postnikov, §§2.2 and 3.1, pp. 3 and 8–9, for odd/even sorting and prefix inequalities. The s",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2509.06247\n- arXiv: https://arxiv.org/abs/2509.06247v2\n- Public source: https://arxiv.org/pdf/2509.06247v2#page=19\n- Source location: §4, Question 2, p. 19\n- Note location: Theorem 1, p. 1 and §2, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, p. 1 and §2, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any finite connected simple graph on n vertices with average degree d ≥ 3, let γ be the distance from d to the spectrum of D−A. Then γ ≤ d−1. If γ ≥ d−1, the number of leaves exce… | DOI:10.48550/arxiv.2509.06247 | §4, Question 2, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the universal upper bound and a necessary equality condition even at nonintegral mean degree.",
+    "references": [
+      "https://arxiv.org/abs/2509.06247v2",
+      "https://arxiv.org/pdf/2509.06247v2#page=19",
+      "https://doi.org/10.48550/arxiv.2509.06247"
+    ],
+    "request": 3978,
+    "request_kind": "formalization",
+    "source_digest": "d2036c73714d228aab1dbead054073d510b76a32ae00b001696a5454ab05899a",
+    "state": "preparing",
+    "statement": "For any finite connected simple graph on n vertices with average degree d ≥ 3, let γ be the distance from d to the spectrum of D−A. Then γ ≤ d−1. If γ ≥ d−1, the number of leaves exceeds n/(2d−1) and the number of distinct neighbours of leaves is at most n/(2d−1), so two leaves have a common neighbour and 1 is an eigenvalue.",
+    "target": null,
+    "title": "[Formalization] For any finite connected simple graph on n vertices with average degree d ≥ 3, let γ be the distance from d to the spectrum of D−A. Then γ ≤ d−1. If γ ≥ d−1, the number of leaves exce… | DOI:10.48550/arxiv.2509.06247 | §4, Question 2, p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2509.06247\n- arXiv: https://arxiv.org/abs/2509.06247v2\n- Public source: https://arxiv.org/pdf/2509.06247v2#page=19\n- Source location: §4, Question 2, p. 19\n- Note location: §3, first two paragraphs, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, first two paragraphs, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let H be a connected simple graph on h ≥ 2 vertices with all nonzero Laplacian eigenvalues ≥ k > 1. Take u ≥ 1 disjoint stars with m ≥ 2 leaves each, disjoint from H. Add b ≤ h simple… | DOI:10.48550/arxiv.2509.06247 | §4, Question 2, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "A single min–max argument proves the spectral separation behind both constructions.",
+    "references": [
+      "https://arxiv.org/abs/2509.06247v2",
+      "https://arxiv.org/pdf/2509.06247v2#page=19",
+      "https://doi.org/10.48550/arxiv.2509.06247"
+    ],
+    "request": 3979,
+    "request_kind": "formalization",
+    "source_digest": "830be28c2b200f1e7f958c1ef7f08f2f5d500b4e0ec96265817aa2e222308cf4",
+    "state": "preparing",
+    "statement": "Let H be a connected simple graph on h ≥ 2 vertices with all nonzero Laplacian eigenvalues ≥ k > 1. Take u ≥ 1 disjoint stars with m ≥ 2 leaves each, disjoint from H. Add b ≤ h simple edges from centres to H, at least one at each centre. The resulting Laplacian has exactly um+1 eigenvalues ≤ 1 counted with multiplicity, including 1, and all remaining eigenvalues are ≥ min(k,m+1).",
+    "target": null,
+    "title": "[Formalization] Let H be a connected simple graph on h ≥ 2 vertices with all nonzero Laplacian eigenvalues ≥ k > 1. Take u ≥ 1 disjoint stars with m ≥ 2 leaves each, disjoint from H. Add b ≤ h simple… | DOI:10.48550/arxiv.2509.06247 | §4, Question 2, p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2509.06247\n- arXiv: https://arxiv.org/abs/2509.06247v2\n- Public source: https://arxiv.org/pdf/2509.06247v2#page=19\n- Source location: §4, Question 2, p. 19\n- Note location: Theorem 1, §3, One star, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, §3, One star, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers d ≥ 3 and n ≥ 4d−2 with nd even, let k be maximal with k(k−3) ≤ n(d−2). Join the centre of a star on n−k vertices to 1+(n(d−2)−k(k−3))/2 distinct vertices of a disjoint k… | DOI:10.48550/arxiv.2509.06247 | §4, Question 2, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes attainment for each admissible order in this range, including the smallest plane counts.",
+    "references": [
+      "https://arxiv.org/abs/2509.06247v2",
+      "https://arxiv.org/pdf/2509.06247v2#page=19",
+      "https://doi.org/10.48550/arxiv.2509.06247"
+    ],
+    "request": 3980,
+    "request_kind": "formalization",
+    "source_digest": "b417d91d658ed63652447fc14de5d99ea2d1b599bb7f3436aeb1ebd67f304b5f",
+    "state": "preparing",
+    "statement": "For integers d ≥ 3 and n ≥ 4d−2 with nd even, let k be maximal with k(k−3) ≤ n(d−2). Join the centre of a star on n−k vertices to 1+(n(d−2)−k(k−3))/2 distinct vertices of a disjoint k-clique. The resulting connected simple graph has n vertices, nd/2 edges and minimum distance d−1 from d to the spectrum of D−A.",
+    "target": null,
+    "title": "[Formalization] For integers d ≥ 3 and n ≥ 4d−2 with nd even, let k be maximal with k(k−3) ≤ n(d−2). Join the centre of a star on n−k vertices to 1+(n(d−2)−k(k−3))/2 distinct vertices of a disjoint k… | DOI:10.48550/arxiv.2509.06247 | §4, Question 2, p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2509.06247\n- arXiv: https://arxiv.org/abs/2509.06247v2\n- Public source: https://arxiv.org/pdf/2509.06247v2#page=19\n- Source location: §4, Question 2, p. 19\n- Note location: Theorem 1, §3, Two stars, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, §3, Two stars, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers d ≥ 5 and N ≥ 4d+1 put a=floor(√((d−2)N+1)), k=a+1, m=N−k−1 and b=(d−2)N+3−a². Attach two disjoint m-leaf stars to K(k,k), with a centre on each side, splitting b edges a… | DOI:10.48550/arxiv.2509.06247 | §4, Question 2, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Attains the global bound while keeping a balanced bipartition.",
+    "references": [
+      "https://arxiv.org/abs/2509.06247v2",
+      "https://arxiv.org/pdf/2509.06247v2#page=19",
+      "https://doi.org/10.48550/arxiv.2509.06247"
+    ],
+    "request": 3981,
+    "request_kind": "formalization",
+    "source_digest": "ab8583f163458c194b7729e0021ab96e3bd0d59cc09c77509b47f8a5c332ac72",
+    "state": "preparing",
+    "statement": "For integers d ≥ 5 and N ≥ 4d+1 put a=floor(√((d−2)N+1)), k=a+1, m=N−k−1 and b=(d−2)N+3−a². Attach two disjoint m-leaf stars to K(k,k), with a centre on each side, splitting b edges as evenly as possible between the centres and joining each to distinct opposite core vertices. This connected simple graph has N vertices per side, dN edges and distance d−1 from d to the spectrum of D−A.",
+    "target": null,
+    "title": "[Formalization] For integers d ≥ 5 and N ≥ 4d+1 put a=floor(√((d−2)N+1)), k=a+1, m=N−k−1 and b=(d−2)N+3−a². Attach two disjoint m-leaf stars to K(k,k), with a centre on each side, splitting b edges a… | DOI:10.48550/arxiv.2509.06247 | §4, Question 2, p. 19",
+    "translations": {}
+  }
+]
