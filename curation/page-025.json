@@ -6468,5 +6468,423 @@
     "target": null,
     "title": "[Formalization] For P(x)={x}(1−{x}) with {x} the fractional part, T(x)=Σ_{j≥0} 2^(−j) dist(2^j x,ℤ) and h=T/2−P, every integer n≥1 satisfies h(n/6)=0 if 3 … | DOI:10.48550/arxiv.2612.05310 | §10, (25), p. 25 and Theorem 10.2 (27), p. 26, specialized to r=6",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2612.05310\n- arXiv: https://arxiv.org/abs/2612.05310v1\n- Public source: https://arxiv.org/pdf/2612.05310v1\n- Source location: §11, Concluding perspective, p. 31 and §10, Theorem 10.2, p. 26. The connected range with a class bound extends the question.\n- Note location: §3, pp. 2–3 and §4, Corollary 2, p. 3 and Scope, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, pp. 2–3 and §4, Corollary 2, p. 3 and Scope, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers n≥2, b≥1 and w≥1, let U be n−1 for b=1, floor((3n−4)/2) for b=2, and for b≥3 let U be 1 at … | DOI:10.48550/arxiv.2612.05310 | §11, Concluding perspective, p. 31 and §10, Theorem 10.2, p. 26. The connected range with a class bo” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This includes connected attainment at the maximum using three edges per color at most and characterizes every intermediate span. The maximum theorem alone does not impose connectivity or class size.",
+    "references": [
+      "https://arxiv.org/abs/2612.05310v1",
+      "https://arxiv.org/pdf/2612.05310v1",
+      "https://doi.org/10.48550/arxiv.2612.05310"
+    ],
+    "request": 4096,
+    "request_kind": "formalization",
+    "source_digest": "f455b6bc9813d4f717f20af5a05e6ed9228f466683720904a68c5fedadcaa029",
+    "state": "preparing",
+    "statement": "For integers n≥2, b≥1 and w≥1, let U be n−1 for b=1, floor((3n−4)/2) for b=2, and for b≥3 let U be 1 at n=2, 4 at n=4 and floor((5n−9)/3) otherwise. A connected simple K7-free graph of order n with a proper edge-coloring using precisely 1,…,w, consecutive at every vertex, with at most b edges per color exists iff n−1≤bw, w≤U and (w=1 implies n=2). For b≤3 every such coloring of a simple graph already excludes K7.",
+    "target": null,
+    "title": "[Formalization] For integers n≥2, b≥1 and w≥1, let U be n−1 for b=1, floor((3n−4)/2) for b=2, and for b≥3 let U be 1 at … | DOI:10.48550/arxiv.2612.05310 | §11, Concluding perspective, p. 31 and §10, Theorem 10.2, p. 26. The connected range with a class bo",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2612.05310\n- arXiv: https://arxiv.org/abs/2612.05310v1\n- Public source: https://arxiv.org/pdf/2612.05310v1\n- Source location: Lin, §1, p. 2 (interval coloring) and §11, p. 31 (span problem). The leaf minimum is a further result of Proposition 3 in this note.\n- Note location: §4, Proposition 3, pp. 3–4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §4, Proposition 3, pp. 3–4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers b≥1, w≥2 and w≤m≤bw, among trees with m edges having a proper edge-coloring using precisely… | DOI:10.48550/arxiv.2612.05310 | Lin, §1, p. 2 (interval coloring) and §11, p. 31 (span problem). The leaf minimum is a further resul” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This gives the exact point at which paths cease to suffice and a matching construction of maximum degree at most three for the entire tree range.",
+    "references": [
+      "https://arxiv.org/abs/2612.05310v1",
+      "https://arxiv.org/pdf/2612.05310v1",
+      "https://doi.org/10.48550/arxiv.2612.05310"
+    ],
+    "request": 4097,
+    "request_kind": "formalization",
+    "source_digest": "5d172db1ca7271e34ceaa39a2185934ead7e397fcb86a3d4f51a2f57186cbedf",
+    "state": "preparing",
+    "statement": "For integers b≥1, w≥2 and w≤m≤bw, among trees with m edges having a proper edge-coloring using precisely 1,…,w, consecutive at each vertex and with at most b edges of each color, the minimum number of leaves is 2 for even w and max(2,m−b(w−1)+1) for odd w. In both cases some attaining tree has maximum degree at most three.",
+    "target": null,
+    "title": "[Formalization] For integers b≥1, w≥2 and w≤m≤bw, among trees with m edges having a proper edge-coloring using precisely… | DOI:10.48550/arxiv.2612.05310 | Lin, §1, p. 2 (interval coloring) and §11, p. 31 (span problem). The leaf minimum is a further resul",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.35150v1\n- Public source: https://arxiv.org/pdf/2612.35150v1#page=7\n- Source location: §4, p. 7, final exact-value problem. The uniform shift construction is a solution to that problem.\n- Note location: §2, pp. 2–3, The row colors through One color for all cuts, for m,n ≥ 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, pp. 2–3, The row colors through One color for all cuts, for m,n ≥ 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For all odd m,n ≥ 5, take the directed Walecki row cycles on {∞} ∪ ℤ/(m−1) starting at their unique antipodal step. For each nonz… | No DOI | §4, p. 7, final exact-value problem. The uniform shift construction is a solution to that problem.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would certify the specific all-moduli permutation and witness, beyond the existing numerical threshold proved with separate column permutations.",
+    "references": [
+      "https://arxiv.org/abs/2612.35150v1",
+      "https://arxiv.org/pdf/2612.35150v1#page=7"
+    ],
+    "request": 4098,
+    "request_kind": "formalization",
+    "source_digest": "e1d77cf129f0de193a588f07c74ec273257b36465694f6a17480114c2a00f555",
+    "state": "preparing",
+    "statement": "For all odd m,n ≥ 5, take the directed Walecki row cycles on {∞} ∪ ℤ/(m−1) starting at their unique antipodal step. For each nonzero d modulo n use shifts d, π(d), −2d followed by (m−3)/2 pairs d, −d, where π cycles 1→2→3→1, fixes 4 and swaps (5,6),(7,8),…,(n−2,n−1) when n≥7. Reserve d=4. The remaining factors are Hamilton cycles. On each antipodal step take the matching x↦−x with the images of 0 and −2 exchanged. Together these cuts cover precisely the vertices outside row ∞ and leave only even paths, with one cut per residual cycle except three for d=2. With any bijective row labels in ℤ/m, row colors 2a, reserved colors a+b, one common cut color and a fresh pair alternating in the forward direction on each cycle’s paths give a proper AVD-total coloring of K_m × K_n with (m−1)(n−1)+2 colors.",
+    "target": null,
+    "title": "[Formalization] For all odd m,n ≥ 5, take the directed Walecki row cycles on {∞} ∪ ℤ/(m−1) starting at their unique antipodal step. For each nonz… | No DOI | §4, p. 7, final exact-value problem. The uniform shift construction is a solution to that problem.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.35150v1\n- Public source: https://arxiv.org/pdf/2612.35150v1#page=6\n- Source location: Theorems 2.17 and 2.18, p. 6, complete graph times an odd coprime cycle. The statement here extends the cycle case.\n- Note location: §3, Corollary 2, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Corollary 2, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every odd integer m ≥ 3 and every nonempty finite simple 2-regular graph H, the adjacent vertex distinguishing total chroma… | No DOI | Theorems 2.17 and 2.18, p. 6, complete graph times an odd coprime cycle. The statement here extends ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The extension allows composite m, arbitrary cycle lengths and disjoint unions. Its two-matching proof also supplies the ordinary upper bound by forgetting distinction.",
+    "references": [
+      "https://arxiv.org/abs/2612.35150v1",
+      "https://arxiv.org/pdf/2612.35150v1#page=6"
+    ],
+    "request": 4099,
+    "request_kind": "formalization",
+    "source_digest": "709badb26b5bde5dd52650ed00be9978c13ffd847faf9bf629d63171bdfc9562",
+    "state": "preparing",
+    "statement": "For every odd integer m ≥ 3 and every nonempty finite simple 2-regular graph H, the adjacent vertex distinguishing total chromatic number of the direct product K_m × H is 2m.",
+    "target": null,
+    "title": "[Formalization] For every odd integer m ≥ 3 and every nonempty finite simple 2-regular graph H, the adjacent vertex distinguishing total chroma… | No DOI | Theorems 2.17 and 2.18, p. 6, complete graph times an odd coprime cycle. The statement here extends ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.1003.2153\n- arXiv: https://arxiv.org/abs/1003.2153v4\n- Public source: https://arxiv.org/pdf/1003.2153v4#page=11\n- Source location: Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4, PDF p. 11, Open Problem 9.2, final sentence (source of the three-dimensional problem)\n- Note location: Theorem 1, p. 1, locus assertion for d≥4, proof pp. 2–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, p. 1, locus assertion for d≥4, proof pp. 2–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In Euclidean dimension d≥4, let two spheres with distinct centers O₁,O₂ meet in a positive-radius (d−2)-s… | DOI:10.48550/arxiv.1003.2153 | Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4,” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends both directions beyond the dimension-three hypothesis in the formal theorem.",
+    "references": [
+      "https://arxiv.org/abs/1003.2153v4",
+      "https://arxiv.org/pdf/1003.2153v4#page=11",
+      "https://doi.org/10.48550/arxiv.1003.2153"
+    ],
+    "request": 4100,
+    "request_kind": "formalization",
+    "source_digest": "b01b391a09ae7fbcbd3ac3f0e847b4047687134321d526642a0942d02c806cc6",
+    "state": "preparing",
+    "statement": "In Euclidean dimension d≥4, let two spheres with distinct centers O₁,O₂ meet in a positive-radius (d−2)-sphere C with center H. For k>0 put O=(O₁+kO₂)/(1+k), R=|OB| for B∈C, D=maxᵢ|OOᵢ|, S={X:|OX|=R} and L the line O₁O₂. From A∈C use a line sharing no plane with L, meeting the spheres again at M₁,M₂ respectively, with A,M₁,M₂ pairwise distinct. It realizes M=(M₁+kM₂)/(1+k). As A and the line vary the locus is exactly S minus L.",
+    "target": null,
+    "title": "[Formalization] In Euclidean dimension d≥4, let two spheres with distinct centers O₁,O₂ meet in a positive-radius (d−2)-s… | DOI:10.48550/arxiv.1003.2153 | Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4,",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.1003.2153\n- arXiv: https://arxiv.org/abs/1003.2153v4\n- Public source: https://arxiv.org/pdf/1003.2153v4#page=11\n- Source location: Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4, PDF p. 11, Open Problem 9.2, final sentence (source of the three-dimensional problem)\n- Note location: Theorem 1, p. 1 and Targets on the common section, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, p. 1 and Targets on the common section, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In Euclidean dimension d≥3, let two spheres with distinct centers O₁,O₂ meet in a positive-radius (d−2)-s… | DOI:10.48550/arxiv.1003.2153 | Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4,” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the entire fiber of starts and explains why the fixed finite sets must exclude targets in C.",
+    "references": [
+      "https://arxiv.org/abs/1003.2153v4",
+      "https://arxiv.org/pdf/1003.2153v4#page=11",
+      "https://doi.org/10.48550/arxiv.1003.2153"
+    ],
+    "request": 4101,
+    "request_kind": "formalization",
+    "source_digest": "262b2c434c7fe3df379a61121ef2e3899f07d9f06523253925d9b5c0c4982b36",
+    "state": "preparing",
+    "statement": "In Euclidean dimension d≥3, let two spheres with distinct centers O₁,O₂ meet in a positive-radius (d−2)-sphere C with center H. For k>0 put O=(O₁+kO₂)/(1+k), R=|OB| for B∈C, D=maxᵢ|OOᵢ|, S={X:|OX|=R} and L the line O₁O₂. From A∈C use a line sharing no plane with L, meeting the spheres again at M₁,M₂ respectively, with A,M₁,M₂ pairwise distinct. It realizes M=(M₁+kM₂)/(1+k). For M∈C the set of possible starts is exactly {M}. In coordinates H=0, Oᵢ=(0,cᵢ), O=(0,c), M=(ra,0), r>0, ‖a‖=1, a direction realizing M from itself is (ca+rb,r) for any horizontal unit vector b perpendicular to a.",
+    "target": null,
+    "title": "[Formalization] In Euclidean dimension d≥3, let two spheres with distinct centers O₁,O₂ meet in a positive-radius (d−2)-s… | DOI:10.48550/arxiv.1003.2153 | Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4,",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.1003.2153\n- arXiv: https://arxiv.org/abs/1003.2153v4\n- Public source: https://arxiv.org/pdf/1003.2153v4#page=11\n- Source location: Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4, PDF p. 11, Open Problem 9.2, final sentence (source of the three-dimensional problem)\n- Note location: Section 2, equation (3) and the following projection identity, pp. 2–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, equation (3) and the following projection identity, pp. 2–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In ℝ^{d−1}×ℝ with d≥3, take C={(ra,0):‖a‖=1}, r>0, and spheres through C centered at Oᵢ=(0,cᵢ) with c₁≠c₂… | DOI:10.48550/arxiv.1003.2153 | Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4,” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Characterizes each admissible start, strengthening the existential converse and isolating the single possible tangency level.",
+    "references": [
+      "https://arxiv.org/abs/1003.2153v4",
+      "https://arxiv.org/pdf/1003.2153v4#page=11",
+      "https://doi.org/10.48550/arxiv.1003.2153"
+    ],
+    "request": 4102,
+    "request_kind": "formalization",
+    "source_digest": "5969a6102530fe680d96eec65472b98ff738c31660cf818a5fad63325a4a1ae6",
+    "state": "preparing",
+    "statement": "In ℝ^{d−1}×ℝ with d≥3, take C={(ra,0):‖a‖=1}, r>0, and spheres through C centered at Oᵢ=(0,cᵢ) with c₁≠c₂. For k>0 let c=(c₁+kc₂)/(1+k), R=√(r²+c²), D=maxᵢ|cᵢ−c|, ρ(z)=√(R²−(z−c)²) and qᵢ(z)=(r²+cᵢz)/(rρ(z)) for c−R<z<c+R. For a target M=(ρ(z)n,z), ‖n‖=1 and z≠0 in this interval, A=(ra,0)∈C works exactly if a≠±n and a·n differs from both qᵢ(z). Here working means that AM is skew to the center line and its second hits M₁,M₂ are distinct from A and each other with M=(M₁+kM₂)/(1+k). At most one qᵢ lies in [−1,1], so at most four starts fail for d=3.",
+    "target": null,
+    "title": "[Formalization] In ℝ^{d−1}×ℝ with d≥3, take C={(ra,0):‖a‖=1}, r>0, and spheres through C centered at Oᵢ=(0,cᵢ) with c₁≠c₂… | DOI:10.48550/arxiv.1003.2153 | Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4,",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.1003.2153\n- arXiv: https://arxiv.org/abs/1003.2153v4\n- Public source: https://arxiv.org/pdf/1003.2153v4#page=11\n- Source location: Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4, PDF p. 11, Open Problem 9.2, final sentence (source of the three-dimensional problem)\n- Note location: Section 2, Which tangencies occur?, equation (4) and the zero case, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, Which tangencies occur?, equation (4) and the zero case, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In ℝ^{d−1}×ℝ with d≥3, take C={(ra,0):‖a‖=1}, r>0, and spheres through C centered at Oᵢ=(0,cᵢ) with c₁≠c₂… | DOI:10.48550/arxiv.1003.2153 | Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4,” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates attained tangency from a limiting pole and supplies both sharp thresholds.",
+    "references": [
+      "https://arxiv.org/abs/1003.2153v4",
+      "https://arxiv.org/pdf/1003.2153v4#page=11",
+      "https://doi.org/10.48550/arxiv.1003.2153"
+    ],
+    "request": 4103,
+    "request_kind": "formalization",
+    "source_digest": "5c1ccfabd3361736a038230fe56448da953f1d9de9890cf5ec8de2577310df70",
+    "state": "preparing",
+    "statement": "In ℝ^{d−1}×ℝ with d≥3, take C={(ra,0):‖a‖=1}, r>0, and spheres through C centered at Oᵢ=(0,cᵢ) with c₁≠c₂. For k>0 let c=(c₁+kc₂)/(1+k), R=√(r²+c²), D=maxᵢ|cᵢ−c|, ρ(z)=√(R²−(z−c)²) and qᵢ(z)=(r²+cᵢz)/(rρ(z)) for c−R<z<c+R. For any 0<p<1 there are i∈{1,2} and z≠0 in that interval with qᵢ(z)=p exactly when D²≥R²(1−p²). For p=0 the corresponding condition is D>R.",
+    "target": null,
+    "title": "[Formalization] In ℝ^{d−1}×ℝ with d≥3, take C={(ra,0):‖a‖=1}, r>0, and spheres through C centered at Oᵢ=(0,cᵢ) with c₁≠c₂… | DOI:10.48550/arxiv.1003.2153 | Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4,",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.1003.2153\n- arXiv: https://arxiv.org/abs/1003.2153v4\n- Public source: https://arxiv.org/pdf/1003.2153v4#page=11\n- Source location: Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4, PDF p. 11, Open Problem 9.2, final sentence (source of the three-dimensional problem)\n- Note location: Section 2, All pairs, equation (5), p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, All pairs, equation (5), p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In Euclidean dimension d≥3, let two spheres with distinct centers O₁,O₂ meet in a positive-radius (d−2)-s… | DOI:10.48550/arxiv.1003.2153 | Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4,” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Determines all pairs and proves the optimal 120-degree separation, including the obstruction at equality.",
+    "references": [
+      "https://arxiv.org/abs/1003.2153v4",
+      "https://arxiv.org/pdf/1003.2153v4#page=11",
+      "https://doi.org/10.48550/arxiv.1003.2153"
+    ],
+    "request": 4104,
+    "request_kind": "formalization",
+    "source_digest": "fcc41cc011a78acd9a8f41115125012dce75866150c3d8aa2d24b9dbceb36aa2",
+    "state": "preparing",
+    "statement": "In Euclidean dimension d≥3, let two spheres with distinct centers O₁,O₂ meet in a positive-radius (d−2)-sphere C with center H. For k>0 put O=(O₁+kO₂)/(1+k), R=|OB| for B∈C, D=maxᵢ|OOᵢ|, S={X:|OX|=R} and L the line O₁O₂. From A∈C use a line sharing no plane with L, meeting the spheres again at M₁,M₂ respectively, with A,M₁,M₂ pairwise distinct. It realizes M=(M₁+kM₂)/(1+k). Let a,b be the unit directions from H to two distinct proposed starts, and s=a·b. Every M∈S outside C and L can be realized from at least one of those starts iff D²<R² min{1−s²,(1−s)/2}. The maximum of this minimum on [−1,1] is 3/4, attained only at s=−1/2.",
+    "target": null,
+    "title": "[Formalization] In Euclidean dimension d≥3, let two spheres with distinct centers O₁,O₂ meet in a positive-radius (d−2)-s… | DOI:10.48550/arxiv.1003.2153 | Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4,",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.1003.2153\n- arXiv: https://arxiv.org/abs/1003.2153v4\n- Public source: https://arxiv.org/pdf/1003.2153v4#page=11\n- Source location: Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4, PDF p. 11, Open Problem 9.2, final sentence (source of the three-dimensional problem)\n- Note location: Theorem 1, equation (1), p. 1 and All pairs and Larger sets, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, equation (1), p. 1 and All pairs and Larger sets, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In Euclidean dimension d≥3, let two spheres with distinct centers O₁,O₂ meet in a positive-radius (d−2)-s… | DOI:10.48550/arxiv.1003.2153 | Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4,” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "A prescribed finite set works uniformly in the target. The affine-span obstruction proves optimality in higher dimensions.",
+    "references": [
+      "https://arxiv.org/abs/1003.2153v4",
+      "https://arxiv.org/pdf/1003.2153v4#page=11",
+      "https://doi.org/10.48550/arxiv.1003.2153"
+    ],
+    "request": 4105,
+    "request_kind": "formalization",
+    "source_digest": "c7e160602aacd4805147b10adbbb9e4520638d66ead94baae1ba1d6a18c2d071",
+    "state": "preparing",
+    "statement": "In Euclidean dimension d≥3, let two spheres with distinct centers O₁,O₂ meet in a positive-radius (d−2)-sphere C with center H. For k>0 put O=(O₁+kO₂)/(1+k), R=|OB| for B∈C, D=maxᵢ|OOᵢ|, S={X:|OX|=R} and L the line O₁O₂. From A∈C use a line sharing no plane with L, meeting the spheres again at M₁,M₂ respectively, with A,M₁,M₂ pairwise distinct. It realizes M=(M₁+kM₂)/(1+k). The minimum cardinality of a subset of C from which every M∈S outside C and L can be realized is 2 for D<√3 R/2, 3 for √3 R/2≤D≤R and d for D>R. A pair at 120 degrees works in the first case. For orthonormal directions e₁,…,eⱼ in the span of C−H, choose those directions and the unit vector along −Σᵢ₌₁ʲ i eᵢ from H. This suffices with j=2 for D≤R and with j=d−1 always.",
+    "target": null,
+    "title": "[Formalization] In Euclidean dimension d≥3, let two spheres with distinct centers O₁,O₂ meet in a positive-radius (d−2)-s… | DOI:10.48550/arxiv.1003.2153 | Florentin Smarandache, Nine Solved and Nine Open Problems in Elementary Geometry, arXiv:1003.2153v4,",
+    "translations": {}
   }
 ]
