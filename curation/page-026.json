@@ -6115,5 +6115,395 @@
     "target": null,
     "title": "[Formalization] Let f₀=0, f₁=1 and fⱼ₊₂=fⱼ₊₁+fⱼ for j≥0. For an integer M≥12 set k=⌊(M−2)/4⌋. Among real t and 0<c<1 such … | DOI:10.5281/zenodo.15091079 | §4.3, p. 16, Conjecture 1, second equality (preprint §4.3, p. 13, Conjecture 11). The note extends t",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact ternary leaf bound and optimal alphabet for the ideal DFA decomposition conjecture” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2604.25619v2#page=8",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/3921",
+      "https://github.com/the-omega-institute/trureturing-research/issues/462",
+      "https://github.com/the-omega-institute/trureturing-research/issues/468"
+    ],
+    "request": 4254,
+    "request_kind": "formalization",
+    "source_digest": "4a4b37f8f6730172937f6c7059df7dd15e7fa80c73cbf6afcfa8b86194024375",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact ternary leaf bound and optimal alphabet for the ideal DFA decomposition conjecture",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://cs.uwaterloo.ca/journals/JIS/green.html\n- Source location: Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition 2 under “Easy results”\n- Note location: Theorem 1, algebraic assertion",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, algebraic assertion, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every odd prime p the integer polynomial f_p(t)=t^(p−1)+p−1 is positive on positive integers, and f_p(x)+f_p(y) has content… | No DOI | Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The ordered-ring quadratic argument does not establish absolute irreducibility or the family of higher degrees.",
+    "references": [
+      "https://cs.uwaterloo.ca/journals/JIS/green.html"
+    ],
+    "request": 4255,
+    "request_kind": "formalization",
+    "source_digest": "6d57b972ba59d1453c4d409e645f5531a0cd3ad3d796b5dea109d10f7410ed0d",
+    "state": "preparing",
+    "statement": "For every odd prime p the integer polynomial f_p(t)=t^(p−1)+p−1 is positive on positive integers, and f_p(x)+f_p(y) has content 1 and is irreducible over C, hence over Z.",
+    "target": null,
+    "title": "[Formalization] For every odd prime p the integer polynomial f_p(t)=t^(p−1)+p−1 is positive on positive integers, and f_p(x)+f_p(y) has content… | No DOI | Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://cs.uwaterloo.ca/journals/JIS/green.html\n- Source location: Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition 2 under “Easy results”\n- Note location: Theorem 1, pairing bound",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, pairing bound, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every odd prime p and N≥1, a collection of disjoint unordered pairs of distinct indices i,j in {1,…,N} with i^(p−1)+j^(p−1)… | No DOI | Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This includes the quantitative floor(2k/3) bound for partial pairings of shifted squares when p=3 and N=2k. The certificate excludes perfect pairings only.",
+    "references": [
+      "https://cs.uwaterloo.ca/journals/JIS/green.html"
+    ],
+    "request": 4256,
+    "request_kind": "formalization",
+    "source_digest": "b27437091f218a53f922a25193b6c93671268e7a886dfdb55aa4ed793f2b0314",
+    "state": "preparing",
+    "statement": "For every odd prime p and N≥1, a collection of disjoint unordered pairs of distinct indices i,j in {1,…,N} with i^(p−1)+j^(p−1)+2(p−1) prime has size at most floor(N/p).",
+    "target": null,
+    "title": "[Formalization] For every odd prime p and N≥1, a collection of disjoint unordered pairs of distinct indices i,j in {1,…,N} with i^(p−1)+j^(p−1)… | No DOI | Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://cs.uwaterloo.ca/journals/JIS/green.html\n- Source location: Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition 2 under “Easy results”\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every real ε>0 there exists a nonconstant integer polynomial f positive on positive integers with f(x)+f(y) irreducible in … | No DOI | Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The loss can approach the entire prefix uniformly in the prefix length.",
+    "references": [
+      "https://cs.uwaterloo.ca/journals/JIS/green.html"
+    ],
+    "request": 4257,
+    "request_kind": "formalization",
+    "source_digest": "aaf15c373fd91afac704bde34ee8f490759f0653c285f4b7836505c88113dd9e",
+    "state": "preparing",
+    "statement": "For every real ε>0 there exists a nonconstant integer polynomial f positive on positive integers with f(x)+f(y) irreducible in Z[x,y] of content one, such that for every integer N≥1 every disjoint collection of prime-sum pairs from f(1),…,f(N) covers fewer than εN positions.",
+    "target": null,
+    "title": "[Formalization] For every real ε>0 there exists a nonconstant integer polynomial f positive on positive integers with f(x)+f(y) irreducible in … | No DOI | Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://cs.uwaterloo.ca/journals/JIS/green.html\n- Source location: Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition 2 under “Easy results”\n- Note location: Proposition 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any odd prime p, positive integer i and finite set S of primes, infinitely many integers j>i satisfy q ∤ i^(p−1)+j^(p−1)+2(… | No DOI | Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Individual avoidance of all prescribed prime divisors is compatible with an arbitrarily severe shortage of distinct partners.",
+    "references": [
+      "https://cs.uwaterloo.ca/journals/JIS/green.html"
+    ],
+    "request": 4258,
+    "request_kind": "formalization",
+    "source_digest": "e0b31c09d9e9c049a21d4980bae7edffa302a8583e78ab13e06f7f9b9fcf5996",
+    "state": "preparing",
+    "statement": "For any odd prime p, positive integer i and finite set S of primes, infinitely many integers j>i satisfy q ∤ i^(p−1)+j^(p−1)+2(p−1) for every q in S.",
+    "target": null,
+    "title": "[Formalization] For any odd prime p, positive integer i and finite set S of primes, infinitely many integers j>i satisfy q ∤ i^(p−1)+j^(p−1)+2(… | No DOI | Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://cs.uwaterloo.ca/journals/JIS/green.html\n- Source location: Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition 2 under “Easy results”\n- Note location: Section 3, first paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, first paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For positive integer c the constant sequence c admits prime-sum pairings for every positive even prefix if c=1 and for none oth… | No DOI | Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This specifies the exception to the necessity assertion if constants are included.",
+    "references": [
+      "https://cs.uwaterloo.ca/journals/JIS/green.html"
+    ],
+    "request": 4259,
+    "request_kind": "formalization",
+    "source_digest": "e9c265127f81f8c6ec4310e38ab8162ae7ff6da9961354f37acf06b9d227c713",
+    "state": "preparing",
+    "statement": "For positive integer c the constant sequence c admits prime-sum pairings for every positive even prefix if c=1 and for none otherwise. When c=1 the sum polynomial has content 2.",
+    "target": null,
+    "title": "[Formalization] For positive integer c the constant sequence c admits prime-sum pairings for every positive even prefix if c=1 and for none oth… | No DOI | Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://cs.uwaterloo.ca/journals/JIS/green.html\n- Source location: Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition 2 under “Easy results”\n- Note location: Proposition 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For f in Z[t] and a finite set S of primes put M=∏(q in S) q and let z_q count residues a modulo q where q divides f(a). There … | No DOI | Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This characterizes simultaneous avoidance for a full block, distinguishing it from individual avoidance and primality.",
+    "references": [
+      "https://cs.uwaterloo.ca/journals/JIS/green.html"
+    ],
+    "request": 4260,
+    "request_kind": "formalization",
+    "source_digest": "1f75acd15034033faf60e8b14f23e67ff8294e5ec79bd2d546f817a1bec79e4c",
+    "state": "preparing",
+    "statement": "For f in Z[t] and a finite set S of primes put M=∏(q in S) q and let z_q count residues a modulo q where q divides f(a). There is a partition of 1,…,2M into pairs {i,j} with gcd(f(i)+f(j),M)=1 exactly when 2z_q≤q for all odd q in S and z_2=1 if 2 belongs to S.",
+    "target": null,
+    "title": "[Formalization] For f in Z[t] and a finite set S of primes put M=∏(q in S) q and let z_q count residues a modulo q where q divides f(a). There … | No DOI | Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://cs.uwaterloo.ca/journals/JIS/green.html\n- Source location: Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition 2 under “Easy results”\n- Note location: Proposition 5 and its proof",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 5 and its proof, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a nonconstant f in Z[t] positive at all positive integers, if f(x)+f(y) factors into two nonunits in Z[x,y], then for all s… | No DOI | Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This proves the nonconstant necessity direction under a weaker hypothesis than eventual success and gives a uniform obstruction at the last position.",
+    "references": [
+      "https://cs.uwaterloo.ca/journals/JIS/green.html"
+    ],
+    "request": 4261,
+    "request_kind": "formalization",
+    "source_digest": "b6c600e2618da04d4693525a1eee60a974198008ed0ed3a129b2e9fe01bac1c9",
+    "state": "preparing",
+    "statement": "For a nonconstant f in Z[t] positive at all positive integers, if f(x)+f(y) factors into two nonunits in Z[x,y], then for all sufficiently large integers N and every integer 1≤j≤N, f(N)+f(j) is composite. Thus complete prime-sum pairings for arbitrarily large even prefixes force irreducibility and content one.",
+    "target": null,
+    "title": "[Formalization] For a nonconstant f in Z[t] positive at all positive integers, if f(x)+f(y) factors into two nonunits in Z[x,y], then for all s… | No DOI | Journal of Integer Sequences 1 (1998), Article 98.1.2, “Conjectures”, Conjecture 1, with Definition ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp binary leaf counts and odd-size private words for ideal DFA decomposition” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2604.25619v2#page=8",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/3921",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/4254",
+      "https://github.com/the-omega-institute/trureturing-research/issues/469"
+    ],
+    "request": 4262,
+    "request_kind": "formalization",
+    "source_digest": "47c80e3d003a32af233f773fbf1d6302b88bdde85af84224fdb8402839e816a9",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp binary leaf counts and odd-size private words for ideal DFA decomposition",
+    "translations": {}
   }
 ]
