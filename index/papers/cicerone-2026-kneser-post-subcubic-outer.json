@@ -1,0 +1,234 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "3679e2c8305650f2aea5ba53a2795e7acc715361",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/3679e2c8305650f2aea5ba53a2795e7acc715361/D5/S3/Combinatorics/Graph/Kneser/FaultVisibilityVariableDegree.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cicerone-2026-kneser-post-subcubic-outer:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "3679e2c8305650f2aea5ba53a2795e7acc715361",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/3679e2c8305650f2aea5ba53a2795e7acc715361/D5/S3/Combinatorics/Graph/Kneser/FaultVisibilityVariableDegree.lean"
+        },
+        "lineage": "collected:cicerone-2026-kneser-post-subcubic-outer:s1",
+        "macros": {
+          "\\fl": "\\lfloor #1\\rfloor",
+          "\\fm": "\\mathrm{f}\\mu"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cicerone-2026-kneser-post-subcubic-outer",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $n,k$ be integers with $n\\ge61$ and\n$\\fl{3n/2}-9\\le k\\le 2n-13$. Put $j=k+10-\\fl{3n/2}$.\nThe maximum size of a $k$-fault-tolerant outer mutual-visibility set\nin the Kneser graph $K(n,2)$ is $\\binom n2-m$, where\n\\[\n m=\\begin{cases}\n k+11 & j=1\\text{ or }(j=2\\text{ and }n\\text{ is odd}),\\\\\n k+12 & (j=2\\text{ and }n\\text{ is even})\\text{ or }j=3,\\\\\n k+13 & j\\ge4.\n \\end{cases}\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Maximum k-fault-tolerant outer mutual-visibility sets in K(n,2) for n >= 61 and floor(3n/2)-9 <= k <= 2n-13 in the outer part of Cicerone's Problem 1",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "cicerone-2026-kneser-post-subcubic-outer"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cicerone-2026-kneser-post-subcubic-outer:1:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "3679e2c8305650f2aea5ba53a2795e7acc715361",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/3679e2c8305650f2aea5ba53a2795e7acc715361/D5/S3/Combinatorics/Graph/Kneser/FaultVisibilityVariableDegree.lean"
+        },
+        "lineage": "collected:cicerone-2026-kneser-post-subcubic-outer:s2",
+        "macros": {
+          "\\fl": "\\lfloor #1\\rfloor",
+          "\\fm": "\\mathrm{f}\\mu"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cicerone-2026-kneser-post-subcubic-outer",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $F$ be a noncomplete simple graph on $n\\ge61$ vertices and\n$r\\in\\{0,1,2\\}$. If every triple spanning at most two edges meets at most\n$9+r$ edges, then\n\\[\n |E(F)|\\le b_r:=\\left\\lfloor\\frac{3n+5r}{2}\\right\\rfloor .\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Maximum k-fault-tolerant outer mutual-visibility sets in K(n,2) for n >= 61 and floor(3n/2)-9 <= k <= 2n-13 in the outer part of Cicerone's Problem 1",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "cicerone-2026-kneser-post-subcubic-outer"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cicerone-2026-kneser-post-subcubic-outer:1:s3",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "3679e2c8305650f2aea5ba53a2795e7acc715361",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/3679e2c8305650f2aea5ba53a2795e7acc715361/D5/S3/Combinatorics/Graph/Kneser/FaultVisibilityVariableDegree.lean"
+        },
+        "lineage": "collected:cicerone-2026-kneser-post-subcubic-outer:s3",
+        "macros": {
+          "\\fl": "\\lfloor #1\\rfloor",
+          "\\fm": "\\mathrm{f}\\mu"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cicerone-2026-kneser-post-subcubic-outer",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $n,k$ be integers with $n\\ge61$ and $\\fl{3n/2}-9\\le k\\le 2n-13$.\nPut $j=k+10-\\fl{3n/2}$. Let $X$ be a family of pairs from\n$[n]=\\{1,\\ldots,n\\}$, let $F$ be the graph on $[n]$ with edges\nthe pairs outside $X$, and let $H$ be its set of degree-four vertices.\nThen $X$ is a maximum $k$-fault-tolerant outer mutual-visibility set\nin $K(n,2)$ if and only if $F$ has maximum degree at most four\nand satisfies the corresponding row of the table.\n\\begin{center}\n\\begin{tabular}{lll}\n\\toprule\nFault level & $|E(F)|$ & Condition on $H$\\\\\n\\midrule\n$j=1$, or $j=2$ and $n$ odd & $k+11$ & $H$ induces a clique\\\\\n$j=2$ and $n$ even, or $j=3$ & $k+12$ & No three in $H$ are independent\\\\\n$j\\ge4$ & $k+13$ & None\\\\\n\\bottomrule\n\\end{tabular}\n\\end{center}",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Maximum k-fault-tolerant outer mutual-visibility sets in K(n,2) for n >= 61 and floor(3n/2)-9 <= k <= 2n-13 in the outer part of Cicerone's Problem 1",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "cicerone-2026-kneser-post-subcubic-outer"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cicerone-2026-kneser-post-subcubic-outer:1:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "3679e2c8305650f2aea5ba53a2795e7acc715361",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/3679e2c8305650f2aea5ba53a2795e7acc715361/D5/S3/Combinatorics/Graph/Kneser/FaultVisibilityVariableDegree.lean"
+        },
+        "lineage": "collected:cicerone-2026-kneser-post-subcubic-outer:s4",
+        "macros": {
+          "\\fl": "\\lfloor #1\\rfloor",
+          "\\fm": "\\mathrm{f}\\mu"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cicerone-2026-kneser-post-subcubic-outer",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $n\\ge61$ be an integer. Take $r=1$ for odd $n$ and $r=2$ for even\n$n$, and put $k=\\fl{3n/2}+r-9$. A family $X$ of two-element subsets of\n$[n]=\\{1,\\ldots,n\\}$ is a maximum $k$-fault-tolerant outer\nmutual-visibility set in the Kneser graph $K(n,2)$ if and only if\nthe graph on $[n]$ whose edges are the pairs outside $X$ is the\ndisjoint union of $r$ complete graphs on five vertices and a simple\nthree-regular graph on the remaining $n-5r$ vertices.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Maximum k-fault-tolerant outer mutual-visibility sets in K(n,2) for n >= 61 and floor(3n/2)-9 <= k <= 2n-13 in the outer part of Cicerone's Problem 1",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "cicerone-2026-kneser-post-subcubic-outer"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Maximum k-fault-tolerant outer mutual-visibility sets in K(n,2) for n >= 61 and floor(3n/2)-9 <= k <= 2n-13 in the outer part of Cicerone's Problem 1",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "cicerone-2026-kneser-post-subcubic-outer"
+}

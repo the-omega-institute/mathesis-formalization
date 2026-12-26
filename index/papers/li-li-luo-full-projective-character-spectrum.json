@@ -1,0 +1,175 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "f199baf2b08d99dcdd90af738c76e1e9272a2363",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/f199baf2b08d99dcdd90af738c76e1e9272a2363/D5/S3/Geometry/FiniteGeometry/LiFullCharacter/FullSpectrumBound.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:li-li-luo-full-projective-character-spectrum:3:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "f199baf2b08d99dcdd90af738c76e1e9272a2363",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f199baf2b08d99dcdd90af738c76e1e9272a2363/D5/S3/Geometry/FiniteGeometry/LiFullCharacter/FullSpectrumBound.lean"
+        },
+        "lineage": "collected:li-li-luo-full-projective-character-spectrum:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "li-li-luo-full-projective-character-spectrum",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $x_1,\\ldots,x_n$ span a vector space $E$ of dimension $k$ over\nany field, and let $0\\le r\\le k$ be an integer. Suppose that for each\ninteger $0\\le m\\le n-r$ there is a subspace of dimension $k-r$\ncontaining exactly $m$ members of the family, counted by index.\nThen $n-r+1<2^{k-r+1}$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Recognizing extremal systems in Li, Li, and Luo's Problem 5.1 on full character spectra",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "li-li-luo-full-projective-character-spectrum"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:li-li-luo-full-projective-character-spectrum:3:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "f199baf2b08d99dcdd90af738c76e1e9272a2363",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f199baf2b08d99dcdd90af738c76e1e9272a2363/D5/S3/Geometry/FiniteGeometry/LiFullCharacter/FullSpectrumBound.lean"
+        },
+        "lineage": "collected:li-li-luo-full-projective-character-spectrum:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "li-li-luo-full-projective-character-spectrum",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Over any field and for integers $1\\le r\\le k\\le n$, a spanning multiset\nof $n$ points in projective dimension $k-1$ attaining every multiplicity\nsum $0,\\ldots,n-r$ on codimension-$r$ flats exists if and only if\n$n-r+1<2^{k-r+1}$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Recognizing extremal systems in Li, Li, and Luo's Problem 5.1 on full character spectra",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "li-li-luo-full-projective-character-spectrum"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:li-li-luo-full-projective-character-spectrum:3:s3",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "f199baf2b08d99dcdd90af738c76e1e9272a2363",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/f199baf2b08d99dcdd90af738c76e1e9272a2363/D5/S3/Geometry/FiniteGeometry/LiFullCharacter/FullSpectrumBound.lean"
+        },
+        "lineage": "collected:li-li-luo-full-projective-character-spectrum:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "li-li-luo-full-projective-character-spectrum",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $1\\le r\\le k$ be integers, $d=k-r$, $n=r+2^{d+1}-2$ and $N=n-r$.\nFor a spanning multiset of $n$ projective points in dimension $k-1$\nover any field, the following conditions are equivalent.\n\\begin{enumerate}\n\\item Every integer from $0$ to $N$ occurs as the sum of multiplicities\non a codimension-$r$ flat.\n\\item Each of the $d+1$ numbers $c_i=N+1-2^i$ for $0\\le i\\le d$\noccurs as such a sum.\n\\item The support consists of the lines of a vector basis, with $r$\nunit weights and one weight $2^i$ for each $1\\le i\\le d$.\n\\end{enumerate}\nFor $d\\ge2$ and each $0\\le i\\le d$, over every field there is such\na spanning multiset missing $c_i$ and realizing $c_j$ for all $j\\ne i$,\n$0\\le j\\le d$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Recognizing extremal systems in Li, Li, and Luo's Problem 5.1 on full character spectra",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "li-li-luo-full-projective-character-spectrum"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Recognizing extremal systems in Li, Li, and Luo's Problem 5.1 on full character spectra",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 3,
+  "work": "li-li-luo-full-projective-character-spectrum"
+}
