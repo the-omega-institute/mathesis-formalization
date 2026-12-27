@@ -2,6 +2,98 @@
   {
     "basis": "canonical_issue_text",
     "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A229606\n- Source location: Revision 7, cross-reference line 28\n- Note location: Section 5, single column",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 5, single column, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a single column a_1(1),a_1(2),a_1(3)=0,0,1 respectively and a_1(n)=2^(n−4) binomial(n−1,2) for n≥4. | No DOI | Revision 7, cross-reference line 28” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Fixes the exact domain of the shifted identification with A052482.",
+    "references": [
+      "https://oeis.org/A229606"
+    ],
+    "request": 2861,
+    "request_kind": "formalization",
+    "source_digest": "accb8ae4c2230ce7027e226b1c0a161e52e33d03cf898b6568ecc86bef879f4a",
+    "state": "preparing",
+    "statement": "For a single column a_1(1),a_1(2),a_1(3)=0,0,1 respectively and a_1(n)=2^(n−4) binomial(n−1,2) for n≥4.",
+    "target": null,
+    "title": "[Formalization] For a single column a_1(1),a_1(2),a_1(3)=0,0,1 respectively and a_1(n)=2^(n−4) binomial(n−1,2) for n≥4. | No DOI | Revision 7, cross-reference line 28",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exclude four compatible cyclic rows in the seven-point biplane closure” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-research/issues/23#issuecomment-7963449359"
+    ],
+    "request": 2862,
+    "request_kind": "formalization",
+    "source_digest": "cc5248094bf081c16055028d8e48caa5f2cff206d2bbb9179751c1df1d0d3d8e",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exclude four compatible cyclic rows in the seven-point biplane closure",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
     "credit": "- No DOI\n- Public source: https://oeis.org/A229601\n- Source location: Revision 7, Formula line 8\n- Note location: Section 5, second generating function",
     "gaps": [
       {
@@ -7720,46 +7812,6 @@
     "statement": "Let σ permute K≥3 indices with all cycle lengths ≥3. Let L be the largest length, O the number of indices in odd cycles, n≥2+max(L,O), N=binom(n,2), m=N+K. Use columns a,b and labels c_i outside them, distinct within each cycle and jointly distinct on odd cycles. Use one row of singletons per unordered column pair, plus rows i with singleton c_i and pairs ((i,a),(σ(i),b)). This simple array attains z(m,n)=2N+K, avoids W1, W2′, W3 and complementary pairs, has exactly the predecessor and successor arcs, and has real bilinear SOS rank 2m.",
     "target": null,
     "title": "[Formalization] Let σ permute K≥3 indices with all cycle lengths ≥3. Let L be the largest length, O the number of indices in odd cycles, n≥2+max(L,O), N=bi… | DOI:10.3390/math14173052 | Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- DOI: https://doi.org/10.3390/math14173052\n- Public source: https://doi.org/10.3390/math14173052\n- Source location: Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19\n- Note location: §2, Corollary 2, p. 3",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Corollary 2, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every nonempty finite list of lengths ≥3 occurs as exactly the bidirected cycle components on a simple limited irreducible array avoiding W… | DOI:10.3390/math14173052 | Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19” at exact revisions before choosing a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Gives simultaneous realization and a uniform width for bounded even lengths.",
-    "references": [
-      "https://doi.org/10.3390/math14173052"
-    ],
-    "request": 3024,
-    "request_kind": "formalization",
-    "source_digest": "3dedeeb81b65e84c42164890c3bb5885f5540872ed618fb9d144607dbeb9afb4",
-    "state": "preparing",
-    "statement": "Every nonempty finite list of lengths ≥3 occurs as exactly the bidirected cycle components on a simple limited irreducible array avoiding W1, W2′, W3 and complementary pairs. Theorem 1 permits k+2 columns for one length k and L+2 columns for any number of even cycles of lengths at most L.",
-    "target": null,
-    "title": "[Formalization] Every nonempty finite list of lengths ≥3 occurs as exactly the bidirected cycle components on a simple limited irreducible array avoiding W… | DOI:10.3390/math14173052 | Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19",
     "translations": {}
   }
 ]

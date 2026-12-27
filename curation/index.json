@@ -61,70 +61,70 @@
       "sha256": "7c197e22a6384dc66e24e6bea1f9c1d6f93867ffc863fc1ffa098a41949d2c01"
     },
     {
-      "bytes": 524010,
+      "bytes": 520679,
       "path": "curation/page-011.json",
-      "records": 181,
-      "sha256": "499c553dfc5db8e956e001f900932fe473e9f77b86e41bef33bd1fc938b03bb2"
+      "records": 180,
+      "sha256": "53b601a4ed75a883d68d6292a801911444f204448ce73df1be7529fe7d30c1d4"
     },
     {
-      "bytes": 522214,
+      "bytes": 523072,
       "path": "curation/page-012.json",
       "records": 194,
-      "sha256": "eada562670dfa1231354185dce99ecdfd9d25f6fa99068a828633acd887cfa88"
+      "sha256": "b2cb1e7e32484b82646e49f09e7b8dc951875ccc8961482f8a3fb05e47c56169"
     },
     {
-      "bytes": 523861,
+      "bytes": 523258,
       "path": "curation/page-013.json",
       "records": 190,
-      "sha256": "6b705f09fd3d715962f810b7f81c2aaba1972cdc5bca3ee0a0f98b68ebadba77"
+      "sha256": "b5fad841ec48f8a7806277367cc99332b4c75cf64bf23bbd73f7cf6dddf83853"
     },
     {
-      "bytes": 521550,
+      "bytes": 522259,
       "path": "curation/page-014.json",
       "records": 139,
-      "sha256": "10c30a6f7c0463590b866b0f32dfc149b04c4b123644f382d2d440b4fd4699c5"
+      "sha256": "456ef526b93a9443eaba1f37dd0d558f449d5cd247443632a2424ed3a7e12aca"
     },
     {
-      "bytes": 521838,
+      "bytes": 521565,
       "path": "curation/page-015.json",
       "records": 175,
-      "sha256": "034306869b253dd8d8db493d90d0e383a0b4a50952ce5b4f6e4504387fecadcc"
+      "sha256": "a849ac6ee69f19cdef657f57ce55ef8fb9656457703cad7c39ccf5f8a433bdc8"
     },
     {
-      "bytes": 521867,
+      "bytes": 522089,
       "path": "curation/page-016.json",
       "records": 175,
-      "sha256": "56a9e140b36df845ce8dc164491530aae54dab43b3de1eb01ca3a8b4a894c116"
+      "sha256": "732ac29949f6b833a1d6e094b279939f8eb5fa018de44cca0a52cfe65b05833e"
     },
     {
-      "bytes": 523038,
+      "bytes": 523379,
       "path": "curation/page-017.json",
       "records": 180,
-      "sha256": "41cc03421a91f9336fbfdb51c92866b160fe35491489f1628b5909a7639024be"
+      "sha256": "b4fc7cbe7121edc888700cda5c9f0ca032fac4d638bb8f5bd6884f8cc69aadeb"
     },
     {
-      "bytes": 524258,
+      "bytes": 522143,
       "path": "curation/page-018.json",
-      "records": 181,
-      "sha256": "d3e8b636cee520611b1ad60d78c6640457a3e76d40faba6774d8fe371ce8d173"
+      "records": 180,
+      "sha256": "fc13bbedde30da048ed3bdf00cc1cca3c91fa62acd0a2017976ecb140ccdd0e5"
     },
     {
-      "bytes": 522130,
+      "bytes": 524008,
       "path": "curation/page-019.json",
-      "records": 162,
-      "sha256": "fd9d21265e962adf2e00d1ba4bcc420e09d62871d3bf224582c711e42b07b351"
+      "records": 163,
+      "sha256": "ab7bd40a3749b64a10619bb30be4736757e38e81d02baca2bfa47bc976a5cc3c"
     },
     {
-      "bytes": 521801,
+      "bytes": 522113,
       "path": "curation/page-020.json",
       "records": 191,
-      "sha256": "1f581cbce66e74a2ee9379f441b45f5de5175d17a52c6bab6b7ae49af2118642"
+      "sha256": "2bd544385b58b97322b38fa036d1586dbb55aef9aeb6e7e75a095e72347c4f06"
     },
     {
-      "bytes": 521508,
+      "bytes": 524056,
       "path": "curation/page-021.json",
-      "records": 178,
-      "sha256": "1a6718d8c8b8bc65f30b5845462017f0e58374e44cc112bdd62fd68eb57e6452"
+      "records": 179,
+      "sha256": "1b73136180479c896d06b97dcf094854f5df69e92137869e1c97a4b60543af8a"
     },
     {
       "bytes": 524254,
@@ -151,14 +151,14 @@
       "sha256": "c6072a7f2fce806ff1049422e44bbf087a5c925e7a1b9c5794bac14a792af867"
     },
     {
-      "bytes": 515437,
+      "bytes": 524186,
       "path": "curation/page-026.json",
-      "records": 163,
-      "sha256": "f26608642b75549e2935f3be58e915a70211d692736f208e39cda04fd880692c"
+      "records": 165,
+      "sha256": "2c7a3254f6c1b32518f1dc14f19d4bb230209d375fc2968e17a83eb71a960fa8"
     }
   ],
   "queue": "the-omega-institute/trureturing-requests",
-  "records": 4268,
+  "records": 4270,
   "schema": "mathesis.request-curation.v1",
-  "source_digest": "829f4e00f09fd0c03196f63eb6a090ecd3f102ec534fadbd3380911b0f257d40"
+  "source_digest": "4b4fba6be7c9e209fd0dbe6f655d153513c1efdbb52e12995af74e3903fb57f2"
 }

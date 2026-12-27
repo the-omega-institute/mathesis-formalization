@@ -2,6 +2,46 @@
   {
     "basis": "canonical_issue_text",
     "contribution": "",
+    "credit": "- DOI: https://doi.org/10.3390/math14173052\n- Public source: https://doi.org/10.3390/math14173052\n- Source location: Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19\n- Note location: §2, Corollary 2, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Corollary 2, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Every nonempty finite list of lengths ≥3 occurs as exactly the bidirected cycle components on a simple limited irreducible array avoiding W… | DOI:10.3390/math14173052 | Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives simultaneous realization and a uniform width for bounded even lengths.",
+    "references": [
+      "https://doi.org/10.3390/math14173052"
+    ],
+    "request": 3024,
+    "request_kind": "formalization",
+    "source_digest": "3dedeeb81b65e84c42164890c3bb5885f5540872ed618fb9d144607dbeb9afb4",
+    "state": "preparing",
+    "statement": "Every nonempty finite list of lengths ≥3 occurs as exactly the bidirected cycle components on a simple limited irreducible array avoiding W1, W2′, W3 and complementary pairs. Theorem 1 permits k+2 columns for one length k and L+2 columns for any number of even cycles of lengths at most L.",
+    "target": null,
+    "title": "[Formalization] Every nonempty finite list of lengths ≥3 occurs as exactly the bidirected cycle components on a simple limited irreducible array avoiding W… | DOI:10.3390/math14173052 | Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
     "credit": "- DOI: https://doi.org/10.3390/math14173052\n- Public source: https://doi.org/10.3390/math14173052\n- Source location: Qi, Cui and Xu, Mathematics 14 (2026), 3052, §9, Open Problem 2, p. 19\n- Note location: §3, Two columns, p. 3",
     "gaps": [
       {
@@ -7312,61 +7352,6 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Close the Tang–Sun exact selection gap to 6k comparisons for every fixed rank",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "",
-    "gaps": [
-      {
-        "code": "statement",
-        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
-      },
-      {
-        "code": "value",
-        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
-      },
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "credit",
-        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Uniform dyadic savings law and rank bounds for the Qin–Sun matching-count selection problem” at exact revisions before choosing a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "",
-    "references": [
-      "https://arxiv.org/pdf/2612.27009v1#page=16",
-      "https://arxiv.org/pdf/2612.41261v1#page=30",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/3214",
-      "https://github.com/the-omega-institute/trureturing-research/issues/346"
-    ],
-    "request": 3215,
-    "request_kind": "formalization",
-    "source_digest": "8221bd36b81e723a8c481f8abc3fdee55bb9af0f04350f28dba2e13a35d8eb67",
-    "state": "preparing",
-    "statement": "",
-    "target": null,
-    "title": "[Formalization] Uniform dyadic savings law and rank bounds for the Qin–Sun matching-count selection problem",
     "translations": {}
   }
 ]

@@ -4689,12 +4689,13 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7351#issuecomment-7429598049"
     ],
     "request": 1534,
     "request_kind": "formalization",
-    "source_digest": "67d10905ec49493f5b9aa7ab829e01d34d61c33fa4cb405838140429475a7e6f",
+    "source_digest": "e9f13bb206a169f9e93938844cc25cafca0d2b0b7a5d90e138f93699300240a9",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -4958,13 +4959,14 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7351#issuecomment-7430364645",
       "https://github.com/the-omega-institute/trureturing-books/issues/7351#issuecomment-7430368985"
     ],
     "request": 1539,
     "request_kind": "formalization",
-    "source_digest": "9a2c279fb85fc5b9bb5836da0350d042068b31dd4d4d101bd710d6fe0f52f352",
+    "source_digest": "d1b01db2c42c7f445cbe52a8a35fb4da4a8497e455e6d37f7eb225cbf91afdd1",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -6744,12 +6746,13 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/6142#issuecomment-7433492871"
     ],
     "request": 1572,
     "request_kind": "formalization",
-    "source_digest": "1bffce29bebddd7465c144224439552c82f00588f886dbd7adfe79b73423a7f1",
+    "source_digest": "fffa96cc5eef39e3f870dc359672d99480cfc90fe030fe11b86cbd435ac17c35",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -6909,13 +6912,14 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/6142#issuecomment-7434023840",
       "https://github.com/the-omega-institute/trureturing-books/issues/6142#issuecomment-7434047808"
     ],
     "request": 1575,
     "request_kind": "formalization",
-    "source_digest": "3c16957b27579c52429a731f8181b1580a3a8c2391d4f97156919bda50ecf857",
+    "source_digest": "ab39b25cd41156fdc94e524c4b057d3796ea9b3c9571d15ec60f9c2e98434017",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -7009,12 +7013,13 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/6142#issuecomment-7434243963"
     ],
     "request": 1577,
     "request_kind": "formalization",
-    "source_digest": "d4782973a17994d8b499e0afc85a12d6baee659f7ddb385845642fe1a0bb195b",
+    "source_digest": "4ee8d0b2750b226fcf329a0b5efe71c1fadd640db0a6f561463ef40170627c4e",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -7062,13 +7067,14 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/blob/main/books/omega-unification/en/ch03-s04-s08-s03-component-readouts-and-zero-clocks.md",
       "https://github.com/the-omega-institute/trureturing-books/issues/6142#issuecomment-7434282552"
     ],
     "request": 1578,
     "request_kind": "formalization",
-    "source_digest": "60a940ff0cf2ffe106b6176751453b17b4fde16469b29ee43d7904b5c5b9e3b8",
+    "source_digest": "22c71cd17582521ce4067255bc81beb9efb063446dba81fed6c2cfaa24c5ea22",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -7315,12 +7321,13 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/6142#issuecomment-7434628734"
     ],
     "request": 1583,
     "request_kind": "formalization",
-    "source_digest": "e553d3b522869156d0daf6457d9ed8442f1cc8f1fa8a807a7bbdbfafca71a3a1",
+    "source_digest": "cb97d473b705a90756fa2eee5584a9a4c7f86321ca806b1704077563ea636f54",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -7513,6 +7520,7 @@
     "known_evidence": "3d5af33fe4baea350b33ade42a063f3630ee2b3a; five-point circle designs, positive paired cubature, finite Vandermonde tomography, truncated Poisson clock. Neither matching of moments on known nodes nor positive cubature supplies the oscillatory cutoff threshold.",
     "motivation": "Quantify the height needed by the five-phase completion for the four-bit clock-memory comparison.",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/blob/796ad5ea8665a10d3ce4998fd61dc1db8b786d14/books/omega-unification/en/ch03-s04-poisson-preparations-and-clock-readouts.md#ou-poisson-delay-cusp",
       "https://github.com/the-omega-institute/trureturing-books/blob/b78348ca4ce51148c6bd5beabbd10093bc84d304/books/omega-unification/en/ch03-s04-s08-s03-component-readouts-and-zero-clocks.md#ou-five-point-clock-tail",
@@ -7522,7 +7530,7 @@
     ],
     "request": 1587,
     "request_kind": "formalization",
-    "source_digest": "f8f667a60935f5a92f6c087c1e1bdd1aa5c6d4fe91433ae3d9c1d9c0c1506bf8",
+    "source_digest": "d2fab5201a34966f4cf3cc5264494a03b30ffee59af163b4e825c1b09baeaded",
     "state": "preparing",
     "statement": "Five complex phase sites are necessary and sufficient for the first four zero moments, with equality only for a rotated regular pentagon. The completed Poisson clock at H=y sqrt(log(1/t))/t has the sharp transition and endpoint variation stated below, and the small-delay readout follows. See the full statement and proof below.",
     "target": null,
@@ -8224,12 +8232,13 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7351#issuecomment-7436336908"
     ],
     "request": 1601,
     "request_kind": "formalization",
-    "source_digest": "bf4f7564084574b293f2c02a812caeabb69ea62ae3a11ae89afe92a6edc190dc",
+    "source_digest": "ee7b968f55ffaa5e45198f20ca6d0dc5b3e260626ea51b900594c5162b1bd619",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -8635,14 +8644,15 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
-      "https://github.com/the-omega-institute/trureturing-books/blob/359f3969736db1ca10af360d9e49ee20be7cbbe5/books/omega-unification/en/ch15-s05-s02-prime-octant-records.md?plain=1#L446",
+      "https://github.com/the-omega-institute/trureturing-books/blob/359f3969736db1ca10af360d9e49ee20be7cbbe5/books/omega-unification/en/ch15-s05-s02-prime-octant-records.md?plain=1#L446)",
       "https://github.com/the-omega-institute/trureturing-books/issues/6142#issuecomment-7436992995",
       "https://github.com/the-omega-institute/trureturing-books/issues/6142#issuecomment-7437048272"
     ],
     "request": 1609,
     "request_kind": "formalization",
-    "source_digest": "551af0425347b98dc9397938ac706ee9c51eefb45e5dd84380179f016df45204",
+    "source_digest": "9d40bab5112b40c065c1c9c027cd1b2566dac71c1cabb33cb67673485533ad46",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -8852,12 +8862,13 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7351#issuecomment-7437211032"
     ],
     "request": 1613,
     "request_kind": "formalization",
-    "source_digest": "988e5235a80016388a0ed1dc61909e8ee69674488925960af21fb72e6aa45320",
+    "source_digest": "47f54d7874ca980fa1ebc534ed62072ef4bb8d7600d9db480d99fcfc62fbba95",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -8991,13 +9002,14 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
-      "https://github.com/the-omega-institute/trureturing-books/blob/e748a7022ab8e704a96e3cb9637237ad32fa0526/books/omega-unification/en/appendix-g-octant-path-clock-readouts.md?plain=1#L123",
+      "https://github.com/the-omega-institute/trureturing-books/blob/e748a7022ab8e704a96e3cb9637237ad32fa0526/books/omega-unification/en/appendix-g-octant-path-clock-readouts.md?plain=1#L123)",
       "https://github.com/the-omega-institute/trureturing-books/issues/6142#issuecomment-7437326403"
     ],
     "request": 1616,
     "request_kind": "formalization",
-    "source_digest": "ff4735b635fea665123ba1810986cc3bf0c4adb7b63e0df61617a7abb3880f77",
+    "source_digest": "45dda3c50bf3b4c0426251a7737d59938fbc174275016c79c428679843a7885a",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -9612,69 +9624,6 @@
     "statement": "- Source repository: https://gist.github.com/loning/dbf887d89e20a0bccbcec2c66aa3c168/6dd4c8799bded2bd9069e6ad085e9e5aa62173bc\n- Source location: `simultaneous-retention-effective.md`, “Two strict outputs suffice, and this number is minimal”\n- Lean search: pinned `trureturing/dev` commit `aef70aee3cae61b5be270f07b5c4fcf7405f671e`; searched the frozen declaration index for the two-sheet rational preparation predicate, the exact target coordinates, the curve `y^2 = x(x-369)(x-625)`, two-isogeny descent, rank-zero/torsion certificates, and rational-circle parametrization. No declaration states this combined identification theorem. The arithmetic step is the finite rank-zero point classification for this specific curve.\n- Related book research: Issue 7351. This request is dedicated to the sharp two-target identification result and is separate from the numerator-height map in book PR #8024.",
     "target": null,
     "title": "[Formalization] Sharp two-target rational retention identification | No DOI | simultaneous-retention-effective.md, Two strict outputs suffice, and this number is minimal",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "",
-    "gaps": [
-      {
-        "code": "statement",
-        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
-      },
-      {
-        "code": "value",
-        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
-      },
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "credit",
-        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Two prime clocks on one zeta ordinate calibrate the bilateral gate-depth experiment | No DOI | Bilateral gates from two prime clocks” at exact revisions before choosing a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "",
-    "references": [
-      "https://books.trureturing.org/omega-unification/en/appendix-g-octant-path-clock-readouts.html#prop-ou-prime-clock-hexagram-depth",
-      "https://books.trureturing.org/omega-unification/zh/appendix-g-octant-path-clock-readouts.html#prop-ou-prime-clock-hexagram-depth",
-      "https://github.com/the-omega-institute/trureturing-books",
-      "https://github.com/the-omega-institute/trureturing-books/actions/runs/49446719207/attempts/1",
-      "https://github.com/the-omega-institute/trureturing-books/actions/runs/49446719308",
-      "https://github.com/the-omega-institute/trureturing-books/blob/8d58c18025a3d00244cc01287ca124d46f75f2d6/books/omega-unification/en/appendix-g-octant-path-clock-readouts.md?plain=1#L328",
-      "https://github.com/the-omega-institute/trureturing-books/pull/10523",
-      "https://github.com/the-omega-institute/trureturing-experiments",
-      "https://github.com/the-omega-institute/trureturing-experiments/blob/448cc098bee4cd2d0d6b2b617d548f8f70d6e5c1/experiments/ch39-omega-research/replay/route-readout-certificates/query-notes/prime-phase-depth.md",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/1628#issuecomment-7715207919",
-      "https://github.com/the-omega-institute/trureturing/actions/runs/49434992349",
-      "https://github.com/the-omega-institute/trureturing/pull/44408"
-    ],
-    "request": 1628,
-    "request_kind": "formalization",
-    "source_digest": "64d63e9df87fa3a6bfc2d0d40f3b41978ca26461718d00c94e7768a2ebfda32e",
-    "state": "historical",
-    "statement": "",
-    "target": null,
-    "title": "[Formalization] Two prime clocks on one zeta ordinate calibrate the bilateral gate-depth experiment | No DOI | Bilateral gates from two prime clocks",
     "translations": {}
   }
 ]

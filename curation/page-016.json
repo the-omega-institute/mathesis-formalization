@@ -2,6 +2,48 @@
   {
     "basis": "canonical_issue_text",
     "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.34388\n- arXiv: https://arxiv.org/abs/2610.34388v1\n- Public source: https://arxiv.org/pdf/2610.34388v1\n- Source location: §3.8, Lemma 3.6 and following question, p. 12, and Theorem 5.7, item 26\n- Note location: Lemma 2, equation (3), p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, equation (3), p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For n≥2, let ρ>0 have descending eigenvalues λ_i and trace S. For 0≤t≤1 define Cρ(t)=max_{1≤k≤⌊n/2⌋}(tS+(1−t)∑_{i=1}^k λ_i)/(tS+(1−t)… | DOI:10.48550/arxiv.2610.34388 | §3.8, Lemma 3.6 and following question, p. 12, and Theorem 5.7, item 26” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It gives the exact dependence on the density spectrum and identifies a maximizing rank.",
+    "references": [
+      "https://arxiv.org/abs/2610.34388v1",
+      "https://arxiv.org/pdf/2610.34388v1",
+      "https://doi.org/10.48550/arxiv.2610.34388"
+    ],
+    "request": 2326,
+    "request_kind": "formalization",
+    "source_digest": "3c27fc69e3ca9b10fb0b0ff2df3e1c53f100015d071c136f69e7ab2f6e592d60",
+    "state": "preparing",
+    "statement": "For n≥2, let ρ>0 have descending eigenvalues λ_i and trace S. For 0≤t≤1 define Cρ(t)=max_{1≤k≤⌊n/2⌋}(tS+(1−t)∑_{i=1}^k λ_i)/(tS+(1−t)∑_{i=n−k+1}^n λ_i). Among H≥0 with extreme eigenvalues 1,t and unitary W, the maximum of Tr(ρWHW*)/Tr(ρH) is Cρ(t). It is attained by H=tI+(1−t)P with P projecting onto the bottom k eigenvectors and W reversing an eigenbasis at a maximizing k.",
+    "target": null,
+    "title": "[Formalization] For n≥2, let ρ>0 have descending eigenvalues λ_i and trace S. For 0≤t≤1 define Cρ(t)=max_{1≤k≤⌊n/2⌋}(tS+(1−t)∑_{i=1}^k λ_i)/(tS+(1−t)… | DOI:10.48550/arxiv.2610.34388 | §3.8, Lemma 3.6 and following question, p. 12, and Theorem 5.7, item 26",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
     "credit": "- DOI: https://doi.org/10.48550/arxiv.2610.34388\n- arXiv: https://arxiv.org/abs/2610.34388v1\n- Public source: https://arxiv.org/pdf/2610.34388v1\n- Source location: Table 3, item 8, §3.8 after Lemma 3.6, and Proposition 5.22\n- Note location: Proposition 3 and following paragraph, p. 2",
     "gaps": [
       {
@@ -7212,47 +7254,6 @@
     "statement": "For any field F, m≥3 and t=n+1 with n≥2, put S=F[x₁,…,x_m]/(x₁,…,x_m)^(t+1). In S ⋉ S* with (S_j)* in degree t+1−j, the positive part is graded-isomorphic to the coefficient algebra on nonconstant monomials through degree t and all dual monomials through degree t, via monomials and coordinate functionals. For V in degree one, V^d=S_d ⊕ (S_(t+1−d))* for 1≤d≤t+1. At m=t=3 this is the positive part of Stanley’s example with layers (13,12,13,1).",
     "target": null,
     "title": "[Formalization] For any field F, m≥3 and t=n+1 with n≥2, put S=F[x₁,…,x_m]/(x₁,…,x_m)^(t+1). In S ⋉ S* with (S_j)* in degree t+1−j, the positive part is graded-i… | DOI:10.1016/0001-8708(78)90045-2 | Hilbert Functions of Graded Algebras, Example 4.3, p. 70",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- DOI: https://doi.org/10.1090/conm/609/12101\n- arXiv: https://arxiv.org/abs/1206.0326v2\n- Public source: https://arxiv.org/abs/1206.0326v2\n- Source location: Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2\n- Note location: §2, Theorem 2, p. 2, upper bound",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Theorem 2, p. 2, upper bound, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For an associative commutative algebra R over any field F, finite-dimensional V⊆R and n≥1, multiplication embeds V/Ann_V(… | DOI:10.1090/conm/609/12101 | Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2” at exact revisions before choosing a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Establishes the universal bound and excludes nilpotence index at most n+1 for counterexamples.",
-    "references": [
-      "https://arxiv.org/abs/1206.0326v2",
-      "https://doi.org/10.1090/conm/609/12101"
-    ],
-    "request": 2501,
-    "request_kind": "formalization",
-    "source_digest": "af9b78766db25fb8470d6518104c38927e2466b1fc46fc4d17205e7af19c4c3f",
-    "state": "preparing",
-    "statement": "For an associative commutative algebra R over any field F, finite-dimensional V⊆R and n≥1, multiplication embeds V/Ann_V(V^n) into Hom_F(V^n,V^(n+1)), so dim_F(V/Ann_V(V^n)) ≤ dim_F(V^(n+1)) dim_F(V^n). If R^(n+1)=0 the quotient is zero.",
-    "target": null,
-    "title": "[Formalization] For an associative commutative algebra R over any field F, finite-dimensional V⊆R and n≥1, multiplication embeds V/Ann_V(… | DOI:10.1090/conm/609/12101 | Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2",
     "translations": {}
   }
 ]

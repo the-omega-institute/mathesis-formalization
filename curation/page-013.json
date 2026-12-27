@@ -34,6 +34,62 @@
       },
       {
         "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Local tomography obstruction for the normalized-square Klein64 throat | No DOI | Chapter 39, §§39.11 and 39.13” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1005.4870",
+      "https://github.com/the-omega-institute/trureturing-books/issues/7381",
+      "https://github.com/the-omega-institute/trureturing-books/issues/8449",
+      "https://github.com/the-omega-institute/trureturing/blob/0f32282effa807a75103fd2a4049cebab2bf2f71/D5/S3/Quantum/AURICOmega/Klein64OctantFixedFrames/Invariant.lean#L220",
+      "https://github.com/the-omega-institute/trureturing/blob/0f32282effa807a75103fd2a4049cebab2bf2f71/D5/S3/Quantum/Foundation/ComplexLocalTomography.lean#L110"
+    ],
+    "request": 1822,
+    "request_kind": "formalization",
+    "source_digest": "8ea2bfa51ccb8da46441c67ea942e40cc9624813c52d695c4f5d066eaee63cac",
+    "state": "historical",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Local tomography obstruction for the normalized-square Klein64 throat | No DOI | Chapter 39, §§39.11 and 39.13",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
         "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Early Robin heat inverse and grounded flux aliases on fixed metric graphs” at exact revisions before choosing a library profile."
       }
     ],
@@ -7598,12 +7654,13 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/9881#issuecomment-7614230672"
     ],
     "request": 1974,
     "request_kind": "formalization",
-    "source_digest": "5042d9bffbc11411bddec255a53c96af3dddf14e834e8fb4bd9b02e6c943f665",
+    "source_digest": "bf4d5727f1229085dbb5e283125994cbe52c50c6dee514e38ee489b2be384ce5",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -7701,12 +7758,13 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/9889#issuecomment-7615546344"
     ],
     "request": 1976,
     "request_kind": "formalization",
-    "source_digest": "301b8a92be4b7b3dbdec185b2df68aa4eab78e61a6d6693a9c933848a0709a0c",
+    "source_digest": "8b7ad9bcba3ca3b871997058a837f2682c2f2aab4a18157ccfd014568f0a0423",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -8080,12 +8138,13 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/9949#issuecomment-7624567041"
     ],
     "request": 1983,
     "request_kind": "formalization",
-    "source_digest": "e24e2a4c6f97d416f429f45ad2d7a8eae8cab031b9d6d716f8e90119ea3adb72",
+    "source_digest": "d9e2da53e3d8b0a46c0406344e0ca531a2e2a920d8b76301ec63e4e8d3bc0f40",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -8280,13 +8339,14 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/9957#issuecomment-7627558536",
       "https://github.com/the-omega-institute/trureturing/issues/43389"
     ],
     "request": 1987,
     "request_kind": "formalization",
-    "source_digest": "ea21fdafa86bbdd2257009e58d7c90178ff98723031a272042f8175c61611a71",
+    "source_digest": "55fd70c66cb664efe9ee2cddd3ecf87407faa0b6bd76b0847e213026c060dd7e",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -8334,12 +8394,13 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/9967#issuecomment-7628883620"
     ],
     "request": 1988,
     "request_kind": "formalization",
-    "source_digest": "4d84285d18f57f71731312d65f24646a01dfd8322323a580d524c48db7971db5",
+    "source_digest": "6bd29255444e04b20c466f6cf05bc69ae17991a9e6df6ddac85095aa4df222ef",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -9512,57 +9573,6 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Uniform thin-side Cauchy trace-norm deficit | No DOI | Issue #10078, comment 7645398868, Theorem",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "",
-    "gaps": [
-      {
-        "code": "statement",
-        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
-      },
-      {
-        "code": "value",
-        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
-      },
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "credit",
-        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
-      }
-    ],
-    "known_evidence": "1. Reuse the stationary covariance reduction from #2006, the exact block-Hankel realization in the Oymak–Ozay Library entry, and the signed forcing identity. Prove the compression-to-operator quotient reconstruction at equally spaced lags and the dual-basis exponential zero argument for arbitrary distinct lags.\n2. Define the active Jacobi family on the clique–path graph and its open positive-rate parameter domain. Prove the covariance reduction and the fixed-design lower bound.\n3. Prove the parallel-depth right-inverse bound for equally spaced lags and the divided difference contraction for arbitrary short lags. Check the four-cycle witness and the locally nonconstant graph-preserving covariance fiber.\n\nThe lower bound uses unknown independent refresh rates. The theorem concerns exact population covariances. Request #2010 addresses the observation cost for one unknown rate. The coherent quantum problem in the source remains open.\n\n[Source open question](https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1) · [Path proof](https://github.com/the-omega-institute/trureturing-requests/issues/2006) · [All-moment zero-forcing identifiability](https://arxiv.org/abs/1803.05247) · [Oymak–Ozay Library entry](https://github.com/the-omega-institute/trureturing/blob/dev/Library/Dynamics/oymakozay2019lti.md)\n\n<details>\n<summary>Analytic proof</summary>",
-    "motivation": "",
-    "references": [
-      "https://arxiv.org/abs/1803.05247",
-      "https://arxiv.org/html/2612.00186v1#S8.I1.i4.p1",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/2006",
-      "https://github.com/the-omega-institute/trureturing/blob/dev/Library/Dynamics/oymakozay2019lti.md"
-    ],
-    "request": 2012,
-    "request_kind": "formalization",
-    "source_digest": "4ec325e05e24b79042d9f3fe626240c4e794ddaa89d83630c133a541eb0927e9",
-    "state": "preparing",
-    "statement": "",
-    "target": null,
-    "title": "Formalize the sharp finite covariance lag count for zero-forcing observation sets",
     "translations": {}
   }
 ]

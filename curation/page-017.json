@@ -2,6 +2,47 @@
   {
     "basis": "canonical_issue_text",
     "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1090/conm/609/12101\n- arXiv: https://arxiv.org/abs/1206.0326v2\n- Public source: https://arxiv.org/abs/1206.0326v2\n- Source location: Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2\n- Note location: §2, Theorem 2, p. 2, upper bound",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, Theorem 2, p. 2, upper bound, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For an associative commutative algebra R over any field F, finite-dimensional V⊆R and n≥1, multiplication embeds V/Ann_V(… | DOI:10.1090/conm/609/12101 | Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Establishes the universal bound and excludes nilpotence index at most n+1 for counterexamples.",
+    "references": [
+      "https://arxiv.org/abs/1206.0326v2",
+      "https://doi.org/10.1090/conm/609/12101"
+    ],
+    "request": 2501,
+    "request_kind": "formalization",
+    "source_digest": "af9b78766db25fb8470d6518104c38927e2466b1fc46fc4d17205e7af19c4c3f",
+    "state": "preparing",
+    "statement": "For an associative commutative algebra R over any field F, finite-dimensional V⊆R and n≥1, multiplication embeds V/Ann_V(V^n) into Hom_F(V^n,V^(n+1)), so dim_F(V/Ann_V(V^n)) ≤ dim_F(V^(n+1)) dim_F(V^n). If R^(n+1)=0 the quotient is zero.",
+    "target": null,
+    "title": "[Formalization] For an associative commutative algebra R over any field F, finite-dimensional V⊆R and n≥1, multiplication embeds V/Ann_V(… | DOI:10.1090/conm/609/12101 | Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
     "credit": "- DOI: https://doi.org/10.1090/conm/609/12101\n- arXiv: https://arxiv.org/abs/1206.0326v2\n- Public source: https://arxiv.org/abs/1206.0326v2\n- Source location: Thoughts on Eggert’s Conjecture, §6, Question 23, Eq. (22), p. 12 of arXiv:1206.0326v2\n- Note location: §2, Theorem 2, pp. 2–3, sharpness and minimum index",
     "gaps": [
       {
@@ -7477,46 +7518,6 @@
     "statement": "Let Q_k(X) be the eventual polynomial k!M(X,k) for inversion counts. For each m≥0 and k≥m, [X^(k−m)]Q_k=Σ_{d=0}^m a_d k!/(k−d)! e_{m−d}(0,…,k−d−1), where a_d=[q^d]∏_{i≥1}(1−q^i) and e_j is elementary symmetric with e_0=1. This polynomial in k has degree 2m and leading coefficient 1/(2^m m!)=|A290030(m)/A053657(m+1)|.",
     "target": null,
     "title": "[Formalization] Let Q_k(X) be the eventual polynomial k!M(X,k) for inversion counts. For each m≥0 and k≥m, [X^(k−m)]Q_k=Σ_{d=0}^m a_d k!/(k−d)! e_{m−d}(0,…,k−d−1), where a_d=[q^d]∏_{i≥1}(1… | No DOI | A342645, revision 25, lines 5–7, coefficient conjecture",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- No DOI\n- Public source: https://oeis.org/A342645\n- Source location: A342645, revision 25, lines 10–14, formulas\n- Note location: Corollary 7, final display",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 7, final display, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For m=0,1,2,3 and k≥m the coefficients T(k,k−m) of A342645 equal respectively 1, (k²−3k)/2, (3k⁴−22k³+21k²−2k)/24 and (k⁶−13k⁵+37k⁴+13k³−134k²+96k)/48. | No DOI | A342645, revision 25, lines 10–14, formulas” at exact revisions before choosing a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Proves the four individual conjectured evaluations.",
-    "references": [
-      "https://oeis.org/A342645"
-    ],
-    "request": 2681,
-    "request_kind": "formalization",
-    "source_digest": "464061f77e91bf88da66a73ecf35ca736d3c432f2683d92bdc2c77b18e98db62",
-    "state": "preparing",
-    "statement": "For m=0,1,2,3 and k≥m the coefficients T(k,k−m) of A342645 equal respectively 1, (k²−3k)/2, (3k⁴−22k³+21k²−2k)/24 and (k⁶−13k⁵+37k⁴+13k³−134k²+96k)/48.",
-    "target": null,
-    "title": "[Formalization] For m=0,1,2,3 and k≥m the coefficients T(k,k−m) of A342645 equal respectively 1, (k²−3k)/2, (3k⁴−22k³+21k²−2k)/24 and (k⁶−13k⁵+37k⁴+13k³−134k²+96k)/48. | No DOI | A342645, revision 25, lines 10–14, formulas",
     "translations": {}
   }
 ]

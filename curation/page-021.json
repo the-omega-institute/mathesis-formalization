@@ -2,6 +2,61 @@
   {
     "basis": "canonical_issue_text",
     "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Uniform dyadic savings law and rank bounds for the Qin–Sun matching-count selection problem” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2612.27009v1#page=16",
+      "https://arxiv.org/pdf/2612.41261v1#page=30",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/3214",
+      "https://github.com/the-omega-institute/trureturing-research/issues/346"
+    ],
+    "request": 3215,
+    "request_kind": "formalization",
+    "source_digest": "8221bd36b81e723a8c481f8abc3fdee55bb9af0f04350f28dba2e13a35d8eb67",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Uniform dyadic savings law and rank bounds for the Qin–Sun matching-count selection problem",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
     "credit": "- No DOI\n- Public source: https://m.mathnet.ru/php/getFT.phtml?jrnid=rm&option_lang=rus&paperid=6997&what=fullt\n- Source location: Some questions of the theory of almost periodic functions. II, Uspekhi Matematicheskikh Nauk 2(6(22)), 174–214, Chapter I, §2, item 2, pp. 179–181, equations (2)–(3)\n- Note location: §1, Earlier counterexamples, p. 2, B. M. Levitan",
     "gaps": [
       {
