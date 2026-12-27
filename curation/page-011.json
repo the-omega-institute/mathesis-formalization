@@ -3892,6 +3892,7 @@
     "known_evidence": "searched the frozen state and requests for squared projections, seven-slot readouts, normalization, tetrahedral readout and fiber counts. The [rational address-law request](https://github.com/the-omega-institute/trureturing-requests/issues/1517) addresses which components have a rational table. Its assertions do not determine the finite fibers or their fields.",
     "motivation": "recover the sign ambiguities of one table and distinguish rationality of observable probabilities from rationality of every compatible matrix.",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/blob/main/books/quantum-geometry/en/appendix-j-s03-s01-klein64-arithmetic-index.md",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7427810027",
@@ -3900,11 +3901,11 @@
     ],
     "request": 1519,
     "request_kind": "formalization",
-    "source_digest": "9fc1bec788a0a623a25a6ac00b1cd87781de54664a9e082ca6b8fc3daa802de9",
+    "source_digest": "63a9ad22616f3c1d49dfc2f2d0dd2bff17b215e1857a3c5345fb28cff1b25e6e",
     "state": "preparing",
     "statement": "",
     "target": null,
-    "title": "[Formalization] Normalization and fibers of the squared seven-slot readout | No DOI | Issue 7381, comments 7427999352 and 7427810027",
+    "title": "[Formalization] Normalization and fibers of the squared seven-slot readout | No DOI | Appendix J.3.1, Normalization and exceptional fibers of the squared seven-slot readout",
     "translations": {}
   },
   {
@@ -4370,7 +4371,7 @@
       },
       {
         "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The tetrahedral quartic cover and generic point degrees | No DOI | Issue 7381, comment 7428904496” at exact revisions before choosing a library profile."
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The tetrahedral quartic cover and generic point degrees | No DOI | Appendix J.3.2, The quartic splitting cover and its full real automorphism group” at exact revisions before choosing a library profile."
       }
     ],
     "known_evidence": "",
@@ -4383,11 +4384,11 @@
     ],
     "request": 1528,
     "request_kind": "formalization",
-    "source_digest": "b5f86e8cb4fe9a8762a87c2c97a8668cfe7b3ab434a0d6e66e69172c65c1201c",
+    "source_digest": "352d9617e8f1c1964b90ad702a1684d5a3a5afd9414e107368e9eaad0049a4fc",
     "state": "preparing",
     "statement": "",
     "target": null,
-    "title": "[Formalization] The tetrahedral quartic cover and generic point degrees | No DOI | Issue 7381, comment 7428904496",
+    "title": "[Formalization] The tetrahedral quartic cover and generic point degrees | No DOI | Appendix J.3.2, The quartic splitting cover and its full real automorphism group",
     "translations": {}
   },
   {
@@ -4855,24 +4856,26 @@
       },
       {
         "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Quadratic readout fields and cyclic quartic completions on the 7884 seven-slot slice | No DOI | Issue 7381, comment 7429981237” at exact revisions before choosing a library profile."
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Quadratic readout fields and cyclic quartic completions on the 7884 seven-slot slice | No DOI | Appendix J.3.2, Fields of completion from five readings” at exact revisions before choosing a library profile."
       }
     ],
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://doi.org/10.1090/S0002-9939-1991-1055774-0",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7429842181",
-      "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7429981237"
+      "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7429981237",
+      "https://github.com/the-omega-institute/trureturing-experiments/blob/201607c7f5d007176d893e89241d612267f2e0ab/experiments/quantum-geometry/appendix-j-tight-frames/five-reading-completion-fields.md)"
     ],
     "request": 1537,
     "request_kind": "formalization",
-    "source_digest": "dac7f5071286920cd681f29f25e60e55a7dd78fb82200ea777c10e165f52036c",
+    "source_digest": "690c73f61bc602e37f5e0197fad4b120de7d46cbb4757667c2a2e1dc57b2450f",
     "state": "preparing",
     "statement": "",
     "target": null,
-    "title": "[Formalization] Quadratic readout fields and cyclic quartic completions on the 7884 seven-slot slice | No DOI | Issue 7381, comment 7429981237",
+    "title": "[Formalization] Quadratic readout fields and cyclic quartic completions on the 7884 seven-slot slice | No DOI | Appendix J.3.2, Fields of completion from five readings",
     "translations": {}
   },
   {

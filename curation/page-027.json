@@ -161,5 +161,56 @@
     "target": null,
     "title": "[Formalization] Recover twin-block conductances from last-visit probabilities and decode binary switches in k row queries",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Implement the finite ordered priority list of pairs of nonempty strings on a finite nonempty alphabet. Use Nidhögg Definition 1, applying **one** leftmost occurrence of the highest priority applicable pair and reconsidering priorities. No producer condition for the general theorem. Tokens are identified by their spellings. Establish the canonical singleton and bigram criterion of Theorem 2 (Vieira et al.). Use unit Levenshtein distance on token lists, Definition 5. Check the existing alignment type, cost and `levenshtein_eq_dlev` in `D5/S1/Words/ChauveZhangUnaryNeighborhoodRefutation.lean`.\n- [ ] Write the inputs as PaS and PbS for unequal words a and b of length at most one. Keep a and b fixed, allowing an empty side, and optionally require P empty throughout. For v possible labels and longest actual token length M, prove that whenever distance d occurs it also occurs under the same constraints with at most B = d+2+(d+3)(5d+2)v(dM+1) tokens and at most MB characters per input. Include dictionaries with unbounded amplification. Do not fix the absolute edit index.\n- [ ] Prove the shortening argument with canonical adjacency, cancellation, bounded character displacement and the repeated (label, phase) records. Prove both optimality inequalities. Shortening an arbitrary common subword is unsound, as deleting a from ab and ba shows.\n- [ ] Prove the finite-case polynomial consequence. One sufficient bound on d is 3N for N = 2(1+vM)² using the pruned product in the proof. A polynomial bound obtained by formalizing Nidhögg §10 is also acceptable. State the resulting bound for finite maxima of a prescribed prepend and of a single edit.\n- [ ] For m rules satisfying Definition 3 (every producer precedes every consumer), also prove the alphabet-independent bound A+m(2A+3d+1) tokens per input with A = 1+3m(m+1)/2 and d ≤ 2A. Cover zero rules, ineffective rules, self-pair ripples with staggered boundaries and empty common contexts.\n- [ ] Provide kernel-checked Lean proofs, registration and repository checks. Return merged proof links and acceptance evidence. No placeholders, added axioms or finite samples in place of general statements.\n\n[Requests #3621](https://github.com/the-omega-institute/trureturing-requests/issues/3621) asks for the joint order of amplification and an extremizer length **lower** bound over ordered dictionaries. It explicitly leaves matching upper bounds on exact-attainment length out of scope. Reuse any available pass lemmas. The NP corollary, compressed input models, exact leading constants and an efficient maximization algorithm are outside this request.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.13061v1#page=50",
+      "https://doi.org/10.21203/rs.3.rs-4196947/v1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/3621",
+      "https://github.com/the-omega-institute/trureturing-research/issues/475"
+    ],
+    "request": 4274,
+    "request_kind": "formalization",
+    "source_digest": "e40d30195e11d1bddb3356ed77ef24e6c4be15c60c0f28b9dd3baa9e6f4e7ee3",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Short exact-distance witnesses for arbitrary BPE dictionaries and a cubic token bound for ordered rules",
+    "translations": {}
   }
 ]
