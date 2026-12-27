@@ -597,7 +597,7 @@
       },
       {
         "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Separate arbitrary binary word pairs with O(n^(1/4) log^(21/4) n) DFA states” at exact revisions before choosing a library profile."
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Separate arbitrary binary word pairs with O(n^(1/4) log^(19/4) n) DFA states” at exact revisions before choosing a library profile."
       }
     ],
     "known_evidence": "",
@@ -607,15 +607,740 @@
       "https://arxiv.org/html/2612.13417v1",
       "https://github.com/GBathie/separating_words_one_fourth",
       "https://github.com/the-omega-institute/trureturing-requests/issues/3740",
-      "https://github.com/the-omega-institute/trureturing-research/issues/477"
+      "https://github.com/the-omega-institute/trureturing-research/issues/477",
+      "https://github.com/the-omega-institute/trureturing-research/issues/477#issuecomment-8131208872"
     ],
     "request": 4282,
     "request_kind": "formalization",
-    "source_digest": "822a5d54b21d2d9db5a28c74c432a00c20d8a267771e6313108623ca5be8b709",
+    "source_digest": "ffd4ae59baea8458436681d7a103ba0d5e63a7175d8f90bb353275c7371a36b9",
     "state": "preparing",
     "statement": "",
     "target": null,
-    "title": "[Formalization] Separate arbitrary binary word pairs with O(n^(1/4) log^(21/4) n) DFA states",
+    "title": "[Formalization] Separate arbitrary binary word pairs with O(n^(1/4) log^(19/4) n) DFA states",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2109.08392v1\n- Public source: https://arxiv.org/pdf/2109.08392v1\n- Source location: Theorem 5.1 (68) and the reflection argument (69), p. 27\n- Note location: §2, (2) and the uniform estimate before (3)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, (2) and the uniform estimate before (3), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Write G(w)=1/Γ(w), extended by zero at nonpositive integers, and B(w)=Re(w−w Log w) with principal argument and B(0)=0. There is an absolute C>0 such that |G(w)|≤C√|w| exp… | No DOI | Theorem 5.1 (68) and the reflection argument (69), p. 27” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The global bound controls all translations. The asymptotic near both peaks determines the leading constant.",
+    "references": [
+      "https://arxiv.org/abs/2109.08392v1",
+      "https://arxiv.org/pdf/2109.08392v1"
+    ],
+    "request": 4283,
+    "request_kind": "formalization",
+    "source_digest": "7865fec024f37d9243007c5993e685642e10b79a189ddd06c41784f242e12e16",
+    "state": "preparing",
+    "statement": "Write G(w)=1/Γ(w), extended by zero at nonpositive integers, and B(w)=Re(w−w Log w) with principal argument and B(0)=0. There is an absolute C>0 such that |G(w)|≤C√|w| exp(B(w)) for all complex w. Uniformly for Re w≤0 and |Im w|≥√|w|/2 as |w|→∞, |G(w)|=√(|w|/(2π)) exp(B(w))(1+O(1/|w|)).",
+    "target": null,
+    "title": "[Formalization] Write G(w)=1/Γ(w), extended by zero at nonpositive integers, and B(w)=Re(w−w Log w) with principal argument and B(0)=0. There is an absolute C>0 such that |G(w)|≤C√|w| exp… | No DOI | Theorem 5.1 (68) and the reflection argument (69), p. 27",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.05967v1\n- Public source: https://arxiv.org/pdf/2612.05967v1\n- Source location: §10(2), p. 34 and (1.21), p. 6\n- Note location: §2, equation (3)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, equation (3), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let G(w)=1/Γ(w) with zeros at the nonpositive integers, M_f(r)=max_{|w|≤r}|f(w)|, L=log r, B(w)=Re(w−w Log w) with principal argument and B(0)=0, and H(r)=max_{|w|=r} B(w). As r→∞, H(r)=r(L−1)+π²r/… | No DOI | §10(2), p. 34 and (1.21), p. 6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Quantifies the peak of reciprocal gamma to relative error O(1/r).",
+    "references": [
+      "https://arxiv.org/abs/2612.05967v1",
+      "https://arxiv.org/pdf/2612.05967v1"
+    ],
+    "request": 4284,
+    "request_kind": "formalization",
+    "source_digest": "1126f3732667b31db19dd12074693c8ed9dbea71442c1e3fc49c0256523fbe42",
+    "state": "preparing",
+    "statement": "Let G(w)=1/Γ(w) with zeros at the nonpositive integers, M_f(r)=max_{|w|≤r}|f(w)|, L=log r, B(w)=Re(w−w Log w) with principal argument and B(0)=0, and H(r)=max_{|w|=r} B(w). As r→∞, H(r)=r(L−1)+π²r/(2L)+O(r/L²) and M_G(r)=√(r/(2π)) exp(H(r))(1+O(1/r)).",
+    "target": null,
+    "title": "[Formalization] Let G(w)=1/Γ(w) with zeros at the nonpositive integers, M_f(r)=max_{|w|≤r}|f(w)|, L=log r, B(w)=Re(w−w Log w) with principal argument and B(0)=0, and H(r)=max_{|w|=r} B(w). As r→∞, H(r)=r(L−1)+π²r/… | No DOI | §10(2), p. 34 and (1.21), p. 6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.05967v1\n- Public source: https://arxiv.org/pdf/2612.05967v1\n- Source location: §10(2), p. 34 and (1.21), p. 6\n- Note location: §3, equation (4) and the bound for all translates",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, equation (4) and the bound for all translates, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For |b|=r>0, a=σ+iτ with σ>0, and integers n≥1, ∫₀ⁿ log|b+sa| ds ≥ n(log r−C₀), C₀=1+log 4. For fixed a as above, G=1/Γ and M_f(r)=max_{|b|≤r}|f(b)|, there exist C,r₀>0 independent of n such that f… | No DOI | §10(2), p. 34 and (1.21), p. 6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives a uniform summable estimate even when a translation crosses the negative real axis.",
+    "references": [
+      "https://arxiv.org/abs/2612.05967v1",
+      "https://arxiv.org/pdf/2612.05967v1"
+    ],
+    "request": 4285,
+    "request_kind": "formalization",
+    "source_digest": "e5e14fe3deca196a0e4dfbfd43ed7a151c84a6dd99c30ce996f2c12c467d3fdc",
+    "state": "preparing",
+    "statement": "For |b|=r>0, a=σ+iτ with σ>0, and integers n≥1, ∫₀ⁿ log|b+sa| ds ≥ n(log r−C₀), C₀=1+log 4. For fixed a as above, G=1/Γ and M_f(r)=max_{|b|≤r}|f(b)|, there exist C,r₀>0 independent of n such that for r≥r₀, max_{|b|≤r}|G(b+na)| ≤ C M_G(r)√(1+n|a|/r)(exp(σC₀+π|τ|)r^(−σ))^n. For fixed R>0 and |z|≤R the sum of the disk norms of z^nG(b+na) for n≥2 is O_{a,R}(|z|²r^(−2σ) M_G(r)).",
+    "target": null,
+    "title": "[Formalization] For |b|=r>0, a=σ+iτ with σ>0, and integers n≥1, ∫₀ⁿ log|b+sa| ds ≥ n(log r−C₀), C₀=1+log 4. For fixed a as above, G=1/Γ and M_f(r)=max_{|b|≤r}|f(b)|, there exist C,r₀>0 independent of n such that f… | No DOI | §10(2), p. 34 and (1.21), p. 6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.05967v1\n- Public source: https://arxiv.org/pdf/2612.05967v1\n- Source location: §10(2), p. 34 and (1.21), p. 6\n- Note location: §3, final two displays and Theorem 1 (1)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, final two displays and Theorem 1 (1), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fix a=σ+iτ with σ>0, R>0. Put G=1/Γ, F(b)=Σ_{n≥0}z^nG(b+na), M_f(r)=max_{|b|≤r}|f(b)| and let (log r)tan t_r=π−t_r, 0<t_r<π/2 for r>1. As r→∞, r^σ max_{|b|≤r}|G(b+a)|/M_G(r)=exp(|τ|(π−t_r))(1+O_a(1… | No DOI | §10(2), p. 34 and (1.21), p. 6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the leading constant and the first logarithmic correction for complex shifts.",
+    "references": [
+      "https://arxiv.org/abs/2612.05967v1",
+      "https://arxiv.org/pdf/2612.05967v1"
+    ],
+    "request": 4286,
+    "request_kind": "formalization",
+    "source_digest": "0727cb42c301dc22817b8fa3e7c0643f3e9c1231f5af0083bb2616c532db2c0d",
+    "state": "preparing",
+    "statement": "Fix a=σ+iτ with σ>0, R>0. Put G=1/Γ, F(b)=Σ_{n≥0}z^nG(b+na), M_f(r)=max_{|b|≤r}|f(b)| and let (log r)tan t_r=π−t_r, 0<t_r<π/2 for r>1. As r→∞, r^σ max_{|b|≤r}|G(b+a)|/M_G(r)=exp(|τ|(π−t_r))(1+O_a(1/r)). Uniformly for |z|≤R, r^σ M_{F−G}(r)/M_G(r)=|z|[exp(|τ|(π−t_r))+O_{a,R}(r^(−1)+r^(−σ))]=|z|exp(π|τ|)[1−π|τ|/log r+O_{a,R}((log r)^(−2))].",
+    "target": null,
+    "title": "[Formalization] Fix a=σ+iτ with σ>0, R>0. Put G=1/Γ, F(b)=Σ_{n≥0}z^nG(b+na), M_f(r)=max_{|b|≤r}|f(b)| and let (log r)tan t_r=π−t_r, 0<t_r<π/2 for r>1. As r→∞, r^σ max_{|b|≤r}|G(b+a)|/M_G(r)=exp(|τ|(π−t_r))(1+O_a(1… | No DOI | §10(2), p. 34 and (1.21), p. 6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.05967v1\n- Public source: https://arxiv.org/pdf/2612.05967v1\n- Source location: §10(2), p. 34 and (1.21), p. 6\n- Note location: Theorem 1, §§1–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, §§1–3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For fixed complex a with Re a=σ>0, R>0 and |z|≤R, F(b)=E_{a,b}(z)=Σ_{n≥0} z^n/Γ(b+na) is entire. With G=1/Γ and M_f(r)=max_{|b|≤r}|f(b)|, uniformly on this z-disk M_F(r)/M_G(r)=1+O_{a,R}(r^(−σ)) an… | No DOI | §10(2), p. 34 and (1.21), p. 6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the formal a=2 result to Re a>0 and adds uniform quantitative growth, including for a=2.",
+    "references": [
+      "https://arxiv.org/abs/2612.05967v1",
+      "https://arxiv.org/pdf/2612.05967v1"
+    ],
+    "request": 4287,
+    "request_kind": "formalization",
+    "source_digest": "e2ef5dd30a365458c2901b146917abd33866b87738ee3f14c8d63e2a788ee6e1",
+    "state": "preparing",
+    "statement": "For fixed complex a with Re a=σ>0, R>0 and |z|≤R, F(b)=E_{a,b}(z)=Σ_{n≥0} z^n/Γ(b+na) is entire. With G=1/Γ and M_f(r)=max_{|b|≤r}|f(b)|, uniformly on this z-disk M_F(r)/M_G(r)=1+O_{a,R}(r^(−σ)) and log M_F(r)=r log r−r+O_{a,R}(r/log r). Thus log log M_F(r)/log r→1 and log M_F(r)/r→+∞.",
+    "target": null,
+    "title": "[Formalization] For fixed complex a with Re a=σ>0, R>0 and |z|≤R, F(b)=E_{a,b}(z)=Σ_{n≥0} z^n/Γ(b+na) is entire. With G=1/Γ and M_f(r)=max_{|b|≤r}|f(b)|, uniformly on this z-disk M_F(r)/M_G(r)=1+O_{a,R}(r^(−σ)) an… | No DOI | §10(2), p. 34 and (1.21), p. 6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.05967v1\n- Public source: https://arxiv.org/pdf/2612.05967v1\n- Source location: Theorem 1.5 (1.22), p. 6 and §10(2), p. 34\n- Note location: Corollary 2, §4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, §4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For fixed a,z,c∈ℂ with Re a>0 and d_n=(∂/∂b)^n E_{a,b}(z) at b=c, limsup_{n→∞} |d_n|^(1/n)/log n=1. For a=2, c=1, z>0 this holds for a_n(z) in (1.22). | No DOI | Theorem 1.5 (1.22), p. 6 and §10(2), p. 34” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Applies Levin’s coefficient theorem at each center to recover the precise derivative growth in the normalization of (1.22).",
+    "references": [
+      "https://arxiv.org/abs/2612.05967v1",
+      "https://arxiv.org/pdf/2612.05967v1"
+    ],
+    "request": 4288,
+    "request_kind": "formalization",
+    "source_digest": "5ac936d1cdc546a4563d1e4cae1921dfb580a658d86526cf4bf731d8c90355f8",
+    "state": "preparing",
+    "statement": "For fixed a,z,c∈ℂ with Re a>0 and d_n=(∂/∂b)^n E_{a,b}(z) at b=c, limsup_{n→∞} |d_n|^(1/n)/log n=1. For a=2, c=1, z>0 this holds for a_n(z) in (1.22).",
+    "target": null,
+    "title": "[Formalization] For fixed a,z,c∈ℂ with Re a>0 and d_n=(∂/∂b)^n E_{a,b}(z) at b=c, limsup_{n→∞} |d_n|^(1/n)/log n=1. For a=2, c=1, z>0 this holds for a_n(z) in (1.22). | No DOI | Theorem 1.5 (1.22), p. 6 and §10(2), p. 34",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.2989/16073606.2026.2717535\n- arXiv: https://arxiv.org/abs/2510.10284v1\n- Public source: https://arxiv.org/pdf/2510.10284v1\n- Source location: Figure 1, p. 6 and §8, Problem 2, p. 17\n- Note location: §1, p. 1, paragraph beginning “With a one-vertex factor”",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §1, p. 1, paragraph beginning “With a one-vertex factor”, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the graph X drawn in Figure 1, |V(X)| = 16, Δ(X) = 4, and the displayed three-color partition is a 2-distance mutual-visibility coloring. Thus χμ₂(K₁ □ X) ≤ … | DOI:10.2989/16073606.2026.2717535 | Figure 1, p. 6 and §8, Problem 2, p. 17” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the direct singleton-factor deduction independently of the Heawood construction.",
+    "references": [
+      "https://arxiv.org/abs/2510.10284v1",
+      "https://arxiv.org/pdf/2510.10284v1",
+      "https://doi.org/10.2989/16073606.2026.2717535"
+    ],
+    "request": 4289,
+    "request_kind": "formalization",
+    "source_digest": "c419ddea05538e3522518b037466f8dd4cb6fbe8a7fec84b0a820a825e5e5970",
+    "state": "preparing",
+    "statement": "For the graph X drawn in Figure 1, |V(X)| = 16, Δ(X) = 4, and the displayed three-color partition is a 2-distance mutual-visibility coloring. Thus χμ₂(K₁ □ X) ≤ 3 < 4 ≤ γ(X).",
+    "target": null,
+    "title": "[Formalization] For the graph X drawn in Figure 1, |V(X)| = 16, Δ(X) = 4, and the displayed three-color partition is a 2-distance mutual-visibility coloring. Thus χμ₂(K₁ □ X) ≤ … | DOI:10.2989/16073606.2026.2717535 | Figure 1, p. 6 and §8, Problem 2, p. 17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.2989/16073606.2026.2717535\n- arXiv: https://arxiv.org/abs/2510.10284v1\n- Public source: https://arxiv.org/pdf/2510.10284v1\n- Source location: arXiv:2510.10284v1, §8, Problem 2, printed p. 17\n- Note location: Theorem 1, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let G and H be finite simple connected graphs with |V(G)|=m. Suppose H is bipartite with n vertices per side, maximum degree d and a common neighbor for… | DOI:10.2989/16073606.2026.2717535 | arXiv:2510.10284v1, §8, Problem 2, printed p. 17” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Generalizes the finite witness to arbitrary first factors and characterizes equality in the class count.",
+    "references": [
+      "https://arxiv.org/abs/2510.10284v1",
+      "https://arxiv.org/pdf/2510.10284v1",
+      "https://doi.org/10.2989/16073606.2026.2717535"
+    ],
+    "request": 4290,
+    "request_kind": "formalization",
+    "source_digest": "531832dd34c38a66bb68ac4eadd745b558ed25fa821afe52a7f94562b62d170b",
+    "state": "preparing",
+    "statement": "Let G and H be finite simple connected graphs with |V(G)|=m. Suppose H is bipartite with n vertices per side, maximum degree d and a common neighbor for every pair of distinct vertices on the same side. If n ≥ 2 max{d, μ₂(G)}, where μ₂ is maximum 2-distance mutual-visibility set size, then μ₂(G □ H)=n and χμ₂(G □ H)=2m. For strict inequality the unique minimum partition is the two sides in each H-layer.",
+    "target": null,
+    "title": "[Formalization] Let G and H be finite simple connected graphs with |V(G)|=m. Suppose H is bipartite with n vertices per side, maximum degree d and a common neighbor for… | DOI:10.2989/16073606.2026.2717535 | arXiv:2510.10284v1, §8, Problem 2, printed p. 17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.2989/16073606.2026.2717535\n- arXiv: https://arxiv.org/abs/2510.10284v1\n- Public source: https://arxiv.org/pdf/2510.10284v1\n- Source location: arXiv:2510.10284v1, §8, Problem 2, printed p. 17\n- Note location: §2, p. 2, paragraph beginning The endpoints",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, p. 2, paragraph beginning The endpoints, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The three-vertex path has μ₂(P₃)=2. For every finite connected bipartite H with n ≥ 2 vertices on each side and a common neighbor for each distinct pair… | DOI:10.2989/16073606.2026.2717535 | arXiv:2510.10284v1, §8, Problem 2, printed p. 17” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies the factor parameters used to specialize the general theorem.",
+    "references": [
+      "https://arxiv.org/abs/2510.10284v1",
+      "https://arxiv.org/pdf/2510.10284v1",
+      "https://doi.org/10.2989/16073606.2026.2717535"
+    ],
+    "request": 4291,
+    "request_kind": "formalization",
+    "source_digest": "2be78ed2707cc16f7ccc4a04e1e5c741621f6aa90d8c4a5d1aeb38bcd43ff43c",
+    "state": "preparing",
+    "statement": "The three-vertex path has μ₂(P₃)=2. For every finite connected bipartite H with n ≥ 2 vertices on each side and a common neighbor for each distinct pair on either side, χμ₂(H)=2.",
+    "target": null,
+    "title": "[Formalization] The three-vertex path has μ₂(P₃)=2. For every finite connected bipartite H with n ≥ 2 vertices on each side and a common neighbor for each distinct pair… | DOI:10.2989/16073606.2026.2717535 | arXiv:2510.10284v1, §8, Problem 2, printed p. 17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.2989/16073606.2026.2717535\n- arXiv: https://arxiv.org/abs/2510.10284v1\n- Public source: https://arxiv.org/pdf/2510.10284v1\n- Source location: arXiv:2510.10284v1, §8, Problem 2, printed p. 17\n- Note location: §2, p. 2, final paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, p. 2, final paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the incidence graph I of every finite projective plane of order q ≥ 2, γ(I)=2q and χμ₂(P₃ □ I)=6 with unique minimum partition into the two sides pe… | DOI:10.2989/16073606.2026.2717535 | arXiv:2510.10284v1, §8, Problem 2, printed p. 17” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the cyclic example to all finite planes using the cited domination theorem.",
+    "references": [
+      "https://arxiv.org/abs/2510.10284v1",
+      "https://arxiv.org/pdf/2510.10284v1",
+      "https://doi.org/10.2989/16073606.2026.2717535"
+    ],
+    "request": 4292,
+    "request_kind": "formalization",
+    "source_digest": "a9c503490d804aced2c605bbd1fbd1f4b68ccfdb179b923ff697738a2002acc9",
+    "state": "preparing",
+    "statement": "For the incidence graph I of every finite projective plane of order q ≥ 2, γ(I)=2q and χμ₂(P₃ □ I)=6 with unique minimum partition into the two sides per layer. The proposed maximum equals 4q.",
+    "target": null,
+    "title": "[Formalization] For the incidence graph I of every finite projective plane of order q ≥ 2, γ(I)=2q and χμ₂(P₃ □ I)=6 with unique minimum partition into the two sides pe… | DOI:10.2989/16073606.2026.2717535 | arXiv:2510.10284v1, §8, Problem 2, printed p. 17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.2989/16073606.2026.2717535\n- arXiv: https://arxiv.org/abs/2510.10284v1\n- Public source: https://arxiv.org/pdf/2510.10284v1\n- Source location: arXiv:2510.10284v1, §8, Problem 2, printed p. 17\n- Note location: §3, p. 3, first paragraph and Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, p. 3, first paragraph and Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each integer k ≥ 2 let H_k have two copies of [k] × [k] with edges between opposite copies exactly for row or column agreement. Then H_k is connecte… | DOI:10.2989/16073606.2026.2717535 | arXiv:2510.10284v1, §8, Problem 2, printed p. 17” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Combines the known square domination formula with the exact product minimum and strict-case partition.",
+    "references": [
+      "https://arxiv.org/abs/2510.10284v1",
+      "https://arxiv.org/pdf/2510.10284v1",
+      "https://doi.org/10.2989/16073606.2026.2717535"
+    ],
+    "request": 4293,
+    "request_kind": "formalization",
+    "source_digest": "3590aeb2cdbdbd75faa52dcdaf10ae761e88797d0f075f04810ffe782d7a0563",
+    "state": "preparing",
+    "statement": "For each integer k ≥ 2 let H_k have two copies of [k] × [k] with edges between opposite copies exactly for row or column agreement. Then H_k is connected and (2k−1)-regular, every same-side pair has a common neighbor and γ(H_k) = 2k−2. For k ≥ 4, χμ₂(P₃ □ H_k) = 6, with the layer sides as the unique minimum partition, and the proposed maximum equals 4k−4.",
+    "target": null,
+    "title": "[Formalization] For each integer k ≥ 2 let H_k have two copies of [k] × [k] with edges between opposite copies exactly for row or column agreement. Then H_k is connecte… | DOI:10.2989/16073606.2026.2717535 | arXiv:2510.10284v1, §8, Problem 2, printed p. 17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.2989/16073606.2026.2717535\n- arXiv: https://arxiv.org/abs/2510.10284v1\n- Public source: https://arxiv.org/pdf/2510.10284v1\n- Source location: arXiv:2510.10284v1, §8, Problem 2, printed p. 17\n- Note location: §3, p. 3, paragraph following Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, p. 3, paragraph following Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For any fixed finite simple connected graph G of order m and the two-copy row-or-column graphs H_k of Corollary 2, χμ₂(G □ H_k)=2m for all sufficiently … | DOI:10.2989/16073606.2026.2717535 | arXiv:2510.10284v1, §8, Problem 2, printed p. 17” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Excludes every positive universal multiplicative repair even after fixing G.",
+    "references": [
+      "https://arxiv.org/abs/2510.10284v1",
+      "https://arxiv.org/pdf/2510.10284v1",
+      "https://doi.org/10.2989/16073606.2026.2717535"
+    ],
+    "request": 4294,
+    "request_kind": "formalization",
+    "source_digest": "22e51b33967848f51fc0e3ad231fd98c47a1ad7310b098f0c4c61b37c337dd71",
+    "state": "preparing",
+    "statement": "For any fixed finite simple connected graph G of order m and the two-copy row-or-column graphs H_k of Corollary 2, χμ₂(G □ H_k)=2m for all sufficiently large k. The proposed maximum is at least (2k−2)χμ₂(G), so for every real c>0 its multiple by c exceeds χμ₂(G □ H_k) for all sufficiently large k.",
+    "target": null,
+    "title": "[Formalization] For any fixed finite simple connected graph G of order m and the two-copy row-or-column graphs H_k of Corollary 2, χμ₂(G □ H_k)=2m for all sufficiently … | DOI:10.2989/16073606.2026.2717535 | arXiv:2510.10284v1, §8, Problem 2, printed p. 17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://euacademic.org/UploadArticle/1963.pdf#page=4\n- Source location: §2, p. 6653 and Theorem 2.7, pp. 6655–6656\n- Note location: §3, p. 3, paragraph preceding Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, p. 3, paragraph preceding Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For k ≥ 2, in the two-copy row-or-column graph H_k, a subset D dominates if and only if labeling each edge ij of K_{k,k} by the copies containing (i,j) in D gives a 2-rainbow edge domin… | No DOI | §2, p. 6653 and Theorem 2.7, pp. 6655–6656” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the two graph parameters by a weight-preserving correspondence.",
+    "references": [
+      "https://euacademic.org/UploadArticle/1963.pdf#page=4"
+    ],
+    "request": 4295,
+    "request_kind": "formalization",
+    "source_digest": "a625acb197c96139215775f88807fc2aaaeea86db299c1f83ce3cb95f88312a8",
+    "state": "preparing",
+    "statement": "For k ≥ 2, in the two-copy row-or-column graph H_k, a subset D dominates if and only if labeling each edge ij of K_{k,k} by the copies containing (i,j) in D gives a 2-rainbow edge dominating function. Its weight is |D|.",
+    "target": null,
+    "title": "[Formalization] For k ≥ 2, in the two-copy row-or-column graph H_k, a subset D dominates if and only if labeling each edge ij of K_{k,k} by the copies containing (i,j) in D gives a 2-rainbow edge domin… | No DOI | §2, p. 6653 and Theorem 2.7, pp. 6655–6656",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://hdl.handle.net/10603/421544\n- Source location: Chapter 2, Theorem 2.3.12, pp. 28–29 (square case motivating the bound)\n- Note location: §3, p. 3, proof of Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, p. 3, proof of Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer k ≥ 2 and dominating set D of the two-copy row-or-column graph H_k, let s and t be the minima of the numbers of empty rows and empty colum… | No DOI | Chapter 2, Theorem 2.3.12, pp. 28–29 (square case motivating the bound)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the empty-rectangle lower bound, including zero empty rows or columns, independently of the earlier equality statement.",
+    "references": [
+      "https://hdl.handle.net/10603/421544"
+    ],
+    "request": 4296,
+    "request_kind": "formalization",
+    "source_digest": "4676bd78271052eb7b3ec10ef459d9a8440f3118a1f6b402ad46e8fc7f8b6702",
+    "state": "preparing",
+    "statement": "For every integer k ≥ 2 and dominating set D of the two-copy row-or-column graph H_k, let s and t be the minima of the numbers of empty rows and empty columns in the respective copies, counting cells of D. Then |D| ≥ 2k−2+(s−1)²+(t−1)².",
+    "target": null,
+    "title": "[Formalization] For every integer k ≥ 2 and dominating set D of the two-copy row-or-column graph H_k, let s and t be the minima of the numbers of empty rows and empty colum… | No DOI | Chapter 2, Theorem 2.3.12, pp. 28–29 (square case motivating the bound)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- K1taikuY0 (posting account, no personal byline), developed with OpenAI Codex · 2026-12-11 · Rook-graph counterexamples to a domination bound for distance mutual-visibility coloring, p. 1, (1) and Theorem 1, p. 2, §2. For each prime p and 1 ≤ n ≤ p² the rook graph R(n) = K_n □ K_n has γ(R(n)) = n and χμ₂(K₂ □ R(n)) ≤ 2p. At p = 3 and n = 7, six colors suffice against seven, answering Problem 2 negatively for nontrivial factors. For n = p² the proposed bound divided by the actual minimum is at least p/2.\n  https://github.com/K1taikuY0/rook-product-visibility/blob/7a7855bc256a2c00c84f96a9b5568295640a49ac/rook-product-visibility.pdf",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "Audit the cited earlier result and credit; this attribution request is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2510.10284v1#page=17",
+      "https://github.com/K1taikuY0/rook-product-visibility/blob/7a7855bc256a2c00c84f96a9b5568295640a49ac/rook-product-visibility.pdf",
+      "https://github.com/the-omega-institute/trureturing/blob/623779373afa0fc1af9019fd7cdbe279c6f6e65c/D5/S3/Combinatorics/Graph/MutualVisibility/BabuProblem2Refutation.lean"
+    ],
+    "request": 4297,
+    "request_kind": "attribution_review",
+    "source_digest": "cc057079627fe454b24f929912dc059f50cb7989c0ed97948b43eb6a948e8289",
+    "state": "preparing",
+    "statement": "Is it true that for every two connected graphs G and H, χμ₂(G □ H) ≥ max{χμ₂(G)γ(H),χμ₂(H)γ(G)}?",
+    "target": null,
+    "title": "[Prior work] Is it true that for every two connected graphs G and H, χμ₂(G □ H) ≥ max{χμ₂(G)γ(H),χμ₂(H)γ(G)}? | arXiv:2510.10284v1, §8, Problem 2, printed p. 17",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/K1taikuY0/rook-product-visibility/blob/7a7855bc256a2c00c84f96a9b5568295640a49ac/rook-product-visibility.pdf\n- Source location: Theorem 1 and its proof, p. 1, and §2, p. 2\n- Note location: §3, p. 3, paragraph following Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, p. 3, paragraph following Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every fixed finite simple connected graph G of order m ≥ 1 and every prime p, let R = K_{p²} □ K_{p²}. Then χμ₂(G □ R) ≤ mp and max{χμ₂(G)γ(R), χμ₂(R)γ(G)} ≥ p²χμ₂(G), so the ratio… | No DOI | Theorem 1 and its proof, p. 1, and §2, p. 2” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the two-layer construction to any fixed first factor by assigning a disjoint palette to each layer.",
+    "references": [
+      "https://github.com/K1taikuY0/rook-product-visibility/blob/7a7855bc256a2c00c84f96a9b5568295640a49ac/rook-product-visibility.pdf"
+    ],
+    "request": 4298,
+    "request_kind": "formalization",
+    "source_digest": "a2c446cbcb35e7c944c1b9ecb42c9258980998866ca6df3473dd58841539f6f7",
+    "state": "preparing",
+    "statement": "For every fixed finite simple connected graph G of order m ≥ 1 and every prime p, let R = K_{p²} □ K_{p²}. Then χμ₂(G □ R) ≤ mp and max{χμ₂(G)γ(R), χμ₂(R)γ(G)} ≥ p²χμ₂(G), so the ratio of this maximum to χμ₂(G □ R) is unbounded as p ranges over primes.",
+    "target": null,
+    "title": "[Formalization] For every fixed finite simple connected graph G of order m ≥ 1 and every prime p, let R = K_{p²} □ K_{p²}. Then χμ₂(G □ R) ≤ mp and max{χμ₂(G)γ(R), χμ₂(R)γ(G)} ≥ p²χμ₂(G), so the ratio… | No DOI | Theorem 1 and its proof, p. 1, and §2, p. 2",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/the-omega-institute/trureturing/blob/623779373afa0fc1af9019fd7cdbe279c6f6e65c/D5/S3/Combinatorics/Graph/MutualVisibility/BabuProblem2Refutation.lean\n- Source location: BabuProblem2Refutation.lean, separationLabel_checked and product_colorFiber_card\n- Note location: §3, p. 3, Verification (finite check)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, p. 3, Verification (finite check), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the path P₃ and the bipartite graph H with points and lines indexed modulo seven and incidence i−j ∈ {0,1,3}, the largest subset of V(P₃ □ H) w… | No DOI | BabuProblem2Refutation.lean, separationLabel_checked and product_colorFiber_card” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "States the extremum for arbitrary subsets, beyond the bound on individual color classes.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing/blob/623779373afa0fc1af9019fd7cdbe279c6f6e65c/D5/S3/Combinatorics/Graph/MutualVisibility/BabuProblem2Refutation.lean"
+    ],
+    "request": 4299,
+    "request_kind": "formalization",
+    "source_digest": "07adb73b3b0872c96d05b5218a5b4636726bc64650db7ee8f9ebdb91a70ff9f5",
+    "state": "preparing",
+    "statement": "For the path P₃ and the bipartite graph H with points and lines indexed modulo seven and incidence i−j ∈ {0,1,3}, the largest subset of V(P₃ □ H) with all pairwise graph distances at most two has size seven.",
+    "target": null,
+    "title": "[Formalization] For the path P₃ and the bipartite graph H with points and lines indexed modulo seven and incidence i−j ∈ {0,1,3}, the largest subset of V(P₃ □ H) w… | No DOI | BabuProblem2Refutation.lean, separationLabel_checked and product_colorFiber_card",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/the-omega-institute/trureturing/blob/623779373afa0fc1af9019fd7cdbe279c6f6e65c/D5/S3/Combinatorics/Graph/MutualVisibility/BabuProblem2Refutation.lean\n- Source location: BabuProblem2Refutation.lean, differenceSet, heawoodAdj, product_chi and witness\n- Note location: §2, p. 2, cyclic model of the Heawood graph and Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §2, p. 2, cyclic model of the Heawood graph and Theorem 1, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For H with points and lines indexed modulo seven and incidence i−j ∈ {0,1,3}, every pair of distinct points has a common line and every pair of dist… | No DOI | BabuProblem2Refutation.lean, differenceSet, heawoodAdj, product_chi and witness” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Distinguishes uniqueness of the partition from the formalized equality of the chromatic number to six.",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing/blob/623779373afa0fc1af9019fd7cdbe279c6f6e65c/D5/S3/Combinatorics/Graph/MutualVisibility/BabuProblem2Refutation.lean"
+    ],
+    "request": 4300,
+    "request_kind": "formalization",
+    "source_digest": "0f978b397dd217433e3dc67791a6ad980f3ed180815730ceafabc96800baa522",
+    "state": "preparing",
+    "statement": "For H with points and lines indexed modulo seven and incidence i−j ∈ {0,1,3}, every pair of distinct points has a common line and every pair of distinct lines a common point. The only minimum partition of P₃ □ H into 2-distance mutual-visibility sets consists of the point and line sides in each of its three H-layers.",
+    "target": null,
+    "title": "[Formalization] For H with points and lines indexed modulo seven and incidence i−j ∈ {0,1,3}, every pair of distinct points has a common line and every pair of dist… | No DOI | BabuProblem2Refutation.lean, differenceSet, heawoodAdj, product_chi and witness",
     "translations": {}
   }
 ]
