@@ -4642,22 +4642,23 @@
       },
       {
         "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Five labeled address readings obstruct a rational fixed state | No DOI | Issue 7381, comment 7429318163” at exact revisions before choosing a library profile."
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Five labeled address readings obstruct a rational fixed state | No DOI | Appendix J.3.1, A local–global obstruction from five address readings” at exact revisions before choosing a library profile."
       }
     ],
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7429318163"
     ],
     "request": 1533,
     "request_kind": "formalization",
-    "source_digest": "54b9848bda7c1b085489fb347bfb2783c92843781ddeb4890167645560e25380",
+    "source_digest": "5fb53cf3c8d88ef36cc7cbcc5429860d587df7b5925642d027a32a88469ca403",
     "state": "preparing",
     "statement": "",
     "target": null,
-    "title": "[Formalization] Five labeled address readings obstruct a rational fixed state | No DOI | Issue 7381, comment 7429318163",
+    "title": "[Formalization] Five labeled address readings obstruct a rational fixed state | No DOI | Appendix J.3.1, A local–global obstruction from five address readings",
     "translations": {}
   },
   {
@@ -5503,12 +5504,13 @@
       },
       {
         "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Generic completions of a fourth unit column moving on a circle | No DOI | Issue 7381, comments 7430766488, 7430782966 and 7430896178” at exact revisions before choosing a library profile."
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Generic completions of a fourth unit column moving on a circle | No DOI | Appendix J.3.2, Generic completions of a fourth column moving on a circle” at exact revisions before choosing a library profile."
       }
     ],
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7430766488",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7430782966",
@@ -5516,11 +5518,11 @@
     ],
     "request": 1549,
     "request_kind": "formalization",
-    "source_digest": "190caba1486f9d9685f91f714e4cd3d451d5868abe1012b36280299ffdd2ad33",
+    "source_digest": "deb2e6160e313cd27072a232038e4a850b0e87b5abcf68217ba14965ee9fd561",
     "state": "preparing",
     "statement": "",
     "target": null,
-    "title": "[Formalization] Generic completions of a fourth unit column moving on a circle | No DOI | Issue 7381, comments 7430766488, 7430782966 and 7430896178",
+    "title": "[Formalization] Generic completions of a fourth unit column moving on a circle | No DOI | Appendix J.3.2, Generic completions of a fourth column moving on a circle",
     "translations": {}
   },
   {

@@ -212,5 +212,410 @@
     "target": null,
     "title": "[Formalization] Short exact-distance witnesses for arbitrary BPE dictionaries and a cubic token bound for ordered rules",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] NP verification of threshold and exact attainable BPE distances with SLP-compressed ordered dictionaries” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1111.3244v4",
+      "https://arxiv.org/pdf/2611.13061v1#page=14",
+      "https://arxiv.org/pdf/2611.13061v1#page=5",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/3621",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/4274",
+      "https://github.com/the-omega-institute/trureturing-research/issues/475#issuecomment-8126475750"
+    ],
+    "request": 4275,
+    "request_kind": "formalization",
+    "source_digest": "1bf1c5bdab6b2e2e3ca3cae6e7982f7fdfc5c57d4809aa1a0b02855d9e157037",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] NP verification of threshold and exact attainable BPE distances with SLP-compressed ordered dictionaries",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Quadratic state lower bound for right-to-left recognition of Rule 134 image factors at every depth” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-books/blob/7124f720886bfa9c036533d0f016df1855e7a671/books/quantum-geometry/en/appendix-s-s17-rule-134-bounds-and-word-automata.md",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/3652",
+      "https://github.com/the-omega-institute/trureturing-research/issues/476"
+    ],
+    "request": 4276,
+    "request_kind": "formalization",
+    "source_digest": "c3cb2126c52972f52263a0671435766fbe4923fdb39f5bbb3124aa997f74f811",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Quadratic state lower bound for right-to-left recognition of Rule 134 image factors at every depth",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Upper coefficient 1/6 for ordered BPE edit amplification by counting doubling chains” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.13061v1#page=50",
+      "https://doi.org/10.21203/rs.3.rs-4196947/v1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/3621",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/4274",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/4275",
+      "https://github.com/the-omega-institute/trureturing-research/issues/410#issuecomment-8128121022"
+    ],
+    "request": 4277,
+    "request_kind": "formalization",
+    "source_digest": "4b096276b784e69c22d95378b168bb7532b72c239c7549e1a2b6f1ff6edb8bac",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Upper coefficient 1/6 for ordered BPE edit amplification by counting doubling chains",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2511.03847\n- arXiv: https://arxiv.org/abs/2511.03847v1\n- Public source: https://arxiv.org/pdf/2511.03847v1#page=19\n- Source location: §4.3, Remark 3(2), p. 19, refinement of the unnormalized bound\n- Note location: Corollary 2, §2, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, §2, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every positive integer n, min over complex |z−2|≤1 of |Σ_{k=0}^{n−1} z^k| equals n if and only if n≤11. For 2≤n≤11 only z=1 attains it. | DOI:10.48550/arxiv.2511.03847 | §4.3, Remark 3(2), p. 19, refinement of the unnormalized bound” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The lower estimate through 11 has polynomial support. Uniqueness and strict loss for every larger length establish the exact threshold.",
+    "references": [
+      "https://arxiv.org/abs/2511.03847v1",
+      "https://arxiv.org/pdf/2511.03847v1#page=19",
+      "https://doi.org/10.48550/arxiv.2511.03847"
+    ],
+    "request": 4278,
+    "request_kind": "formalization",
+    "source_digest": "1ee97cc56092a1daa89670eb150d54df7a56bd55aa7078b6525b21593d25df83",
+    "state": "preparing",
+    "statement": "For every positive integer n, min over complex |z−2|≤1 of |Σ_{k=0}^{n−1} z^k| equals n if and only if n≤11. For 2≤n≤11 only z=1 attains it.",
+    "target": null,
+    "title": "[Formalization] For every positive integer n, min over complex |z−2|≤1 of |Σ_{k=0}^{n−1} z^k| equals n if and only if n≤11. For 2≤n≤11 only z=1 attains it. | DOI:10.48550/arxiv.2511.03847 | §4.3, Remark 3(2), p. 19, refinement of the unnormalized bound",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2511.03847\n- arXiv: https://arxiv.org/abs/2511.03847v1\n- Public source: https://arxiv.org/pdf/2511.03847v1#page=19\n- Source location: §4.3, Remark 3(2), p. 19, sharpness of the proposed constant\n- Note location: Corollary 3, §3, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, §3, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let m_n=min_{z∈ℂ, |z−2|≤1}|Σ_{k=0}^{n−1} z^k| for positive integers n. As n→∞, m_n=2π+4π³/n+O(n⁻²). The largest real C with m_n≥min(n,C) for eve… | DOI:10.48550/arxiv.2511.03847 | §4.3, Remark 3(2), p. 19, sharpness of the proposed constant” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The expansion gives a rate of convergence and a matching obstruction to every larger constant.",
+    "references": [
+      "https://arxiv.org/abs/2511.03847v1",
+      "https://arxiv.org/pdf/2511.03847v1#page=19",
+      "https://doi.org/10.48550/arxiv.2511.03847"
+    ],
+    "request": 4279,
+    "request_kind": "formalization",
+    "source_digest": "a233695b91a1ac7630969af8eb2e75012600cdef53a57297319c7bd62b43727e",
+    "state": "preparing",
+    "statement": "Let m_n=min_{z∈ℂ, |z−2|≤1}|Σ_{k=0}^{n−1} z^k| for positive integers n. As n→∞, m_n=2π+4π³/n+O(n⁻²). The largest real C with m_n≥min(n,C) for every such n is 2π.",
+    "target": null,
+    "title": "[Formalization] Let m_n=min_{z∈ℂ, |z−2|≤1}|Σ_{k=0}^{n−1} z^k| for positive integers n. As n→∞, m_n=2π+4π³/n+O(n⁻²). The largest real C with m_n≥min(n,C) for eve… | DOI:10.48550/arxiv.2511.03847 | §4.3, Remark 3(2), p. 19, sharpness of the proposed constant",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2511.03847\n- arXiv: https://arxiv.org/abs/2511.03847v1\n- Public source: https://arxiv.org/pdf/2511.03847v1#page=25\n- Source location: §6, p. 25, proposed strengthening of §4.2, Lemma 1, p. 12\n- Note location: Corollary 4, §4, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, §4, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integers n≥1, real x≥x₀≥1 and y∈ℝ, put G_n(z)=Σ_{k=0}^{n−1}z^k. If n≥2 and x>x₀, |G_n(x+iy)|/|G_n(x₀+iy)| ≥ (1+(x−x₀)(x+x₀−2cos(2π/n))/(1+|x₀+i… | DOI:10.48550/arxiv.2511.03847 | §6, p. 25, proposed strengthening of §4.2, Lemma 1, p. 12” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "An explicit growth factor quantifies the monotone comparison and identifies the exceptions to strictness.",
+    "references": [
+      "https://arxiv.org/abs/2511.03847v1",
+      "https://arxiv.org/pdf/2511.03847v1#page=25",
+      "https://doi.org/10.48550/arxiv.2511.03847"
+    ],
+    "request": 4280,
+    "request_kind": "formalization",
+    "source_digest": "ffecd427c3286687441aecc7fee59da0f769314016f3e113aa9c5b196265405b",
+    "state": "preparing",
+    "statement": "For integers n≥1, real x≥x₀≥1 and y∈ℝ, put G_n(z)=Σ_{k=0}^{n−1}z^k. If n≥2 and x>x₀, |G_n(x+iy)|/|G_n(x₀+iy)| ≥ (1+(x−x₀)(x+x₀−2cos(2π/n))/(1+|x₀+iy|)²)^((n−1)/2)>1. The ratio equals 1 if n=1 or x=x₀.",
+    "target": null,
+    "title": "[Formalization] For integers n≥1, real x≥x₀≥1 and y∈ℝ, put G_n(z)=Σ_{k=0}^{n−1}z^k. If n≥2 and x>x₀, |G_n(x+iy)|/|G_n(x₀+iy)| ≥ (1+(x−x₀)(x+x₀−2cos(2π/n))/(1+|x₀+i… | DOI:10.48550/arxiv.2511.03847 | §6, p. 25, proposed strengthening of §4.2, Lemma 1, p. 12",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Define the three maxima at m rules exactly as in Definition 15. Range over arbitrary finite alphabets and ordered dictionaries with nonempty string operands. Count token labels by spelling with unit insertions, deletions and substitutions. Start from letters and repeatedly perform the leftmost merge of the highest-priority applicable rule. Every producer precedes every consumer of its product. Allow redundant rules, repeated syntax and several proposed splits. Treat one arbitrary character edit, one substitution and one prepended character separately. Prove boundedness and attainment for m ≥ 1.\n- [ ] For every such dictionary and one edit, prove the uniform upper bound 10d ≤ m² + 70m + 40. Cover unused rules, zero births, empty suffixes and retirement of a run on one side only. The linked proof tracks variable lengths under self-passes, proves two unequal passes involving the chain between successive births on it, reserves them on a chain with the most births, and counts ordered pairs on the remaining passes. Prove the small-parameter inequalities in Lean as well. An equally strong unconditional proof suffices.\n- [ ] For every m ≥ 5 prove the matching binary lower bounds, at least ceil((m²+5m)/10) under prepending and one more under substitution. Verify the actual ordered rules, token lists and edit distances, including the shared label in the substitution example. Deduce the arbitrary-edit lower bound.\n- [ ] Prove that each of the three maxima divided by m² tends to 1/10. Return merged Lean statements, kernel, registration and required-check evidence to Research. No admitted facts or finite sampling as a substitute for the uniform theorem.\n\n[Request #3621](https://github.com/the-omega-institute/trureturing-requests/issues/3621) concerns length budgets. [#4277](https://github.com/the-omega-institute/trureturing-requests/issues/4277) asks for a one-sided bound with leading coefficient 1/6, sharper for some small m. Neither establishes these limits. Share the ordered-pass and production-tree infrastructure with those efforts. Check [the existing alignment and distance correspondence](https://github.com/the-omega-institute/trureturing/blob/872a5cba144f439110c8b3e652d75407f437c397/D5/S1/Words/ChauveZhangUnaryNeighborhoodRefutation.lean#L30-L85) and its `levenshtein_eq_dlev` theorem before introducing definitions. The optimal linear correction is outside this request.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2611.13061v1#page=34",
+      "https://arxiv.org/pdf/2611.13061v1#page=50",
+      "https://arxiv.org/pdf/2611.13061v1#page=67",
+      "https://doi.org/10.21203/rs.3.rs-4196947/v1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/3621",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/4277",
+      "https://github.com/the-omega-institute/trureturing-research/issues/410#issuecomment-8129293005",
+      "https://github.com/the-omega-institute/trureturing/blob/872a5cba144f439110c8b3e652d75407f437c397/D5/S1/Words/ChauveZhangUnaryNeighborhoodRefutation.lean#L30-L85"
+    ],
+    "request": 4281,
+    "request_kind": "formalization",
+    "source_digest": "ef6f40a045cbc54ed3354018b4f1208de212b0a61a204fb421a6d166a7f95ae8",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact limit 1/10 for all three ordered BPE edit amplification maxima",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Separate arbitrary binary word pairs with O(n^(1/4) log^(21/4) n) DFA states” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.08169v1#S2",
+      "https://arxiv.org/html/2612.13417v1",
+      "https://github.com/GBathie/separating_words_one_fourth",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/3740",
+      "https://github.com/the-omega-institute/trureturing-research/issues/477"
+    ],
+    "request": 4282,
+    "request_kind": "formalization",
+    "source_digest": "822a5d54b21d2d9db5a28c74c432a00c20d8a267771e6313108623ca5be8b709",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Separate arbitrary binary word pairs with O(n^(1/4) log^(21/4) n) DFA states",
+    "translations": {}
   }
 ]
