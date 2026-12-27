@@ -2010,15 +2010,16 @@
     "known_evidence": "",
     "motivation": "distinguish real path-component counts from the existence of representatives over a chosen number field.",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
-      "https://github.com/the-omega-institute/trureturing-books/blob/main/books/quantum-geometry/en/appendix-j-s03-s01-klein64-arithmetic-index.md#prop-klein64-half-retention-field",
+      "https://github.com/the-omega-institute/trureturing-books/blob/main/books/quantum-geometry/en/appendix-j-s03-s01-klein64-arithmetic-index.md#prop-klein64-half-retention-field)",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7424190366",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7424294380",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7424594861"
     ],
     "request": 1484,
     "request_kind": "formalization",
-    "source_digest": "3cabaf191475563610cfdbac0ca4b96a1fa97f2464e552308b14c05361f94d77",
+    "source_digest": "6445511e8e51b4ed690beefe205a6fc1e17abb4370a88b478870db02216d199b",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -2288,13 +2289,14 @@
     "known_evidence": "",
     "motivation": "computing the gcd of the degrees of closed points determines the arithmetic index of every component of the eight-slot half-retention example.",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
-      "https://github.com/the-omega-institute/trureturing-books/blob/main/books/quantum-geometry/en/appendix-j-s03-s01-klein64-arithmetic-index.md#prop-klein64-rank-two-index",
+      "https://github.com/the-omega-institute/trureturing-books/blob/main/books/quantum-geometry/en/appendix-j-s03-s01-klein64-arithmetic-index.md#prop-klein64-rank-two-index)",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7425187888"
     ],
     "request": 1489,
     "request_kind": "formalization",
-    "source_digest": "d9aed2093e8d8c70bd1be269ddce350312edd3388465f4f60027e23a027687af",
+    "source_digest": "8c3ae36556c8b5e5ff1eacb05a09bee52d87d423c9940449e00ecdbfdde1eee4",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -2648,6 +2650,7 @@
     "known_evidence": "searched the frozen state in trureturing and the formalization requests for seven-slot projections, repeated lines, signed stabilizers and constant-diagonal rank-three projections. [The existing three-cycle request](https://github.com/the-omega-institute/trureturing-requests/issues/1483) recovers a rational obstruction on a specific three-cycle fixed locus. It does not cover the two-pair compression, the possible mirror patterns, or the full signed stabilizer. No matching frozen result found.",
     "motivation": "identify the dyadic reduction of any putative rational solution and the entire projective and signed rigidity of the labeled configuration.",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/blob/main/books/quantum-geometry/en/appendix-j-s03-s01-klein64-arithmetic-index.md",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7426033988",
@@ -2657,7 +2660,7 @@
     ],
     "request": 1496,
     "request_kind": "formalization",
-    "source_digest": "f7634d2dac7072ff5752c637a90e655b0c36305e87b0479574db4a7d62728fdf",
+    "source_digest": "2fff4ff827a4fd74f1b9eeee97d31e69a2fb15eaa76d65c671938903d7ae6a89",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -2870,6 +2873,7 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7426116584",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7426221522",
@@ -2877,7 +2881,7 @@
     ],
     "request": 1500,
     "request_kind": "formalization",
-    "source_digest": "7f6cb8150b504ecf6cdb1c55f28643751735b58569675992b6f0e6276a92da6c",
+    "source_digest": "c39918d7e098b7e0ae572719ee5821ee5ac2a1e5d788a0e092cf6bc706282514",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -2973,6 +2977,7 @@
     "known_evidence": "searched the frozen state and formalization requests for rational coherent fixed frames, arithmetic retentions, normalized squaring, dephasing, and constant-diagonal projections. Related [closed-frame request](https://github.com/the-omega-institute/trureturing-requests/issues/1456) and [fields at half retention](https://github.com/the-omega-institute/trureturing-requests/issues/1484) concern the structural equation and fields of representatives, respectively. No matching frozen arithmetic classification found.",
     "motivation": "relate the difference between the two possible counts of half-retention components with rational representatives to a dynamical test at a different retention.",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/blob/main/books/quantum-geometry/en/appendix-j-s03-s01-klein64-arithmetic-index.md",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7426422082",
@@ -2981,7 +2986,7 @@
     ],
     "request": 1502,
     "request_kind": "formalization",
-    "source_digest": "d17eb8c329d8fba7c6f37e4567ae28ea6bcd0dd176dc53be49aa94b2c12c38b9",
+    "source_digest": "cef8c12884b7a029c2689cd5dbe0c7f050fd275a052709e0a8a713f6bff90ef1",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -3074,6 +3079,7 @@
     "known_evidence": "searched the frozen state and requests for rational fixed components, balanced retention, rational representatives and rational-square conditions. [Existing retention request](https://github.com/the-omega-institute/trureturing-requests/issues/1502) decides whether any coherent rational frame exists. It does not decide the representability of each given component. [Half-retention fields](https://github.com/the-omega-institute/trureturing-requests/issues/1484) concerns the special value $c=1/2$.",
     "motivation": "count rationally represented labeled real components and explain why an irrational retention constrains how masses of distinct blocks can be combined.",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/blob/main/books/quantum-geometry/en/appendix-j-s03-s01-klein64-arithmetic-index.md",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7426608733",
@@ -3082,7 +3088,7 @@
     ],
     "request": 1504,
     "request_kind": "formalization",
-    "source_digest": "310cb22045f29b24d3767a9e6bfe71fa34d8fd28e9e923e2e214567aced6ded9",
+    "source_digest": "f9399ba5fdc1a685ca66876588bee99069057792de68ec50a2b785e35c319e7f",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -3183,12 +3189,13 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7426771064"
     ],
     "request": 1506,
     "request_kind": "formalization",
-    "source_digest": "48985dc417e426c4d33d46f1bfb4c285d2f3e18007bfc665fed0c70bece9d916",
+    "source_digest": "2693d0abfb852b98bb7b4a21817a6b29412aef38aa4d1c6a6092fb5ed463bb71",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -3339,6 +3346,7 @@
     "known_evidence": "searched the frozen state and formalization requests for seven-slot frame shells, fixed ternary norms, local solubility, Lang–Weil, and adelic frames. The [size-spectrum request](https://github.com/the-omega-institute/trureturing-requests/issues/1506) concerns integer frames on the $4032$ shell. [Local witnesses on a symmetric projection locus](https://github.com/the-omega-institute/trureturing-requests/issues/1483) allow the ternary metric to vary. Neither statement fixes this metric and norm for all completions.",
     "motivation": "distinguish the seven-slot obstruction at squared length $4032$ from the different fixed length $4827$, where every completion permits the same metric and squared norm.",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/blob/main/books/quantum-geometry/en/appendix-j-s03-s02-ternary-integer-tight-frames.md",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7426927515",
@@ -3350,7 +3358,7 @@
     ],
     "request": 1509,
     "request_kind": "formalization",
-    "source_digest": "28002c4740fbd431cfce89c90bc82747bcffcc917fe6a97d3d4fd5c5b8798b9a",
+    "source_digest": "51bd4510e033e96442bfef0fa51690d925c347f6392f08124f6b30d116e1c960",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -3780,12 +3788,13 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7427731551"
     ],
     "request": 1517,
     "request_kind": "formalization",
-    "source_digest": "09de04b4f7f315871f576a849c58aea5fde6141db58726adeed71c70201ccaff",
+    "source_digest": "23740b88c2f7840577fcab19f4b64181a75164288c8fcc0c6e5a6e9b05703153",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -3939,12 +3948,13 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7428177265"
     ],
     "request": 1520,
     "request_kind": "formalization",
-    "source_digest": "08657e83e16e1ba96905224f2c69b06eebcf9963928dd7ad4e67ea60025157e1",
+    "source_digest": "c439741de20d9309ec9ce40d39c350dfe3896aed1825ea1344333d21d22eddf1",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -4366,13 +4376,14 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7428809250",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7428904496"
     ],
     "request": 1528,
     "request_kind": "formalization",
-    "source_digest": "a9ee947cad48f3c63dbe322a861c090f2fa3f17f026271261c9a8c7db0cf5dbe",
+    "source_digest": "b5f86e8cb4fe9a8762a87c2c97a8668cfe7b3ab434a0d6e66e69172c65c1201c",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -5168,23 +5179,24 @@
       },
       {
         "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Genus-five determinant cover and fixed states from four-cycle readings | No DOI | Issue 7381, comment 7430605198” at exact revisions before choosing a library profile."
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Genus-five determinant cover and fixed states from four-cycle readings | No DOI | Appendix J.3.2, Four-cycle readings and the genus-five determinant curve” at exact revisions before choosing a library profile."
       }
     ],
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7428923752",
       "https://github.com/the-omega-institute/trureturing-books/issues/7381#issuecomment-7430605198"
     ],
     "request": 1543,
     "request_kind": "formalization",
-    "source_digest": "6bff36305dd6deb8dd7a3ab22ac55b137fa00ef348109036324518fe48076f8f",
+    "source_digest": "a1d54aad96e31ce99a197bbc65b53416445ef006f524f76fa4ce11d47dbecee8",
     "state": "preparing",
     "statement": "",
     "target": null,
-    "title": "[Formalization] Genus-five determinant cover and fixed states from four-cycle readings | No DOI | Issue 7381, comment 7430605198",
+    "title": "[Formalization] Genus-five determinant cover and fixed states from four-cycle readings | No DOI | Appendix J.3.2, Four-cycle readings and the genus-five determinant curve",
     "translations": {}
   },
   {
@@ -6959,13 +6971,14 @@
     "known_evidence": "at the book pin d88b530b95e8551898fe614562c01b31faf13202, searched the frozen quantum modules and their source for Klein64, Octarcon, 7884, decomposable frames, tetrahedral addresses and rational readouts. The earlier request [#1519](https://github.com/the-omega-institute/trureturing-requests/issues/1519) counts fixed frames over one full squared table. This result counts full rational tables over partial readings and bounds simultaneous matches.",
     "motivation": "exclude every seven-slot tight frame containing an orthonormal triple from the search for a globally rational completion preserving two or more original addresses.",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7798#issuecomment-7434207904",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1519"
     ],
     "request": 1576,
     "request_kind": "formalization",
-    "source_digest": "6ef4fb2c4f271e42c8b9b3d4dfb36dcc64185769de9475ef34701c906266bd8a",
+    "source_digest": "d3dc3bc7504bab7296d08f0ac0faa33959ed56c9cb3e2b1d87f6e7f514fce4d4",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -7110,13 +7123,14 @@
     "known_evidence": "At the book pin d88b530b95e8551898fe614562c01b31faf13202 and upstream dev, searched frozen paths and D5 quantum digests for disjoint or three orthogonal pairs, rational seven-slot frames and denominator spectra. QutritRankOneMicOrthogonalPairs is about a rank-one nine-outcome MIC. Request #1576 concerns an orthonormal triple in a decomposable frame. Neither gives the rational projective parameters and denominator classification for three disjoint pairs.",
     "motivation": "Classify the squared-overlap tables containing a matching of size three in their orthogonality graph, and determine whether they can preserve any of the six original squared readings.",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7798#issuecomment-7434368075",
       "https://github.com/the-omega-institute/trureturing-books/issues/7798#issuecomment-7434389425"
     ],
     "request": 1579,
     "request_kind": "formalization",
-    "source_digest": "d052f8c19540a188a8a0cbf5ecf7ac90eeae833654c9bb9b3ac301de4e65cc89",
+    "source_digest": "d1fccd335af30d59157415c65c2abee457d2ff67010c1600edd35d46c3c5174c",
     "state": "preparing",
     "statement": "For seven unit vectors in real three-space with frame operator 7I/3, prescribe three disjoint orthogonal pairs and the remaining singleton. After a common orthogonal change of coordinates, signs and cyclic choice, all squared Gram entries are rational exactly when the choices of one ray in each of the three forced planes are the three independent projective rational parameters (u:v) described in the proof. Include (1:0) and partner (−v:15u). With N=v²+15u² the central square is 4v²/(9N), and the successive-plane square for (u:v),(t:w) is (vw+15uw−15vt−45ut)²/(36N(u,v)N(t,w)). Across this family the primes in the reduced denominators of the squared Gram entries are exactly 3 and those splitting in Q(√−15). The maximal exponent at 3 is two and at each split prime there is no upper bound. The 73-adic valuation excludes all six designated 7884 values at each of the four spectral ratios. [Full source proof and executable rational reconstruction](https://github.com/the-omega-institute/trureturing-books/issues/7798#issuecomment-7434368075).",
     "target": null,
@@ -7215,6 +7229,7 @@
     "known_evidence": "Checked pinned commit d88b530b95e8551898fe614562c01b31faf13202 and upstream dev for tight frames, four orthogonal neighbors, squared readouts, and zero-edge graphs. The two-sheet and symmetry modules cover different results. Requests #1519 and #1579 record general readout normalization and the three disjoint orthogonal pairs, respectively. No matching frozen statement or prior request for the four-neighbor theorem was found.",
     "motivation": "",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7798#issuecomment-7434438136",
       "https://github.com/the-omega-institute/trureturing-books/issues/7798#issuecomment-7434456611",
@@ -7223,7 +7238,7 @@
     ],
     "request": 1581,
     "request_kind": "formalization",
-    "source_digest": "26c5222b5452eaa3f1c49f82b12d2b405b83e1da80ef7b19cac1a66340ac0535",
+    "source_digest": "8e97e608ed30b7d032c1102a30c215ad65e16b7f1e279e46df5d4f3281919db8",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -7423,12 +7438,13 @@
     "known_evidence": "searched the frozen quantum and tight-frame modules for rational frame completions, ordered directions, tables, torsion and four anchors. The related request #1520 counts rational unit-vector completions. Request #1543 treats the determinant cover for prescribed four-cycle readings. Neither supplies these labeled squared-table counts.",
     "motivation": "determine how many rational tables one admissible anchor can contribute, before counting solutions to a specified four-address problem.",
     "references": [
+      "https://claude.ai/code",
       "https://github.com/the-omega-institute/trureturing-books",
       "https://github.com/the-omega-institute/trureturing-books/issues/7798#issuecomment-7434929227"
     ],
     "request": 1585,
     "request_kind": "formalization",
-    "source_digest": "119a6ec3dbe7406d853b2f50e5abb28bb1d5eb6d7048df1f135cdcd100e8a4a4",
+    "source_digest": "f4f3b36c30d33da5de60d1112dbab10afb67e5afe2420c616b1422ee96d1f164",
     "state": "preparing",
     "statement": "",
     "target": null,

@@ -1,0 +1,165 @@
+[
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] At $T=N/4+s$, given any $S$-gate sorter with $N$ output references correct on $P(N,T)$, construct **one** circuit on $n+m$ inputs with $n$ outputs and at most $S+N$ gates. For every binary data word $x$ of length $n$ and mask $z$ of length $m$, output $x_{(i+|z|_1)\\bmod n}$ at each zero-based index $i<n$. Prove the encoding satisfies the promise, the fixed output projection is correct and the compiled circuit obeys the actual gate and wire semantics of `run474`, including default-zero reads.\n- [ ] For **every** sequence $0\\le m(n)\\le n$ with $m(n)=o(n)$, prove that for all sufficiently large $n$ at $T=N/2-s$ there are no maps $E,D$ satisfying\n  $$E(x,z)\\in P(N,T),\\qquad D(\\operatorname{stable474}(E(x,z)),z)=\\operatorname{rotL}(x,|z|_1)$$\n  for all such $x,z$. Allow arbitrary maps depending on the lengths, unlimited computation and access to the mask at decoding. The decoder receives no other information about $x$. Include sequences that vanish on a subsequence.",
+    "motivation": "",
+    "references": [
+      "https://github.com/lean4human/L4H-20261215-200132-4B9C-LinearSizeCircuitsForStableTernarySorting/blob/ebc4a8dc67eb60e697f997b7723dccfe2ddac845/lean/targets/proposition/Target.lean",
+      "https://github.com/lean4human/L4H-20261215-200132-4B9C-LinearSizeCircuitsForStableTernarySorting/issues/2#issuecomment-7751152300",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2911",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/4270",
+      "https://github.com/the-omega-institute/trureturing-research/issues/236",
+      "https://github.com/the-omega-institute/trureturing-research/issues/471",
+      "https://github.com/the-omega-institute/trureturing-research/issues/472",
+      "https://github.com/the-omega-institute/trureturing/blob/f6021172dcafdb9041803cf2fe9d7c8371fa9066/D5/S3/Combinatorics/AutomataCircuits/PromisedRotation.lean",
+      "https://github.com/the-omega-institute/trureturing/pull/46558"
+    ],
+    "request": 4271,
+    "request_kind": "formalization",
+    "source_digest": "6f7b5b6d341ce061dd587bd9ae1637e4be55d8b866928c80163e649f910d03d4",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Variable rotation near quarter density and an output-only obstruction near half density under width-four constraints",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Prove the model equivalence. Require adversary-independent output on every ordered pair, value 1 on each diagonal pair, and value 0 in at least one direction for distinct labels. Deduce the eight diagonal symbols $S_{ab}=(s_a,s_b)$, $A_a=(s_a,r_a)$, $B_b=(r_b,s_b)$ for bits $a,b$, with Alice first. In a directed cross use Alice's action from the first label and Bob's from the second. A silence means two listeners. A mismatch means one sender and one listener expecting the other bit. Prove both directions of the criterion: every directed cross containing silence has a mismatch, and each distinct pair has a mismatch in at least one direction. Include injectivity of label words and the converse construction of a protocol from compatible words.\n- [ ] Prove that every such family has at most ten labels. Exclude an eleven-element subfamily by a kernel-checked finite argument covering all possibilities. If using symmetry reduction, prove coverage and compatibility preservation. If using a certificate, include its replay data or a reproducible generator, a proved sound checker and a kernel-verified successful check on the actual instance.\n- [ ] Exhibit ten distinct compatible words and verify the resulting protocol against the model. Number symbols from zero in the order $S_{00},S_{01},S_{10},S_{11},A_0,A_1,B_0,B_1$. Append either 4 or 5 to each of $(0,4),(2,5),(4,2),(5,0),(7,7)$.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2612.14026v1",
+      "https://arxiv.org/html/2612.14026v1#S4",
+      "https://arxiv.org/html/2612.14026v1#S5",
+      "https://github.com/lean4human/L4H-20261222-110425-9F5D-DepthThreeThresholdForHalfDuplexCommunicationComplexity/pull/2",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/2940",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/3759",
+      "https://github.com/the-omega-institute/trureturing-research/issues/237",
+      "https://github.com/the-omega-institute/trureturing-research/issues/473"
+    ],
+    "request": 4272,
+    "request_kind": "formalization",
+    "source_digest": "6f55db0c49e760f357205686dd5cfdcc6450ab88117d60543af570918e21936f",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact three-round capacity of fixed-action half-duplex fooling families with exact checks",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "- [ ] Define the actual finishing probabilities and prove the one-coordinate comparison. Show agreement in the unweighted case with the sum of the DA36 tour probabilities over each cell. Use the common base walk and exit tests to establish monotonicity, the finite witness lower bound $c\\delta$ for every other cell containing a noncut vertex distinct from $x$, and the own-cell loss bound $L\\delta$ with the explicit constants in the proof. Do not assume these comparison laws.\n- [ ] With an anchor and binary templates and switches, recover all switches in at most $k$ forward row queries. Include robustness to strict coordinate error below $(n-1)^{-(2n-4)}/(4k)$ on both sides.\n- [ ] With an anchor, prove contraction of the clipped iteration in the sum norm with factor $1-c/L$, exact recovery and the fixed-point error estimate $\\|y-p(\\theta)\\|_1/c$. Query counts charge each forward row as one call.\n- [ ] Without an anchor, prove the strictly same-direction condition for distinct equal observations, the continuous nonuniqueness for $k\\ge2$ and the one-block star exception. Include the $C_4,K_4$ boundary for binary switches.\n\nCheck existing declarations first. The cited DA36 target supplies definitions for comparison. Its [support argument](https://github.com/lean4human/L4H-20261225-212907-DA36-WeissFinishingMatrixCollision/issues/2) explains why a cut vertex cannot finish last. The [single-edge result](https://github.com/lean4human/L4H-20261225-212907-DA36-WeissFinishingMatrixCollision/issues/2#issuecomment-8100763913) has different hypotheses and uses the full matrix. Use the sum norm explicitly, since a plain finite function space can carry the sup norm.\n\nThe replay checks a two-block grid, both directions of change, and a star with a connected template. Pass Lean and repository checks without placeholders or extra axioms. Return merged proofs and kernel evidence to both threads.",
+    "motivation": "",
+    "references": [
+      "https://github.com/lean4human/L4H-20261225-212907-DA36-WeissFinishingMatrixCollision/blob/73f3215c87b4a035dd7c85419c8e5f931cc37e50/lean/targets/proposition/Target.lean",
+      "https://github.com/lean4human/L4H-20261225-212907-DA36-WeissFinishingMatrixCollision/issues/2",
+      "https://github.com/lean4human/L4H-20261225-212907-DA36-WeissFinishingMatrixCollision/issues/2#issuecomment-8100763913",
+      "https://github.com/the-omega-institute/trureturing-research/issues/474",
+      "https://mathoverflow.net/questions/519774"
+    ],
+    "request": 4273,
+    "request_kind": "formalization",
+    "source_digest": "cc75bcf16d3cd6156df7285bb5505355d832a1259066de7cdfd712db9a29d50d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Recover twin-block conductances from last-visit probabilities and decode binary switches in k row queries",
+    "translations": {}
+  }
+]
