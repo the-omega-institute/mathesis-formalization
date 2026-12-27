@@ -6505,5 +6505,251 @@
     "target": null,
     "title": "[Formalization] Sharp binary leaf counts and odd-size private words for ideal DFA decomposition",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.00406v1\n- Public source: https://arxiv.org/pdf/2612.00406v1\n- Source location: §2.2, Remark 2.11, p. 12 and Appendix C, p. 37 (underlying family)\n- Note location: Corollary 2, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, p. 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over R=𝔽₂[x±¹,y±¹] let H:R^q→R^m be R-linear with finite ranks, 0≠f∈R, Hp=fe, e∉im H. For integers r≥0 set n=2^r, E_r=f^(n−1)p and t=|supp f|. Weight counts labe… | No DOI | §2.2, Remark 2.11, p. 12 and Appendix C, p. 37 (underlying family)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Counts disjoint path segments for all blocks and realizes equality.",
+    "references": [
+      "https://arxiv.org/abs/2612.00406v1",
+      "https://arxiv.org/pdf/2612.00406v1"
+    ],
+    "request": 4263,
+    "request_kind": "formalization",
+    "source_digest": "2b64fc52967d7609c34f7f7fd5eb92bbcb70e654a7caca75247e5c27f3d19a8a",
+    "state": "preparing",
+    "statement": "Over R=𝔽₂[x±¹,y±¹] let H:R^q→R^m be R-linear with finite ranks, 0≠f∈R, Hp=fe, e∉im H. For integers r≥0 set n=2^r, E_r=f^(n−1)p and t=|supp f|. Weight counts labelled nonzero coefficients. Let D be the spatial sup diameter of e, L the maximum of 1 and the spatial sup diameters of nonzero columns of H. For n>D and g=ceil((n−D)/L), every Q with HQ=f^n e satisfies wt(Q)≥t floor(g/2)+(g mod 2). For every even t≥2 and r≥1 equality holds with H=1+x, e=1, f=Σ_{i=0}^{t−1}x^i, p=f/(1+x) and Q=f^n/(1+x).",
+    "target": null,
+    "title": "[Formalization] Over R=𝔽₂[x±¹,y±¹] let H:R^q→R^m be R-linear with finite ranks, 0≠f∈R, Hp=fe, e∉im H. For integers r≥0 set n=2^r, E_r=f^(n−1)p and t=|supp f|. Weight counts labe… | No DOI | §2.2, Remark 2.11, p. 12 and Appendix C, p. 37 (underlying family)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.00406v1\n- Public source: https://arxiv.org/pdf/2612.00406v1\n- Source location: §2.2, Remark 2.11, p. 12 and Appendix C, p. 37 (underlying family)\n- Note location: A polynomial argument for the explicit family, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For A polynomial argument for the explicit family, p. 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over R=𝔽₂[x±¹,y±¹] let H:R^q→R^m be R-linear with finite ranks, 0≠f∈R, Hp=fe, e∉im H. For integers r≥0 set n=2^r, E_r=f^(n−1)p and t=|supp f|. Weight counts labe… | No DOI | §2.2, Remark 2.11, p. 12 and Appendix C, p. 37 (underlying family)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects Mattarei’s univariate theorem to the Laurent witness with an explicit constant.",
+    "references": [
+      "https://arxiv.org/abs/2612.00406v1",
+      "https://arxiv.org/pdf/2612.00406v1"
+    ],
+    "request": 4264,
+    "request_kind": "formalization",
+    "source_digest": "d6c85f9ef739043862c4796c71def123b6b7721cb29a4292fd3d138eaf94d276",
+    "state": "preparing",
+    "statement": "Over R=𝔽₂[x±¹,y±¹] let H:R^q→R^m be R-linear with finite ranks, 0≠f∈R, Hp=fe, e∉im H. For integers r≥0 set n=2^r, E_r=f^(n−1)p and t=|supp f|. Weight counts labelled nonzero coefficients. Some component p_i lacks a factor of f to full multiplicity. Choose such an irreducible factor with multiplicities M and M−d in f and p_i respectively, d>0. After choosing the variable in which it is nonconstant up to Laurent units, let h be the multiplicity of one of its nonzero roots over the algebraic closure of the other variable’s fraction field. For n>hd, wt(E_r)≥2^(r−s₂(hd−1)), where s₂ counts binary ones.",
+    "target": null,
+    "title": "[Formalization] Over R=𝔽₂[x±¹,y±¹] let H:R^q→R^m be R-linear with finite ranks, 0≠f∈R, Hp=fe, e∉im H. For integers r≥0 set n=2^r, E_r=f^(n−1)p and t=|supp f|. Weight counts labe… | No DOI | §2.2, Remark 2.11, p. 12 and Appendix C, p. 37 (underlying family)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.00406v1\n- Public source: https://arxiv.org/pdf/2612.00406v1\n- Source location: Appendix C, step 1, p. 37\n- Note location: Energy and size, p. 3, first paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Energy and size, p. 3, first paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over R=𝔽₂[x±¹,y±¹] let H:R^q→R^m be R-linear with finite ranks, 0≠f∈R, Hp=fe, e∉im H. For integers r≥0 set n=2^r, E_r=f^(n−1)p and t=|supp f|. Weight counts labelled nonzero coefficients. For all r, wt(… | No DOI | Appendix C, step 1, p. 37” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Corrects the early energy equality while preserving the uniform bound.",
+    "references": [
+      "https://arxiv.org/abs/2612.00406v1",
+      "https://arxiv.org/pdf/2612.00406v1"
+    ],
+    "request": 4265,
+    "request_kind": "formalization",
+    "source_digest": "4f9390b11239f8db6b56159fad608307d445f09904dcf7eb8f366e4e2a728b04",
+    "state": "preparing",
+    "statement": "Over R=𝔽₂[x±¹,y±¹] let H:R^q→R^m be R-linear with finite ranks, 0≠f∈R, Hp=fe, e∉im H. For integers r≥0 set n=2^r, E_r=f^(n−1)p and t=|supp f|. Weight counts labelled nonzero coefficients. For all r, wt(HE_r)≤t wt(e). For multiplication by H=f=1+x and p=e=1+x+x² this weight is 2 at r=0, 4 at r=1 and 6 thereafter.",
+    "target": null,
+    "title": "[Formalization] Over R=𝔽₂[x±¹,y±¹] let H:R^q→R^m be R-linear with finite ranks, 0≠f∈R, Hp=fe, e∉im H. For integers r≥0 set n=2^r, E_r=f^(n−1)p and t=|supp f|. Weight counts labelled nonzero coefficients. For all r, wt(… | No DOI | Appendix C, step 1, p. 37",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.00406v1\n- Public source: https://arxiv.org/pdf/2612.00406v1\n- Source location: Proposition 2.10, p. 12 and Appendix C, steps 2–4, pp. 37–38\n- Note location: Energy and size, p. 3, second paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Energy and size, p. 3, second paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over R=𝔽₂[x±¹,y±¹] let H:R^q→R^m be R-linear with finite ranks, 0≠f∈R, Hp=fe, e∉im H. For integers r≥0 set n=2^r, E_r=f^(n−1)p and t=|supp f|. Weight counts labelled n… | No DOI | Proposition 2.10, p. 12 and Appendix C, steps 2–4, pp. 37–38” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates the support and barrier claims from the formal bit-weight estimate.",
+    "references": [
+      "https://arxiv.org/abs/2612.00406v1",
+      "https://arxiv.org/pdf/2612.00406v1"
+    ],
+    "request": 4266,
+    "request_kind": "formalization",
+    "source_digest": "c4ef6addeb6c679ed29638caf6289ef50b24e2992c99852f42630004b4683401",
+    "state": "preparing",
+    "statement": "Over R=𝔽₂[x±¹,y±¹] let H:R^q→R^m be R-linear with finite ranks, 0≠f∈R, Hp=fe, e∉im H. For integers r≥0 set n=2^r, E_r=f^(n−1)p and t=|supp f|. Weight counts labelled nonzero coefficients. Let U=supp f, S the sites of e and D=diam∞ S. For n>D, the Euclidean diameter d_r of HE_r satisfies n−D≤d_r≤n diam₂ U+diam₂ S, so d_r=Θ(n). E_(r+1) is the sum of translates of E_r by nu for u∈U. The minimum peak syndrome weight Δ_r along single-bit paths from zero to E_r satisfies Δ_(r+1)≤Δ_r+(t−1)t wt(e), hence Δ_r=O(r)=O(log d_r).",
+    "target": null,
+    "title": "[Formalization] Over R=𝔽₂[x±¹,y±¹] let H:R^q→R^m be R-linear with finite ranks, 0≠f∈R, Hp=fe, e∉im H. For integers r≥0 set n=2^r, E_r=f^(n−1)p and t=|supp f|. Weight counts labelled n… | No DOI | Proposition 2.10, p. 12 and Appendix C, steps 2–4, pp. 37–38",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.00406v1\n- Public source: https://arxiv.org/pdf/2612.00406v1\n- Source location: §2.2, Remark 2.11, p. 12 and Appendix C, p. 37 (underlying family)\n- Note location: Theorem 3, pp. 3–4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 3, pp. 3–4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over R=𝔽₂[x±¹,y±¹] let H:R^q→R^m be R-linear with finite ranks, 0≠f∈R, Hp=fe, e∉im H. For integers r≥0 set n=2^r, E_r=f^(n−1)p and t=|supp f|. Weight counts labe… | No DOI | §2.2, Remark 2.11, p. 12 and Appendix C, p. 37 (underlying family)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives a common order over all levels without assuming primitivity.",
+    "references": [
+      "https://arxiv.org/abs/2612.00406v1",
+      "https://arxiv.org/pdf/2612.00406v1"
+    ],
+    "request": 4267,
+    "request_kind": "formalization",
+    "source_digest": "0b3a349b5ede5de1c84145b90e1e52ea15966465476e1460eaeb0bd1f8e9616c",
+    "state": "preparing",
+    "statement": "Over R=𝔽₂[x±¹,y±¹] let H:R^q→R^m be R-linear with finite ranks, 0≠f∈R, Hp=fe, e∉im H. For integers r≥0 set n=2^r, E_r=f^(n−1)p and t=|supp f|. Weight counts labelled nonzero coefficients. On the nonzero states reachable from p by the four sections T_ε taking the coefficients of fb at 2z+ε to z, let A_bc count sections taking b to c. This set is finite, wt(E_r)=(A^r w)_p for w_b=wt(b), and wt(E_r)=Θ(r^k λ^r), where λ=ρ(A) lies in [2,min(t,4)] and k+1 is the maximal peripheral Jordan block size. Thus wt(E_r)^(1/r) tends to λ.",
+    "target": null,
+    "title": "[Formalization] Over R=𝔽₂[x±¹,y±¹] let H:R^q→R^m be R-linear with finite ranks, 0≠f∈R, Hp=fe, e∉im H. For integers r≥0 set n=2^r, E_r=f^(n−1)p and t=|supp f|. Weight counts labe… | No DOI | §2.2, Remark 2.11, p. 12 and Appendix C, p. 37 (underlying family)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2612.00406v1\n- Public source: https://arxiv.org/pdf/2612.00406v1\n- Source location: Example 2.12, p. 12 (middle case) and Appendix C, p. 37\n- Note location: Three exact rates, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Three exact rates, p. 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Over the binary Laurent ring in x,y, for scalar H=f and p=e=1 with f respectively 1+x, 1+x+y and (1+x)(1+y), e lies outside im H and wt(f^(2^r−1)) is respectively 2^r, 3^r … | No DOI | Example 2.12, p. 12 (middle case) and Appendix C, p. 37” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Verifies the known examples at and between the two extreme rates.",
+    "references": [
+      "https://arxiv.org/abs/2612.00406v1",
+      "https://arxiv.org/pdf/2612.00406v1"
+    ],
+    "request": 4268,
+    "request_kind": "formalization",
+    "source_digest": "685119a98cfbd2627bc7dfe80295ed43d733e41e59cd818a52566f4e74b44166",
+    "state": "preparing",
+    "statement": "Over the binary Laurent ring in x,y, for scalar H=f and p=e=1 with f respectively 1+x, 1+x+y and (1+x)(1+y), e lies outside im H and wt(f^(2^r−1)) is respectively 2^r, 3^r and 4^r for every integer r≥0.",
+    "target": null,
+    "title": "[Formalization] Over the binary Laurent ring in x,y, for scalar H=f and p=e=1 with f respectively 1+x, 1+x+y and (1+x)(1+y), e lies outside im H and wt(f^(2^r−1)) is respectively 2^r, 3^r … | No DOI | Example 2.12, p. 12 (middle case) and Appendix C, p. 37",
+    "translations": {}
   }
 ]
