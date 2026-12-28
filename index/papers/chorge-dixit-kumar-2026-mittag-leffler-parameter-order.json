@@ -1,0 +1,128 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "267d35eeeb8c68edb84e56d9855b87106317b93d",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/267d35eeeb8c68edb84e56d9855b87106317b93d/D5/S3/Analytic/Asymptotics/MittagLefflerParameterGrowth.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chorge-dixit-kumar-2026-mittag-leffler-parameter-order:4:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "267d35eeeb8c68edb84e56d9855b87106317b93d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/267d35eeeb8c68edb84e56d9855b87106317b93d/D5/S3/Analytic/Asymptotics/MittagLefflerParameterGrowth.lean"
+        },
+        "lineage": "collected:chorge-dixit-kumar-2026-mittag-leffler-parameter-order:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chorge-dixit-kumar-2026-mittag-leffler-parameter-order",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Fix $a=\\sigma+i\\tau$ with $\\sigma=\\Re a>0$, $\\tau=\\Im a$ and $R>0$.\nLet $G(b)=1/\\Gamma(b)$, continued by zero at the nonpositive integers,\nand $M_f(r)=\\max_{|b|\\le r}|f(b)|$. For each $z\\in\\mathbb C$ the series\n$F(b)=E_{a,b}(z)=\\sum_{n\\ge0}z^nG(b+na)$ defines an entire function of $b$.\nUniformly for $|z|\\le R$, as $r\\to\\infty$,\n\\begin{equation}\n \\frac{r^\\sigma M_{F-G}(r)}{M_G(r)}\n = |z|e^{\\pi|\\tau|}\\left(1-\\frac{\\pi|\\tau|}{\\log r}\n +O_{a,R}((\\log r)^{-2})\\right),\\quad\n \\frac{M_F(r)}{M_G(r)}=1+O_{a,R}(r^{-\\sigma}).\n\\end{equation}\nIn particular,\n\\[\n \\log M_F(r)=r\\log r-r+O_{a,R}(r/\\log r),\\qquad\n \\lim_{r\\to\\infty}\\frac{\\log\\log M_F(r)}{\\log r}=1,\\quad\n \\lim_{r\\to\\infty}\\frac{\\log M_F(r)}r=+\\infty.\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Order one in the Mittag-Leffler parameter problem of Chorge, Dixit and Kumar",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 4,
+        "work": "chorge-dixit-kumar-2026-mittag-leffler-parameter-order"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:chorge-dixit-kumar-2026-mittag-leffler-parameter-order:4:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "267d35eeeb8c68edb84e56d9855b87106317b93d",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/267d35eeeb8c68edb84e56d9855b87106317b93d/D5/S3/Analytic/Asymptotics/MittagLefflerParameterGrowth.lean"
+        },
+        "lineage": "collected:chorge-dixit-kumar-2026-mittag-leffler-parameter-order:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "chorge-dixit-kumar-2026-mittag-leffler-parameter-order",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For any fixed $z,c\\in\\mathbb C$ and $\\Re a>0$, write\n$E_{a,c+h}(z)=\\sum_{n\\ge0}d_n h^n/n!$. Then\n$\\limsup_{n\\to\\infty}|d_n|^{1/n}/\\log n=1$.\nFor $a=2,c=1$ and $z>0$, these are the coefficients\n$d_n=a_n(z)$ of \\cite[p.~6, (1.22)]{cdk}.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Order one in the Mittag-Leffler parameter problem of Chorge, Dixit and Kumar",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 4,
+        "work": "chorge-dixit-kumar-2026-mittag-leffler-parameter-order"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Order one in the Mittag-Leffler parameter problem of Chorge, Dixit and Kumar",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 4,
+  "work": "chorge-dixit-kumar-2026-mittag-leffler-parameter-order"
+}

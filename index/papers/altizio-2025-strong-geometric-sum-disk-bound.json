@@ -1,0 +1,222 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "4df6b4937b9bb97ca54014f7b17c21f9aa2d8005",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/4df6b4937b9bb97ca54014f7b17c21f9aa2d8005/D5/S3/Zeros/AltizioStrongDiskBound.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:altizio-2025-strong-geometric-sum-disk-bound:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "4df6b4937b9bb97ca54014f7b17c21f9aa2d8005",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/4df6b4937b9bb97ca54014f7b17c21f9aa2d8005/D5/S3/Zeros/AltizioStrongDiskBound.lean"
+        },
+        "lineage": "collected:altizio-2025-strong-geometric-sum-disk-bound:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "altizio-2025-strong-geometric-sum-disk-bound",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For every positive integer $n$ and every complex number $z$ with $|z-2|\\le1$,\n\\[\n  \\left|\\sum_{k=0}^{n-1}z^k\\right|\\ge\\min(n,2\\pi).\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the geometric sum conjecture in Altizio's Remark 3(2)",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "altizio-2025-strong-geometric-sum-disk-bound"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:altizio-2025-strong-geometric-sum-disk-bound:2:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "4df6b4937b9bb97ca54014f7b17c21f9aa2d8005",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/4df6b4937b9bb97ca54014f7b17c21f9aa2d8005/D5/S3/Zeros/AltizioStrongDiskBound.lean"
+        },
+        "lineage": "collected:altizio-2025-strong-geometric-sum-disk-bound:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "altizio-2025-strong-geometric-sum-disk-bound",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For a positive integer $n$, the minimum of\n$|1+z+\\cdots+z^{n-1}|$ on $|z-2|\\le1$ equals $n$ if and only if\n$n\\le11$. For $2\\le n\\le11$, only $z=1$ attains it.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the geometric sum conjecture in Altizio's Remark 3(2)",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "altizio-2025-strong-geometric-sum-disk-bound"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:altizio-2025-strong-geometric-sum-disk-bound:2:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "4df6b4937b9bb97ca54014f7b17c21f9aa2d8005",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/4df6b4937b9bb97ca54014f7b17c21f9aa2d8005/D5/S3/Zeros/AltizioStrongDiskBound.lean"
+        },
+        "lineage": "collected:altizio-2025-strong-geometric-sum-disk-bound:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "altizio-2025-strong-geometric-sum-disk-bound",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For each positive integer $n$, let\n$m_n=\\min_{z\\in\\mathbb C,\\ |z-2|\\le1}|1+z+\\cdots+z^{n-1}|$.\nAs $n\\to\\infty$,\n\\[\n   m_n=2\\pi+\\frac{4\\pi^3}{n}+O(n^{-2}).\n\\]\nIn particular, $2\\pi$ is the largest constant $C$ for which\n$m_n\\ge\\min(n,C)$ for all positive integers $n$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the geometric sum conjecture in Altizio's Remark 3(2)",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "altizio-2025-strong-geometric-sum-disk-bound"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:altizio-2025-strong-geometric-sum-disk-bound:2:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "4df6b4937b9bb97ca54014f7b17c21f9aa2d8005",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/4df6b4937b9bb97ca54014f7b17c21f9aa2d8005/D5/S3/Zeros/AltizioStrongDiskBound.lean"
+        },
+        "lineage": "collected:altizio-2025-strong-geometric-sum-disk-bound:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "altizio-2025-strong-geometric-sum-disk-bound",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $n\\ge2$ be an integer, let $x>x_0\\ge1$ and $y$ be real, and put\n$G_n(z)=\\sum_{k=0}^{n-1}z^k$ for $z\\in\\mathbb C$. Then\n\\[\n \\frac{|G_n(x+iy)|}{|G_n(x_0+iy)|}\n \\ge\n \\left(1+\\frac{(x-x_0)(x+x_0-2\\cos(2\\pi/n))}\n                    {(1+|x_0+iy|)^2}\\right)^{(n-1)/2}>1.\n\\]\nFor $n=1$ or $x=x_0\\ge1$ the ratio is $1$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the geometric sum conjecture in Altizio's Remark 3(2)",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "altizio-2025-strong-geometric-sum-disk-bound"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Proof of the geometric sum conjecture in Altizio's Remark 3(2)",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "altizio-2025-strong-geometric-sum-disk-bound"
+}
