@@ -1,0 +1,175 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "8c0882451d2e03e7c9505dc73c26dc24df23c778",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/8c0882451d2e03e7c9505dc73c26dc24df23c778/D5/S1/Recurrence/Algebraic/BarryA080100.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:barry-2026-sprugnoli-a080100-row-sums:3:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "8c0882451d2e03e7c9505dc73c26dc24df23c778",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8c0882451d2e03e7c9505dc73c26dc24df23c778/D5/S1/Recurrence/Algebraic/BarryA080100.lean"
+        },
+        "lineage": "collected:barry-2026-sprugnoli-a080100-row-sums:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "barry-2026-sprugnoli-a080100-row-sums",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For integers $p\\ge1$, $n\\ge0$, let $v_p(n)$ count offsets $d\\in\\{0,\\ldots,n\\}$\nsharing no set bit with $(p-1)n$, and let $h_p(n)$ count offsets in that\nrange whose set bits all occur in $pn$. Put $e=p\\bmod 2$. Then\n$(v_p(1),v_p(2))=(1+e,2+e)$ and $(h_p(1),h_p(2))=(1+e,1+e)$.\n\nFor either rule and distinct positive integers $p,q$, let $2^s$ be the\nlargest power of two dividing $|p-q|$. The first unequal counts occur\nin row $1$ if $s=0$ and row $2^s+1$ otherwise. Their absolute difference\nis $1$ if $s=0$ and $1+e$ otherwise. The same offsets qualify for both parameters in each earlier row.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "First differences in odd-entry counts and Barry's A080100 conjecture for a Sprugnoli vertical half",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "barry-2026-sprugnoli-a080100-row-sums"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:barry-2026-sprugnoli-a080100-row-sums:3:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "8c0882451d2e03e7c9505dc73c26dc24df23c778",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8c0882451d2e03e7c9505dc73c26dc24df23c778/D5/S1/Recurrence/Algebraic/BarryA080100.lean"
+        },
+        "lineage": "collected:barry-2026-sprugnoli-a080100-row-sums:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "barry-2026-sprugnoli-a080100-row-sums",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $n\\ge1$, let $Z$ and $I$ be the zero and one positions of its\nbinary expansion without leading zeros, and put $h=\\max I$.\nCount bits from the right starting at zero. For integers $0\\le d\\le n$, put $v_d=\\binom{n+d}{d}\\bmod 2$ and\n$w_d=\\binom{2n}{d}\\bmod 2$. In $\\mathbb Z[t]$,\n\\[\n \\sum_{d=0}^n v_dt^d=\\prod_{i\\in Z}(1+t^{2^i}),\\qquad\n \\sum_{d=0}^n w_dt^d=\\prod_{i\\in I\\setminus\\{h\\}}(1+t^{2^{i+1}}).\n\\]\nTheir values at one are $2^{|Z|}$ and $2^{|I|-1}$, respectively.\nFor $n=0$ both polynomials are one.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "First differences in odd-entry counts and Barry's A080100 conjecture for a Sprugnoli vertical half",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "barry-2026-sprugnoli-a080100-row-sums"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:barry-2026-sprugnoli-a080100-row-sums:3:s3",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "8c0882451d2e03e7c9505dc73c26dc24df23c778",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/8c0882451d2e03e7c9505dc73c26dc24df23c778/D5/S1/Recurrence/Algebraic/BarryA080100.lean"
+        },
+        "lineage": "collected:barry-2026-sprugnoli-a080100-row-sums:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "barry-2026-sprugnoli-a080100-row-sums",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For integers $0\\le k\\le n$ and $m=2n-k$,\n\\[\n \\binom{m\\bmod 2}{n\\bmod 2}\n \\binom{\\lfloor m/2\\rfloor}{\\lfloor n/2\\rfloor}\n =[x^n]\\,D\\,(x+B)^{k\\bmod 2} B^{\\lfloor k/2\\rfloor},\n\\]\nwhere $[x^n]$ extracts the coefficient of $x^n$, $B=x^2C(x^2)$ for the Catalan series $C(y)=1+yC(y)^2$ and\n$D=(1-4x^2)^{-1/2}$ has constant term one.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "First differences in odd-entry counts and Barry's A080100 conjecture for a Sprugnoli vertical half",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "barry-2026-sprugnoli-a080100-row-sums"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "First differences in odd-entry counts and Barry's A080100 conjecture for a Sprugnoli vertical half",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 3,
+  "work": "barry-2026-sprugnoli-a080100-row-sums"
+}

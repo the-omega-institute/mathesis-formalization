@@ -1,0 +1,134 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "e2eeaabeb9a2abd74540ffd92fe1e8afb30dc0ca",
+    "url": "https://github.com/carlok/duet/blob/e2eeaabeb9a2abd74540ffd92fe1e8afb30dc0ca/lean/Settled/Infinite713501167.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:perassi-duet-713501167-countable-countermodel:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "e2eeaabeb9a2abd74540ffd92fe1e8afb30dc0ca",
+          "url": "https://github.com/carlok/duet/blob/e2eeaabeb9a2abd74540ffd92fe1e8afb30dc0ca/lean/Settled/Infinite713501167.lean"
+        },
+        "lineage": "collected:perassi-duet-713501167-countable-countermodel:s1",
+        "macros": {
+          "\\duet": "https://github.com/carlok/duet/blob/e2eeaabeb9a2abd74540ffd92fe1e8afb30dc0ca",
+          "\\posing": "https://github.com/carlok/duet/blob/9ea7b3d118f134c5e9ee3fb7af48f823863c5ee7"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "perassi-duet-713501167-countable-countermodel",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "There is a countably infinite set $V$ with binary operations $\\cdot,\\circ$\nsuch that $x\\cdot(y\\circ(z\\cdot y))=x\\circ z$ and\n$((x\\cdot x)\\cdot y)\\cdot x=x\\cdot y$ for all $x,y,z\\in V$.\nThe operation $\\circ$ is cancellative on both sides: for $x,y,z\\in V$,\n$x\\circ y=x\\circ z$ implies $y=z$, and $y\\circ x=z\\circ x$ implies $y=z$.\nFor all $x,y,z\\in V$,\n\\[\n x\\circ(y\\circ y)=x\\circ(z\\circ z)\\quad\\Longleftrightarrow\\quad y=z,\n \\qquad x\\circ(x\\circ(y\\circ y))\\ne x\\circ x.\n\\]\nConsequently both universal goals \\eqref{goal:4704} and \\eqref{goal:12727}\nfail in this one model.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A tree proof of the two non-implications for Duet pair 713501167",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "perassi-duet-713501167-countable-countermodel"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:perassi-duet-713501167-countable-countermodel:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "e2eeaabeb9a2abd74540ffd92fe1e8afb30dc0ca",
+          "url": "https://github.com/carlok/duet/blob/e2eeaabeb9a2abd74540ffd92fe1e8afb30dc0ca/lean/Settled/Infinite713501167.lean"
+        },
+        "lineage": "collected:perassi-duet-713501167-countable-countermodel:s2",
+        "macros": {
+          "\\duet": "https://github.com/carlok/duet/blob/e2eeaabeb9a2abd74540ffd92fe1e8afb30dc0ca",
+          "\\posing": "https://github.com/carlok/duet/blob/9ea7b3d118f134c5e9ee3fb7af48f823863c5ee7"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "perassi-duet-713501167-countable-countermodel",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Among sets $V$ with binary operations $\\cdot,\\circ$ satisfying\n$x\\cdot(y\\circ(z\\cdot y))=x\\circ z$ and\n$((x\\cdot x)\\cdot y)\\cdot x=x\\cdot y$ for every $x,y,z\\in V$,\nthe least cardinality of one in which the universal identity\n$x\\circ(y\\circ y)=x\\circ(z\\circ z)$ fails is $\\aleph_0$.\nThe same least cardinality holds for failure of the universal identity\n$x\\circ(x\\circ(y\\circ y))=x\\circ x$, and for simultaneous failure of both.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A tree proof of the two non-implications for Duet pair 713501167",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "perassi-duet-713501167-countable-countermodel"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "A tree proof of the two non-implications for Duet pair 713501167",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "perassi-duet-713501167-countable-countermodel"
+}

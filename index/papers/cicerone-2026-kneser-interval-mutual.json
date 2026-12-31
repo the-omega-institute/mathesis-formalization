@@ -1,0 +1,128 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "e15ab6f3d5ae3c6d05ed394a3ed44dc9565e5500",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/e15ab6f3d5ae3c6d05ed394a3ed44dc9565e5500/D5/S3/Combinatorics/Graph/Kneser/FaultVisibilityInterval.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cicerone-2026-kneser-interval-mutual:3:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "e15ab6f3d5ae3c6d05ed394a3ed44dc9565e5500",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/e15ab6f3d5ae3c6d05ed394a3ed44dc9565e5500/D5/S3/Combinatorics/Graph/Kneser/FaultVisibilityInterval.lean"
+        },
+        "lineage": "collected:cicerone-2026-kneser-interval-mutual:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cicerone-2026-kneser-interval-mutual",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $n,k$ be integers with $n\\ge25$ and $n-3\\le k\\le\\lfloor3n/2\\rfloor-10$.\nIn $K(n,2)$, the graph of pairs from $\\{1,\\ldots,n\\}$ adjacent when\ndisjoint, call a vertex set $X$ feasible if every two distinct nonadjacent\nvertices in $X$ admit $k+1$ internally disjoint shortest paths with all\ninternal vertices outside $X$. Its largest possible size is\n\\[\n M=f\\mu^{(k)}(K(n,2))=\\binom n2-k-7.\n\\]\nIf the pairs of $X$ must cover $\\{1,\\ldots,n\\}$, the maximum is $M-3$.\n\nFor $j\\in\\{0,1\\}$, a set of size $M-j$ is feasible exactly when its\nomitted pairs consist of all pairs through one point $a$ and the\n$k+8-n+j$ edges of a graph on the other points of the following form.\n\\begin{itemize}\n\\item For $j=0$ it is a matching, with isolated points allowed.\n\\item For $j=1$ it is a matching, possibly together with one further\ncomponent, a path of two or three edges or a triangle.\n\\end{itemize}",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Extremal and near-extremal sets for fault-tolerant mutual visibility in K(n,2) with n ≥ 25 and n − 3 ≤ k ≤ ⌊3n/2⌋ − 10 (Cicerone's Problem 1)",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "cicerone-2026-kneser-interval-mutual"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cicerone-2026-kneser-interval-mutual:3:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "e15ab6f3d5ae3c6d05ed394a3ed44dc9565e5500",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/e15ab6f3d5ae3c6d05ed394a3ed44dc9565e5500/D5/S3/Combinatorics/Graph/Kneser/FaultVisibilityInterval.lean"
+        },
+        "lineage": "collected:cicerone-2026-kneser-interval-mutual:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cicerone-2026-kneser-interval-mutual",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $n\\ge25$ and $n-3\\le k\\le\\lfloor3n/2\\rfloor-10$ be integers.\nIn the graph $K(n,2)$ of pairs from $[n]=\\{1,\\ldots,n\\}$ adjacent\nwhen disjoint, let $X$ have size $\\binom n2-k-8$ and satisfy\n$k$-fault-tolerant mutual visibility, meaning that distinct nonadjacent\nmembers have $k+1$ internally disjoint shortest paths avoiding $X$\ninternally. Then $X$ is maximal under inclusion exactly when the\nomitted pairs consist of a full star and a graph on its leaves\ncontaining a triangle. The numbers of vertices that can be added\nindividually while retaining feasibility are $k+9-n$, two, one and zero\nwhen the leaf graph is respectively a matching or a matching with one\nadditional component that is a two-edge path, a three-edge path or a triangle.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Extremal and near-extremal sets for fault-tolerant mutual visibility in K(n,2) with n ≥ 25 and n − 3 ≤ k ≤ ⌊3n/2⌋ − 10 (Cicerone's Problem 1)",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "cicerone-2026-kneser-interval-mutual"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Extremal and near-extremal sets for fault-tolerant mutual visibility in K(n,2) with n ≥ 25 and n − 3 ≤ k ≤ ⌊3n/2⌋ − 10 (Cicerone's Problem 1)",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 3,
+  "work": "cicerone-2026-kneser-interval-mutual"
+}

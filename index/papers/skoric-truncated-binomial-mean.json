@@ -1,0 +1,181 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "275baca4d992d4c9346f9ae8e0889b058427171c",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/275baca4d992d4c9346f9ae8e0889b058427171c/D5/S3/Entropy/PoissonBinomial/SkoricTruncatedBinomialMean.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:skoric-truncated-binomial-mean:3:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "275baca4d992d4c9346f9ae8e0889b058427171c",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/275baca4d992d4c9346f9ae8e0889b058427171c/D5/S3/Entropy/PoissonBinomial/SkoricTruncatedBinomialMean.lean"
+        },
+        "lineage": "collected:skoric-truncated-binomial-mean:s1",
+        "macros": {
+          "\\skoric": "\\v{S}kori\\'{c}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "skoric-truncated-binomial-mean",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $X\\sim\\mathrm{Bin}(n,p)$ with $n\\ge1$ and $0<p<1$. For integers $r\\ge1$\nwrite $S_r=\\mathbb P(X\\le r)$ and $F_p(r)=\\mathbb E[X\\mid X\\le r]/r$.\nThen\n\\begin{equation}\n F_p(r)-F_p(r+1)=\n \\frac{S_r\\,\\operatorname{Var}(X\\mid X\\le r)}{(1-p)r(r+1)S_{r+1}}>0 .\n\\end{equation}\nThus $F_p(s)<F_p(r)$ whenever $s>r$ is an integer.\nFor $p=1/2$ this applies to\n$f(n,r)=\\sum_{j=0}^r j\\binom nj/(r\\sum_{j=0}^r\\binom nj)$.\nFor $r\\ge n$ the gap is\n$np/[r(r+1)]$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A deletion proof of Škorić’s binomial conjecture and the Sudheesh–Nair variance identity",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "skoric-truncated-binomial-mean"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:skoric-truncated-binomial-mean:3:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "275baca4d992d4c9346f9ae8e0889b058427171c",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/275baca4d992d4c9346f9ae8e0889b058427171c/D5/S3/Entropy/PoissonBinomial/SkoricTruncatedBinomialMean.lean"
+        },
+        "lineage": "collected:skoric-truncated-binomial-mean:s2",
+        "macros": {
+          "\\skoric": "\\v{S}kori\\'{c}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "skoric-truncated-binomial-mean",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $a_j$ be positive weights on an initial interval of the nonnegative\nintegers containing $0,1$, and zero elsewhere. For $t\\ge1$ put\n$A_t=\\sum_{j=0}^t a_j$, let $\\mathbb P(J_t=j)=a_j/A_t$ for $0\\le j\\le t$,\nand set $M(t)=\\mathbb E[J_t]/t$. On the positive support define\n\\[\n h(j)=j-(j+1)\\frac{a_{j+1}}{a_j}.\n\\]\nFor every integer $r\\ge1$,\n\\begin{equation}\n M(r)-M(r+1)=\n \\frac{A_r}{r(r+1)A_{r+1}}\\operatorname{Cov}(J_r,h(J_r)).\n\\end{equation}\nIf $h$ is nondecreasing on the support of $J_r$, the gap is nonnegative,\nwith equality precisely when $h$ is constant there.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A deletion proof of Škorić’s binomial conjecture and the Sudheesh–Nair variance identity",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "skoric-truncated-binomial-mean"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:skoric-truncated-binomial-mean:3:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "275baca4d992d4c9346f9ae8e0889b058427171c",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/275baca4d992d4c9346f9ae8e0889b058427171c/D5/S3/Entropy/PoissonBinomial/SkoricTruncatedBinomialMean.lean"
+        },
+        "lineage": "collected:skoric-truncated-binomial-mean:s3",
+        "macros": {
+          "\\skoric": "\\v{S}kori\\'{c}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "skoric-truncated-binomial-mean",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $f(n,r)=\\sum_{j=0}^r j\\binom nj/(r\\sum_{j=0}^r\\binom nj)$\nfor integers $n,r\\ge1$. For $z\\ge1$ an integer, put $b_z=4^{-z}\\binom{2z}z$. Then\n\\begin{equation}\n f(2z,z)=\\frac1{1+b_z}\n \\quad<\\quad f(2z+1,z)=\\frac{2z+1}{2z}(1-b_z).\n\\end{equation}\nEach value is the sharp lower bound for its row on $1\\le r\\le z$,\nattained only at $r=z$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A deletion proof of Škorić’s binomial conjecture and the Sudheesh–Nair variance identity",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "skoric-truncated-binomial-mean"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "A deletion proof of Škorić’s binomial conjecture and the Sudheesh–Nair variance identity",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 3,
+  "work": "skoric-truncated-binomial-mean"
+}
