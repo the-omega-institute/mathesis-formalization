@@ -1,0 +1,128 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "bd43ccc26a041cac16a58ce45a5674e37c436556",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/bd43ccc26a041cac16a58ce45a5674e37c436556/D5/S3/Quantum/Dynamics/GroverFourEigenvalueTransfer.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:grover-four-eigenvalue-transfer:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "bd43ccc26a041cac16a58ce45a5674e37c436556",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/bd43ccc26a041cac16a58ce45a5674e37c436556/D5/S3/Quantum/Dynamics/GroverFourEigenvalueTransfer.lean"
+        },
+        "lineage": "collected:grover-four-eigenvalue-transfer:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "grover-four-eigenvalue-transfer",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $G$ be a finite simple connected $k$-regular graph with exactly four\ndistinct adjacency eigenvalues $k,k/2,0,-k/2$. For the Grover walk $U$\non its arcs, any distinct vertices $x,y$ with uniform incoming arc states\n$\\phi_x,\\phi_y$, and any integer $t\\ge0$,\n\\[\n  |\\langle\\phi_y,U^t\\phi_x\\rangle|\\le 29/32.\n\\]\nIf the open neighbourhoods of $x$ and $y$ differ, the sharp bound is $3/4$.\nIn particular, perfect transfer is impossible.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Bounds on Grover amplitudes answering the four-eigenvalue question of Kubota, Sekido, Yata and Yoshino",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "grover-four-eigenvalue-transfer"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:grover-four-eigenvalue-transfer:2:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "bd43ccc26a041cac16a58ce45a5674e37c436556",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/bd43ccc26a041cac16a58ce45a5674e37c436556/D5/S3/Quantum/Dynamics/GroverFourEigenvalueTransfer.lean"
+        },
+        "lineage": "collected:grover-four-eigenvalue-transfer:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "grover-four-eigenvalue-transfer",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "In a finite simple connected $k$-regular graph on $n$ vertices with\ndistinct adjacency eigenvalues $k,k/2,0,-k/2$, the absolute Grover\namplitude between distinct uniform incoming vertex states at integer\ntime $t\\ge0$ exceeds $3/4$ exactly when their vertices have identical\nopen neighbourhoods, $t\\equiv6\\pmod{12}$ and\n\\[\n (k,n)\\in\\{(8,32),(8,48),(8,64),(10,125)\\}.\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Bounds on Grover amplitudes answering the four-eigenvalue question of Kubota, Sekido, Yata and Yoshino",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "grover-four-eigenvalue-transfer"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Bounds on Grover amplitudes answering the four-eigenvalue question of Kubota, Sekido, Yata and Yoshino",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "grover-four-eigenvalue-transfer"
+}

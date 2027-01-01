@@ -1,0 +1,128 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Arith/Primes/FibonacciPrimeLevels.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:fitzgibbons-javaheri-miller-verga-fibonacci-order-levels:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Arith/Primes/FibonacciPrimeLevels.lean"
+        },
+        "lineage": "collected:fitzgibbons-javaheri-miller-verga-fibonacci-order-levels:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "fitzgibbons-javaheri-miller-verga-fibonacci-order-levels",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For each integer $k\\ge1$, infinitely many primes have fixed point order $k$\nunder the Fibonacci rank map. They form an infinite pairwise coprime set.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Primes of every Fibonacci fixed point order and the question of Fitzgibbons, Javaheri, Miller and Verga",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "fitzgibbons-javaheri-miller-verga-fibonacci-order-levels"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:fitzgibbons-javaheri-miller-verga-fibonacci-order-levels:1:s2",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Arith/Primes/FibonacciPrimeLevels.lean"
+        },
+        "lineage": "collected:fitzgibbons-javaheri-miller-verga-fibonacci-order-levels:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "fitzgibbons-javaheri-miller-verga-fibonacci-order-levels",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $z$ be the Fibonacci rank, $x>5$ a fixed point and $k\\ge1$ an integer.\nPut $T_0(t)=t$, $T_{j+1}(t)=F_{T_j(t)}$, and let $b_k$ count primes $p>5$\nwith $z^k(p)=x$ and $z^{k-1}(p)\\nmid x$. Among the positive divisors $m$\nof $T_k(x)$, let $e_k$ count those satisfying\n\\begin{equation}\n m\\nmid T_{k-1}(x)\n \\quad\\text{and}\\quad m\\nmid T_k(x/q)\\quad\\text{for every prime }q\\mid x.\n\\end{equation}\nWith $\\tau$ the divisor count,\n\\begin{align}\n b_{k+1}&\\ge e_k\\ge\\tau(T_{k-1}(x))(2^{b_k}-1),\\\\\n 0&\\le 1-\\frac{e_k}{\\tau(T_k(x))}\n      \\le 2^{-b_k}.\n\\end{align}\nThe only zero of $b_k$ is at $(x,k)=(12,1)$. For every fixed point $x>5$,\nthe proportion $e_k/\\tau(T_k(x))$ tends to one as $k\\to\\infty$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Primes of every Fibonacci fixed point order and the question of Fitzgibbons, Javaheri, Miller and Verga",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "fitzgibbons-javaheri-miller-verga-fibonacci-order-levels"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Primes of every Fibonacci fixed point order and the question of Fitzgibbons, Javaheri, Miller and Verga",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "fitzgibbons-javaheri-miller-verga-fibonacci-order-levels"
+}
