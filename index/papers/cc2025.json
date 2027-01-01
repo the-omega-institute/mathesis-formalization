@@ -1,0 +1,412 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "c1d3880e32babbe5a94fb7b3da8a028e540d1b53",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/c1d3880e32babbe5a94fb7b3da8a028e540d1b53/D5/S1/Recurrence/CostaCatarinoBidimensionalFibonacci.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cc2025:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "c1d3880e32babbe5a94fb7b3da8a028e540d1b53",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/c1d3880e32babbe5a94fb7b3da8a028e540d1b53/D5/S1/Recurrence/CostaCatarinoBidimensionalFibonacci.lean"
+        },
+        "lineage": "collected:cc2025:s1",
+        "macros": {
+          "\\F": "\\mathcal F",
+          "\\Ipart": "\\operatorname{Im}",
+          "\\Rpart": "\\operatorname{Re}",
+          "\\eps": "\\varepsilon",
+          "\\ii": "\\mathrm i",
+          "\\sgn": "\\operatorname{sgn}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cc2025",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $f_0=0$, $f_1=1$, $f_{r+2}=f_{r+1}+f_r$ for $r\\ge0$.\nThere is a unique complex array $z$ on nonnegative integer pairs satisfying\n\\[\n z_{m+2,n}=z_{m+1,n}+z_{m,n},\\qquad\n z_{m,n+2}=z_{m,n+1}+z_{m,n}\n\\]\nwith $(z_{0,0},z_{1,0},z_{0,1},z_{1,1})=(0,1,\\ii,1+\\ii)$, where $\\ii^2=-1$.\nFor $m,n\\ge0$ let $a=\\min(m,n)$, $b=\\max(m,n)$ and\n\\[\n \\F_{(m,n)}=\\begin{pmatrix}z_{m+2,n+2}&-z_{m+1,n+1}\\\\\n z_{m+1,n+1}&-z_{m,n}\\end{pmatrix},\\qquad D_{m,n}=\\det\\F_{(m,n)}.\n\\]\nEvery such matrix is nonsingular. In fact,\n\\begin{equation}\n (-1)^a\\Ipart D_{m,n}\\ge f_{b+1}^2,\n \\qquad\\text{with equality exactly when }b=a+1 .\n\\end{equation}\nThe minimum of $|\\Ipart D_{m,n}|$ is $1$, attained only at $(0,1)$ and $(1,0)$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the nonsingularity conjecture of Costa and Catarino for bidimensional Fibonacci matrices",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "cc2025"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cc2025:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "c1d3880e32babbe5a94fb7b3da8a028e540d1b53",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/c1d3880e32babbe5a94fb7b3da8a028e540d1b53/D5/S1/Recurrence/CostaCatarinoBidimensionalFibonacci.lean"
+        },
+        "lineage": "collected:cc2025:s2",
+        "macros": {
+          "\\F": "\\mathcal F",
+          "\\Ipart": "\\operatorname{Im}",
+          "\\Rpart": "\\operatorname{Re}",
+          "\\eps": "\\varepsilon",
+          "\\ii": "\\mathrm i",
+          "\\sgn": "\\operatorname{sgn}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cc2025",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $z_{m,n}=f_m f_{n+1}+\\ii f_{m+1}f_n$ with the ordinary Fibonacci\nnumbers $f_0=0$, $f_1=1$, put $c=z_{m+1,n+1}$. For all nonnegative\nintegers $m,n$ the diagonal difference is the sum of two axial ones,\n\\[\n c^2-z_{m,n}z_{m+2,n+2}=\n (c^2-z_{m,n+1}z_{m+2,n+1})+(c^2-z_{m+1,n}z_{m+1,n+2}).\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the nonsingularity conjecture of Costa and Catarino for bidimensional Fibonacci matrices",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "cc2025"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cc2025:1:s3",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "c1d3880e32babbe5a94fb7b3da8a028e540d1b53",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/c1d3880e32babbe5a94fb7b3da8a028e540d1b53/D5/S1/Recurrence/CostaCatarinoBidimensionalFibonacci.lean"
+        },
+        "lineage": "collected:cc2025:s3",
+        "macros": {
+          "\\F": "\\mathcal F",
+          "\\Ipart": "\\operatorname{Im}",
+          "\\Rpart": "\\operatorname{Re}",
+          "\\eps": "\\varepsilon",
+          "\\ii": "\\mathrm i",
+          "\\sgn": "\\operatorname{sgn}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cc2025",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For Fibonacci numbers $f_0=0,f_1=1$ and nonnegative integers $m,n$ put\n\\[\n Z_t=f_{m+t}f_{n+t+1}+\\ii f_{m+t+1}f_{n+t}\\quad(t\\ge0),\\qquad\n H=(Z_{r+s})_{r,s\\ge0}.\n\\]\nEvery minor of $H$ of order two or three is nonzero. All larger minors\nvanish, and the only possible zero entry is $Z_0$ when $m=n=0$.\n\nFor positive integers $p,q$, let $\\Delta=Z_p Z_q-Z_0 Z_{p+q}$, the negative\nof the minor with rows $0,p$ and columns $0,q$. The real line\n$\\mathbb R\\Delta$ is vertical exactly when $m=n$. It is horizontal exactly\nwhen $\\{m,n\\}=\\{0,1\\}$ and $p=q=2$. In every other case the line determines\nthe ordered pair $(m,n)$ and the unordered pair of gaps $p,q$.\nFor $m\\ne n$, $\\Delta$ itself determines these data even in the horizontal case.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the nonsingularity conjecture of Costa and Catarino for bidimensional Fibonacci matrices",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "cc2025"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cc2025:1:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "c1d3880e32babbe5a94fb7b3da8a028e540d1b53",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/c1d3880e32babbe5a94fb7b3da8a028e540d1b53/D5/S1/Recurrence/CostaCatarinoBidimensionalFibonacci.lean"
+        },
+        "lineage": "collected:cc2025:s4",
+        "macros": {
+          "\\F": "\\mathcal F",
+          "\\Ipart": "\\operatorname{Im}",
+          "\\Rpart": "\\operatorname{Re}",
+          "\\eps": "\\varepsilon",
+          "\\ii": "\\mathrm i",
+          "\\sgn": "\\operatorname{sgn}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cc2025",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For ordinary Fibonacci numbers $f_0=0$, $f_1=1$ let\n$Z_t=(1+\\ii)f_{a+t}f_{a+t+1}$ for nonnegative integers $a,t$ and put\n$\\Delta_a(p,q)=Z_p Z_q-Z_0 Z_{p+q}$ for positive integers $p,q$.\nFor fixed $a$ the modulus determines the gaps up to order.\nFor fixed gaps it increases strictly with $a$, except that\n$\\Delta_0(2,2)=8\\ii$ and $\\Delta_1(2,2)=-8\\ii$.\nIf $p=1$, the modulus determines the unordered pair $a+1,q$.\nInterchanging these two numbers preserves the signed value exactly when\nthey have the same parity.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the nonsingularity conjecture of Costa and Catarino for bidimensional Fibonacci matrices",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "cc2025"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cc2025:1:s5",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "c1d3880e32babbe5a94fb7b3da8a028e540d1b53",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/c1d3880e32babbe5a94fb7b3da8a028e540d1b53/D5/S1/Recurrence/CostaCatarinoBidimensionalFibonacci.lean"
+        },
+        "lineage": "collected:cc2025:s5",
+        "macros": {
+          "\\F": "\\mathcal F",
+          "\\Ipart": "\\operatorname{Im}",
+          "\\Rpart": "\\operatorname{Re}",
+          "\\eps": "\\varepsilon",
+          "\\ii": "\\mathrm i",
+          "\\sgn": "\\operatorname{sgn}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cc2025",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For nonnegative integers $m,n$ let\n$D_{m,n}=z_{m+1,n+1}^2-z_{m,n}z_{m+2,n+2}$ with\n$z_{m,n}=f_m f_{n+1}+\\ii f_{m+1}f_n$ for the ordinary Fibonacci numbers\n$f_0=0$, $f_1=1$. Put $a=\\min(m,n)$, $b=\\max(m,n)$ and $T_r=f_{r+1}f_{r+2}$.\nThen\n\\[\n 2T_b\\le |D_{m,n}|<2T_{b+1}.\n\\]\nFor fixed $b$ the modulus decreases strictly as $(-1)^{b-a}T_a$ increases.\nIt is least exactly at $a=b$ and, for $b>0$, greatest exactly at $a=b-1$.\nThe modulus determines $(a,b)$, and the determinant determines $(m,n)$.\nOff the diagonal, the real part alone determines $(m,n)$.\nThe absolute imaginary part determines $(a,b)$ except that the value $4$\noccurs for both $(1,1)$ and $(1,2)$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the nonsingularity conjecture of Costa and Catarino for bidimensional Fibonacci matrices",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "cc2025"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s6",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cc2025:1:s6",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "c1d3880e32babbe5a94fb7b3da8a028e540d1b53",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/c1d3880e32babbe5a94fb7b3da8a028e540d1b53/D5/S1/Recurrence/CostaCatarinoBidimensionalFibonacci.lean"
+        },
+        "lineage": "collected:cc2025:s6",
+        "macros": {
+          "\\F": "\\mathcal F",
+          "\\Ipart": "\\operatorname{Im}",
+          "\\Rpart": "\\operatorname{Re}",
+          "\\eps": "\\varepsilon",
+          "\\ii": "\\mathrm i",
+          "\\sgn": "\\operatorname{sgn}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cc2025",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For ordinary Fibonacci numbers $f_0=0$, $f_1=1$ and nonnegative integers\n$m,n,h$, let $g_{m,n,h}=f_{h+1}(f_m f_{n+1}+\\ii f_{m+1}f_n)$.\nThen $E=g_{m+1,n+1,h}^2-g_{m,n,h}g_{m+2,n+2,h}$ never vanishes.\nIf $m\\ne n$, $E$ determines $m,n$ in order and also $h$, with the sole\nambiguity between $h=0$ and $h=1$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the nonsingularity conjecture of Costa and Catarino for bidimensional Fibonacci matrices",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "cc2025"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s7",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:cc2025:1:s7",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "c1d3880e32babbe5a94fb7b3da8a028e540d1b53",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/c1d3880e32babbe5a94fb7b3da8a028e540d1b53/D5/S1/Recurrence/CostaCatarinoBidimensionalFibonacci.lean"
+        },
+        "lineage": "collected:cc2025:s7",
+        "macros": {
+          "\\F": "\\mathcal F",
+          "\\Ipart": "\\operatorname{Im}",
+          "\\Rpart": "\\operatorname{Re}",
+          "\\eps": "\\varepsilon",
+          "\\ii": "\\mathrm i",
+          "\\sgn": "\\operatorname{sgn}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "cc2025",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $z_{m,n}=f_m f_{n+1}+\\ii f_{m+1}f_n$ for ordinary Fibonacci numbers\n$f_0=0$, $f_1=1$ and nonnegative integers $m,n$. The only repeats are\n$z_{1,0}=z_{2,0}=1$ and $z_{0,1}=z_{0,2}=\\ii$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Proof of the nonsingularity conjecture of Costa and Catarino for bidimensional Fibonacci matrices",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "cc2025"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Proof of the nonsingularity conjecture of Costa and Catarino for bidimensional Fibonacci matrices",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "cc2025"
+}

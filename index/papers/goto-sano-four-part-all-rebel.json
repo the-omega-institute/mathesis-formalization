@@ -1,0 +1,269 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3/D5/S3/Combinatorics/Graph/Coloring/GotoSanoFourPartThreshold.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:goto-sano-four-part-all-rebel:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3/D5/S3/Combinatorics/Graph/Coloring/GotoSanoFourPartThreshold.lean"
+        },
+        "lineage": "collected:goto-sano-four-part-all-rebel:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "goto-sano-four-part-all-rebel",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $K_{n_1,n_2,n_3,n_4}$ be complete four-partite with integer part\nsizes $n_i>d\\ge0$, where $d$ is an integer. A three-action profile\nhas at most $d$ same-action neighbors at every vertex if and only if\nthe parts can be grouped into two pairs with distinct pair actions\nand one common third action as follows. In part $i$ exactly $x_i$ vertices\ntake the common action and the rest take the pair action, where\n\\[\n n_i-d\\le x_i<n_i,\\qquad \\sum_{j\\ne i}x_j\\le d\\quad(1\\le i\\le4).\n\\]\nSuch a profile exists exactly when the three largest part sizes sum to\nat most $4d$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Optimal three-action count matrices for Goto and Sano’s all-rebel game on four equal parts of size at least four",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "goto-sano-four-part-all-rebel"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:goto-sano-four-part-all-rebel:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3/D5/S3/Combinatorics/Graph/Coloring/GotoSanoFourPartThreshold.lean"
+        },
+        "lineage": "collected:goto-sano-four-part-all-rebel:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "goto-sano-four-part-all-rebel",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For integers $s,d\\ge0$, a coloring of $K_{s,s,s,s}$ with three available\ncolors and at most $d$ like-colored neighbors per vertex exists exactly\nwhen $3s\\le4d$. For $s>0$ the maximum minimum all-rebel utility with\nthree actions is $3s-2\\lceil3s/4\\rceil$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Optimal three-action count matrices for Goto and Sano’s all-rebel game on four equal parts of size at least four",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "goto-sano-four-part-all-rebel"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:goto-sano-four-part-all-rebel:1:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3/D5/S3/Combinatorics/Graph/Coloring/GotoSanoFourPartThreshold.lean"
+        },
+        "lineage": "collected:goto-sano-four-part-all-rebel:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "goto-sano-four-part-all-rebel",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "On a complete four-partite graph with four parts of size $s\\ge4$, a count\nmatrix records how many vertices in each labeled part take each of three\nlabeled actions. For an integer $d$ with $\\lceil3s/4\\rceil\\le d<s$, put $L=4d-3s$.\nThe number of matrices for which each vertex has at most $d$ neighbors\ntaking its action is\n\\[\n 18\\sum_{t=0}^{\\lfloor L/3\\rfloor}\n \\left[\\binom{L-3t+4}{4}-\\binom{L-3t}{4}\\right],\n \\qquad \\binom{a}{4}=0\\ \\text{for }0\\le a<4.\n\\]\nWhen all players are rebels, the numbers of matrices maximizing minimum\nutility are $18$, $90$, $270$ and $648$ for $s$ congruent to $0$, $1$, $2$\nand $3$ modulo four, respectively.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Optimal three-action count matrices for Goto and Sano’s all-rebel game on four equal parts of size at least four",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "goto-sano-four-part-all-rebel"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:goto-sano-four-part-all-rebel:1:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3/D5/S3/Combinatorics/Graph/Coloring/GotoSanoFourPartThreshold.lean"
+        },
+        "lineage": "collected:goto-sano-four-part-all-rebel:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "goto-sano-four-part-all-rebel",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $k\\ge3$ and $s\\ge1$ be integers. In the complete multipartite graph\nwith $2k-2$ parts of size $s$, the least possible maximum number of\nsame-action neighbors with $k$ actions is\n$h=s-\\lfloor s/(2k-2)\\rfloor$. The all-rebel maximin utility is\n$(2k-3)s-2h$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Optimal three-action count matrices for Goto and Sano’s all-rebel game on four equal parts of size at least four",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "goto-sano-four-part-all-rebel"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:goto-sano-four-part-all-rebel:1:s5",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3/D5/S3/Combinatorics/Graph/Coloring/GotoSanoFourPartThreshold.lean"
+        },
+        "lineage": "collected:goto-sano-four-part-all-rebel:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "goto-sano-four-part-all-rebel",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For integers $m,s\\ge4$, the complete $m$-partite graph with parts of\nsize $s$ admits a fractional coloring with $m-1$ colors and maximum\ndefect at most $\\lceil3s/4\\rceil<s$. Here each vertex has a probability\nvector on the colors and its defect is the sum of coordinatewise minima\nwith its neighbors.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Optimal three-action count matrices for Goto and Sano’s all-rebel game on four equal parts of size at least four",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "goto-sano-four-part-all-rebel"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Optimal three-action count matrices for Goto and Sano’s all-rebel game on four equal parts of size at least four",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "goto-sano-four-part-all-rebel"
+}

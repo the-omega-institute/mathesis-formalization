@@ -1,0 +1,316 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/KorskyTaylorCancellationRefutation.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:korsky-2026-taylor-cancellation-conjecture-5-1:3:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/KorskyTaylorCancellationRefutation.lean"
+        },
+        "lineage": "collected:korsky-2026-taylor-cancellation-conjecture-5-1:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "korsky-2026-taylor-cancellation-conjecture-5-1",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let \\(d\\ge2\\) and \\(k\\ge1\\) be integers, \\(A_i>0\\) and \\(u_i,v_i\\in\\mathbb R\\)\nfor \\(1\\le i\\le k\\), with at most \\(d\\) distinct values of \\(u_i\\).\nIf for real \\(a,b\\) and some sequence of real \\(M\\to+\\infty\\)\n\\[\n \\sum_{i=1}^k A_i\\big((M+u_i)^d+v_i\\big)^{1/d}\n =aM+b+o(M^{-(2d-1)}),\n\\]\nthen all \\(v_i=0\\), \\(a=\\sum_i A_i\\) and \\(b=\\sum_i A_i u_i\\).",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Attaining the shift bound of Principia Math In Progress in Samuel Korsky's Taylor-cancellation problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "korsky-2026-taylor-cancellation-conjecture-5-1"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:korsky-2026-taylor-cancellation-conjecture-5-1:3:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/KorskyTaylorCancellationRefutation.lean"
+        },
+        "lineage": "collected:korsky-2026-taylor-cancellation-conjecture-5-1:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "korsky-2026-taylor-cancellation-conjecture-5-1",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let \\(d\\ge2,\\ k\\ge3\\) be integers. For fixed positive real weights \\(A_i\\)\nand real \\(u_i,v_i\\) with at most \\(d\\) distinct shifts \\(u_i\\), the sum\n\\(\\sum_{i=1}^k A_i((M+u_i)^d+v_i)^{1/d}\\) cannot equal\n\\(aM+b+\\lambda M^{1-dk}+O(|M|^{-dk})\\) on an infinite set of integers\nfor fixed real \\(a,b,\\lambda\\) with \\(\\lambda\\ne0\\).",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Attaining the shift bound of Principia Math In Progress in Samuel Korsky's Taylor-cancellation problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "korsky-2026-taylor-cancellation-conjecture-5-1"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:korsky-2026-taylor-cancellation-conjecture-5-1:3:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/KorskyTaylorCancellationRefutation.lean"
+        },
+        "lineage": "collected:korsky-2026-taylor-cancellation-conjecture-5-1:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "korsky-2026-taylor-cancellation-conjecture-5-1",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For every integer \\(d\\ge2\\), the orders required for one and two terms\nare attained. As \\(M\\to+\\infty\\),\n\\begin{align*}\n (M^d+1)^{1/d}&=M+\\tfrac1d M^{1-d}+O(M^{1-2d}),\\\\\n (M^d+1)^{1/d}+(M^d-1)^{1/d}\n &=2M-\\tfrac{d-1}{d^2}M^{1-2d}+O(M^{1-3d}).\n\\end{align*}",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Attaining the shift bound of Principia Math In Progress in Samuel Korsky's Taylor-cancellation problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "korsky-2026-taylor-cancellation-conjecture-5-1"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:korsky-2026-taylor-cancellation-conjecture-5-1:3:s4",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/KorskyTaylorCancellationRefutation.lean"
+        },
+        "lineage": "collected:korsky-2026-taylor-cancellation-conjecture-5-1:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "korsky-2026-taylor-cancellation-conjecture-5-1",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For an integer \\(d\\ge2\\), put\n\\(V=2d(2d-2)!/(d-1)!\\) and \\(C=(d-1)2^d V^2/(2d^2)\\).\nAs \\(M\\to+\\infty\\),\n\\[\n \\sum_{j=0}^d\\binom dj\\big((M+2j-d)^d+(-1)^j V\\big)^{1/d}\n =2^d M-\\frac{2d}{3}\\binom{2d}{2} C M^{-2d-1}\n  +O(M^{-2d-2}).\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Attaining the shift bound of Principia Math In Progress in Samuel Korsky's Taylor-cancellation problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "korsky-2026-taylor-cancellation-conjecture-5-1"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:korsky-2026-taylor-cancellation-conjecture-5-1:3:s5",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/KorskyTaylorCancellationRefutation.lean"
+        },
+        "lineage": "collected:korsky-2026-taylor-cancellation-conjecture-5-1:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "korsky-2026-taylor-cancellation-conjecture-5-1",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For each integer \\(d\\ge2\\) and all sufficiently large integers \\(N\\),\nthere exist integers \\(1\\le b_1,\\ldots,b_{d+1}\\le N\\) such that\n\\[\n 0<\\min_{n\\in\\mathbb Z}\\left|\\sum_{i=1}^{d+1} b_i^{1/d}-n\\right|\n \\ll_d N^{-2-1/d}.\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Attaining the shift bound of Principia Math In Progress in Samuel Korsky's Taylor-cancellation problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "korsky-2026-taylor-cancellation-conjecture-5-1"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s6",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:korsky-2026-taylor-cancellation-conjecture-5-1:3:s6",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/KorskyTaylorCancellationRefutation.lean"
+        },
+        "lineage": "collected:korsky-2026-taylor-cancellation-conjecture-5-1:s6",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "korsky-2026-taylor-cancellation-conjecture-5-1",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Fix an integer \\(d\\ge2\\), distinct real numbers \\(u_0,\\ldots,u_d\\)\nand positive real weights \\(A_0,\\ldots,A_d\\). Define\n\\[\n w_i=\\frac{1}{\\prod_{j\\ne i}(u_i-u_j)},\\qquad\n D=\\sum_{i=0}^d\\frac{w_i^2}{A_i},\\qquad\n c=\\frac{2d(-1)^d}{(d-1)D}\\binom{2d-2}{d}.\n\\]\nFor a nonzero real vector \\((v_0,\\ldots,v_d)\\), the difference\n\\[\n E(M)=\\sum_{i=0}^d A_i\\left(\\big((M+u_i)^d+v_i\\big)^{1/d}-(M+u_i)\\right)\n\\]\nis \\(o(M^{1-2d})\\) as \\(M\\to+\\infty\\) if and only if\n\\(v_i=cw_i/A_i\\) for all \\(i\\). In that case\n\\[\n E(M)=\\frac{(2d-1)(d-1)c^2 D}{2d^2}\n \\left(\\frac1D\\sum_{i=0}^d\\frac{w_i^2 u_i}{A_i}\n       -\\frac1{d+1}\\sum_{i=0}^d u_i\\right)M^{-2d}\n       +O(M^{-2d-1}).\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Attaining the shift bound of Principia Math In Progress in Samuel Korsky's Taylor-cancellation problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "korsky-2026-taylor-cancellation-conjecture-5-1"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Attaining the shift bound of Principia Math In Progress in Samuel Korsky's Taylor-cancellation problem",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 3,
+  "work": "korsky-2026-taylor-cancellation-conjecture-5-1"
+}

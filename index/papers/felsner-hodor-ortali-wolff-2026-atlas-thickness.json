@@ -1,0 +1,234 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "21d2345222851a8994563aed5616fda55d98404b",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/21d2345222851a8994563aed5616fda55d98404b/D5/S3/Combinatorics/Poset/AtlasThickness/FunctionalBound.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:felsner-hodor-ortali-wolff-2026-atlas-thickness:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "21d2345222851a8994563aed5616fda55d98404b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/21d2345222851a8994563aed5616fda55d98404b/D5/S3/Combinatorics/Poset/AtlasThickness/FunctionalBound.lean"
+        },
+        "lineage": "collected:felsner-hodor-ortali-wolff-2026-atlas-thickness:s1",
+        "macros": {
+          "\\at": "\\operatorname{at}",
+          "\\dm": "\\operatorname{dmap}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "felsner-hodor-ortali-wolff-2026-atlas-thickness",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Fix $n\\ge3$ and $d\\ge2$. Form $P$ from disjoint nonempty finite\nposets $A_i$ and $B_i$ for $1\\le i\\le n$. The only relations between\nblocks put every point of $A_i$ below every point of $B_j$ for $i\\ne j$.\nOn an injection $\\mu:P\\to\\mathbb R^d$, a point $x$ is tight if\n$\\mu(x)\\le\\mu(y)$ coordinatewise exactly for $y\\ge_P x$.\nThe minimum number $\\at_d(P)$ of maps covering all points by tightness is\n\\[\n \\at_d(P)=\\max\\left\\{\\max_i\\at_d(A_i),\\ \\max_i\\at_d(B_i),\\\n       \\left\\lceil\\frac{\\sum_{i=1}^n\\at_d(A_i)}{d}\\right\\rceil\\right\\}.\n\\]\nThe maximum number $\\dm_d(P)$ of tight points on one map equals\nthe sum of all $\\dm_d(B_i)$ plus the largest $\\min(d,n)$ values\nof $\\dm_d(A_i)$ added together.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Unbounded plane atlas thickness in dimension three with partition thickness two. Extending Fishburn's separation to answer the question of Felsner, Hodor, Ortali and Wolff",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "felsner-hodor-ortali-wolff-2026-atlas-thickness"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:felsner-hodor-ortali-wolff-2026-atlas-thickness:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "21d2345222851a8994563aed5616fda55d98404b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/21d2345222851a8994563aed5616fda55d98404b/D5/S3/Combinatorics/Poset/AtlasThickness/FunctionalBound.lean"
+        },
+        "lineage": "collected:felsner-hodor-ortali-wolff-2026-atlas-thickness:s2",
+        "macros": {
+          "\\at": "\\operatorname{at}",
+          "\\dm": "\\operatorname{dmap}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "felsner-hodor-ortali-wolff-2026-atlas-thickness",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Fix $n\\ge3$ and $2\\le d<n$. Starting from a singleton, iterate substitution\ninto the standard example $S_n$ either at all letters or just at the lower\nletters with singleton upper blocks. After $m\\ge1$ steps either poset\nhas dimension $n$ and atlas thickness in $\\mathbb R^d$ equal to $t_m$, where\n\\[\n t_0=1,\\qquad t_{j+1}=\\lceil nt_j/d\\rceil,\\qquad t_m\\ge(n/d)^m .\n\\]\nWith substitution at all letters the size is $(2n)^m$ and the maximum\nnumber of tight points on one such map is $(n+d)^m$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Unbounded plane atlas thickness in dimension three with partition thickness two. Extending Fishburn's separation to answer the question of Felsner, Hodor, Ortali and Wolff",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "felsner-hodor-ortali-wolff-2026-atlas-thickness"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:felsner-hodor-ortali-wolff-2026-atlas-thickness:1:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "21d2345222851a8994563aed5616fda55d98404b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/21d2345222851a8994563aed5616fda55d98404b/D5/S3/Combinatorics/Poset/AtlasThickness/FunctionalBound.lean"
+        },
+        "lineage": "collected:felsner-hodor-ortali-wolff-2026-atlas-thickness:s3",
+        "macros": {
+          "\\at": "\\operatorname{at}",
+          "\\dm": "\\operatorname{dmap}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "felsner-hodor-ortali-wolff-2026-atlas-thickness",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Fix $n\\ge3$. Starting from a singleton, substitute the preceding\nposet at each lower letter of the standard example $S_n$ and singletons\nat its upper letters. After $m\\ge1$ steps the minimum number of parts\ninducing orders of dimension at most two is $\\min\\{m+1,\\lceil n/2\\rceil\\}$.\nIn particular, for $n=3$ both the dimension and the partition thickness\nstay fixed at three and two, respectively, while plane atlas thickness\nis at least $(3/2)^m$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Unbounded plane atlas thickness in dimension three with partition thickness two. Extending Fishburn's separation to answer the question of Felsner, Hodor, Ortali and Wolff",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "felsner-hodor-ortali-wolff-2026-atlas-thickness"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:felsner-hodor-ortali-wolff-2026-atlas-thickness:1:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "21d2345222851a8994563aed5616fda55d98404b",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/21d2345222851a8994563aed5616fda55d98404b/D5/S3/Combinatorics/Poset/AtlasThickness/FunctionalBound.lean"
+        },
+        "lineage": "collected:felsner-hodor-ortali-wolff-2026-atlas-thickness:s4",
+        "macros": {
+          "\\at": "\\operatorname{at}",
+          "\\dm": "\\operatorname{dmap}"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "felsner-hodor-ortali-wolff-2026-atlas-thickness",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $n\\ge3$ and $k,m\\ge1$ be integers.\nFor the length-$m$ lexicographic power $P$ of the standard example $S_n$,\nlet $t_P(k)$ be the least $t$ allowing a family of at most $kn$ linear\nextensions in which, for each $x$, the intersection of at most $t$ final\nsegments starting at $x$ equals $\\{y:x\\le_P y\\}$. Then $t_P(k)=n$ whenever\n\\[\n \\left(\\frac{n}{n-1}\\right)^m>\\binom{kn}{n-1}.\n\\]\nThus the largest possible $t_P(k)$ over finite posets of dimension $n$\nequals $n$ for each fixed $k$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Unbounded plane atlas thickness in dimension three with partition thickness two. Extending Fishburn's separation to answer the question of Felsner, Hodor, Ortali and Wolff",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "felsner-hodor-ortali-wolff-2026-atlas-thickness"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Unbounded plane atlas thickness in dimension three with partition thickness two. Extending Fishburn's separation to answer the question of Felsner, Hodor, Ortali and Wolff",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "felsner-hodor-ortali-wolff-2026-atlas-thickness"
+}

@@ -1,0 +1,128 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "6d94a047e581fac2102281f0aa115e7f82abe055",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/6d94a047e581fac2102281f0aa115e7f82abe055/D5/S3/Combinatorics/Graph/BalancedDoubleStars/BlowupLowerBound.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:khamseh-safareh-2026-problem-9-2-linear-excess:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "6d94a047e581fac2102281f0aa115e7f82abe055",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/6d94a047e581fac2102281f0aa115e7f82abe055/D5/S3/Combinatorics/Graph/BalancedDoubleStars/BlowupLowerBound.lean"
+        },
+        "lineage": "collected:khamseh-safareh-2026-problem-9-2-linear-excess:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "khamseh-safareh-2026-problem-9-2-linear-excess",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Take the fourteen- or sixteen-label colouring of Section~2 and put\n$h=1$ or $2$, respectively. Replace the labels by nonempty classes\nof total size $n$, retaining the label colours between classes and\nusing arbitrary colours from $\\{0,1,2\\}$ within classes.\nLet $M$ be the largest class size and $w$ the sum of the $h$ smallest\nclass sizes. Suppose $8M\\le n-w$. For every integer $a\\ge1$ there is\na double star with two adjacent centres and $a$ leaves at each centre,\nall $2a$ leaves distinct, in at most two colours if and only if\n\\[\n                         2a+2\\le n-w.\n\\]\nWhen $2a+2=n-w$, any prescribed $h$ smallest classes can be the entire\nset of unused vertices.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Sharp blow-up thresholds for balanced double stars in Khamseh and Safareh’s Problem 9.2 extending the SolvedMath argument of OpenAI ChatGPT for linear excess",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "khamseh-safareh-2026-problem-9-2-linear-excess"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:khamseh-safareh-2026-problem-9-2-linear-excess:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "6d94a047e581fac2102281f0aa115e7f82abe055",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/6d94a047e581fac2102281f0aa115e7f82abe055/D5/S3/Combinatorics/Graph/BalancedDoubleStars/BlowupLowerBound.lean"
+        },
+        "lineage": "collected:khamseh-safareh-2026-problem-9-2-linear-excess:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "khamseh-safareh-2026-problem-9-2-linear-excess",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $q=14$ and $a\\ge13$, or $q=16$ and $a\\ge7$, with $a$ integral.\nUse the $q$-label colouring of Section~2 between $q$ nonempty classes\nof sizes differing by at most one, and any of the three colours\ninside each class. Put\n\\[\n h=\\begin{cases}1&q=14,\\\\2&q=16,\\end{cases}\n \\qquad t=\\left\\lfloor\\frac{2a+1}{q-h}\\right\\rfloor,\n \\qquad N_q=2a+1+ht.\n\\]\nA double star $D(a,a)$ with adjacent centres and $a$ leaves each,\nall $2a$ leaves distinct, has a copy in at most two colours exactly when\nthe order exceeds $N_q$. At $N_q+1$ one may leave precisely any $h$\nsmallest classes unused. Thus the least order $R^3_2(D(a,a))$\nforcing such a copy in every three-colouring is at least $N_q+1$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Sharp blow-up thresholds for balanced double stars in Khamseh and Safareh’s Problem 9.2 extending the SolvedMath argument of OpenAI ChatGPT for linear excess",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "khamseh-safareh-2026-problem-9-2-linear-excess"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Sharp blow-up thresholds for balanced double stars in Khamseh and Safareh’s Problem 9.2 extending the SolvedMath argument of OpenAI ChatGPT for linear excess",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "khamseh-safareh-2026-problem-9-2-linear-excess"
+}

@@ -1,0 +1,316 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/Combinatorics/LiberCyclicProgressionRefutation.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:liber-cyclic-progression-gcd:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/Combinatorics/LiberCyclicProgressionRefutation.lean"
+        },
+        "lineage": "collected:liber-cyclic-progression-gcd:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "liber-cyclic-progression-gcd",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $3\\le L\\le N$ be integers. A positive integer $d$ is the least\npositive step of some $L$-element arithmetic progression in\n$\\mathbb Z/N\\mathbb Z$, allowing any base, if and only if\n\\[\n 2d<N\\qquad\\text{and}\\qquad\n \\frac{N}{\\gcd(N,d)}\\ge\n \\begin{cases}\n L &\\text{if }d\\mid N,\\\\\n L+2 &\\text{if }d\\nmid N.\n \\end{cases}\n \\tag{1}\n\\]\nThe possible gcds of these least steps with $L$ are precisely the\npositive divisors of $L$ satisfying \\eqref{eq:test} in place of $d$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A divisor test for cyclic progressions after Google DeepMind's Gemini 4 refutation of Liber's Conjecture 5.1",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "liber-cyclic-progression-gcd"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:liber-cyclic-progression-gcd:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/Combinatorics/LiberCyclicProgressionRefutation.lean"
+        },
+        "lineage": "collected:liber-cyclic-progression-gcd:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "liber-cyclic-progression-gcd",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For integers $m\\ge1$ and $L\\ge3$, the gcds of the least positive\nsteps of $L$-term cyclic progressions modulo $mL$ with $L$ form\nthe set $\\{g\\ge1:g\\mid L,\\ g\\le m\\}$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A divisor test for cyclic progressions after Google DeepMind's Gemini 4 refutation of Liber's Conjecture 5.1",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "liber-cyclic-progression-gcd"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:liber-cyclic-progression-gcd:1:s3",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/Combinatorics/LiberCyclicProgressionRefutation.lean"
+        },
+        "lineage": "collected:liber-cyclic-progression-gcd:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "liber-cyclic-progression-gcd",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $3\\le L\\le N$ be integers. For $L$-term cyclic arithmetic\nprogressions modulo $N$, the gcds of $L$ with all representing steps\n$0<d<N$ form the set\n\\[\n R(N,L)=\\{g\\ge1:g\\mid L,\\ N/\\gcd(N,g)\\ge L\\}.\n\\]\nThis set differs from the gcds of $L$ with the least positive steps\nif and only if $L$ itself belongs to the first set and is absent\nfrom the second.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A divisor test for cyclic progressions after Google DeepMind's Gemini 4 refutation of Liber's Conjecture 5.1",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "liber-cyclic-progression-gcd"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:liber-cyclic-progression-gcd:1:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/Combinatorics/LiberCyclicProgressionRefutation.lean"
+        },
+        "lineage": "collected:liber-cyclic-progression-gcd:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "liber-cyclic-progression-gcd",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $3\\le L\\le N$ be integers. To list every $L$-element cyclic\narithmetic progression modulo $N$ by trying all bases, the minimum\nnumber of positive steps needed equals the number of distinct least\npositive steps among those progressions.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A divisor test for cyclic progressions after Google DeepMind's Gemini 4 refutation of Liber's Conjecture 5.1",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "liber-cyclic-progression-gcd"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:liber-cyclic-progression-gcd:1:s5",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/Combinatorics/LiberCyclicProgressionRefutation.lean"
+        },
+        "lineage": "collected:liber-cyclic-progression-gcd:s5",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "liber-cyclic-progression-gcd",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $3\\le L\\le N$ be integers and let $x,y$ be distinct residues\nmodulo $N$. Every $L$-term cyclic arithmetic progression modulo $N$\nmeets $\\{x,y\\}$ if and only if\n\\[\n \\gcd(y-x,N)\\ge N-L\n \\quad\\text{and}\\quad\n (2L\\ne N\\ \\text{or } L\\text{ is odd}).\n\\]\nThe gcd may be computed with any integer representatives.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A divisor test for cyclic progressions after Google DeepMind's Gemini 4 refutation of Liber's Conjecture 5.1",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "liber-cyclic-progression-gcd"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s6",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:liber-cyclic-progression-gcd:1:s6",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S0/Certificates/Combinatorics/LiberCyclicProgressionRefutation.lean"
+        },
+        "lineage": "collected:liber-cyclic-progression-gcd:s6",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "liber-cyclic-progression-gcd",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $3\\le L<N$ be integers and $p$ the smallest prime factor of $N$.\nThe largest size of a subset of $\\mathbb Z/N\\mathbb Z$ free of\n$L$-term cyclic arithmetic progressions is $N-2$ exactly when\n$N-L\\le N/p$ and either $2L\\ne N$ or $L$ is odd.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "A divisor test for cyclic progressions after Google DeepMind's Gemini 4 refutation of Liber's Conjecture 5.1",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "liber-cyclic-progression-gcd"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "A divisor test for cyclic progressions after Google DeepMind's Gemini 4 refutation of Liber's Conjecture 5.1",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "liber-cyclic-progression-gcd"
+}

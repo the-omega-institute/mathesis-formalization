@@ -1,0 +1,175 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S3/Combinatorics/Graph/ZeroForcing/SubcubicMinimum.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:kishore-2026-subcubic-zero-forcing-minimum:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S3/Combinatorics/Graph/ZeroForcing/SubcubicMinimum.lean"
+        },
+        "lineage": "collected:kishore-2026-subcubic-zero-forcing-minimum:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "kishore-2026-subcubic-zero-forcing-minimum",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Among finite simple graphs $G$ whose complement $F$ has maximum degree at most three, the least order $n$ at which the coefficients of the ordinary zero forcing polynomial fail log-concavity is 35. Here failure means $c_j^2<c_{j-1}c_{j+1}$ for some $1\\le j<n$, where $c_j$ counts zero forcing sets of size $n-j$.\n\nAt order 35 failure occurs exactly when $F$ consists of a four-cycle with a leaf attached to each of two adjacent vertices, together with a disjoint union of cliques and complete bipartite graphs on the remaining 29 vertices, and $F$ has at most 12 unordered pairs of twins (vertices with identical neighbors outside the pair). There are 38 such graphs up to isomorphism.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Order 35 and the sharp log-concavity bound in Kishore's problem on zero forcing with subcubic complements",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "kishore-2026-subcubic-zero-forcing-minimum"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:kishore-2026-subcubic-zero-forcing-minimum:1:s2",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S3/Combinatorics/Graph/ZeroForcing/SubcubicMinimum.lean"
+        },
+        "lineage": "collected:kishore-2026-subcubic-zero-forcing-minimum:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "kishore-2026-subcubic-zero-forcing-minimum",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $G$ be a finite simple graph of order $n\\ge35$ whose complement $F$ has maximum degree at most three. Let $c_j$ count zero forcing sets of size $n-j$ in $G$, and suppose $c_4>0$. Put $B=\\binom n2$ and $h=\\lceil(n-7)/3\\rceil$. Then\n\\[\n \\frac{c_2c_4}{c_3^2}\\le \\frac{(B-h)(2n-8)}{(6n-20)^2}.\n\\]\nEquality holds precisely when $F$ consists of a four-cycle with a leaf at each of two adjacent vertices and a disjoint union of cliques and complete bipartite graphs on the remaining vertices, with exactly $h$ unordered pairs of vertices having identical neighbors outside the pair. Up to isomorphism the number of maximizers is $2,1,4$ according as $n\\equiv0,1,2\\pmod3$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Order 35 and the sharp log-concavity bound in Kishore's problem on zero forcing with subcubic complements",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "kishore-2026-subcubic-zero-forcing-minimum"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:kishore-2026-subcubic-zero-forcing-minimum:1:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "10faae66ff52d6bccc1261e8edfd1c0fe129fbb2",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S3/Combinatorics/Graph/ZeroForcing/SubcubicMinimum.lean"
+        },
+        "lineage": "collected:kishore-2026-subcubic-zero-forcing-minimum:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "kishore-2026-subcubic-zero-forcing-minimum",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "A finite simple graph of order $n$ with subcubic complement and a non-log-concave zero forcing polynomial exists exactly for $n\\ge35$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Order 35 and the sharp log-concavity bound in Kishore's problem on zero forcing with subcubic complements",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "kishore-2026-subcubic-zero-forcing-minimum"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Order 35 and the sharp log-concavity bound in Kishore's problem on zero forcing with subcubic complements",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "kishore-2026-subcubic-zero-forcing-minimum"
+}

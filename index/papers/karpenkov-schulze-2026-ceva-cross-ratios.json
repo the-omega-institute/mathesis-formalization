@@ -1,0 +1,222 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "b5952303cdc6f5840895b98a111764c9cb90be3f",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/b5952303cdc6f5840895b98a111764c9cb90be3f/D5/S3/Geometry/Projective/CevaCrossRatio.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:karpenkov-schulze-2026-ceva-cross-ratios:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "b5952303cdc6f5840895b98a111764c9cb90be3f",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/b5952303cdc6f5840895b98a111764c9cb90be3f/D5/S3/Geometry/Projective/CevaCrossRatio.lean"
+        },
+        "lineage": "collected:karpenkov-schulze-2026-ceva-cross-ratios:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "karpenkov-schulze-2026-ceva-cross-ratios",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $P_i=(p_i,1)$ be the cyclic lifts of $N\\ge3$ points in $\\mathbb R^n$,\n$n\\ge2$, and $Q_i$ the lifts of $n-1$ frame points at $p_i$.\nPut $F_i(X)=[X\\,P_i\\,Q_i]$ and assume $F_i(P_{i\\pm1})\\ne0$.\nChoose any linear form $h$ on $\\mathbb R^{n+1}$ with $h(P_i)\\ne0$ for all $i$.\nOn the projective line of the map $X\\mapsto(h(X),F_i(X))$ put\n\\[\n O=[1:0],\\quad I=[0:1],\\quad\n R_i=[h(P_{i-1}):-F_i(P_{i-1})],\\quad S_i=[h(P_{i+1}):F_i(P_{i+1})].\n\\]\nEach map has rank two. The Ceva coefficient satisfies\n\\[\n \\prod_{i=1}^N\\frac{[P_i\\,P_{i+1}\\,Q_{i+1}]}{[P_i\\,P_{i+1}\\,Q_i]}\n =\\prod_{i:\\,R_i\\ne S_i}(O,I;R_i,S_i)\n\\]\nwith four distinct points in each factor and empty product $1$.\nA simultaneous invertible linear change $A$ of all lifts, with $h$ replaced\nby $h\\circ A^{-1}$, preserves each factor and the set of indices.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Cross-ratios for the Ceva coefficient: an answer to Karpenkov and Schulze",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "karpenkov-schulze-2026-ceva-cross-ratios"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:karpenkov-schulze-2026-ceva-cross-ratios:1:s2",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "b5952303cdc6f5840895b98a111764c9cb90be3f",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/b5952303cdc6f5840895b98a111764c9cb90be3f/D5/S3/Geometry/Projective/CevaCrossRatio.lean"
+        },
+        "lineage": "collected:karpenkov-schulze-2026-ceva-cross-ratios:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "karpenkov-schulze-2026-ceva-cross-ratios",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For a cyclic list of $N\\ge3$ lifts $P_i=(p_i,1)$ in $\\mathbb R^{n+1}$\nand linear forms $F_i$ nonzero on both neighbouring lifts, put\n\\[\n V_i=F_i(P_{i-1})P_{i+1}+F_i(P_{i+1})P_{i-1}.\n\\]\nFor a subset $J$ of the indices let $W=\\operatorname{span}\\{V_j:j\\in J\\}$.\nThere is a linear form $h$ nonzero on every $P_i$ for which\n$-F_i(P_{i-1})h(P_{i+1})/(F_i(P_{i+1})h(P_{i-1}))=1$\nexactly on $J$ if and only if $W$ contains no $P_i$ and no $V_k$ with\n$k\\notin J$. In particular $J=\\varnothing$ is always possible.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Cross-ratios for the Ceva coefficient: an answer to Karpenkov and Schulze",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "karpenkov-schulze-2026-ceva-cross-ratios"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:karpenkov-schulze-2026-ceva-cross-ratios:1:s3",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "b5952303cdc6f5840895b98a111764c9cb90be3f",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/b5952303cdc6f5840895b98a111764c9cb90be3f/D5/S3/Geometry/Projective/CevaCrossRatio.lean"
+        },
+        "lineage": "collected:karpenkov-schulze-2026-ceva-cross-ratios:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "karpenkov-schulze-2026-ceva-cross-ratios",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Fix $N\\ge3$ points $p_i\\in\\mathbb R^n$, $n\\ge2$, indexed cyclically,\nand write $P_i=(p_i,1)$. Suppose every subset of at most $n+1$ indexed\nlifts is linearly independent.\nAt each $i$ choose $n-1$ affine frame points with lifts $Q_i$ and set\n$F_i(X)=\\det(X,P_i,Q_i)$. For all frame choices outside a proper algebraic\nsubset of the space of frame coordinates, $F_i(P_{i\\pm1})\\ne0$ and the\nfollowing holds.\n\nDraw a directed edge $e_i$ from $i-1$ to $i+1$ for each $i$.\nA set $J$ occurs as the exact set of indices at which\n\\[\n -\\frac{F_i(P_{i-1})h(P_{i+1})}{F_i(P_{i+1})h(P_{i-1})}=1\n\\]\nfor a single linear form $h$ nonzero on every $P_i$ if and only if\n$|J|\\le n$ and $\\{e_i:i\\in J\\}$ contains no directed cycle.\nThus the minimum number of nonunit factors in this construction is\n\\[\\max\\{N-n,\\gcd(N,2)\\}.\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Cross-ratios for the Ceva coefficient: an answer to Karpenkov and Schulze",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "karpenkov-schulze-2026-ceva-cross-ratios"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:karpenkov-schulze-2026-ceva-cross-ratios:1:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "b5952303cdc6f5840895b98a111764c9cb90be3f",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/b5952303cdc6f5840895b98a111764c9cb90be3f/D5/S3/Geometry/Projective/CevaCrossRatio.lean"
+        },
+        "lineage": "collected:karpenkov-schulze-2026-ceva-cross-ratios:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "karpenkov-schulze-2026-ceva-cross-ratios",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $L_1,\\ldots,L_r$ be a cyclic list of projective lines in\n$\\mathbb{RP}^n$, $n\\ge2$, $r\\ge1$. Choose a basis $X_j,Y_j$ for the\ntwo-dimensional subspace representing $L_j$. For any tuple $T$ of $n-1$\ncolumns in $\\mathbb R^{n+1}$ put $D_j(T)=\\det(X_j,Y_j,T)$.\nSuppose tuples $Q_j$ satisfy $D_{j-1}(Q_j)D_j(Q_j)\\ne0$ for every $j$.\nThere exists a single tuple $T$ with all $D_j(T)\\ne0$ such that, writing\n\\[\n U_j=[D_{j-1}(T):D_{j-1}(Q_j)],\\qquad\n V_j=[D_j(T):D_j(Q_j)],\\qquad O=[1:0],\\quad I=[0:1],\n\\]\none has the following extension of the reduced-cycle formula in\n\\cite[p.~12, Definition~3.8]{KS} to arbitrary cyclic lists of projective lines\n\\begin{equation}\n \\prod_{j=1}^r\\frac{D_j(Q_{j+1})}{D_j(Q_j)}\n =\\prod_{j:\\,L_{j-1}\\ne L_j}(O,I;U_j,V_j).\n\\end{equation}\nEach retained quadruple consists of four distinct points. For a reduced\ncycle, take $L_j$ to be the projective closure of the line $\\ell_j$ containing\nthe chain from regular vertex $j$ to the next, use the lifts of two\ndistinct points $\\xi_j,\\eta_j$ on it as a basis, and take $Q_j$ to be\nthe lifts of the frame $q'_j$ at the $j$th regular vertex. The left side\nthen equals the Ceva coefficient $M(C')$ of the reduced cycle $C'$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Cross-ratios for the Ceva coefficient: an answer to Karpenkov and Schulze",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "karpenkov-schulze-2026-ceva-cross-ratios"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Cross-ratios for the Ceva coefficient: an answer to Karpenkov and Schulze",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "karpenkov-schulze-2026-ceva-cross-ratios"
+}

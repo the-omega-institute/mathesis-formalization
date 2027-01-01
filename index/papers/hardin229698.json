@@ -1,0 +1,175 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "b49553d10fa7d124749c36dfcd24c77dbe305e47",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/b49553d10fa7d124749c36dfcd24c77dbe305e47/D5/S3/StatisticalMechanics/Potts/StripDefectsWide/A229698/HardinA229698Strip.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:hardin229698:4:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "b49553d10fa7d124749c36dfcd24c77dbe305e47",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/b49553d10fa7d124749c36dfcd24c77dbe305e47/D5/S3/StatisticalMechanics/Potts/StripDefectsWide/A229698/HardinA229698Strip.lean"
+        },
+        "lineage": "collected:hardin229698:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "hardin229698",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $a_5(n)$ count row-major normalized three-colourings of a\n$5\\times n$ strip with exactly two equal-colour bonds among its\nhorizontal and antidiagonal bonds. The reduced denominator of\n$A_5(x)=\\sum_{n\\ge1}a_5(n)x^n$ is\n\\[\n D_5=\\big((1-x^2)(1-16x+65x^2-92x^3+48x^4-8x^5)\\big)^3 .\n\\]\nThe recurrence with lag coefficients $-[x^i]D_5$ for $1\\le i\\le21$\nis Hardin's formula \\cite{five}. Its least order is 21 and its sharp\nstarting width is 28. At width 27 the residual $[x^{27}]D_5 A_5$ is $166883328$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Sharp orders for Hardin's two-defect recurrences on five-, six- and seven-row strips with horizontal and antidiagonal bonds",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 4,
+        "work": "hardin229698"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:hardin229698:4:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "b49553d10fa7d124749c36dfcd24c77dbe305e47",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/b49553d10fa7d124749c36dfcd24c77dbe305e47/D5/S3/StatisticalMechanics/Potts/StripDefectsWide/A229698/HardinA229698Strip.lean"
+        },
+        "lineage": "collected:hardin229698:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "hardin229698",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $V_n=T^{n-1}F$ for a rational square matrix $T$ and column $F$,\nand let $A_h=\\sum_{n\\ge1}(IV_n/6)x^n$ for a row $I$.\nFor rational polynomials $D,E$ with $D(0)=E(0)=1$, put $Q=DE$,\n$s=\\deg E$ and $M=N+s>\\deg Q$ for an integer $N$.\nWrite $Q=\\sum_i q_i x^i$. Suppose\n\\[\n \\sum_i q_i V_{M-i}=0,\\qquad [x^n]DA_h=0\\quad(N\\le n<M).\n\\]\nThen $P=DA_h$ has degree below $N$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Sharp orders for Hardin's two-defect recurrences on five-, six- and seven-row strips with horizontal and antidiagonal bonds",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 4,
+        "work": "hardin229698"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:hardin229698:4:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "b49553d10fa7d124749c36dfcd24c77dbe305e47",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/b49553d10fa7d124749c36dfcd24c77dbe305e47/D5/S3/StatisticalMechanics/Potts/StripDefectsWide/A229698/HardinA229698Strip.lean"
+        },
+        "lineage": "collected:hardin229698:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "hardin229698",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $h=5,6,7$, let $A_h$ generate the row-major normalized\nthree-colourings of $h\\times n$ strips by width $n\\ge1$ with exactly\ntwo equal-colour horizontal or antidiagonal bonds in total. Let $V_n$ count\ncontinuations by $n-1$ columns from each column pattern and remaining\nbudget $0,1,2$. With $D_h=B_h^3E_h$ as factored above, the reduced\ndenominators of $A_6,A_7$ are $D_6,D_7$.\nThey give Hardin's recurrences \\cite{six,seven} of least orders 29 and\n86, starting at 40 and 95 respectively. For $h=5,6,7$ the least common\ndenominator of the coordinates of $\\sum_{n\\ge1}V_n x^n$ is\n$Q_h=D_hE_h$. The corresponding vector recurrences have least orders\n21, 31 and 91 and sharp starting widths 28, 42 and 100, respectively.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Sharp orders for Hardin's two-defect recurrences on five-, six- and seven-row strips with horizontal and antidiagonal bonds",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 4,
+        "work": "hardin229698"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Sharp orders for Hardin's two-defect recurrences on five-, six- and seven-row strips with horizontal and antidiagonal bonds",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 4,
+  "work": "hardin229698"
+}

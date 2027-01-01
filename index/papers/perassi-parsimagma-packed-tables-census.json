@@ -1,0 +1,172 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": null,
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:perassi-parsimagma-packed-tables-census:1:s1",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": null,
+        "lineage": "collected:perassi-parsimagma-packed-tables-census:s1",
+        "macros": {
+          "\\FF": "\\mathbb F",
+          "\\NN": "\\mathbb N"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "perassi-parsimagma-packed-tables-census",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $n\\geq2$ be an integer and let $A=(a_{ij})_{0\\leq i,j<n}$\nbe an operation table on $\\{0,\\ldots,n-1\\}$, so $0\\leq a_{ij}<n$.\nSet\n\\[\n T=\\sum_{i,j=0}^{n-1}a_{ij}n^{ni+j}.\n\\]\nThen $0\\leq T<n^{n^2}$ and, for every $0\\leq i,j<n$,\n\\[\n a_{ij}=\\left\\lfloor\\frac{T}{n^{ni+j}}\\right\\rfloor\\bmod n.\n \\tag{1}\n\\]\nFor $n=1$, the unique operation has $T=0$, and the same decoding expression\nequals zero.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Packed arithmetic re-encoding of the parsimagma finite magma tables",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "perassi-parsimagma-packed-tables-census"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:perassi-parsimagma-packed-tables-census:1:s2",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": null,
+        "lineage": "collected:perassi-parsimagma-packed-tables-census:s2",
+        "macros": {
+          "\\FF": "\\mathbb F",
+          "\\NN": "\\mathbb N"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "perassi-parsimagma-packed-tables-census",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "The operation on $\\{0,1,2,3,4\\}$ recorded as\n\\texttt{order5\\_normal\\_0003} in the public certificate collection~\\cite{perassi},\nwith table displayed below, has minimum total degree one over $\\FF_5$ after\nrelabelling.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Packed arithmetic re-encoding of the parsimagma finite magma tables",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "perassi-parsimagma-packed-tables-census"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:perassi-parsimagma-packed-tables-census:1:s3",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": null,
+        "lineage": "collected:perassi-parsimagma-packed-tables-census:s3",
+        "macros": {
+          "\\FF": "\\mathbb F",
+          "\\NN": "\\mathbb N"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "perassi-parsimagma-packed-tables-census",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "The operation on $\\{0,1,2,3,4,5\\}$ recorded as\n\\texttt{order5\\_normal\\_0029} in the public certificate collection~\\cite{perassi},\nwith table displayed below, cannot become a polynomial operation on\n$\\mathbb Z/6\\mathbb Z$ under any relabelling.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Packed arithmetic re-encoding of the parsimagma finite magma tables",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "perassi-parsimagma-packed-tables-census"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Packed arithmetic re-encoding of the parsimagma finite magma tables",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "perassi-parsimagma-packed-tables-census"
+}

@@ -1,0 +1,128 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "e547c1ae2d1f8e4e3530246986e203312d3d36f9",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/e547c1ae2d1f8e4e3530246986e203312d3d36f9/D5/S3/Geometry/FiniteGeometry/HKPOpenProblem3.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:huczynska-klawuhn-paterson-2025-open-problem-3:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "e547c1ae2d1f8e4e3530246986e203312d3d36f9",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/e547c1ae2d1f8e4e3530246986e203312d3d36f9/D5/S3/Geometry/FiniteGeometry/HKPOpenProblem3.lean"
+        },
+        "lineage": "collected:huczynska-klawuhn-paterson-2025-open-problem-3:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "huczynska-klawuhn-paterson-2025-open-problem-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "In a projective plane of order $q\\ge2$, fix a point $O$ and number the\nlines through it from $1$ to $q+1$. Given nonnegative integers $m_i$\nsumming to $q$, choose $D$ uniformly among sets consisting of $O$ and\n$m_i$ further points on line $i$ for each $i$. The mean number of lines\ndisjoint from $D$ is\n\\[\n M(m)=q^2\\prod_{i=1}^{q+1}(1-m_i/q).\n\\]\nIts maximum $B=q^2(1-1/q)^q$ occurs exactly when all $m_i\\le1$.\nOtherwise\n\\[\n M(m)\\le B-(1-1/q)^{q-2},\n\\]\nwith equality exactly for permutations of $(2,0,0,1,\\ldots,1)$\nwith $q-2$ ones.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Extending Faber's line count to Huczynska, Klawuhn and Paterson's mean non-hitting problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "huczynska-klawuhn-paterson-2025-open-problem-3"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:huczynska-klawuhn-paterson-2025-open-problem-3:1:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "e547c1ae2d1f8e4e3530246986e203312d3d36f9",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/e547c1ae2d1f8e4e3530246986e203312d3d36f9/D5/S3/Geometry/FiniteGeometry/HKPOpenProblem3.lean"
+        },
+        "lineage": "collected:huczynska-klawuhn-paterson-2025-open-problem-3:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "huczynska-klawuhn-paterson-2025-open-problem-3",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $q$ be a prime power, $N=q^2+q+1$, and $D$ a uniform\n$(q+1)$-subset of $\\mathrm{PG}(2,q)$. For a uniform map\n$f:\\mathbb F_q\\to\\mathbb F_q$, let\n$S_f=\\{[x:f(x):1]\\mid x\\in\\mathbb F_q\\}\\cup\\{[0:1:0]\\}$.\nThe respective mean numbers $A_q,B_q$ of lines disjoint from $D,S_f$\nsatisfy\n\\[\n A_q=N\\,\\frac{\\binom{q^2}{q+1}}{\\binom{N}{q+1}},\n \\qquad B_q=q^2(1-1/q)^q,\\qquad A_q<B_q.\n\\]\nAs $q\\to\\infty$ through prime powers, both means divided by $q(q-1)/2$\ntend to $2/e$, and $B_q-A_q=q/(2e)+O(1)$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Extending Faber's line count to Huczynska, Klawuhn and Paterson's mean non-hitting problem",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "huczynska-klawuhn-paterson-2025-open-problem-3"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Extending Faber's line count to Huczynska, Klawuhn and Paterson's mean non-hitting problem",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "huczynska-klawuhn-paterson-2025-open-problem-3"
+}
