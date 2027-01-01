@@ -1,0 +1,175 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "4f2613860eddc8d262e7e8bfdd0c9006430f1d49",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/4f2613860eddc8d262e7e8bfdd0c9006430f1d49/D5/S3/Combinatorics/Graph/Forts/CompatibleCollections.lean"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:compatible-fort-collections:1:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "4f2613860eddc8d262e7e8bfdd0c9006430f1d49",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/4f2613860eddc8d262e7e8bfdd0c9006430f1d49/D5/S3/Combinatorics/Graph/Forts/CompatibleCollections.lean"
+        },
+        "lineage": "collected:compatible-fort-collections:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "compatible-fort-collections",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For any finite simple graph $G$ on $n$ vertices, let $f(G)$ count its\nforts and $cs(G)$ its nonempty compatible collections of forts. Then\n\\[\n  cs(G)\\ \\ge\\ f(G)\\ \\ge\\ 2^{n/3}-1 .\n\\]\nFor any family of finite simple graphs, there are nonnegative integers\n$C,d$ such that $cs(G)\\le C(n+1)^d$ for every graph $G$ of order $n$\nin the family if and only if the orders in the family are bounded.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "An answer to Abiad and Ghasemi Nezhad’s question on compatible collections of forts",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "compatible-fort-collections"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:compatible-fort-collections:1:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "4f2613860eddc8d262e7e8bfdd0c9006430f1d49",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/4f2613860eddc8d262e7e8bfdd0c9006430f1d49/D5/S3/Combinatorics/Graph/Forts/CompatibleCollections.lean"
+        },
+        "lineage": "collected:compatible-fort-collections:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "compatible-fort-collections",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $G$ be a finite connected simple graph of order $n\\ge3$. Delete all\nleaves and their neighbors simultaneously to obtain an induced graph $H$.\nLet $k$ count the vertices in components of $H$ of order at least three.\nThen the number of forts of $G$, with the empty set adjoined, is at least\n$2^{k/3+(n-k)/2}$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "An answer to Abiad and Ghasemi Nezhad’s question on compatible collections of forts",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "compatible-fort-collections"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:compatible-fort-collections:1:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "4f2613860eddc8d262e7e8bfdd0c9006430f1d49",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/4f2613860eddc8d262e7e8bfdd0c9006430f1d49/D5/S3/Combinatorics/Graph/Forts/CompatibleCollections.lean"
+        },
+        "lineage": "collected:compatible-fort-collections:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "compatible-fort-collections",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Every nonempty finite simple graph on $n$ vertices with minimum degree\nat least three has at least $2^{\\lceil n/2\\rceil}$ forts.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "An answer to Abiad and Ghasemi Nezhad’s question on compatible collections of forts",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 1,
+        "work": "compatible-fort-collections"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "An answer to Abiad and Ghasemi Nezhad’s question on compatible collections of forts",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 1,
+  "work": "compatible-fort-collections"
+}
